@@ -1,0 +1,7 @@
+go: downloading go.opentelemetry.io/otel/log v0.21.0
+go: downloading go.opentelemetry.io/otel/sdk/log v0.21.0
+go: downloading go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc v0.21.0
+go: downloading go.opentelemetry.io/otel/sdk/log/logtest v0.21.0
+go: upgraded go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc v0.20.0 => v0.21.0
+go: upgraded go.opentelemetry.io/otel/log v0.20.0 => v0.21.0
+go: upgraded go.opentelemetry.io/otel/sdk/log v0.20.0 => v0.21.0

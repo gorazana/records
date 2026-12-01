@@ -1,0 +1,8 @@
+{
+  "command": [
+    "go",
+    "build",
+    "github.com/goravel/framework/telemetry/instrumentation/log"
+  ],
+  "exit_code": 0
+}

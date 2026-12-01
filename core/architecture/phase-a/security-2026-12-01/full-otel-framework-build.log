@@ -1,0 +1,2 @@
+/home/agent/go/pkg/mod/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/grpc/handler.go:4:2: missing go.sum entry for module providing package go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc (imported by github.com/goravel/framework/telemetry/instrumentation/grpc); to add:
+	go get github.com/goravel/framework/telemetry/instrumentation/grpc@v1.18.0

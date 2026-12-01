@@ -1,0 +1,14 @@
+{
+  "command": [
+    "go",
+    "build",
+    "-modfile=/workspace/scratch/7ccc101f47ca/evidence/owner-vuln/minimum-fixed-log.mod",
+    "github.com/goravel/framework/telemetry/instrumentation/log"
+  ],
+  "exit_code": 1,
+  "removed_environment_keys": [
+    "OTEL_RESOURCE_ATTRIBUTES",
+    "OTEL_TRACES_SAMPLER",
+    "OTEL_TRACES_SAMPLER_ARG"
+  ]
+}

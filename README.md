@@ -4,6 +4,12 @@ Historical process records, verification evidence, phase proofs and lead notices
 for Gorazana. Production source and current architecture decisions remain in
 [gorazana/core](https://github.com/gorazana/core).
 
+## Architecture verification
+
+| Record | Entry point |
+| --- | --- |
+| Core P-A security prerequisites, 1 December 2026 | [Compatibility, vulnerability and endpoint evidence](core/architecture/phase-a/security-2026-12-01/README.md) |
+
 ## Core record index
 
 The initial collection preserves **113 files / 1,685,601 bytes** from Core commit

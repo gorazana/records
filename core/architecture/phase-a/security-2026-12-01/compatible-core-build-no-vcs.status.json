@@ -1,0 +1,9 @@
+{
+  "command": [
+    "go",
+    "build",
+    "-buildvcs=false",
+    "./..."
+  ],
+  "exit_code": 0
+}

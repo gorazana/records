@@ -1,0 +1,12 @@
+# github.com/goravel/framework/telemetry/instrumentation/log
+../go-mod-cache/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/log/mapper.go:41:29: undefined: otellog.Value
+../go-mod-cache/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/log/mapper.go:108:38: undefined: otellog.Value
+../go-mod-cache/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/log/mapper.go:166:43: undefined: otellog.Value
+../go-mod-cache/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/log/mapper.go:177:45: undefined: otellog.Value
+../go-mod-cache/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/log/mapper.go:185:36: undefined: otellog.Value
+../go-mod-cache/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/log/handler.go:72:25: undefined: otellog.StringValue
+../go-mod-cache/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/log/handler.go:77:26: undefined: otellog.KeyValue
+../go-mod-cache/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/log/handler.go:80:33: undefined: otellog.String
+../go-mod-cache/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/log/handler.go:83:33: undefined: otellog.String
+../go-mod-cache/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/log/handler.go:86:33: undefined: otellog.String
+../go-mod-cache/github.com/goravel/framework@v1.18.0/telemetry/instrumentation/log/handler.go:86:33: too many errors
