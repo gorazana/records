@@ -1,6 +1,30 @@
 # Gorazana records
 
-Historical process records, evidence, phase proofs and lead notices.
+Historical process records, verification evidence, phase proofs and lead notices
+for Gorazana. Production source and current architecture decisions remain in
+[gorazana/core](https://github.com/gorazana/core).
 
-The initial Core records import is being prepared in a separate pull request.
-Current source and architecture decisions remain in [gorazana/core](https://github.com/gorazana/core).
+## Core record index
+
+The initial collection preserves **113 files / 1,685,601 bytes** from Core commit
+[`a8f0dbfb2058114e74062fc8b6d88e7da58f7cca`](https://github.com/gorazana/core/tree/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca).
+The owner authorized this move under D-12 and P-A step 3.
+
+| Collection | Files | Entry point |
+| --- | ---: | --- |
+| Lead notice | 1 | [Lead notice](core/docs/LEAD-NOTICE.md) |
+| Core v0.6 release evidence | 1 | [Release evidence](core/docs/release-v0.6-evidence.md) |
+| CLI evidence and screenshots | 3 | [CLI captures](core/docs/evidence/cli/README.md) |
+| Development verification reports | 3 | [Authentication contracts](core/docs/development/auth-contracts-verification.md), [Native headless](core/docs/development/native-headless-verification.md), [single-tool verification](core/docs/development/single-tool-verification.md) |
+| UI phase 0 | 100 | [Review and proofs](core/docs/ui/phase0/README.md) |
+| UI phase 1 | 4 | [Implementation record](core/docs/ui/phase1/README.md) |
+| UI phase 2 | 1 | [Owner authorization](core/docs/ui/phase2/AUTHORIZATION.md) |
+
+See the [complete Core index and reproduction notes](core/README.md),
+[byte-level provenance manifest](core/manifest.json),
+[SHA-256 checksums](core/checksums.sha256), and
+[historical source-link index](core/REFERENCE-LINKS.md).
+
+Imported files are retained byte for byte. Historical failures and limitations
+remain recorded as originally reported; copying them does not rerun or upgrade
+their acceptance status.
