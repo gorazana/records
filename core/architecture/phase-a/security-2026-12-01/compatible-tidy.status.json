@@ -1,0 +1,8 @@
+{
+  "command": [
+    "go",
+    "mod",
+    "tidy"
+  ],
+  "exit_code": 0
+}

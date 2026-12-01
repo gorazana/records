@@ -1,0 +1,8 @@
+{
+  "command": [
+    "/workspace/scratch/7ccc101f47ca/tools/govulncheck",
+    "-json",
+    "./..."
+  ],
+  "exit_code": 0
+}

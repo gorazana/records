@@ -1,0 +1,409 @@
+{
+  "format": 1,
+  "recorded_date": "2026-12-01",
+  "original_core_source": {
+    "repository": "https://github.com/gorazana/core",
+    "commit": "df67fb79977a2df5be03bb57c117822d227dd3f0",
+    "url": "https://github.com/gorazana/core/tree/df67fb79977a2df5be03bb57c117822d227dd3f0"
+  },
+  "related_security_implementation": {
+    "commit": "cf89652e9e0ff9c74d64d20d95d1412958da65c8",
+    "url": "https://github.com/gorazana/core/commit/cf89652e9e0ff9c74d64d20d95d1412958da65c8",
+    "relationship": "later implementation that uses these prerequisites; these earlier commands were not run on this commit"
+  },
+  "go_version": "go1.26.11",
+  "govulncheck_version": "v1.10.0",
+  "files": [
+    {
+      "path": "compatible-core-build-no-vcs.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/compatible-core-build-no-vcs.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "compatible-core-build-no-vcs.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/compatible-core-build-no-vcs.status.json",
+      "bytes": 99,
+      "sha256": "19cf1dc2b25ba2a9c974abfb50df110bdc990a9a1aff2202abc51c0e6a46d368"
+    },
+    {
+      "path": "compatible-core-build.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/compatible-core-build.log",
+      "bytes": 360,
+      "sha256": "499a2b5c4536752fdadba56929d023d60019189cbcb495fd87223cbf2d308dbd"
+    },
+    {
+      "path": "compatible-core-build.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/compatible-core-build.status.json",
+      "bytes": 76,
+      "sha256": "227deec18fea06b8baddd23a00d7a4e2543e4dad1f5cb1a2b24fd84bed39e561"
+    },
+    {
+      "path": "compatible-get-workspace.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/compatible-get-workspace.log",
+      "bytes": 3803,
+      "sha256": "72a854a64b538a79015239e3a5b9ff2d8622d5c889a7327ece69e6a47b6951ed"
+    },
+    {
+      "path": "compatible-get-workspace.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/compatible-get-workspace.status.json",
+      "bytes": 1327,
+      "sha256": "2a6ab1d47ed0fdc61b79e302560b023437101862abe8077cf607e09821d26c88"
+    },
+    {
+      "path": "compatible-log-build.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/compatible-log-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "compatible-log-build.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/compatible-log-build.status.json",
+      "bytes": 129,
+      "sha256": "d954753f47754df96e37d284962809fb5558567f373d3e3891c5be49b0abeb83"
+    },
+    {
+      "path": "compatible-tidy.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/compatible-tidy.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "compatible-tidy.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/compatible-tidy.status.json",
+      "bytes": 73,
+      "sha256": "791d4745bf579f9af9aa6e0e6d215de26ff132ea142aed9cd2d0045c7c53383f"
+    },
+    {
+      "path": "compatible.mod",
+      "kind": "byte-identical copy",
+      "source_path": "go.mod",
+      "bytes": 8827,
+      "sha256": "2af8f1b601ba5f126d760109738775650b4c72027d9f468f86423fb94c8c7640"
+    },
+    {
+      "path": "compatible.sum",
+      "kind": "byte-identical copy",
+      "source_path": "go.sum",
+      "bytes": 47035,
+      "sha256": "5c18b052f9892354e7039512ec4bda9402a31a810506f19efcdd436b0bd83cad"
+    },
+    {
+      "path": "endpoint-after.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/endpoint-after.log",
+      "bytes": 579,
+      "sha256": "678249107ad3fedd33d4400f8cb9eec6f466330c57b4e3080f1da88c35d1bf76"
+    },
+    {
+      "path": "endpoint-after.mod",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/endpoint-after.mod",
+      "bytes": 8827,
+      "sha256": "2af8f1b601ba5f126d760109738775650b4c72027d9f468f86423fb94c8c7640"
+    },
+    {
+      "path": "endpoint-after.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/endpoint-after.status.json",
+      "bytes": 390,
+      "sha256": "e7f9dd7d901d5bd0ed1ae7afc9b35e853163db76aa1cfb328a6e34e60ce17dea"
+    },
+    {
+      "path": "endpoint-after.stderr",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/endpoint-after.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "endpoint-after.sum",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/endpoint-after.sum",
+      "bytes": 47035,
+      "sha256": "5c18b052f9892354e7039512ec4bda9402a31a810506f19efcdd436b0bd83cad"
+    },
+    {
+      "path": "endpoint-before.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/endpoint-before.log",
+      "bytes": 598,
+      "sha256": "e0abaa4af097a061aa41219e9cd54eb521becc4306e439b1da338a4aa80bae2b"
+    },
+    {
+      "path": "endpoint-before.mod",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/endpoint-before.mod",
+      "bytes": 9044,
+      "sha256": "7c3dc93ea6fc097e981a39269557df8a29b68761302be26a5bde8da55c452313"
+    },
+    {
+      "path": "endpoint-before.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/endpoint-before.status.json",
+      "bytes": 391,
+      "sha256": "a096321326df4364b426f633f78b195ff27dd52de94c6d066acd89fb7f1cee05"
+    },
+    {
+      "path": "endpoint-before.stderr",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/endpoint-before.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "endpoint-before.sum",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/endpoint-before.sum",
+      "bytes": 48331,
+      "sha256": "23dbed9e3bd8be720b70a59ee8add57d45a133e6b7d38267f0d139d9823d4830"
+    },
+    {
+      "path": "endpoint_probe.go",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/endpoint_probe.go",
+      "bytes": 3640,
+      "sha256": "e65dfc7cb0672d8f67fdd74efe58ce3395d5b4c53ac48207e3bf62c90d170a26"
+    },
+    {
+      "path": "full-otel-framework-build.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/full-otel-framework-build.log",
+      "bytes": 392,
+      "sha256": "2904de51d29723301ee71cfb24384ba8d3b43fa5eb2dd2eae35d8eb9f14b92f7"
+    },
+    {
+      "path": "full-otel-framework-build.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/full-otel-framework-build.status.json",
+      "bytes": 195,
+      "sha256": "60e9f686ef1efc7036fe16512140effa823b3c3a30cd446f45394d7e3f587761"
+    },
+    {
+      "path": "full-otel-get.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/full-otel-get.log",
+      "bytes": 5097,
+      "sha256": "8ee627a79fa81b8e65ef96f1ab308f0e7c70e51f2c6fea331f4dbb654086fd77"
+    },
+    {
+      "path": "full-otel-get.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/full-otel-get.status.json",
+      "bytes": 1409,
+      "sha256": "22045ec22bf1d8e3c5924b60fa05ed979288ca5003ddb49df48a64f02390f501"
+    },
+    {
+      "path": "full-otel-log-build.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/full-otel-log-build.log",
+      "bytes": 1526,
+      "sha256": "fe599252a1ff169b8a32c1091a9553792eaca070796443075f1e4a129bab5cfe"
+    },
+    {
+      "path": "full-otel-log-build.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/full-otel-log-build.status.json",
+      "bytes": 211,
+      "sha256": "153ec33157ce4a2d5e7107610bc1e23a242d75f5ee203f97d7f36236f41acaf5"
+    },
+    {
+      "path": "full-otel.mod",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/full-otel.mod",
+      "bytes": 9044,
+      "sha256": "3fa50dafffa30468e1434f1357260c93e322abdb3e571265386a4307d480652d"
+    },
+    {
+      "path": "full-otel.sum",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/full-otel.sum",
+      "bytes": 55763,
+      "sha256": "1bf57c929cde2ef04fd141e6869789e1144a31acd0662161c7814ae808f99e94"
+    },
+    {
+      "path": "govulncheck-convert.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/govulncheck-convert.status.json",
+      "bytes": 146,
+      "sha256": "271633f75b7c7c9e39655f4a267bf76339240b827421972809bbfb59e967db81"
+    },
+    {
+      "path": "govulncheck-convert.stderr",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/govulncheck-convert.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "govulncheck-summary.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/govulncheck-summary.json",
+      "bytes": 1409,
+      "sha256": "49420d36c76846ae0107278287aa14da1e6e3f355ad412cde223b572fda7a68a"
+    },
+    {
+      "path": "govulncheck.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/govulncheck.json",
+      "bytes": 995070,
+      "sha256": "4e6968ef9c64d0a24a7fb28597ce92e6c451a2cbbeef8facb03c9e25b4c9d622"
+    },
+    {
+      "path": "govulncheck.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/govulncheck.status.json",
+      "bytes": 123,
+      "sha256": "66fc9afd8e2badd846997f4428ce02c52dd3651cca5af2ac585c9ab687d230c2"
+    },
+    {
+      "path": "govulncheck.stderr",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/govulncheck.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "govulncheck.txt",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/govulncheck.txt",
+      "bytes": 29323,
+      "sha256": "cf35f9e163a88f9d0c3ec1bf16a9abe7b46af0ff31e7273dc022e2d52ee62d6a"
+    },
+    {
+      "path": "handoff-manifest.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/handoff-manifest.json",
+      "bytes": 5070,
+      "sha256": "e3ce68a12fc949cbda9adc6ff611d9503598cd81e47d2ddf8b6a5e6fc94f739b"
+    },
+    {
+      "path": "minimum-fixed-log-build.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/minimum-fixed-log-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "minimum-fixed-log-build.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/minimum-fixed-log-build.status.json",
+      "bytes": 345,
+      "sha256": "aeb0ecff48e43bd3743df2ab66013cd46008c8fcc896213a9f691149db43a6e6"
+    },
+    {
+      "path": "minimum-fixed-log-build.stderr",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/minimum-fixed-log-build.stderr",
+      "bytes": 1449,
+      "sha256": "aaa2a9f6ffd20144d6b54e754ed3e03b7a998fc1861ec942cf7b4ce1db17ef5c"
+    },
+    {
+      "path": "minimum-fixed-log-get.log",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/minimum-fixed-log-get.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "minimum-fixed-log-get.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/minimum-fixed-log-get.status.json",
+      "bytes": 444,
+      "sha256": "571318a404c129d69037768147c048c590028f2dc180e6eb75b4732377d53278"
+    },
+    {
+      "path": "minimum-fixed-log-get.stderr",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/minimum-fixed-log-get.stderr",
+      "bytes": 477,
+      "sha256": "9ac26444b81650472cd7839fce2017be6173241ebe0ccfc9962f2426328fabe7"
+    },
+    {
+      "path": "minimum-fixed-log.mod",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/minimum-fixed-log.mod",
+      "bytes": 8827,
+      "sha256": "f3bb4b9e816ac2d14cf13cd025e48b01aeace19a61ad12472a4670ab22a4e89c"
+    },
+    {
+      "path": "minimum-fixed-log.sum",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/minimum-fixed-log.sum",
+      "bytes": 47733,
+      "sha256": "d10c95163e112994cabe4ec7818a0e06a8b4c98ea9f80e4386a26a65abb9a3f8"
+    },
+    {
+      "path": "telemetry-tests-clean-env.results.jsonl",
+      "kind": "verbatim selected JSONL records",
+      "source_path": "evidence/owner-vuln/telemetry-tests-clean-env.jsonl",
+      "source_bytes": 275162,
+      "source_sha256": "ba04b5f990c18f90e3115f34a4365d9cc6cffd66842e09203cd08d40541673bc",
+      "selection": "Keep original lines, in order, whose parsed Action is not output. Do not rewrite the selected bytes.",
+      "source_records": 1277,
+      "selected_records": 620,
+      "omitted_records": 657,
+      "bytes": 110685,
+      "sha256": "c4416dfaec3b4a1bb75999cecee57ea42bb7212983f231ae0687318816ed884b"
+    },
+    {
+      "path": "telemetry-tests-clean-env.status.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/telemetry-tests-clean-env.status.json",
+      "bytes": 392,
+      "sha256": "b20c695705807d2abaf2cdaf19b2d074ce2c443d78cee3784b52226533c91f90"
+    },
+    {
+      "path": "telemetry-tests-clean-env.stderr",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/telemetry-tests-clean-env.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "telemetry-tests.mod",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/telemetry-tests.mod",
+      "bytes": 8827,
+      "sha256": "2af8f1b601ba5f126d760109738775650b4c72027d9f468f86423fb94c8c7640"
+    },
+    {
+      "path": "telemetry-tests.sum",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/telemetry-tests.sum",
+      "bytes": 47306,
+      "sha256": "9848ed61d4bdea205b07e9ef917cb097d1179bd94b2a4f15b6cd13eed3527d45"
+    },
+    {
+      "path": "toolchain-release.json",
+      "kind": "byte-identical copy",
+      "source_path": "evidence/owner-vuln/toolchain-release.json",
+      "bytes": 232,
+      "sha256": "56fd22145bd21cf5d54e13ee8230107e1dfc1de3a18206c9c349ff6372533324"
+    }
+  ],
+  "excluded_inputs": [
+    {
+      "path": "telemetry-tests.jsonl",
+      "reason": "earlier run inherited host telemetry environment values"
+    },
+    {
+      "path": "telemetry-tests-clean-env.jsonl",
+      "reason": "full stdout includes automatic host resource attributes; publish only the verbatim non-output events described above"
+    },
+    {
+      "path": "vcs-diagnostic.json",
+      "reason": "environment diagnostic not needed for immutable compiler evidence"
+    }
+  ]
+}

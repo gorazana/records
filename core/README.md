@@ -9,6 +9,10 @@ including twelve screenshots and the three isolated proof modules, retains its
 original bytes and Git file mode. The [manifest](manifest.json) records source
 paths, immutable source links, sizes, Git blob identities and SHA-256 checksums.
 
+## Architecture verification
+
+- [P-A security prerequisites, 1 December 2026](architecture/phase-a/security-2026-12-01/README.md): pinned dependency graphs, compiler outcomes, vulnerability findings and OTLP endpoint behavior, with exact source provenance and checksums.
+
 ## Reading and reproducing historical evidence
 
 These are records of earlier work. Their old instructions, versions, outcomes,

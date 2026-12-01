@@ -1,0 +1,8 @@
+{
+  "command": [
+    "/workspace/scratch/7ccc101f47ca/tools/govulncheck",
+    "-mode=convert",
+    "-show=verbose,traces"
+  ],
+  "exit_code": 3
+}

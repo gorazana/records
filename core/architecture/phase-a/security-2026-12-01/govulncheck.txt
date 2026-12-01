@@ -1,0 +1,513 @@
+Fetching vulnerabilities from the database...
+
+Checking the code against the vulnerabilities...
+
+The package pattern matched the following 94 root packages:
+  github.com/gorazana/core
+  github.com/gorazana/core/blocks/labels
+  github.com/gorazana/core/domain
+  github.com/gorazana/core/workspace/domain
+  github.com/gorazana/core/contracts
+  github.com/gorazana/core/requestcontext
+  github.com/gorazana/core/database
+  github.com/gorazana/core/requestmemo
+  github.com/gorazana/core/facades
+  github.com/gorazana/core/authz/permissionset
+  github.com/gorazana/core/blocks/rules
+  github.com/gorazana/core/blocks/fields
+  github.com/gorazana/core/resources/brand/styles
+  github.com/gorazana/core/brand
+  github.com/gorazana/core/contracts/facts
+  github.com/gorazana/core/blocks/money
+  github.com/gorazana/core/contracts/hr
+  github.com/gorazana/core/contracts/pipelines
+  github.com/gorazana/core/ui
+  github.com/gorazana/core/workspace/database/migrations/tenant
+  github.com/gorazana/core/module
+  github.com/gorazana/core/session
+  github.com/gorazana/core/settings
+  github.com/gorazana/core/workspace
+  github.com/gorazana/core/workspace/usecases
+  github.com/gorazana/core/http
+  github.com/gorazana/core/authz
+  github.com/gorazana/core/blocks/payaccount
+  github.com/gorazana/core/cmd/gorazana/internal/cliterm
+  github.com/gorazana/core/internal/corecompat
+  github.com/gorazana/core/internal/corepublication
+  github.com/gorazana/core/console/moduletools/catalogue
+  github.com/gorazana/core/console/moduletools/scaffold
+  github.com/gorazana/core/console/supervise
+  github.com/gorazana/core/installer
+  github.com/gorazana/core/internal/filemerge
+  github.com/gorazana/core/console/moduletools/moduleops
+  github.com/gorazana/core/console/moduletools/setup
+  github.com/gorazana/core/internal/clioutput
+  github.com/gorazana/core/internal/packagemanager
+  github.com/gorazana/core/internal/appinit
+  github.com/gorazana/core/internal/goenv
+  github.com/gorazana/core/internal/appui
+  github.com/gorazana/core/internal/privateaccess
+  github.com/gorazana/core/internal/apppackages
+  github.com/gorazana/core/internal/appupgrade
+  github.com/gorazana/core/profiles
+  github.com/gorazana/core/testbench/standins
+  github.com/gorazana/core/testbench
+  github.com/gorazana/core/cmd/gorazana
+  github.com/gorazana/core/console/moduletools/purge
+  github.com/gorazana/core/console
+  github.com/gorazana/core/contracts/finance
+  github.com/gorazana/core/contracts/finance/financetest
+  github.com/gorazana/core/contracts/hr/hrtest
+  github.com/gorazana/core/contracts/pipelines/pipelinestest
+  github.com/gorazana/core/contracts/services
+  github.com/gorazana/core/contracts/services/servicestest
+  github.com/gorazana/core/contracts/teaching
+  github.com/gorazana/core/contracts/teaching/teachingtest
+  github.com/gorazana/core/database/migrations
+  github.com/gorazana/core/fieldstore
+  github.com/gorazana/core/filesystem
+  github.com/gorazana/core/http/inertiatest
+  github.com/gorazana/core/http/featuretest
+  github.com/gorazana/core/http/pipeline
+  github.com/gorazana/core/http/server
+  github.com/gorazana/core/module/internal/exportnames
+  github.com/gorazana/core/outbox
+  github.com/gorazana/core/readsource
+  github.com/gorazana/core/resources/lang
+  github.com/gorazana/core/routes
+  github.com/gorazana/core/providers
+  github.com/gorazana/core/support/media
+  github.com/gorazana/core/support/qr
+  github.com/gorazana/core/support/xlsx
+  github.com/gorazana/core/target
+  github.com/gorazana/core/testing/archtest
+  github.com/gorazana/core/ui/codegen
+  github.com/gorazana/core/ui/examples/editor
+  github.com/gorazana/core/ui/examples/kit
+  github.com/gorazana/core/ui/examples/phone
+  github.com/gorazana/core/ui/examples
+  github.com/gorazana/core/ui/examples/cmd/generate
+  github.com/gorazana/core/ui/examples/generated
+  github.com/gorazana/core/ui/examples/cmd/roundtrip
+  github.com/gorazana/core/uihttp
+  github.com/gorazana/core/workspace/database/entities
+  github.com/gorazana/core/workspace/database/mappers
+  github.com/gorazana/core/workspace/database/migrations
+  github.com/gorazana/core/workspace/database/repositories
+  github.com/gorazana/core/workspace/http/controllers
+  github.com/gorazana/core/workspace/providers
+  github.com/gorazana/core/workspace/workspacetest
+Govulncheck scanned the following 132 modules and the go1.26.11 standard library:
+  github.com/gorazana/core
+  atomicgo.dev/cursor@v0.2.0
+  atomicgo.dev/keyboard@v0.2.9
+  atomicgo.dev/schedule@v0.1.0
+  github.com/Masterminds/squirrel@v1.5.4
+  github.com/atotto/clipboard@v0.1.4
+  github.com/aws/aws-sdk-go-v2@v1.42.0
+  github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream@v1.7.13
+  github.com/aws/aws-sdk-go-v2/credentials@v1.19.24
+  github.com/aws/aws-sdk-go-v2/internal/configsources@v1.4.29
+  github.com/aws/aws-sdk-go-v2/internal/endpoints/v2@v2.7.29
+  github.com/aws/aws-sdk-go-v2/internal/v4a@v1.4.30
+  github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding@v1.13.12
+  github.com/aws/aws-sdk-go-v2/service/internal/checksum@v1.9.22
+  github.com/aws/aws-sdk-go-v2/service/internal/presigned-url@v1.13.29
+  github.com/aws/aws-sdk-go-v2/service/internal/s3shared@v1.19.29
+  github.com/aws/aws-sdk-go-v2/service/s3@v1.104.0
+  github.com/aws/smithy-go@v1.27.1
+  github.com/aymanbagabas/go-osc52/v2@v2.0.1
+  github.com/catppuccin/go@v0.3.0
+  github.com/cenkalti/backoff/v5@v5.0.3
+  github.com/cespare/xxhash/v2@v2.3.0
+  github.com/charmbracelet/bubbles@v1.0.0
+  github.com/charmbracelet/bubbletea@v1.3.10
+  github.com/charmbracelet/colorprofile@v0.4.1
+  github.com/charmbracelet/huh@v0.8.0
+  github.com/charmbracelet/huh/spinner@v0.0.0-20260223110133-9dc45e34a40b
+  github.com/charmbracelet/lipgloss@v1.1.0
+  github.com/charmbracelet/x/ansi@v0.11.6
+  github.com/charmbracelet/x/cellbuf@v0.0.15
+  github.com/charmbracelet/x/exp/strings@v0.0.0-20241222104055-e1130b311607
+  github.com/charmbracelet/x/term@v0.2.2
+  github.com/clipperhouse/displaywidth@v0.9.0
+  github.com/clipperhouse/stringish@v0.1.1
+  github.com/clipperhouse/uax29/v2@v2.7.0
+  github.com/containerd/console@v1.0.5
+  github.com/dave/dst@v0.27.4
+  github.com/dromara/carbon/v2@v2.6.11
+  github.com/dustin/go-humanize@v1.0.1
+  github.com/felixge/httpsnoop@v1.1.0
+  github.com/fsnotify/fsnotify@v1.9.0
+  github.com/gabriel-vasile/mimetype@v1.4.13
+  github.com/go-logr/logr@v1.4.4
+  github.com/go-logr/stdr@v1.2.2
+  github.com/go-viper/mapstructure/v2@v2.5.0
+  github.com/gofrs/flock@v0.12.1
+  github.com/google/uuid@v1.6.0
+  github.com/gookit/color@v1.6.0
+  github.com/goravel/framework@v1.18.0
+  github.com/goravel/inertia@v1.18.0
+  github.com/goravel/postgres@v1.18.0
+  github.com/goravel/redis@v1.18.0
+  github.com/goravel/s3@v1.18.0
+  github.com/goravel/sqlite@v1.18.0
+  github.com/grpc-ecosystem/grpc-gateway/v2@v2.30.0
+  github.com/jackc/pgpassfile@v1.0.0
+  github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761
+  github.com/jackc/pgx/v5@v5.9.2
+  github.com/jackc/puddle/v2@v2.2.2
+  github.com/jinzhu/inflection@v1.0.0
+  github.com/jinzhu/now@v1.1.5
+  github.com/jmoiron/sqlx@v1.4.0
+  github.com/lann/builder@v0.0.0-20180802200727-47ae307949d0
+  github.com/lann/ps@v0.0.0-20150810152359-62de8c46ede0
+  github.com/lithammer/fuzzysearch@v1.1.8
+  github.com/lucasb-eyer/go-colorful@v1.3.0
+  github.com/mattn/go-isatty@v0.0.20
+  github.com/mattn/go-runewidth@v0.0.24
+  github.com/mitchellh/hashstructure/v2@v2.0.2
+  github.com/muesli/ansi@v0.0.0-20230316100256-276c6243b2f6
+  github.com/muesli/cancelreader@v0.2.2
+  github.com/muesli/termenv@v0.16.0
+  github.com/ncruces/go-sqlite3@v0.25.0
+  github.com/ncruces/go-sqlite3/gormlite@v0.24.0
+  github.com/ncruces/julianday@v1.0.0
+  github.com/pelletier/go-toml/v2@v2.2.4
+  github.com/petaki/inertia-go@v1.15.0
+  github.com/pterm/pterm@v0.12.83
+  github.com/redis/go-redis/v9@v9.21.0
+  github.com/rivo/uniseg@v0.4.7
+  github.com/sagikazarmark/locafero@v0.11.0
+  github.com/samber/lo@v1.53.0
+  github.com/sourcegraph/conc@v0.3.1-0.20240121214520-5f936abd7ae8
+  github.com/spf13/afero@v1.15.0
+  github.com/spf13/cast@v1.10.0
+  github.com/spf13/cobra@v1.10.1
+  github.com/spf13/pflag@v1.0.10
+  github.com/spf13/viper@v1.21.0
+  github.com/subosito/gotenv@v1.6.0
+  github.com/tetratelabs/wazero@v1.9.0
+  github.com/urfave/cli/v3@v3.10.1
+  github.com/xo/terminfo@v0.0.0-20220910002029-abceb7e1c41e
+  github.com/xrash/smetrics@v0.0.0-20250705151800-55b8f293f342
+  go.opentelemetry.io/auto/sdk@v1.2.1
+  go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp@v0.71.0
+  go.opentelemetry.io/contrib/propagators/b3@v1.46.0
+  go.opentelemetry.io/otel@v1.46.0
+  go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc@v0.20.0
+  go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp@v0.20.0
+  go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc@v1.46.0
+  go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp@v1.46.0
+  go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.46.0
+  go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.46.0
+  go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.46.0
+  go.opentelemetry.io/otel/exporters/stdout/stdoutlog@v0.20.0
+  go.opentelemetry.io/otel/exporters/stdout/stdoutmetric@v1.46.0
+  go.opentelemetry.io/otel/exporters/stdout/stdouttrace@v1.46.0
+  go.opentelemetry.io/otel/log@v0.20.0
+  go.opentelemetry.io/otel/metric@v1.46.0
+  go.opentelemetry.io/otel/sdk@v1.46.0
+  go.opentelemetry.io/otel/sdk/log@v0.20.0
+  go.opentelemetry.io/otel/sdk/metric@v1.46.0
+  go.opentelemetry.io/otel/trace@v1.46.0
+  go.opentelemetry.io/proto/otlp@v1.11.0
+  go.uber.org/atomic@v1.11.0
+  go.yaml.in/yaml/v3@v3.0.5
+  golang.org/x/exp@v0.0.0-20260611194520-c48552f49976
+  golang.org/x/mod@v0.41.0
+  golang.org/x/net@v0.62.0
+  golang.org/x/sync@v0.24.0
+  golang.org/x/sys@v0.49.0
+  golang.org/x/term@v0.47.0
+  golang.org/x/text@v0.43.0
+  golang.org/x/tools@v0.51.0
+  google.golang.org/genproto/googleapis/api@v0.0.0-20260819154853-08b0e4226688
+  google.golang.org/genproto/googleapis/rpc@v0.0.0-20260819154853-08b0e4226688
+  google.golang.org/grpc@v1.83.2
+  google.golang.org/protobuf@v1.36.12
+  gopkg.in/yaml.v3@v3.0.1
+  gorm.io/driver/postgres@v1.6.0
+  gorm.io/gorm@v1.31.2
+  gorm.io/plugin/dbresolver@v1.6.2
+
+=== Symbol Results ===
+
+Vulnerability #1: GO-2026-6974
+    AttributeValueLengthLimit bypass via U+FFFD runes in
+    go.opentelemetry.io/otel/sdk
+  More info: https://pkg.go.dev/vuln/GO-2026-6974
+  Module: go.opentelemetry.io/otel/sdk
+    Found in: go.opentelemetry.io/otel/sdk@v1.46.0
+    Fixed in: go.opentelemetry.io/otel/sdk@v1.47.0
+    Example traces found:
+      #1: for function go.opentelemetry.io/otel/sdk/internal/attrnorm.Truncate
+        Visit @ github.com/gorazana/core/http/inertiatest/inertiatest.go:85:25
+        ReadAll @ stdlib/src/io/io.go:722:19
+        wrappedBody.Read @ go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/transport.go:269:24
+        recordingSpan.SetAttributes @ go.opentelemetry.io/otel/sdk/trace/span.go:282:24
+        Truncate @ go.opentelemetry.io/otel/sdk/internal/attrnorm/truncate.go:25:6
+
+  Module: go.opentelemetry.io/otel/sdk/log
+    Found in: go.opentelemetry.io/otel/sdk/log@v0.20.0
+    Fixed in: go.opentelemetry.io/otel/sdk/log@v1.47.0
+
+  Module: go.opentelemetry.io/otel/trace
+    Found in: go.opentelemetry.io/otel/trace@v1.46.0
+    Fixed in: go.opentelemetry.io/otel/trace@v1.47.0
+    Example traces found:
+      #1: for function go.opentelemetry.io/otel/trace.autoSpan.SetAttributes
+        Visit @ github.com/gorazana/core/http/inertiatest/inertiatest.go:85:25
+        ReadAll @ stdlib/src/io/io.go:722:19
+        wrappedBody.Read @ go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/transport.go:269:24
+        autoSpan.SetAttributes @ go.opentelemetry.io/otel/trace/auto.go:216:20
+      #2: for function go.opentelemetry.io/otel/trace.autoTracer.Start
+        statusInertiaResponse.Render @ github.com/gorazana/core/http/inertia.go:496:23
+        response.Render @ github.com/goravel/inertia/response.go:16:17
+        Render @ github.com/goravel/inertia/manager.go:78:36
+        Inertia.Render @ github.com/petaki/inertia-go/inertia.go:317:20
+        Inertia.ssr @ github.com/petaki/inertia-go/internal.go:35:29
+        Client.Do @ stdlib/src/net/http/client.go:592:13
+        Client.do @ stdlib/src/net/http/client.go:733:36
+        Client.send @ stdlib/src/net/http/client.go:185:30
+        send @ stdlib/src/net/http/client.go:264:26
+        Transport.RoundTrip @ go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/transport.go:107:27
+        autoTracer.Start @ go.opentelemetry.io/otel/trace/auto.go:59:21
+
+Vulnerability #2: GO-2026-6615
+    OpenTelemetry-Go: BatchProcessor can busy-spin when export buffer is full in
+    go.opentelemetry.io/otel/sdk/log
+  More info: https://pkg.go.dev/vuln/GO-2026-6615
+  Module: go.opentelemetry.io/otel/sdk/log
+    Found in: go.opentelemetry.io/otel/sdk/log@v0.20.0
+    Fixed in: go.opentelemetry.io/otel/sdk/log@v0.21.0
+    Example traces found:
+      #1: for function go.opentelemetry.io/otel/sdk/log.LoggerProvider.ForceFlush
+        ValidTimeZone @ github.com/gorazana/core/domain/regional.go:18:29
+        LoadLocation @ stdlib/src/time/zoneinfo.go:675:17
+        Once.Do @ stdlib/src/sync/once.go:69:11
+        Once.doSlow @ stdlib/src/sync/once.go:78:4
+        unifyShutdown @ go.opentelemetry.io/otel/sdk/metric/config.go:68:27
+        unify @ go.opentelemetry.io/otel/sdk/metric/config.go:53:13
+        LoggerProvider.ForceFlush @ go.opentelemetry.io/otel/sdk/log/provider.go:165:26
+      #2: for function go.opentelemetry.io/otel/sdk/log.LoggerProvider.Logger
+        ValidTimeZone @ github.com/gorazana/core/domain/regional.go:18:29
+        LoadLocation @ stdlib/src/time/zoneinfo.go:675:17
+        Once.Do @ stdlib/src/sync/once.go:69:11
+        Once.doSlow @ stdlib/src/sync/once.go:78:4
+        SetLoggerProvider @ go.opentelemetry.io/otel/log/internal/global/state.go:49:19
+        loggerProvider.setDelegate @ go.opentelemetry.io/otel/log/internal/global/log.go:76:16
+        logger.setDelegate @ go.opentelemetry.io/otel/log/internal/global/log.go:108:34
+        LoggerProvider.Logger @ go.opentelemetry.io/otel/sdk/log/provider.go:111:26
+      #3: for function go.opentelemetry.io/otel/sdk/log.LoggerProvider.Shutdown
+        ValidTimeZone @ github.com/gorazana/core/domain/regional.go:18:29
+        LoadLocation @ stdlib/src/time/zoneinfo.go:675:17
+        Once.Do @ stdlib/src/sync/once.go:69:11
+        Once.doSlow @ stdlib/src/sync/once.go:78:4
+        unifyShutdown @ go.opentelemetry.io/otel/sdk/metric/config.go:68:27
+        unify @ go.opentelemetry.io/otel/sdk/metric/config.go:53:13
+        LoggerProvider.Shutdown @ go.opentelemetry.io/otel/sdk/log/provider.go:149:26
+      #4: for function go.opentelemetry.io/otel/sdk/log.init
+        Money.MarshalJSON @ github.com/gorazana/core/blocks/money/money.go:299:21
+        Marshal @ stdlib/src/encoding/json/encode.go:206:21
+        newEncodeState @ stdlib/src/encoding/json/encode.go:316:29
+        Pool.Get @ stdlib/src/sync/pool.go:155:12
+        init @ go.opentelemetry.io/otel/sdk/log/record.go:57:7
+      #5: for function go.opentelemetry.io/otel/sdk/log.init
+        init @ github.com/gorazana/core/http/featuretest/browser.go:21:2
+        init @ github.com/goravel/framework/database/driver/gorm.go:18:2
+        init @ github.com/goravel/framework/telemetry/instrumentation/database/database.go:23:2
+        init @ github.com/goravel/framework/telemetry/application.go:11:2
+        init @ go.opentelemetry.io/otel/sdk/log/batch.go:4:1
+      #6: for function go.opentelemetry.io/otel/sdk/log.init
+        ValidTimeZone @ github.com/gorazana/core/domain/regional.go:18:29
+        LoadLocation @ stdlib/src/time/zoneinfo.go:675:17
+        Once.Do @ stdlib/src/sync/once.go:69:11
+        Once.doSlow @ stdlib/src/sync/once.go:78:4
+        OnceFunc @ stdlib/src/sync/oncefunc.go:33:7
+        init @ go.opentelemetry.io/otel/sdk/log/record.go:34:44
+      #7: for function go.opentelemetry.io/otel/sdk/log.init
+        Money.MarshalJSON @ github.com/gorazana/core/blocks/money/money.go:299:21
+        Marshal @ stdlib/src/encoding/json/encode.go:206:21
+        newEncodeState @ stdlib/src/encoding/json/encode.go:316:29
+        Pool.Get @ stdlib/src/sync/pool.go:155:12
+        init @ go.opentelemetry.io/otel/sdk/log/record.go:71:7
+      #8: for function go.opentelemetry.io/otel/sdk/log.init
+        Money.MarshalJSON @ github.com/gorazana/core/blocks/money/money.go:299:21
+        Marshal @ stdlib/src/encoding/json/encode.go:206:21
+        newEncodeState @ stdlib/src/encoding/json/encode.go:316:29
+        Pool.Get @ stdlib/src/sync/pool.go:155:12
+        init @ go.opentelemetry.io/otel/sdk/log/record.go:40:7
+      #9: for function go.opentelemetry.io/otel/sdk/log.init
+        Money.MarshalJSON @ github.com/gorazana/core/blocks/money/money.go:299:21
+        Marshal @ stdlib/src/encoding/json/encode.go:206:21
+        newEncodeState @ stdlib/src/encoding/json/encode.go:316:29
+        Pool.Get @ stdlib/src/sync/pool.go:155:12
+        init @ go.opentelemetry.io/otel/sdk/log/simple.go:48:7
+      #10: for function go.opentelemetry.io/otel/sdk/log.init
+        ValidTimeZone @ github.com/gorazana/core/domain/regional.go:18:29
+        LoadLocation @ stdlib/src/time/zoneinfo.go:675:17
+        Once.Do @ stdlib/src/sync/once.go:69:11
+        Once.doSlow @ stdlib/src/sync/once.go:78:4
+        OnceFunc @ stdlib/src/sync/oncefunc.go:33:7
+        init @ go.opentelemetry.io/otel/sdk/log/record.go:30:36
+      #11: for function go.opentelemetry.io/otel/sdk/log/internal/observ.init
+        Money.MarshalJSON @ github.com/gorazana/core/blocks/money/money.go:299:21
+        Marshal @ stdlib/src/encoding/json/encode.go:206:21
+        newEncodeState @ stdlib/src/encoding/json/encode.go:316:29
+        Pool.Get @ stdlib/src/sync/pool.go:155:12
+        init @ go.opentelemetry.io/otel/sdk/log/internal/observ/simple_log_processor.go:27:7
+      #12: for function go.opentelemetry.io/otel/sdk/log/internal/observ.init
+        init @ github.com/gorazana/core/http/featuretest/browser.go:21:2
+        init @ github.com/goravel/framework/database/driver/gorm.go:18:2
+        init @ github.com/goravel/framework/telemetry/instrumentation/database/database.go:23:2
+        init @ github.com/goravel/framework/telemetry/application.go:11:2
+        init @ go.opentelemetry.io/otel/sdk/log/simple.go:11:2
+        init @ go.opentelemetry.io/otel/sdk/log/internal/observ/doc.go:6:1
+      #13: for function go.opentelemetry.io/otel/sdk/log/internal/x.Feature[string].Enabled
+        ValidTimeZone @ github.com/gorazana/core/domain/regional.go:18:29
+        LoadLocation @ stdlib/src/time/zoneinfo.go:675:17
+        Once.Do @ stdlib/src/sync/once.go:69:11
+        Once.doSlow @ stdlib/src/sync/once.go:78:4
+        SetLoggerProvider @ go.opentelemetry.io/otel/log/internal/global/state.go:49:19
+        loggerProvider.setDelegate @ go.opentelemetry.io/otel/log/internal/global/log.go:76:16
+        logger.setDelegate @ go.opentelemetry.io/otel/log/internal/global/log.go:108:34
+        LoggerProvider.Logger @ go.opentelemetry.io/otel/sdk/log/provider.go:132:17
+        newLogger @ go.opentelemetry.io/otel/sdk/log/logger.go:50:42
+        newRecordCounterIncr @ go.opentelemetry.io/otel/sdk/log/instrumentation.go:21:29
+        Feature[string].Enabled @ go.opentelemetry.io/otel/sdk/log/internal/x/x.go:55:21
+      #14: for function go.opentelemetry.io/otel/sdk/log/internal/x.init
+        init @ github.com/gorazana/core/http/featuretest/browser.go:21:2
+        init @ github.com/goravel/framework/database/driver/gorm.go:18:2
+        init @ github.com/goravel/framework/telemetry/instrumentation/database/database.go:23:2
+        init @ github.com/goravel/framework/telemetry/application.go:11:2
+        init @ go.opentelemetry.io/otel/sdk/log/instrumentation.go:13:2
+        init @ go.opentelemetry.io/otel/sdk/log/internal/x/features.go:5:1
+
+Vulnerability #3: GO-2026-6508
+    OpenTelemetry-Go: Log gRPC exporter ignores env TLS certs, bypassing
+    mTLS/pinning in go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc
+  More info: https://pkg.go.dev/vuln/GO-2026-6508
+  Module: go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc
+    Found in: go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc@v0.20.0
+    Fixed in: go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc@v0.21.0
+    Example traces found:
+      #1: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal.PartialSuccess.Error
+        Status @ github.com/gorazana/core/console/moduletools/moduleops/upgrade.go:262:66
+        PartialSuccess.Error @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/partialsuccess.go:21:26
+      #2: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal.PartialSuccess.Is
+        Update @ github.com/gorazana/core/console/moduletools/moduleops/upgrade.go:843:60
+        Is @ stdlib/src/errors/wrap.go:51:11
+        is @ stdlib/src/errors/wrap.go:59:60
+        PartialSuccess.Is @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/partialsuccess.go:30:23
+      #3: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal.init
+        init @ github.com/gorazana/core/http/featuretest/browser.go:21:2
+        init @ github.com/goravel/framework/database/driver/gorm.go:18:2
+        init @ github.com/goravel/framework/telemetry/instrumentation/database/database.go:23:2
+        init @ github.com/goravel/framework/telemetry/log.go:10:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/client.go:26:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/gen.go:6:1
+      #4: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/observ.init
+        Money.MarshalJSON @ github.com/gorazana/core/blocks/money/money.go:299:21
+        Marshal @ stdlib/src/encoding/json/encode.go:206:21
+        newEncodeState @ stdlib/src/encoding/json/encode.go:316:29
+        Pool.Get @ stdlib/src/sync/pool.go:155:12
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/observ/instrumentation.go:40:8
+      #5: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/observ.init
+        Money.MarshalJSON @ github.com/gorazana/core/blocks/money/money.go:299:21
+        Marshal @ stdlib/src/encoding/json/encode.go:206:21
+        newEncodeState @ stdlib/src/encoding/json/encode.go:316:29
+        Pool.Get @ stdlib/src/sync/pool.go:155:12
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/observ/instrumentation.go:269:7
+      #6: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/observ.init
+        init @ github.com/gorazana/core/http/featuretest/browser.go:21:2
+        init @ github.com/goravel/framework/database/driver/gorm.go:18:2
+        init @ github.com/goravel/framework/telemetry/instrumentation/database/database.go:23:2
+        init @ github.com/goravel/framework/telemetry/log.go:10:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/client.go:27:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/observ/instrumentation.go:6:1
+      #7: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/observ.init
+        Money.MarshalJSON @ github.com/gorazana/core/blocks/money/money.go:299:21
+        Marshal @ stdlib/src/encoding/json/encode.go:206:21
+        newEncodeState @ stdlib/src/encoding/json/encode.go:316:29
+        Pool.Get @ stdlib/src/sync/pool.go:155:12
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/observ/instrumentation.go:61:8
+      #8: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/observ.init
+        Money.MarshalJSON @ github.com/gorazana/core/blocks/money/money.go:299:21
+        Marshal @ stdlib/src/encoding/json/encode.go:206:21
+        newEncodeState @ stdlib/src/encoding/json/encode.go:316:29
+        Pool.Get @ stdlib/src/sync/pool.go:155:12
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/observ/instrumentation.go:54:8
+      #9: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc.Exporter.ForceFlush
+        ValidTimeZone @ github.com/gorazana/core/domain/regional.go:18:29
+        LoadLocation @ stdlib/src/time/zoneinfo.go:675:17
+        Once.Do @ stdlib/src/sync/once.go:69:11
+        Once.doSlow @ stdlib/src/sync/once.go:78:4
+        unifyShutdown @ go.opentelemetry.io/otel/sdk/metric/config.go:68:27
+        unify @ go.opentelemetry.io/otel/sdk/metric/config.go:53:13
+        LoggerProvider.ForceFlush @ go.opentelemetry.io/otel/sdk/log/provider.go:172:38
+        SimpleProcessor.ForceFlush @ go.opentelemetry.io/otel/sdk/log/simple.go:98:30
+        Exporter.ForceFlush @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/exporter.go:92:18
+      #10: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc.Exporter.Shutdown
+        ValidTimeZone @ github.com/gorazana/core/domain/regional.go:18:29
+        LoadLocation @ stdlib/src/time/zoneinfo.go:675:17
+        Once.Do @ stdlib/src/sync/once.go:69:11
+        Once.doSlow @ stdlib/src/sync/once.go:78:4
+        unifyShutdown @ go.opentelemetry.io/otel/sdk/metric/config.go:68:27
+        unify @ go.opentelemetry.io/otel/sdk/metric/config.go:53:13
+        LoggerProvider.Shutdown @ go.opentelemetry.io/otel/sdk/log/provider.go:157:36
+        SimpleProcessor.Shutdown @ go.opentelemetry.io/otel/sdk/log/simple.go:89:28
+        Exporter.Shutdown @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/exporter.go:78:20
+      #11: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc.convHeaders
+        Client.Login @ github.com/gorazana/core/http/featuretest/client.go:179:30
+        Client.exchange @ github.com/gorazana/core/http/featuretest/client.go:102:29
+        ResponseRecorder.Result @ stdlib/
+        splitSeq @ stdlib/src/strings/iter.go:41:14
+        convHeaders @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/config.go:458:16
+      #12: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc.init
+        init @ github.com/gorazana/core/http/featuretest/browser.go:21:2
+        init @ github.com/goravel/framework/database/driver/gorm.go:18:2
+        init @ github.com/goravel/framework/telemetry/instrumentation/database/database.go:23:2
+        init @ github.com/goravel/framework/telemetry/log.go:10:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/client.go:4:1
+      #13: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/retry.init
+        init @ github.com/gorazana/core/http/featuretest/browser.go:21:2
+        init @ github.com/goravel/framework/database/driver/gorm.go:18:2
+        init @ github.com/goravel/framework/telemetry/instrumentation/database/database.go:23:2
+        init @ github.com/goravel/framework/telemetry/log.go:10:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/client.go:28:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/retry/retry.go:10:1
+      #14: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/transform.init
+        init @ github.com/gorazana/core/http/featuretest/browser.go:21:2
+        init @ github.com/goravel/framework/database/driver/gorm.go:18:2
+        init @ github.com/goravel/framework/telemetry/instrumentation/database/database.go:23:2
+        init @ github.com/goravel/framework/telemetry/log.go:10:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/exporter.go:13:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/transform/log.go:9:1
+      #15: for function go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/x.init
+        init @ github.com/gorazana/core/http/featuretest/browser.go:21:2
+        init @ github.com/goravel/framework/database/driver/gorm.go:18:2
+        init @ github.com/goravel/framework/telemetry/instrumentation/database/database.go:23:2
+        init @ github.com/goravel/framework/telemetry/log.go:10:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/client.go:27:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/observ/instrumentation.go:21:2
+        init @ go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc/internal/x/features.go:5:1
+
+=== Package Results ===
+
+Vulnerability #1: GO-2026-6975
+    Memory allocation amplification in W3C baggage parsing in
+    go.opentelemetry.io/otel
+  More info: https://pkg.go.dev/vuln/GO-2026-6975
+  Module: go.opentelemetry.io/otel
+    Found in: go.opentelemetry.io/otel@v1.46.0
+    Fixed in: go.opentelemetry.io/otel@v1.47.0
+
+=== Module Results ===
+
+No other vulnerabilities found.
+
+Your code is affected by 3 vulnerabilities from 2 modules.
+This scan also found 1 vulnerability in packages you import and 0
+vulnerabilities in modules you require, but your code doesn't appear to call
+these vulnerabilities.

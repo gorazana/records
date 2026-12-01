@@ -1,0 +1,9 @@
+{
+  "command": [
+    "go",
+    "build",
+    "-modfile=/workspace/scratch/7ccc101f47ca/evidence/owner-vuln/full-otel.mod",
+    "github.com/goravel/framework/telemetry/..."
+  ],
+  "exit_code": 1
+}

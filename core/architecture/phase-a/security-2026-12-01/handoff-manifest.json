@@ -1,0 +1,195 @@
+{
+  "base_sha": "df67fb79977a2df5be03bb57c117822d227dd3f0",
+  "owner_decision_sha": "0d24c2db5d14e48baaf099a8385d478d9d7f61c0",
+  "go_version": "go1.26.11",
+  "govulncheck_version": "v1.10.0",
+  "sha256": {
+    "go.mod": "2af8f1b601ba5f126d760109738775650b4c72027d9f468f86423fb94c8c7640",
+    "go.sum": "5c18b052f9892354e7039512ec4bda9402a31a810506f19efcdd436b0bd83cad",
+    "docs/security/vuln-exceptions.md": "3ce56750ab9d1b6e68cb95a057c4b7e5ca55ce66b7f90969f13d7bfd52256362"
+  },
+  "vulnerability_scan": {
+    "advisories": 4,
+    "scope_count": 6,
+    "levels": {
+      "module": 6,
+      "package": 13,
+      "symbol": 32
+    },
+    "scopes": [
+      {
+        "id": "GO-2026-6508",
+        "module": "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc",
+        "version": "v0.20.0",
+        "findings_by_level": {
+          "module": 1,
+          "package": 6,
+          "symbol": 15
+        }
+      },
+      {
+        "id": "GO-2026-6615",
+        "module": "go.opentelemetry.io/otel/sdk/log",
+        "version": "v0.20.0",
+        "findings_by_level": {
+          "module": 1,
+          "package": 3,
+          "symbol": 14
+        }
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/sdk",
+        "version": "v1.46.0",
+        "findings_by_level": {
+          "module": 1,
+          "package": 1,
+          "symbol": 1
+        }
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/sdk/log",
+        "version": "v0.20.0",
+        "findings_by_level": {
+          "module": 1
+        }
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/trace",
+        "version": "v1.46.0",
+        "findings_by_level": {
+          "module": 1,
+          "package": 1,
+          "symbol": 2
+        }
+      },
+      {
+        "id": "GO-2026-6975",
+        "module": "go.opentelemetry.io/otel",
+        "version": "v1.46.0",
+        "findings_by_level": {
+          "module": 1,
+          "package": 2
+        }
+      }
+    ]
+  },
+  "verification": {
+    "full-otel-log-build": {
+      "command": [
+        "go",
+        "build",
+        "-modfile=/workspace/scratch/7ccc101f47ca/evidence/owner-vuln/full-otel.mod",
+        "github.com/goravel/framework/telemetry/instrumentation/log"
+      ],
+      "exit_code": 1
+    },
+    "minimum-fixed-log-build": {
+      "command": [
+        "go",
+        "build",
+        "-modfile=/workspace/scratch/7ccc101f47ca/evidence/owner-vuln/minimum-fixed-log.mod",
+        "github.com/goravel/framework/telemetry/instrumentation/log"
+      ],
+      "exit_code": 1,
+      "removed_environment_keys": [
+        "OTEL_RESOURCE_ATTRIBUTES",
+        "OTEL_TRACES_SAMPLER",
+        "OTEL_TRACES_SAMPLER_ARG"
+      ]
+    },
+    "compatible-tidy": {
+      "command": [
+        "go",
+        "mod",
+        "tidy"
+      ],
+      "exit_code": 0
+    },
+    "compatible-log-build": {
+      "command": [
+        "go",
+        "build",
+        "github.com/goravel/framework/telemetry/instrumentation/log"
+      ],
+      "exit_code": 0
+    },
+    "compatible-core-build-no-vcs": {
+      "command": [
+        "go",
+        "build",
+        "-buildvcs=false",
+        "./..."
+      ],
+      "exit_code": 0
+    },
+    "telemetry-tests-clean-env": {
+      "command": [
+        "go",
+        "test",
+        "-json",
+        "-count=1",
+        "-timeout=180s",
+        "-mod=mod",
+        "-modfile=/workspace/scratch/7ccc101f47ca/evidence/owner-vuln/telemetry-tests.mod",
+        "github.com/goravel/framework/telemetry/..."
+      ],
+      "exit_code": 0,
+      "removed_environment_keys": [
+        "OTEL_RESOURCE_ATTRIBUTES",
+        "OTEL_TRACES_SAMPLER",
+        "OTEL_TRACES_SAMPLER_ARG"
+      ]
+    },
+    "endpoint-before": {
+      "command": [
+        "go",
+        "run",
+        "-buildvcs=false",
+        "-mod=mod",
+        "-modfile=/workspace/scratch/7ccc101f47ca/evidence/owner-vuln/endpoint-before.mod",
+        "/workspace/scratch/7ccc101f47ca/evidence/owner-vuln/endpoint_probe.go"
+      ],
+      "exit_code": 0,
+      "removed_environment_keys": [
+        "OTEL_RESOURCE_ATTRIBUTES",
+        "OTEL_TRACES_SAMPLER",
+        "OTEL_TRACES_SAMPLER_ARG"
+      ]
+    },
+    "endpoint-after": {
+      "command": [
+        "go",
+        "run",
+        "-buildvcs=false",
+        "-mod=mod",
+        "-modfile=/workspace/scratch/7ccc101f47ca/evidence/owner-vuln/endpoint-after.mod",
+        "/workspace/scratch/7ccc101f47ca/evidence/owner-vuln/endpoint_probe.go"
+      ],
+      "exit_code": 0,
+      "removed_environment_keys": [
+        "OTEL_RESOURCE_ATTRIBUTES",
+        "OTEL_TRACES_SAMPLER",
+        "OTEL_TRACES_SAMPLER_ARG"
+      ]
+    },
+    "govulncheck": {
+      "command": [
+        "/workspace/scratch/7ccc101f47ca/tools/govulncheck",
+        "-json",
+        "./..."
+      ],
+      "exit_code": 0
+    },
+    "govulncheck-convert": {
+      "command": [
+        "/workspace/scratch/7ccc101f47ca/tools/govulncheck",
+        "-mode=convert",
+        "-show=verbose,traces"
+      ],
+      "exit_code": 3
+    }
+  }
+}

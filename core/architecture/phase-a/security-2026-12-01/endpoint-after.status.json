@@ -1,0 +1,16 @@
+{
+  "command": [
+    "go",
+    "run",
+    "-buildvcs=false",
+    "-mod=mod",
+    "-modfile=/workspace/scratch/7ccc101f47ca/evidence/owner-vuln/endpoint-after.mod",
+    "/workspace/scratch/7ccc101f47ca/evidence/owner-vuln/endpoint_probe.go"
+  ],
+  "exit_code": 0,
+  "removed_environment_keys": [
+    "OTEL_RESOURCE_ATTRIBUTES",
+    "OTEL_TRACES_SAMPLER",
+    "OTEL_TRACES_SAMPLER_ARG"
+  ]
+}
