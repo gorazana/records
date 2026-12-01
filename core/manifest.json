@@ -1,0 +1,1029 @@
+{
+  "format": 1,
+  "source_repository": "gorazana/core",
+  "source_commit": "a8f0dbfb2058114e74062fc8b6d88e7da58f7cca",
+  "destination_repository": "gorazana/records",
+  "migration_date": "2026-12-01",
+  "scope": "P-A step 3 / D-12; exact 113-file records-move inventory",
+  "file_count": 113,
+  "byte_count": 1685601,
+  "files": [
+    {
+      "source_path": "docs/LEAD-NOTICE.md",
+      "destination_path": "core/docs/LEAD-NOTICE.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "f876436dc4889d1cb23f225f8f8dd2a23861e18d",
+      "sha256": "0340bdd7bff5c18650b14e959f588a4864d23c94ac10bc29eb2dc46c7057404c",
+      "bytes": 1791,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/LEAD-NOTICE.md"
+    },
+    {
+      "source_path": "docs/release-v0.6-evidence.md",
+      "destination_path": "core/docs/release-v0.6-evidence.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "4a33489e04244a497767663ffc2bf6d135da970f",
+      "sha256": "b578322ce638f5010ac6cafed3d9260b156ef382301b9d1a5c01cf5dad736407",
+      "bytes": 8250,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/release-v0.6-evidence.md"
+    },
+    {
+      "source_path": "docs/evidence/cli/README.md",
+      "destination_path": "core/docs/evidence/cli/README.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "01dc1e1f9b98f81eb83a9839c10d6678455a599e",
+      "sha256": "580f9d4e4e8a8820fc82d584d174cbb267e258542f3592650f60edef7be9a9ef",
+      "bytes": 702,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/evidence/cli/README.md"
+    },
+    {
+      "source_path": "docs/evidence/cli/bash-root-help.png",
+      "destination_path": "core/docs/evidence/cli/bash-root-help.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "9e7c8ae5a5560d8a93cd4822bed45d4bdf24f575",
+      "sha256": "d64625c344921c432d28f3862d26ab898be7342e5df9860d718c2a8580fd4995",
+      "bytes": 120498,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/evidence/cli/bash-root-help.png"
+    },
+    {
+      "source_path": "docs/evidence/cli/powershell-root-help.png",
+      "destination_path": "core/docs/evidence/cli/powershell-root-help.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "0ec77cd74ab9d85f40b9fc69bb0531b58b7f6edd",
+      "sha256": "cbfa667e748778b37736b800603952fe57c257f42e25514270e7f68a74d6afe7",
+      "bytes": 35860,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/evidence/cli/powershell-root-help.png"
+    },
+    {
+      "source_path": "docs/development/auth-contracts-verification.md",
+      "destination_path": "core/docs/development/auth-contracts-verification.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "9fab8d74926cbb3c0a7b2b87c6d02b1b6de0ed6c",
+      "sha256": "2b237f2c920ec8ae6d5d3936f5da52fca60ca245397f42f4abf2953eb3dc8006",
+      "bytes": 5849,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/development/auth-contracts-verification.md"
+    },
+    {
+      "source_path": "docs/development/native-headless-verification.md",
+      "destination_path": "core/docs/development/native-headless-verification.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "815c479436fb67c8c130b4f48ef77f70fc50d3de",
+      "sha256": "d9e1c3b49e302b14af1625d3af94456de65188fb13ed9d83ff934669080a99ac",
+      "bytes": 5475,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/development/native-headless-verification.md"
+    },
+    {
+      "source_path": "docs/development/single-tool-verification.md",
+      "destination_path": "core/docs/development/single-tool-verification.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "21cbc491cb17bc2a67a07cde5048ca6b55d587d0",
+      "sha256": "faffba75aafb88fc8cf82dfae157e4fa41eb215dabd078bf89578bda179bf249",
+      "bytes": 8680,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/development/single-tool-verification.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/.gitignore",
+      "destination_path": "core/docs/ui/phase0/.gitignore",
+      "git_mode": "100644",
+      "git_blob_sha1": "38f3505787621bd0f035aa8551617b9b61dd2f41",
+      "sha256": "92695d74cc50b42c0905d7f9831841f8914e89f6d2d8818b0d6ab516fa5eeeff",
+      "bytes": 29,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/.gitignore"
+    },
+    {
+      "source_path": "docs/ui/phase0/OWNER-APPROVAL.md",
+      "destination_path": "core/docs/ui/phase0/OWNER-APPROVAL.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "4cb5975907e57062479cb1bf83f1697f248347e7",
+      "sha256": "023e5454748c9db00a5dfd5bf8457134234c76714f7f671d9ca1116ed4ddf6cc",
+      "bytes": 3015,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/OWNER-APPROVAL.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/PROVENANCE.md",
+      "destination_path": "core/docs/ui/phase0/PROVENANCE.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "8231c1adfee18ae37f0c66673088bbbc48f11085",
+      "sha256": "9051a184d31ba4ffe8ca99a2d265c764c5a2a8935229e9f1ec6b514ff3d270e7",
+      "bytes": 4134,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/PROVENANCE.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/README.md",
+      "destination_path": "core/docs/ui/phase0/README.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "18629ef4a6419a151d5c38ba75628fb646c3f5a4",
+      "sha256": "639b712002f31f8919754c9c76a68002772abf84331775109dbc66ca73965ad8",
+      "bytes": 15948,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/README.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/REPRODUCING.md",
+      "destination_path": "core/docs/ui/phase0/REPRODUCING.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "b91f97f516bd906cae1aaf09651afe9f4c7413e8",
+      "sha256": "3529db7d7cbbd4b96b00de56d3414b2472be6b793f65a47137f57be2c2db9f49",
+      "bytes": 3361,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/REPRODUCING.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/WORK-PLAN.md",
+      "destination_path": "core/docs/ui/phase0/WORK-PLAN.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "1e1123a72f0df12ab825835340585ac6dd8f4b33",
+      "sha256": "6dc4828f59a007bb8167f794e121037be144e856bc79c0b1ab724a3556d5e741",
+      "bytes": 6451,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/WORK-PLAN.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/browser-startup-fixed.json",
+      "destination_path": "core/docs/ui/phase0/evidence/browser-startup-fixed.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "88fce118f44a80436ee6f53e506577171541829a",
+      "sha256": "fb0122f38966d1d70e1f93fa20c1685e27cf21e5fbf8d8386f0a1ca278a509d3",
+      "bytes": 2018,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/browser-startup-fixed.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/ci-reruns.json",
+      "destination_path": "core/docs/ui/phase0/evidence/ci-reruns.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "d5508c9614717c5751c1adc535f33ddc7c63afde",
+      "sha256": "bfb05d86f695bb67329d5cb266c9e6f1f30a28674998fc7ec9fd6ac0d17677b2",
+      "bytes": 1922,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/ci-reruns.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/codegen-verification.txt",
+      "destination_path": "core/docs/ui/phase0/evidence/codegen-verification.txt",
+      "git_mode": "100644",
+      "git_blob_sha1": "7cbaf1bf4ca25eae28763070bd44c53eef77a3c4",
+      "sha256": "6da606a5da0a49d18333834300e38755bcdf11ce2e6365d6580841f9cf0e0367",
+      "bytes": 7005,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/codegen-verification.txt"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/described-desktop.png",
+      "destination_path": "core/docs/ui/phase0/evidence/described-desktop.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "b77107ca1150a742b4adb3e1e901b111d11241cb",
+      "sha256": "6a02effba2f6a1a569c0329e79783e35eae6470e5f9b641b73b8ef90321070f7",
+      "bytes": 62390,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/described-desktop.png"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/described-phone.png",
+      "destination_path": "core/docs/ui/phase0/evidence/described-phone.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "821aafa15079080ecaf202592ee6d03751d0e975",
+      "sha256": "5642ba8c934da64a1605c82438801d472a2e3ef2f1d0ac0db60452af9837487c",
+      "bytes": 45201,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/described-phone.png"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/go-verification.txt",
+      "destination_path": "core/docs/ui/phase0/evidence/go-verification.txt",
+      "git_mode": "100644",
+      "git_blob_sha1": "09c795b8839cf55176dcd011084651c9d56c1509",
+      "sha256": "82f457b8ab2676e1c47691f076e83e65d7a7f1f1f3600dc356881690d438b672",
+      "bytes": 962,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/go-verification.txt"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/handwritten-desktop.png",
+      "destination_path": "core/docs/ui/phase0/evidence/handwritten-desktop.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "b77107ca1150a742b4adb3e1e901b111d11241cb",
+      "sha256": "6a02effba2f6a1a569c0329e79783e35eae6470e5f9b641b73b8ef90321070f7",
+      "bytes": 62390,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/handwritten-desktop.png"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/handwritten-phone.png",
+      "destination_path": "core/docs/ui/phase0/evidence/handwritten-phone.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "837b5e9a0c0a82aee7d031bdd643b935d0f2489a",
+      "sha256": "cc18138fa1c9fecfa398917d076329aebd2a914b34f5525c02ad5175bc450296",
+      "bytes": 45193,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/handwritten-phone.png"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/inventory-verification.json",
+      "destination_path": "core/docs/ui/phase0/evidence/inventory-verification.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "ed05bc657188b8e47981c803a13e49c8ecbfef7d",
+      "sha256": "1692d531918cc19fd50b83f230462d0e2d8fd8d3cbf461b0d24bdd67f0cadbcf",
+      "bytes": 347,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/inventory-verification.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/launcher-lifecycle.json",
+      "destination_path": "core/docs/ui/phase0/evidence/launcher-lifecycle.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "3bed8e1fa0e238b43b0d4c2aa54b3410f0781923",
+      "sha256": "4b55350b37a84a1d503b8af4960f8ff23f59c02243d52b99b3434e6fd3f5b2d6",
+      "bytes": 279,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/launcher-lifecycle.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/launcher-smoke.json",
+      "destination_path": "core/docs/ui/phase0/evidence/launcher-smoke.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "30d349e389c90251591bf33950cfb845efa5f357",
+      "sha256": "b0ec8ec11bf242c74f16ee1688b659f299416e9b59d42ce1c5af65bb39fbe441",
+      "bytes": 191,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/launcher-smoke.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/launcher-verification.txt",
+      "destination_path": "core/docs/ui/phase0/evidence/launcher-verification.txt",
+      "git_mode": "100644",
+      "git_blob_sha1": "81af158177291a1d5f15b3aaa636384950d9be7a",
+      "sha256": "e7395ed7627d12dce33ee47e78401295b2b1c9d2e48dca13eb4128225f146c36",
+      "bytes": 575,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/launcher-verification.txt"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/results.json",
+      "destination_path": "core/docs/ui/phase0/evidence/results.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "ca1216f8f8d77ab23f7245644e61f40f4bfb9fca",
+      "sha256": "267bd9f1683d1297504b2f7b0084f28a899603af9c07d17f93f7b785dc7b7573",
+      "bytes": 25446,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/results.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/runtime-verification.txt",
+      "destination_path": "core/docs/ui/phase0/evidence/runtime-verification.txt",
+      "git_mode": "100644",
+      "git_blob_sha1": "e9ea855d79c7344854657131eb2b42b04f68b8d3",
+      "sha256": "a9aba5fb8ce050281a6f03da9975beb5a028cf6d98e87a738b96cb49214f2451",
+      "bytes": 4467,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/runtime-verification.txt"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/styling-cssmodules-dark.png",
+      "destination_path": "core/docs/ui/phase0/evidence/styling-cssmodules-dark.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "79383401c139cb74cb1c5eb68598e96abed2554d",
+      "sha256": "b58cddfbd3cb34d3c8e78c9d670c27816bd245366f8cae2c8d13f7e198c1375f",
+      "bytes": 28603,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/styling-cssmodules-dark.png"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/styling-cssmodules-phone.png",
+      "destination_path": "core/docs/ui/phase0/evidence/styling-cssmodules-phone.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "56b87f4037dc462fb184c04b1e15d953cb6af9ec",
+      "sha256": "e6446f083bea9f7860c62e2a6780514508b53a51b7b41b5b5cbb3cd7d888c973",
+      "bytes": 25792,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/styling-cssmodules-phone.png"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/styling-radix-dark.png",
+      "destination_path": "core/docs/ui/phase0/evidence/styling-radix-dark.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "35c80d9d96c37fa5c16e3a6d1ef44f3838681863",
+      "sha256": "be3d99a452e72cf8bfa75a017c80808391f91fd4541a546786e6f925382c0d3e",
+      "bytes": 28719,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/styling-radix-dark.png"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/styling-radix-phone.png",
+      "destination_path": "core/docs/ui/phase0/evidence/styling-radix-phone.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "652c484f5a4b26acdc1bd1a1879aba68fbf4c3b3",
+      "sha256": "39336c0a5cbcbc8f08defc3d98a1d401145daa80b20587945ebcf83728fa2fc2",
+      "bytes": 25912,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/styling-radix-phone.png"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/styling-tailwind-dark.png",
+      "destination_path": "core/docs/ui/phase0/evidence/styling-tailwind-dark.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "e2f428db691a242f09b462a8db9ece7a0da41794",
+      "sha256": "da4f33625b168a1e205db431e93fdcaa87726db21053d739816e1b1e984e8b63",
+      "bytes": 28612,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/styling-tailwind-dark.png"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/styling-tailwind-phone.png",
+      "destination_path": "core/docs/ui/phase0/evidence/styling-tailwind-phone.png",
+      "git_mode": "100644",
+      "git_blob_sha1": "56b87f4037dc462fb184c04b1e15d953cb6af9ec",
+      "sha256": "e6446f083bea9f7860c62e2a6780514508b53a51b7b41b5b5cbb3cd7d888c973",
+      "bytes": 25792,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/styling-tailwind-phone.png"
+    },
+    {
+      "source_path": "docs/ui/phase0/evidence/verification-history.json",
+      "destination_path": "core/docs/ui/phase0/evidence/verification-history.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "ca5d6e6b7bea06eb84e4dca25013ef8f38ed0cc3",
+      "sha256": "874f1a9129e90007c517df9d1a8389d27e9304e904e9ebdedd5349123243604a",
+      "bytes": 2567,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/evidence/verification-history.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/import-manifest.json",
+      "destination_path": "core/docs/ui/phase0/import-manifest.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "2672522f9ce36767855da6143a139d1debf12a87",
+      "sha256": "2917068c80d5822c70759663531b76b246fc658858586d3e332dc12fe3ec4fb9",
+      "bytes": 24908,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/import-manifest.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/import-validation.json",
+      "destination_path": "core/docs/ui/phase0/import-validation.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "3978b4ed49e2e7b8eaf903c661c59c5b5ade9b0e",
+      "sha256": "4b10e917cdd51e374d9b76bf799e9a2742366ba2ba10a50b3fa5a18e9c8ab66e",
+      "bytes": 1292,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/import-validation.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/inventory/README.md",
+      "destination_path": "core/docs/ui/phase0/inventory/README.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "574c5d65ed7326299ef99ff535cec829baf235dd",
+      "sha256": "c8dfe817ba33b84373c80e44fcd89dea72a43744fdc6c87df1aa02412fadf266",
+      "bytes": 129706,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/inventory/README.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/inventory/pages.csv",
+      "destination_path": "core/docs/ui/phase0/inventory/pages.csv",
+      "git_mode": "100644",
+      "git_blob_sha1": "b23f05c1bccf9689c122cf08a41aac22a98e179c",
+      "sha256": "567c7cfc194ac1833262dd858f86fcd0b6cfd970d986c629645a5d7fcca1e6c7",
+      "bytes": 117414,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/inventory/pages.csv"
+    },
+    {
+      "source_path": "docs/ui/phase0/inventory/pages.json",
+      "destination_path": "core/docs/ui/phase0/inventory/pages.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "e0dfec391b5a6c953fceef87d5a0916af94c9887",
+      "sha256": "03eb9458c533cf79d373c31e3ad7681935aec905761aebe5980ea55c1d09dcea",
+      "bytes": 192356,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/inventory/pages.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/inventory/review-a.md",
+      "destination_path": "core/docs/ui/phase0/inventory/review-a.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "51c78eeae114b0fbe06d09c358f28e88977143bb",
+      "sha256": "e8940a93c00185a0f793c0fde816806bba53d3191854c13d8e04107555c18159",
+      "bytes": 11783,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/inventory/review-a.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/inventory/review-b.md",
+      "destination_path": "core/docs/ui/phase0/inventory/review-b.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "7c8c428f043e740571bf78a262e2165b795c7432",
+      "sha256": "7addf0f87acdf4fec2d4b4202dc48aa6c85dd4a8afd0877dcd63148dbd1ace10",
+      "bytes": 14520,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/inventory/review-b.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/inventory/source-files.txt",
+      "destination_path": "core/docs/ui/phase0/inventory/source-files.txt",
+      "git_mode": "100644",
+      "git_blob_sha1": "7f5d996ec87ce912607718022ea17507555ca509",
+      "sha256": "197deb2e1e2065093faaa4aba8513796c6217edea37a6de7c9371effb472fde0",
+      "bytes": 15392,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/inventory/source-files.txt"
+    },
+    {
+      "source_path": "docs/ui/phase0/inventory/source-tree.json",
+      "destination_path": "core/docs/ui/phase0/inventory/source-tree.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "77003da26d88830484c46a8fb06a1081fde1759b",
+      "sha256": "715b8717d7e68fd2a4fce11577856489901492c44d661c9a1ea25c2903353585",
+      "bytes": 18327,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/inventory/source-tree.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/inventory/summary.json",
+      "destination_path": "core/docs/ui/phase0/inventory/summary.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "071f2eba41cf6e50d8b6af174a9b8525ba98df0e",
+      "sha256": "2dd00a985782ac9a7e3740aec879a694cc9267ce2cd61fe0ba639ae2066443a3",
+      "bytes": 323,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/inventory/summary.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/inventory/verify.py",
+      "destination_path": "core/docs/ui/phase0/inventory/verify.py",
+      "git_mode": "100644",
+      "git_blob_sha1": "371977bf3ffdc3507deb6343476cd5a818807d38",
+      "sha256": "08a3dd87eda6ee05ba94e671572e2ed417b9e1830389e7a851a6b43d2e7e7b7e",
+      "bytes": 1527,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/inventory/verify.py"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/.gitignore",
+      "destination_path": "core/docs/ui/phase0/proof/.gitignore",
+      "git_mode": "100644",
+      "git_blob_sha1": "e83dedf92d4ef9521f1ededf28facc6aa6ed806b",
+      "sha256": "82ff01537edd5c6ddd89529436e303b0c130b7d0d1292452decb5cef80c2c49b",
+      "bytes": 126,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/.gitignore"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/README.md",
+      "destination_path": "core/docs/ui/phase0/proof/README.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "2f91355c7eeb19e942dfc8a96166554ec03db38b",
+      "sha256": "7a25a1bf675964ace81241424f67cd3a183252b8eedf893ac7b637404ba0de95",
+      "bytes": 9466,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/README.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/index.html",
+      "destination_path": "core/docs/ui/phase0/proof/browser/index.html",
+      "git_mode": "100644",
+      "git_blob_sha1": "b24585a1e0f3f90c91c817f3e9ae38a6a19e4ee7",
+      "sha256": "e387893b42705b07809bb213df839bad157b719b369b12b62f305b63b1a0afcc",
+      "bytes": 393,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/index.html"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/input/token-mapping.json",
+      "destination_path": "core/docs/ui/phase0/proof/browser/input/token-mapping.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "b5b0ed7e583057f8afd5de6327d636709dbe7237",
+      "sha256": "e2ea56c54a125df09d1ca424501348c96da65718700425fae2739507f5c034ce",
+      "bytes": 989,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/input/token-mapping.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/input/tokens.source.json",
+      "destination_path": "core/docs/ui/phase0/proof/browser/input/tokens.source.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "404ca777874e5d6ec92d07360586f4c8f067a91e",
+      "sha256": "a50ca031c822b865ebdd83fa2701e054ecd733f43bc4d321b1fd757ff1b4b4c9",
+      "bytes": 27993,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/input/tokens.source.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/package-lock.json",
+      "destination_path": "core/docs/ui/phase0/proof/browser/package-lock.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "b4e7bf2e50e4b9106ee1422c23c214813edc10dc",
+      "sha256": "dae4052b1e0e3d75eeb2c5d7014d78e03a5525bbb4a28d9eb11c1ec8bac17d32",
+      "bytes": 109165,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/package-lock.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/package.json",
+      "destination_path": "core/docs/ui/phase0/proof/browser/package.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "865230c0bda281b2a4bc024be7ca6779410b2e83",
+      "sha256": "92011f1909c4cf6330d635cf2a45d9a234b90129070c8be2d5a60b566dc1c3b5",
+      "bytes": 988,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/package.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/scripts/run-isolated.mjs",
+      "destination_path": "core/docs/ui/phase0/proof/browser/scripts/run-isolated.mjs",
+      "git_mode": "100644",
+      "git_blob_sha1": "8f65264f16fe5064d343d0525887e7750ec8cd43",
+      "sha256": "724ddf08cf7f56ec07e13516c3622dadbcb877db20d772c1d2ed22b9a7867ed3",
+      "bytes": 4261,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/scripts/run-isolated.mjs"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/scripts/tokens.mjs",
+      "destination_path": "core/docs/ui/phase0/proof/browser/scripts/tokens.mjs",
+      "git_mode": "100644",
+      "git_blob_sha1": "c12ebf7c563f43d02bccb6156ef5f21748b9ab82",
+      "sha256": "7f3464b4ba16f84b0f45106c13494dddb26c7684ab7b89674ea51ceb052210c1",
+      "bytes": 3294,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/scripts/tokens.mjs"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/scripts/verify-ownership.mjs",
+      "destination_path": "core/docs/ui/phase0/proof/browser/scripts/verify-ownership.mjs",
+      "git_mode": "100644",
+      "git_blob_sha1": "55d9464985a2535bbfaf7a9e1bf9fc1f8ebb3eaf",
+      "sha256": "0a4809b9defb184d81d2f8aa9822e5b3981c21193fffb3ab871f364e815377a2",
+      "bytes": 1432,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/scripts/verify-ownership.mjs"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/scripts/verify.mjs",
+      "destination_path": "core/docs/ui/phase0/proof/browser/scripts/verify.mjs",
+      "git_mode": "100644",
+      "git_blob_sha1": "4fdd34e5e459c162aee2972c211261a69601b951",
+      "sha256": "8c3628e74817f3c8d0f7f0912b258a893c306d88acfe02fabca75d797784506c",
+      "bytes": 18858,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/scripts/verify.mjs"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/baseline/HandwrittenPage.tsx",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/baseline/HandwrittenPage.tsx",
+      "git_mode": "100644",
+      "git_blob_sha1": "c0ab0281d2fff9375e5bd0c9220456742ed87c7a",
+      "sha256": "ccee82c28291e8581c76e04ecd9235aa135941a593fbca674da67ed56eb08a9f",
+      "bytes": 684,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/baseline/HandwrittenPage.tsx"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/generated/tokens.css",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/generated/tokens.css",
+      "git_mode": "100644",
+      "git_blob_sha1": "6a7f033561082e411c0fb306685ce872e3bd625d",
+      "sha256": "be29d90429b3f1e90021b57e57ac60e47472af827d76a388ced72bea11def1d3",
+      "bytes": 32639,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/generated/tokens.css"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/kit/DescribedPage.tsx",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/kit/DescribedPage.tsx",
+      "git_mode": "100644",
+      "git_blob_sha1": "368bcc4983b1cfc2596bd98860db2853e69707db",
+      "sha256": "7222f66d0ec9464d5df3357d37dc20c9a9e6e41638d3ef6a498c31c3fd7ef720",
+      "bytes": 1667,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/kit/DescribedPage.tsx"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/kit/Styling.tsx",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/kit/Styling.tsx",
+      "git_mode": "100644",
+      "git_blob_sha1": "3271fb0b655c5676ec55582625d9841cf2715c1f",
+      "sha256": "945e72f855661d676b5dfe5f689c71b4e666913aaf7b1d3dce95df79a4e59a12",
+      "bytes": 3915,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/kit/Styling.tsx"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/kit/base.css",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/kit/base.css",
+      "git_mode": "100644",
+      "git_blob_sha1": "4d82e258728d99c73b58acd1b93dadd5970a37c1",
+      "sha256": "dc6c77d61a04085f3275669142629000adc6552cf768e1563076f1dad12627be",
+      "bytes": 1228,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/kit/base.css"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/kit/field-registry.tsx",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/kit/field-registry.tsx",
+      "git_mode": "100644",
+      "git_blob_sha1": "626a52dbb90442c13dc456dfb25d5116dd2e9b5b",
+      "sha256": "3cd58a17c974a35e3df0e7601e0bfb8e011638b862e913e438ea01882c6456a7",
+      "bytes": 1173,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/kit/field-registry.tsx"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/kit/kit.module.css",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/kit/kit.module.css",
+      "git_mode": "100644",
+      "git_blob_sha1": "476ed411e7ddfd1bd56750c8f94cffef32ebe1e6",
+      "sha256": "4c1e81f0f9cfc4ebae819b5566e63b891fdd51265407737a0f319897d5bca73c",
+      "bytes": 4070,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/kit/kit.module.css"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/kit/parts.tsx",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/kit/parts.tsx",
+      "git_mode": "100644",
+      "git_blob_sha1": "99f8a761bf87558dbe8e669efb422f4e0d2266af",
+      "sha256": "b1612e9062f459648a2dc3bb945c9e453c424a001da6ebce52f4f2cdf1165717",
+      "bytes": 5499,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/kit/parts.tsx"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/kit/tailwind.css",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/kit/tailwind.css",
+      "git_mode": "100644",
+      "git_blob_sha1": "757094f76e71060e10f39b5b5871f51438ea765c",
+      "sha256": "45077b5d2ee14602d4e483e1488b2e9dd1fc5f9706e3dff825270d2ec86bcb35",
+      "bytes": 338,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/kit/tailwind.css"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/main.tsx",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/main.tsx",
+      "git_mode": "100644",
+      "git_blob_sha1": "4d6bff8f54468bd32d3dfea098f435dc7994a60e",
+      "sha256": "45cbcbbe935c3a3626ea2cbd0ce5c94c6dfc601fa1452a25fbbfeacbb42e4e67",
+      "bytes": 1360,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/main.tsx"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/plugins/amount.tsx",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/plugins/amount.tsx",
+      "git_mode": "100644",
+      "git_blob_sha1": "49d69603f45c64463b3faea094527b7635af5cde",
+      "sha256": "c12a401f88925f272000437af48e41a9f1394cd0797d70ecf9ec5c255744e231",
+      "bytes": 891,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/plugins/amount.tsx"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/src/types.ts",
+      "destination_path": "core/docs/ui/phase0/proof/browser/src/types.ts",
+      "git_mode": "100644",
+      "git_blob_sha1": "797b2838025f76520500df32d4b148edad6d558a",
+      "sha256": "a979c7fa1865ce6bba04bcd17b02a0f4d29bb64b3074fc9e7a41098fe9314850",
+      "bytes": 1660,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/src/types.ts"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/tsconfig.json",
+      "destination_path": "core/docs/ui/phase0/proof/browser/tsconfig.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "b0cfa3e2035b6d4736bf1a8b9f165360b9469bfe",
+      "sha256": "a054f011de21cebe92fd9cc52687039c6ba52594ea5846bce222daaff5378112",
+      "bytes": 343,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/tsconfig.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/browser/vite.config.ts",
+      "destination_path": "core/docs/ui/phase0/proof/browser/vite.config.ts",
+      "git_mode": "100644",
+      "git_blob_sha1": "48fa6fde238643b1de7b749ed402baab1ffd1d98",
+      "sha256": "c5d3843fbc5dad3339d7c43ccb2ac03b26e6cb9c3b76043f53c90d9dc8af7fef",
+      "bytes": 257,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/browser/vite.config.ts"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/README.md",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/README.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "ebc178bb44ea06fd0b552b0135ee4d5f22727168",
+      "sha256": "59d6902a0e93fb7110167bc61dae297ec812d68b696ba7f11dcba906213238b3",
+      "bytes": 8530,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/README.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/cmd/roundtrip/main.go",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/cmd/roundtrip/main.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "033f72c947994bb3332ad0e9558ebe718d1bd01e",
+      "sha256": "35ea4607883bb76f03b9a23d4afd7edb5d95efc8f792ca4a780b8212546205c6",
+      "bytes": 1064,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/cmd/roundtrip/main.go"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/failed-generic/draft.ts",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/failed-generic/draft.ts",
+      "git_mode": "100644",
+      "git_blob_sha1": "3c6e9a760c2635967e330514b2ec99e8cd506c5f",
+      "sha256": "0ba9f01cb6ddb76aac132164141a4bce8227c54117345907b1454f3b7106b811",
+      "bytes": 15712,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/failed-generic/draft.ts"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/failed-generic/phone.ts",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/failed-generic/phone.ts",
+      "git_mode": "100644",
+      "git_blob_sha1": "e69a76ed7a1241e47713a1f3d35b1635c6c19641",
+      "sha256": "0fad8168318b0aa82c2a8d414ad02dbd209303c42c0740ba138b949013b1b3d5",
+      "bytes": 386,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/failed-generic/phone.ts"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/failed-generic/wire.ts",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/failed-generic/wire.ts",
+      "git_mode": "100644",
+      "git_blob_sha1": "1aefc86ab3fddbacaa0e0dc6084e07808987ed55",
+      "sha256": "91956cb3e34f88aed6839cae6cdcc344e2ce12c265f67236d86e37fec2b01b4a",
+      "bytes": 1802,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/failed-generic/wire.ts"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/go.mod",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/go.mod",
+      "git_mode": "100644",
+      "git_blob_sha1": "c9f1be84f584acea878375c6dbce5e3af192b5c1",
+      "sha256": "6dec9a37f456a8da5be4cfe872f35fb73f9764af3152cae6614a2c088a370746",
+      "bytes": 261,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/go.mod"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/package.json",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/package.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "6184d660e54cb4da9999b79bfb374edab22c0c0e",
+      "sha256": "9ff8d7db2b544730170f6e652706064f9d1ad1e0a98584df3d6df62176a64556",
+      "bytes": 200,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/package.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/plugin/phone/options.go",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/plugin/phone/options.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "69c943a9e4bd393fb7b3d27ebb9f845f23611429",
+      "sha256": "ed2eaea491f730a1c653ec56b5381a1b6cd51ce263093b4f4453938dd414babd",
+      "bytes": 782,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/plugin/phone/options.go"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/proof.json",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/proof.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "ff211680b67e02fcffcbb4515e612d0710aac7df",
+      "sha256": "4280ef8e149774a9d1b09558842eb988b65155e629477c3e62f2c5844113b8f6",
+      "bytes": 6684,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/proof.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/proof.roundtrip.json",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/proof.roundtrip.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "ff211680b67e02fcffcbb4515e612d0710aac7df",
+      "sha256": "4280ef8e149774a9d1b09558842eb988b65155e629477c3e62f2c5844113b8f6",
+      "bytes": 6684,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/proof.roundtrip.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/test-runtime.cjs",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/test-runtime.cjs",
+      "git_mode": "100644",
+      "git_blob_sha1": "2d3c5cf08f8a8c9b63e0bdcffc00acab94665b4f",
+      "sha256": "99275410e0dffba58e821b7f21a50e5a00919b68e6e4838617c7fe80bef63def",
+      "bytes": 2909,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/test-runtime.cjs"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/ts/decoder.ts",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/ts/decoder.ts",
+      "git_mode": "100644",
+      "git_blob_sha1": "9852dbb2acb827ba0dd307f7dd671eb506bd2658",
+      "sha256": "e98ee03471e2d47f24ea50d36b3d7905030998aa80371a40c7ad94eac7677944",
+      "bytes": 4078,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/ts/decoder.ts"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/ts/generated/draft.ts",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/ts/generated/draft.ts",
+      "git_mode": "100644",
+      "git_blob_sha1": "3c6e9a760c2635967e330514b2ec99e8cd506c5f",
+      "sha256": "0ba9f01cb6ddb76aac132164141a4bce8227c54117345907b1454f3b7106b811",
+      "bytes": 15712,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/ts/generated/draft.ts"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/ts/generated/phone.ts",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/ts/generated/phone.ts",
+      "git_mode": "100644",
+      "git_blob_sha1": "e69a76ed7a1241e47713a1f3d35b1635c6c19641",
+      "sha256": "0fad8168318b0aa82c2a8d414ad02dbd209303c42c0740ba138b949013b1b3d5",
+      "bytes": 386,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/ts/generated/phone.ts"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/ts/generated/wire.ts",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/ts/generated/wire.ts",
+      "git_mode": "100644",
+      "git_blob_sha1": "7f1b0ffd78701b8fb855e007eeff5c1381259e38",
+      "sha256": "b628db7aedbc3b7a74066c9adbf1898ee841f07f5890256a645f5160e9536499",
+      "bytes": 1435,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/ts/generated/wire.ts"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/ts/narrowing.ts",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/ts/narrowing.ts",
+      "git_mode": "100644",
+      "git_blob_sha1": "60b56157251f62fba5c6298030345fe96e9b7e08",
+      "sha256": "8cdeaf1d8472e600cd433831abaee87783df140000d70f0a9dbbf6dc0fe91bc3",
+      "bytes": 2443,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/ts/narrowing.ts"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/tsconfig.generic.json",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/tsconfig.generic.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "382e869a1e91da194b94ceed62d3ed7e27029ebf",
+      "sha256": "4b9eda50dd57709c700d79636f4e2744c67b4bcc1f801505f3e2b766555baf4b",
+      "bytes": 277,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/tsconfig.generic.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/tsconfig.json",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/tsconfig.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "24781092916e82f80fd31a9f55cf937446d7f55b",
+      "sha256": "e691f65a773d63079a958e8274f3459085a33d50fc808a2b2b25c90146802240",
+      "bytes": 354,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/tsconfig.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/tygo-generic.yaml",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/tygo-generic.yaml",
+      "git_mode": "100644",
+      "git_blob_sha1": "cd02b4e440a9462d58f7eaf3c15a1e7d7290c071",
+      "sha256": "9d97fa46dea2a8387f7c06b95d073761cffa56e404ca9b3e826a7c2fbf8c50b9",
+      "bytes": 1339,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/tygo-generic.yaml"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/tygo.yaml",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/tygo.yaml",
+      "git_mode": "100644",
+      "git_blob_sha1": "2c4fdc1685e0a11d3bcc3d6be5b3dab8f2184f2e",
+      "sha256": "b6c926d3f551d16ba28f2fcd8c12b310dd8f318cc4e1e0dfc60b9d2fa144505d",
+      "bytes": 1232,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/tygo.yaml"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/wire/fixture.go",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/wire/fixture.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "8505917108989a497e916c7058f1b9d5a6b31556",
+      "sha256": "32ed7cf6e510fea0fe8a18da95dc4120a79d63adf8f25be2570b0650206658c2",
+      "bytes": 2715,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/wire/fixture.go"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/wire/generic_probe.go",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/wire/generic_probe.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "2e7717b97bf02692d6f725a402d12572425bd1dd",
+      "sha256": "c8f2a44da2379f45aedd40670cf8d59e1124b16bdc6c6565faea8079f6bacb98",
+      "bytes": 408,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/wire/generic_probe.go"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/codegen/wire/proof.go",
+      "destination_path": "core/docs/ui/phase0/proof/codegen/wire/proof.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "c6a55bfeb0abbd613574521849bf3f861c94b821",
+      "sha256": "5ea60f2b3abd1903fa8f25c4741b539d91dbcedaa3b4eaafeb996b434fcabddd",
+      "bytes": 1890,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/codegen/wire/proof.go"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/contract/DESIGN.md",
+      "destination_path": "core/docs/ui/phase0/proof/contract/DESIGN.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "4b1cc0b5d708ce0fbf7cbcaabf969abcbf7dde75",
+      "sha256": "3b84aff2168aec61e2cd40e1326ce0583303915e40e2eb3350f9438f37d80987",
+      "bytes": 35291,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/contract/DESIGN.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/contract/README.md",
+      "destination_path": "core/docs/ui/phase0/proof/contract/README.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "366817b953456bed5064f1100091b364ad467871",
+      "sha256": "cf2d90d2103677f5323c2d20992df67f1883951c9d9c8803ff91fb7a32ed294c",
+      "bytes": 5108,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/contract/README.md"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/contract/benchmark-schema.json",
+      "destination_path": "core/docs/ui/phase0/proof/contract/benchmark-schema.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "21b0934223b216d05689e1d6bf15064c98150026",
+      "sha256": "5f2dd878264185e1cf35c9676b332572ad9caecbd596e6064b536824198e229f",
+      "bytes": 2658,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/contract/benchmark-schema.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/contract/cmd/fixtures/main.go",
+      "destination_path": "core/docs/ui/phase0/proof/contract/cmd/fixtures/main.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "e22849c93977afe8adcdd110f006fb06decb7f2d",
+      "sha256": "d0199bbec9467b21046bdd093460f84289fae5fc6ec7fab2c1f5b3fb0993b82f",
+      "bytes": 1463,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/contract/cmd/fixtures/main.go"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/contract/contract.go",
+      "destination_path": "core/docs/ui/phase0/proof/contract/contract.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "a3fdac9ac351424535204ce7c347d68efc3b3c70",
+      "sha256": "74c4cd15cd3fcb679c4b82c5c80a995a41d71cf3bbf8fe4fb22a179240b6f684",
+      "bytes": 18306,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/contract/contract.go"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/contract/contract_test.go",
+      "destination_path": "core/docs/ui/phase0/proof/contract/contract_test.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "798233ff8e282c4fd21f010f0f9f8d62e429d1d3",
+      "sha256": "e4e595c3a9f9c68239b7dd7d2abe375fe1c13a82644d6b36d5ae2912af0e33a0",
+      "bytes": 10249,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/contract/contract_test.go"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/contract/examples.go",
+      "destination_path": "core/docs/ui/phase0/proof/contract/examples.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "2cc78cc24a7e489cfcc8fabd23420d9fffb744a9",
+      "sha256": "012c256543d314ef2515980636306fefd0058b2c4fa9c43b377b3272a0554876",
+      "bytes": 18732,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/contract/examples.go"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/contract/examples.json",
+      "destination_path": "core/docs/ui/phase0/proof/contract/examples.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "2b658d1abe2281e252e1012821ed78f5daaf7835",
+      "sha256": "d5260e62e871360956abf163cee04cebda34a2c18da0d3146d46020d63d42f9f",
+      "bytes": 18805,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/contract/examples.json"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/contract/go.mod",
+      "destination_path": "core/docs/ui/phase0/proof/contract/go.mod",
+      "git_mode": "100644",
+      "git_blob_sha1": "2cad43abc6b51d13d537384b02d2793a9fdc0aef",
+      "sha256": "77cd47af83598f6103bcd4914a07aa5e360305341dab4f885af99af12216727a",
+      "bytes": 63,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/contract/go.mod"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/contract/registry.go",
+      "destination_path": "core/docs/ui/phase0/proof/contract/registry.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "db275943dbff7b7506dce535bf9c092d14da2e27",
+      "sha256": "eca7f8272497859507d05456b22285d6f44800601364efc10dfec997b6678425",
+      "bytes": 4633,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/contract/registry.go"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/contract/validate.go",
+      "destination_path": "core/docs/ui/phase0/proof/contract/validate.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "3adf11d8bc914d5ad25564d1edb061ac3a3215cd",
+      "sha256": "7e710b39b76d7730552b6fb06e3b5ecabfaee02d6996d186ac5ac57b830f4886",
+      "bytes": 18640,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/contract/validate.go"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/server/go.mod",
+      "destination_path": "core/docs/ui/phase0/proof/server/go.mod",
+      "git_mode": "100644",
+      "git_blob_sha1": "75f2289e88add20cf8e1bec834d3cf13ce6cc308",
+      "sha256": "5f466a86f351cfe72412b892ac8fd99be2ab2a25fd97a98fbeb14bab0680d88b",
+      "bytes": 407,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/server/go.mod"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/server/go.sum",
+      "destination_path": "core/docs/ui/phase0/proof/server/go.sum",
+      "git_mode": "100644",
+      "git_blob_sha1": "c94405e100cad018beddad68707bd74703f058ca",
+      "sha256": "9e1c093eeabef47a7d2f29015d69fd2715a62c257082d5818f4334ec41ef2bfd",
+      "bytes": 839,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/server/go.sum"
+    },
+    {
+      "source_path": "docs/ui/phase0/proof/server/main.go",
+      "destination_path": "core/docs/ui/phase0/proof/server/main.go",
+      "git_mode": "100644",
+      "git_blob_sha1": "43a1e8b3135bfceb212d758ca8b5d6952bdb850a",
+      "sha256": "1464f474f6abb5fef2e87e5b1c18e8b4fab1d2b5d424689ecf2037d48299dbf0",
+      "bytes": 12678,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase0/proof/server/main.go"
+    },
+    {
+      "source_path": "docs/ui/phase1/PLAN.md",
+      "destination_path": "core/docs/ui/phase1/PLAN.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "837fb596b2b4d73aba8cd460a7ffbfe9a35716ab",
+      "sha256": "fa7d2dc7a1c21eb5b53c8faedfdacc766b54bee1a38606b96e048c1b37248dac",
+      "bytes": 6894,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase1/PLAN.md"
+    },
+    {
+      "source_path": "docs/ui/phase1/README.md",
+      "destination_path": "core/docs/ui/phase1/README.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "bdcb30a2b6cfce3b63bdb7bc6161e5c0123212f4",
+      "sha256": "26ce78f91cea812e3fa7ae4f8d8f329c029b4fe7724778b8ed42c57ac37cbae1",
+      "bytes": 27288,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase1/README.md"
+    },
+    {
+      "source_path": "docs/ui/phase1/REPORT.md",
+      "destination_path": "core/docs/ui/phase1/REPORT.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "1e2be8a344164fbf8e51784b70cb88e820c8546c",
+      "sha256": "ceeb282703d16f3f7bd652933907575fc2fe2331a571bef31462271119a374e5",
+      "bytes": 14551,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase1/REPORT.md"
+    },
+    {
+      "source_path": "docs/ui/phase1/verification-summary.json",
+      "destination_path": "core/docs/ui/phase1/verification-summary.json",
+      "git_mode": "100644",
+      "git_blob_sha1": "585870a89f5771a43ba7ac03bbd4e38d19404e2f",
+      "sha256": "5a56a876275253beb968f324576483f386bd60a98d7e4e340a99299bf46a1ebb",
+      "bytes": 5014,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase1/verification-summary.json"
+    },
+    {
+      "source_path": "docs/ui/phase2/AUTHORIZATION.md",
+      "destination_path": "core/docs/ui/phase2/AUTHORIZATION.md",
+      "git_mode": "100644",
+      "git_blob_sha1": "f8ea7219940575c223499cbfc5f7132dba2f1eb2",
+      "sha256": "e35f36d9b31b053b145ddaacaa27b9f09e2e60556940a8bf0907ef2f23ce3fa5",
+      "bytes": 2036,
+      "source_url": "https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase2/AUTHORIZATION.md"
+    }
+  ]
+}
