@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "status": "provisional",
+  "observation_window_utc": {
+    "from": "2026-12-02T09:34:49Z",
+    "through": "2026-12-02T09:36:00Z"
+  },
+  "evidence_kind": "Compact metadata snapshot and local result summaries; no test rerun or release attestation.",
+  "records_base": "5f781c5192eef7a5ce539e61e86bbfaf46b3a24e",
+  "core_main": {
+    "sha": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+    "tree": "f5d9d6d22c7978f10834983c37aba9795814ae1d",
+    "owner_decisions": "https://github.com/gorazana/core/blob/e4ee89e0bd1cb6607fbdc38901b03bbcecda367a/docs/architecture/owner-decisions.md"
+  },
+  "merged_prs": [
+    {
+      "pr": 30,
+      "url": "https://github.com/gorazana/core/pull/30",
+      "merge_sha": "a572151f85f74e08e07383465c8831fedc54509f",
+      "tree": "417a9d33008bb8957b48fd998336884656946a78",
+      "status": "merged"
+    },
+    {
+      "pr": 31,
+      "url": "https://github.com/gorazana/core/pull/31",
+      "merge_sha": "20a3851397d4cdec4ee36e319571e85c82eac700",
+      "tree": "48ee9d3b9cb64a320fb39f20bdd4862b61949632",
+      "status": "merged"
+    },
+    {
+      "pr": 32,
+      "url": "https://github.com/gorazana/core/pull/32",
+      "merge_sha": "532ef437067112e8a353ec88c8f29fa4284ffcfd",
+      "tree": "a6fd46b64b0b4fe90c72be02861967907ccaa552",
+      "status": "merged"
+    },
+    {
+      "pr": 34,
+      "url": "https://github.com/gorazana/core/pull/34",
+      "merge_sha": "a15073d1c4ad82d40711ff17cd35b8ddecc35cfc",
+      "tree": "2a0073655c0b654d89ca890ad623fd9d043bd513",
+      "status": "merged"
+    },
+    {
+      "pr": 33,
+      "url": "https://github.com/gorazana/core/pull/33",
+      "merge_sha": "5d0f48b9831bd81012eeb502198dcafccebbbf31",
+      "tree": "39eb49093126b583ebb259dab881aa74b75833ee",
+      "status": "merged"
+    },
+    {
+      "pr": 35,
+      "url": "https://github.com/gorazana/core/pull/35",
+      "merge_sha": "97e0289b3b97ea5a774058d491546dda9b87d87b",
+      "tree": "fed8037f4964e699a62301ae321fbb0d567d3c5a",
+      "status": "merged"
+    },
+    {
+      "pr": 37,
+      "url": "https://github.com/gorazana/core/pull/37",
+      "merge_sha": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+      "tree": "f5d9d6d22c7978f10834983c37aba9795814ae1d",
+      "status": "merged"
+    }
+  ],
+  "testbench": {
+    "repository": "https://github.com/gorazana/testbench",
+    "metadata_source": "https://api.github.com/repos/gorazana/testbench",
+    "archived": true,
+    "notice_sha": "973d69866910ecc252f7bdf0bfcede4a6047cab4",
+    "note": "The earlier README notice did not itself establish repository archival. Archived=true was confirmed by the coordinator through authenticated gh and independently by repository metadata during this observation window."
+  },
+  "previous_manual": {
+    "id": 46833122256,
+    "url": "https://github.com/gorazana/core/actions/runs/46833122256",
+    "head_sha": "ae21b43535e8bfc5e6d5cad1de8b128bd02ec949",
+    "result": "FAIL",
+    "detail": "Coordinator ledger records 16/17 verification jobs passed and Windows Core timed out waiting for Git archive padding. PR31 supplies the archive-drain correction; this older result remains a failure."
+  },
+  "manual": {
+    "id": 46851218380,
+    "url": "https://github.com/gorazana/core/actions/runs/46851218380",
+    "head_sha": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+    "release_minor": false,
+    "dispatch_source": "Authenticated coordinator dispatch; job states independently retrieved from GitHub.",
+    "overall": "PENDING",
+    "observed_jobs": 17,
+    "completed_success": 11,
+    "jobs": [
+      {
+        "id": 143356140019,
+        "name": "staticcheck",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140019"
+      },
+      {
+        "id": 143356140425,
+        "name": "go",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140425"
+      },
+      {
+        "id": 143356140520,
+        "name": "architecture",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140520"
+      },
+      {
+        "id": 143356140549,
+        "name": "ui_contract",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140549"
+      },
+      {
+        "id": 143356140571,
+        "name": "govulncheck",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140571"
+      },
+      {
+        "id": 143356140572,
+        "name": "Linux packages (defender-signin)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140572"
+      },
+      {
+        "id": 143356140641,
+        "name": "cli_acceptance / Windows Native task cancellation",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140641"
+      },
+      {
+        "id": 143356140661,
+        "name": "Linux packages (generated)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140661"
+      },
+      {
+        "id": 143356140684,
+        "name": "Linux packages (lifecycle)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140684"
+      },
+      {
+        "id": 143356140690,
+        "name": "Linux packages (profiles)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140690"
+      },
+      {
+        "id": 143356140738,
+        "name": "windows",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140738"
+      },
+      {
+        "id": 143356140793,
+        "name": "Linux packages (fakeauth-tenancy)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140793"
+      },
+      {
+        "id": 143356140852,
+        "name": "cli_acceptance / cli (windows-latest, npm)",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140852"
+      },
+      {
+        "id": 143356140882,
+        "name": "cli_acceptance / cli (ubuntu-24.04, pnpm)",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140882"
+      },
+      {
+        "id": 143356140950,
+        "name": "cli_acceptance / cli (ubuntu-24.04, npm)",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140950"
+      },
+      {
+        "id": 143356141028,
+        "name": "cli_acceptance / cli (windows-latest, pnpm)",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356141028"
+      },
+      {
+        "id": 143356141121,
+        "name": "cli_acceptance / native",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356141121"
+      }
+    ]
+  },
+  "draft_prs": [
+    {
+      "number": 36,
+      "url": "https://github.com/gorazana/core/pull/36",
+      "head_sha": "16685425fedd30f9de86afc573131bee645e36d6",
+      "tree": "75eb8cf9bec86bbabfe534e1c4b1aa21648baaf6",
+      "base_sha": "7790467cb44926cfe2c4c1862f012981ba2b6515",
+      "draft": true,
+      "merged": false,
+      "workflow_runs": [
+        {
+          "id": 46851598127,
+          "name": "core verification",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gorazana/core/actions/runs/46851598127"
+        },
+        {
+          "id": 46851597817,
+          "name": "CLI verification",
+          "status": "in_progress",
+          "conclusion": null,
+          "url": "https://github.com/gorazana/core/actions/runs/46851597817"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "url": "https://github.com/gorazana/core/pull/38",
+      "head_sha": "6580dd37b30691813750ac047be2ebafb6d570f1",
+      "tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+      "base_sha": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+      "draft": true,
+      "merged": false,
+      "workflow_runs": [
+        {
+          "id": 46851928268,
+          "name": "CLI verification",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gorazana/core/actions/runs/46851928268"
+        },
+        {
+          "id": 46851928285,
+          "name": "core verification",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gorazana/core/actions/runs/46851928285"
+        }
+      ]
+    }
+  ],
+  "local_results": [
+    {
+      "subject": "Upgrade engine integration, final TestCore race",
+      "source_sha": "2f8da6a2ca51047b3c9a70b2fa362dc2ac1aa12d",
+      "tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+      "equivalent_public_head": "6580dd37b30691813750ac047be2ebafb6d570f1",
+      "comparison_base": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+      "result": "PASS",
+      "findings": 2899,
+      "baseline_records": 3124,
+      "new_records": 0,
+      "log_name": "upgrade-engine-architecture-final.log",
+      "log_bytes": 3773,
+      "log_sha256": "0a0d815424f46386dce15dde73f12b46c701c8f13d67daf7d25a7ab4813aae22"
+    },
+    {
+      "subject": "Local v0.7 release-evidence TestCore race",
+      "source_sha": "557650f63f97a1d3c2b9455d0dcbb40c000dd7fc",
+      "tree": "b3080ed8e41bdf6527aa66f1d4d370a71b2ea788",
+      "publication": "local only",
+      "comparison_base": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+      "result": "FAIL / BLOCKED",
+      "findings": 2879,
+      "baseline_records": 3124,
+      "new_records": 1,
+      "zero_finding_rules": [
+        "G-1",
+        "G-2",
+        "G-3",
+        "G-4",
+        "G-5"
+      ],
+      "remaining": "C-3 kernel/extension/extension.go:49 [Descriptor.SameDefinition] exported signature exposes an untyped payload",
+      "log_name": "v070-release-testcore-557650f.log",
+      "log_bytes": 3909,
+      "log_sha256": "ccda33a42c8e5cadf19da3824b8f2e50123d96047303387224afcec63d1b8360"
+    }
+  ],
+  "vulnerability_exceptions": {
+    "status": "Known findings remain; gate success uses exact expiring exceptions.",
+    "source": "https://github.com/gorazana/core/blob/e4ee89e0bd1cb6607fbdc38901b03bbcecda367a/docs/security/vuln-exceptions.md",
+    "expires_utc": "2026-12-15T00:00:00Z",
+    "advisory_count": 4,
+    "scopes": [
+      {
+        "id": "GO-2026-6508",
+        "module": "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc",
+        "version": "v0.20.0"
+      },
+      {
+        "id": "GO-2026-6615",
+        "module": "go.opentelemetry.io/otel/sdk/log",
+        "version": "v0.20.0"
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/sdk",
+        "version": "v1.46.0"
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/sdk/log",
+        "version": "v0.20.0"
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/trace",
+        "version": "v1.46.0"
+      },
+      {
+        "id": "GO-2026-6975",
+        "module": "go.opentelemetry.io/otel",
+        "version": "v1.46.0"
+      }
+    ]
+  },
+  "boundaries": {
+    "pa_complete": false,
+    "v070_release_claimed": false,
+    "pc2_started": false,
+    "expanded_step5_complete": false,
+    "intervening_release_prerequisites_complete": false,
+    "baseline_waiver": false
+  },
+  "preparation": {
+    "go_commands_run": false,
+    "source_or_full_test_logs_copied": false,
+    "prior_ledger_used_only_through": "2026-12-02T08:55:00Z"
+  }
+}

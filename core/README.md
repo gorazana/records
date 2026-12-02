@@ -12,6 +12,7 @@ paths, immutable source links, sizes, Git blob identities and SHA-256 checksums.
 ## Architecture verification
 
 - [P-A security prerequisites, 1 December 2026](architecture/phase-a/security-2026-12-01/README.md): pinned dependency graphs, compiler outcomes, vulnerability findings and OTLP endpoint behavior, with exact source provenance and checksums.
+- [P-A continuation, 2 December 2026 — provisional](architecture/phase-a/continuation-2026-12-02/README.md): merged guardrails, corrected archive status, pending hosted acceptance, exact expiring exceptions and held cutover prerequisites.
 
 ## Reading and reproducing historical evidence
 
