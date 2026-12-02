@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "status": "provisional continuation; exact-main manual acceptance is final PASS",
+  "collected_through_utc": "2026-12-02T09:53:40Z",
+  "evidence_kind": "Independent GitHub run, job, PR and commit queries plus identified local fixture output; no test rerun or release attestation.",
+  "prior_snapshot": {
+    "file": "observations.json",
+    "sha256": "3c267af21e5b704dc5a6e300f718b3929bee68b1015f2f24afe47f75513c9149",
+    "unchanged": true,
+    "published_records_head": "1d47ade52d613399be99353b1de09d7d84676d33",
+    "published_records_tree": "62cd7ab7350e16fc0d6fdff628b4944de1db0172",
+    "records_pr": "https://github.com/gorazana/records/pull/3"
+  },
+  "manual": {
+    "id": 46851218380,
+    "url": "https://github.com/gorazana/core/actions/runs/46851218380",
+    "name": "core verification",
+    "event": "workflow_dispatch",
+    "head_sha": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+    "tree": "f5d9d6d22c7978f10834983c37aba9795814ae1d",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 1,
+    "updated_at": "2026-12-02T09:46:18Z",
+    "result": "PASS",
+    "release_minor": false,
+    "release_input_source": "https://github.com/gorazana/core/pull/31#issuecomment-7340958365",
+    "observed_jobs": 18,
+    "verification_jobs": 17,
+    "verification_success": 17,
+    "release_job": {
+      "id": 143366899041,
+      "name": "tag_minor_release",
+      "conclusion": "skipped",
+      "reason": "release_minor=false"
+    },
+    "jobs": [
+      {
+        "id": 143356140019,
+        "name": "staticcheck",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140019"
+      },
+      {
+        "id": 143356140425,
+        "name": "go",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140425"
+      },
+      {
+        "id": 143356140520,
+        "name": "architecture",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140520"
+      },
+      {
+        "id": 143356140549,
+        "name": "ui_contract",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140549"
+      },
+      {
+        "id": 143356140571,
+        "name": "govulncheck",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140571"
+      },
+      {
+        "id": 143356140572,
+        "name": "Linux packages (defender-signin)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140572"
+      },
+      {
+        "id": 143356140641,
+        "name": "cli_acceptance / Windows Native task cancellation",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140641"
+      },
+      {
+        "id": 143356140661,
+        "name": "Linux packages (generated)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140661"
+      },
+      {
+        "id": 143356140684,
+        "name": "Linux packages (lifecycle)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140684"
+      },
+      {
+        "id": 143356140690,
+        "name": "Linux packages (profiles)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140690"
+      },
+      {
+        "id": 143356140738,
+        "name": "windows",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140738"
+      },
+      {
+        "id": 143356140793,
+        "name": "Linux packages (fakeauth-tenancy)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140793"
+      },
+      {
+        "id": 143356140852,
+        "name": "cli_acceptance / cli (windows-latest, npm)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140852"
+      },
+      {
+        "id": 143356140882,
+        "name": "cli_acceptance / cli (ubuntu-24.04, pnpm)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140882"
+      },
+      {
+        "id": 143356140950,
+        "name": "cli_acceptance / cli (ubuntu-24.04, npm)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356140950"
+      },
+      {
+        "id": 143356141028,
+        "name": "cli_acceptance / cli (windows-latest, pnpm)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356141028"
+      },
+      {
+        "id": 143356141121,
+        "name": "cli_acceptance / native",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143356141121"
+      },
+      {
+        "id": 143366899041,
+        "name": "tag_minor_release",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/46851218380/job/143366899041"
+      }
+    ],
+    "a3_handoff": {
+      "url": "https://github.com/gorazana/core/pull/31#issuecomment-7341543421",
+      "created_at": "2026-12-02T09:49:25Z",
+      "release_tag_owner": "A3",
+      "ui_react_acceptance_owner": "A3"
+    },
+    "limits": [
+      "The manual source is e4ee89e0bd1cb6607fbdc38901b03bbcecda367a; it excludes the later PR38 engine.",
+      "The earlier ae21b435 manual run 46833122256 remains FAIL.",
+      "No tag was created by this manual run."
+    ]
+  },
+  "candidate_fixture_followup": {
+    "pr": "https://github.com/gorazana/core/pull/36",
+    "head_sha": "38b14bd1ed3ee1a833ddfd1557297a07a2160c11",
+    "tree": "f5241d95578d630032db35b6b7f03b10422a1d77",
+    "previous_head": "16685425fedd30f9de86afc573131bee645e36d6",
+    "publication": "Ordinary follow-up commit; no force-push.",
+    "comparison_base": {
+      "branch": "impl/b-kernel",
+      "sha": "7790467cb44926cfe2c4c1862f012981ba2b6515"
+    },
+    "files": [
+      "cmd/gorazana/newpackage_test.go",
+      "cmd/gorazana/profile_test.go"
+    ],
+    "literal_expectation_changes": 6,
+    "source_note": "Only existing test consumers changed. Runtime code, historical-version cases and pseudo-version cases remain unchanged.",
+    "local_race": {
+      "result": "PASS",
+      "local_commit": "8067b46097d4d2358d579ad6370d5ea7025b59c6",
+      "public_equivalence": "Same tree as the published follow-up, as recorded in PR36.",
+      "go_version": "go1.26.11",
+      "tests": [
+        "TestNewPackageRunsOnCoreTestbench",
+        "TestEducationProfilePins"
+      ],
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "duration_seconds": 1.077,
+      "log_name": "step4-fixtures-race.log",
+      "log_bytes": 607,
+      "log_sha256": "d5b06e9b654d2fc701ad765c6dca8e5946ba5b81300e6bd2c5f7b8d5b7a36766"
+    },
+    "historical_red": {
+      "head_sha": "16685425fedd30f9de86afc573131bee645e36d6",
+      "failed_npm_pnpm_jobs": 4,
+      "cause_source": "PR36 description and coordinator's investigation: stale expected-version literals in the two affected tests.",
+      "runs": [
+        {
+          "id": 46851597817,
+          "url": "https://github.com/gorazana/core/actions/runs/46851597817",
+          "name": "CLI verification",
+          "event": "pull_request",
+          "head_sha": "16685425fedd30f9de86afc573131bee645e36d6",
+          "tree": "75eb8cf9bec86bbabfe534e1c4b1aa21648baaf6",
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 1,
+          "updated_at": "2026-12-02T09:36:46Z",
+          "jobs": [
+            {
+              "id": 143357447055,
+              "name": "cli (ubuntu-24.04, npm)",
+              "status": "completed",
+              "conclusion": "failure",
+              "url": "https://github.com/gorazana/core/actions/runs/46851597817/job/143357447055"
+            },
+            {
+              "id": 143357447364,
+              "name": "native",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46851597817/job/143357447364"
+            },
+            {
+              "id": 143357447584,
+              "name": "cli (ubuntu-24.04, pnpm)",
+              "status": "completed",
+              "conclusion": "failure",
+              "url": "https://github.com/gorazana/core/actions/runs/46851597817/job/143357447584"
+            },
+            {
+              "id": 143357449239,
+              "name": "Windows Native task cancellation",
+              "status": "completed",
+              "conclusion": "skipped",
+              "url": "https://github.com/gorazana/core/actions/runs/46851597817/job/143357449239"
+            }
+          ]
+        },
+        {
+          "id": 46851583219,
+          "url": "https://github.com/gorazana/core/actions/runs/46851583219",
+          "name": "CLI verification",
+          "event": "push",
+          "head_sha": "16685425fedd30f9de86afc573131bee645e36d6",
+          "tree": "75eb8cf9bec86bbabfe534e1c4b1aa21648baaf6",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "run_attempt": 1,
+          "updated_at": "2026-12-02T09:42:46Z",
+          "jobs": [
+            {
+              "id": 143357401601,
+              "name": "cli (ubuntu-24.04, npm)",
+              "status": "completed",
+              "conclusion": "failure",
+              "url": "https://github.com/gorazana/core/actions/runs/46851583219/job/143357401601"
+            },
+            {
+              "id": 143357401615,
+              "name": "native",
+              "status": "completed",
+              "conclusion": "cancelled",
+              "url": "https://github.com/gorazana/core/actions/runs/46851583219/job/143357401615"
+            },
+            {
+              "id": 143357401773,
+              "name": "cli (ubuntu-24.04, pnpm)",
+              "status": "completed",
+              "conclusion": "failure",
+              "url": "https://github.com/gorazana/core/actions/runs/46851583219/job/143357401773"
+            },
+            {
+              "id": 143357403918,
+              "name": "Windows Native task cancellation",
+              "status": "completed",
+              "conclusion": "skipped",
+              "url": "https://github.com/gorazana/core/actions/runs/46851583219/job/143357403918"
+            }
+          ]
+        }
+      ],
+      "note": "The old push run conclusion is cancelled and its native job is cancelled; the two npm/pnpm jobs in that run had already failed. The old PR run failed with two npm/pnpm failures. These historical states remain unchanged."
+    },
+    "hosted": {
+      "result": "FAIL / BLOCKED; CLI PR verification PASS, duplicate push verification PENDING",
+      "runs": [
+        {
+          "id": 46853705667,
+          "url": "https://github.com/gorazana/core/actions/runs/46853705667",
+          "name": "core verification",
+          "event": "pull_request",
+          "head_sha": "38b14bd1ed3ee1a833ddfd1557297a07a2160c11",
+          "tree": "f5241d95578d630032db35b6b7f03b10422a1d77",
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 1,
+          "updated_at": "2026-12-02T09:48:05Z",
+          "jobs": [
+            {
+              "id": 143364677822,
+              "name": "go",
+              "status": "completed",
+              "conclusion": "failure",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364677822"
+            },
+            {
+              "id": 143364678206,
+              "name": "staticcheck",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364678206"
+            },
+            {
+              "id": 143364678253,
+              "name": "Linux packages (profiles)",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364678253"
+            },
+            {
+              "id": 143364678265,
+              "name": "architecture",
+              "status": "completed",
+              "conclusion": "failure",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364678265"
+            },
+            {
+              "id": 143364678278,
+              "name": "Linux packages (defender-signin)",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364678278"
+            },
+            {
+              "id": 143364678315,
+              "name": "govulncheck",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364678315"
+            },
+            {
+              "id": 143364678344,
+              "name": "Linux packages (fakeauth-tenancy)",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364678344"
+            },
+            {
+              "id": 143364678360,
+              "name": "ui_contract",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364678360"
+            },
+            {
+              "id": 143364678470,
+              "name": "Linux packages (lifecycle)",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364678470"
+            },
+            {
+              "id": 143364678541,
+              "name": "Linux packages (generated)",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364678541"
+            },
+            {
+              "id": 143364680385,
+              "name": "windows",
+              "status": "completed",
+              "conclusion": "skipped",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364680385"
+            },
+            {
+              "id": 143364743003,
+              "name": "cli_acceptance",
+              "status": "completed",
+              "conclusion": "skipped",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364743003"
+            },
+            {
+              "id": 143367934583,
+              "name": "tag_minor_release",
+              "status": "completed",
+              "conclusion": "skipped",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143367934583"
+            }
+          ]
+        },
+        {
+          "id": 46853705608,
+          "url": "https://github.com/gorazana/core/actions/runs/46853705608",
+          "name": "CLI verification",
+          "event": "pull_request",
+          "head_sha": "38b14bd1ed3ee1a833ddfd1557297a07a2160c11",
+          "tree": "f5241d95578d630032db35b6b7f03b10422a1d77",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "updated_at": "2026-12-02T09:51:07Z",
+          "jobs": [
+            {
+              "id": 143364678709,
+              "name": "native",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705608/job/143364678709"
+            },
+            {
+              "id": 143364679268,
+              "name": "cli (ubuntu-24.04, pnpm)",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705608/job/143364679268"
+            },
+            {
+              "id": 143364679369,
+              "name": "cli (ubuntu-24.04, npm)",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705608/job/143364679369"
+            },
+            {
+              "id": 143364681228,
+              "name": "Windows Native task cancellation",
+              "status": "completed",
+              "conclusion": "skipped",
+              "url": "https://github.com/gorazana/core/actions/runs/46853705608/job/143364681228"
+            }
+          ]
+        },
+        {
+          "id": 46853698404,
+          "url": "https://github.com/gorazana/core/actions/runs/46853698404",
+          "name": "CLI verification",
+          "event": "push",
+          "head_sha": "38b14bd1ed3ee1a833ddfd1557297a07a2160c11",
+          "tree": "f5241d95578d630032db35b6b7f03b10422a1d77",
+          "status": "in_progress",
+          "conclusion": null,
+          "run_attempt": 1,
+          "updated_at": "2026-12-02T09:44:48Z",
+          "jobs": [
+            {
+              "id": 143364815214,
+              "name": "cli (ubuntu-24.04, npm)",
+              "status": "in_progress",
+              "conclusion": null,
+              "url": "https://github.com/gorazana/core/actions/runs/46853698404/job/143364815214"
+            },
+            {
+              "id": 143364815591,
+              "name": "native",
+              "status": "in_progress",
+              "conclusion": null,
+              "url": "https://github.com/gorazana/core/actions/runs/46853698404/job/143364815591"
+            },
+            {
+              "id": 143364815807,
+              "name": "cli (ubuntu-24.04, pnpm)",
+              "status": "completed",
+              "conclusion": "success",
+              "url": "https://github.com/gorazana/core/actions/runs/46853698404/job/143364815807"
+            },
+            {
+              "id": 143364816944,
+              "name": "Windows Native task cancellation",
+              "status": "completed",
+              "conclusion": "skipped",
+              "url": "https://github.com/gorazana/core/actions/runs/46853698404/job/143364816944"
+            }
+          ]
+        }
+      ],
+      "architecture": {
+        "job_id": 143364678265,
+        "job_url": "https://github.com/gorazana/core/actions/runs/46853705667/job/143364678265",
+        "result": "FAIL",
+        "findings": 2879,
+        "baseline_records": 3124,
+        "new_records": 1,
+        "remaining": "C-3 kernel/extension/extension.go:49 [Descriptor.SameDefinition] exported signature exposes an untyped payload",
+        "g2_findings": 0,
+        "counts_source": "Coordinator inspected this exact hosted architecture log; job failure independently confirmed through GitHub.",
+        "comparison_base": "7790467cb44926cfe2c4c1862f012981ba2b6515",
+        "whole_cutover_upgrade_coverage": false,
+        "qualification": "The hosted PR compares against impl/b-kernel, which already contains the removals; G-2 zero does not prove whole-cutover upgrade coverage."
+      }
+    }
+  },
+  "engine": {
+    "pr": "https://github.com/gorazana/core/pull/38",
+    "head_sha": "6580dd37b30691813750ac047be2ebafb6d570f1",
+    "tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+    "overall": "PENDING final merge and integration",
+    "merged_at_observation": false,
+    "applicable_pr_checks": 13,
+    "applicable_pr_checks_success": 13,
+    "pr_jobs": [
+      {
+        "id": 143358561767,
+        "name": "ui_contract",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358561767"
+      },
+      {
+        "id": 143358561914,
+        "name": "go",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358561914"
+      },
+      {
+        "id": 143358561928,
+        "name": "govulncheck",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358561928"
+      },
+      {
+        "id": 143358561947,
+        "name": "Linux packages (lifecycle)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358561947"
+      },
+      {
+        "id": 143358561954,
+        "name": "staticcheck",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358561954"
+      },
+      {
+        "id": 143358562007,
+        "name": "Linux packages (profiles)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358562007"
+      },
+      {
+        "id": 143358562042,
+        "name": "Linux packages (defender-signin)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358562042"
+      },
+      {
+        "id": 143358562044,
+        "name": "architecture",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358562044"
+      },
+      {
+        "id": 143358562046,
+        "name": "Linux packages (fakeauth-tenancy)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358562046"
+      },
+      {
+        "id": 143358562110,
+        "name": "Linux packages (generated)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358562110"
+      },
+      {
+        "id": 143358563753,
+        "name": "windows",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358563753"
+      },
+      {
+        "id": 143358564065,
+        "name": "cli_acceptance",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143358564065"
+      },
+      {
+        "id": 143366004503,
+        "name": "tag_minor_release",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285/job/143366004503"
+      },
+      {
+        "id": 143358562552,
+        "name": "native",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928268/job/143358562552"
+      },
+      {
+        "id": 143358562956,
+        "name": "cli (ubuntu-24.04, npm)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928268/job/143358562956"
+      },
+      {
+        "id": 143358563086,
+        "name": "cli (ubuntu-24.04, pnpm)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928268/job/143358563086"
+      },
+      {
+        "id": 143358564850,
+        "name": "Windows Native task cancellation",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/46851928268/job/143358564850"
+      }
+    ],
+    "workflow_runs": [
+      {
+        "id": 46851928268,
+        "url": "https://github.com/gorazana/core/actions/runs/46851928268",
+        "name": "CLI verification",
+        "event": "pull_request",
+        "head_sha": "6580dd37b30691813750ac047be2ebafb6d570f1",
+        "tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+        "status": "completed",
+        "conclusion": "success",
+        "run_attempt": 1,
+        "updated_at": "2026-12-02T09:44:58Z"
+      },
+      {
+        "id": 46851928285,
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285",
+        "name": "core verification",
+        "event": "pull_request",
+        "head_sha": "6580dd37b30691813750ac047be2ebafb6d570f1",
+        "tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+        "status": "completed",
+        "conclusion": "success",
+        "run_attempt": 1,
+        "updated_at": "2026-12-02T09:44:47Z"
+      },
+      {
+        "id": 46851920172,
+        "url": "https://github.com/gorazana/core/actions/runs/46851920172",
+        "name": "CLI verification",
+        "event": "push",
+        "head_sha": "6580dd37b30691813750ac047be2ebafb6d570f1",
+        "tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+        "status": "completed",
+        "conclusion": "success",
+        "run_attempt": 1,
+        "updated_at": "2026-12-02T09:51:38Z"
+      }
+    ],
+    "duplicate_push_jobs": [
+      {
+        "id": 143358532912,
+        "name": "native",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851920172/job/143358532912"
+      },
+      {
+        "id": 143358533299,
+        "name": "cli (ubuntu-24.04, pnpm)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851920172/job/143358533299"
+      },
+      {
+        "id": 143358533720,
+        "name": "cli (ubuntu-24.04, npm)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46851920172/job/143358533720"
+      },
+      {
+        "id": 143358535607,
+        "name": "Windows Native task cancellation",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/46851920172/job/143358535607"
+      }
+    ],
+    "note": "All three exact-head runs are now completed/success, including duplicate branch CLI run 46851920172. Workflow-conditional skipped jobs are retained. This record does not claim a merge, manual Windows acceptance of the engine, or a published v0.7.0 cohort."
+  },
+  "whole_cutover_upgrade_evidence": {
+    "source": "observations.json local_results: Local v0.7 release-evidence TestCore race",
+    "source_sha": "557650f63f97a1d3c2b9455d0dcbb40c000dd7fc",
+    "tree": "b3080ed8e41bdf6527aa66f1d4d370a71b2ea788",
+    "comparison_base": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+    "zero_finding_rules": [
+      "G-1",
+      "G-2",
+      "G-3",
+      "G-4",
+      "G-5"
+    ],
+    "result": "FAIL / BLOCKED: one held C-3 SameDefinition finding",
+    "qualification": "This explicit-main-base local proof supplies the whole-cutover G-2 coverage evidence. It does not resolve C-3, release the cohort or replace required hosted/manual acceptance."
+  },
+  "boundaries": {
+    "pa_complete": false,
+    "release_tag_owner": "A3",
+    "v070_release_claimed": false,
+    "pc2_started": false,
+    "expanded_step5_complete": false,
+    "intervening_release_prerequisites_complete": false,
+    "vulnerability_clean": false,
+    "vulnerability_advisories": 4,
+    "vulnerability_exception_scopes": 6,
+    "vulnerability_expires_utc": "2026-12-15T00:00:00Z",
+    "baseline_waiver": false
+  },
+  "preparation": {
+    "go_commands_run": false,
+    "source_or_full_test_logs_copied": false,
+    "remote_publication_performed": false
+  }
+}

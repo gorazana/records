@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "status": "provisional continuation; engine merged; final accepted-main cutover proof FAIL / BLOCKED on held C-3",
+  "observed_at_utc": "2026-12-02T10:00:02Z",
+  "evidence_kind": "Independent GitHub PR, Git commit, changed-file and workflow-run queries plus the completed explicit-main-base local result and log hash; no test rerun or release attestation.",
+  "previous_snapshots": [
+    {
+      "file": "observations.json",
+      "sha256": "3c267af21e5b704dc5a6e300f718b3929bee68b1015f2f24afe47f75513c9149",
+      "unchanged": true
+    },
+    {
+      "file": "acceptance-2026-12-02T095340Z.json",
+      "sha256": "89526b03dd4d2e4f576f34073e2a975546d8da30a0e59d1676210a46a8e19ad5",
+      "unchanged": true
+    }
+  ],
+  "accepted_main": {
+    "sha": "7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1",
+    "tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+    "owner_decisions": "https://github.com/gorazana/core/blob/7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1/docs/architecture/owner-decisions.md"
+  },
+  "engine": {
+    "pr": "https://github.com/gorazana/core/pull/38",
+    "merged": true,
+    "merged_at": "2026-12-02T09:54:04Z",
+    "merge_sha": "7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1",
+    "merge_tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+    "parents": [
+      "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+      "6580dd37b30691813750ac047be2ebafb6d570f1"
+    ],
+    "tested_head": "6580dd37b30691813750ac047be2ebafb6d570f1",
+    "tested_tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+    "merge_tree_matches_tested_tree": true,
+    "applicable_pr_success": 13,
+    "duplicate_branch_cli_success": 3,
+    "total_success": 16,
+    "conditional_skips": 5,
+    "runs": [
+      {
+        "id": 46851928268,
+        "url": "https://github.com/gorazana/core/actions/runs/46851928268",
+        "name": "CLI verification",
+        "event": "pull_request",
+        "head_sha": "6580dd37b30691813750ac047be2ebafb6d570f1",
+        "tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+        "status": "completed",
+        "conclusion": "success",
+        "run_attempt": 1,
+        "updated_at": "2026-12-02T09:44:58Z"
+      },
+      {
+        "id": 46851928285,
+        "url": "https://github.com/gorazana/core/actions/runs/46851928285",
+        "name": "core verification",
+        "event": "pull_request",
+        "head_sha": "6580dd37b30691813750ac047be2ebafb6d570f1",
+        "tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+        "status": "completed",
+        "conclusion": "success",
+        "run_attempt": 1,
+        "updated_at": "2026-12-02T09:44:47Z"
+      },
+      {
+        "id": 46851920172,
+        "url": "https://github.com/gorazana/core/actions/runs/46851920172",
+        "name": "CLI verification",
+        "event": "push",
+        "head_sha": "6580dd37b30691813750ac047be2ebafb6d570f1",
+        "tree": "c63c832a768fc0bfb6e5b819acef96eef19d7752",
+        "status": "completed",
+        "conclusion": "success",
+        "run_attempt": 1,
+        "updated_at": "2026-12-02T09:51:38Z"
+      }
+    ],
+    "job_evidence": "acceptance-2026-12-02T095340Z.json engine.pr_jobs and engine.duplicate_push_jobs",
+    "limits": "Merged engine has exact-source hosted/local evidence. Manual run46851218380 is on the earlier e4ee89e source and does not establish engine Windows acceptance."
+  },
+  "candidate": {
+    "pr": "https://github.com/gorazana/core/pull/36",
+    "head_sha": "6f8f254c99c57133ede1feee252c751da474f19c",
+    "tree": "3d408a14bec27f8f2d40f37cb6137e634e713bd2",
+    "parents": [
+      "38b14bd1ed3ee1a833ddfd1557297a07a2160c11",
+      "7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1"
+    ],
+    "merge_kind": "Ordinary integration of accepted main; corrected fixture head and main are preserved as parents.",
+    "draft": true,
+    "merged": false,
+    "comparison_base": {
+      "branch": "impl/b-kernel",
+      "sha": "7790467cb44926cfe2c4c1862f012981ba2b6515"
+    },
+    "local_equivalent": "c465c566aaecb7c02f42a6c14d73cd38d2950223",
+    "workflow_runs": [
+      {
+        "id": 46855990088,
+        "url": "https://github.com/gorazana/core/actions/runs/46855990088",
+        "name": "CLI verification",
+        "head_sha": "6f8f254c99c57133ede1feee252c751da474f19c",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 46855990227,
+        "url": "https://github.com/gorazana/core/actions/runs/46855990227",
+        "name": "core verification",
+        "head_sha": "6f8f254c99c57133ede1feee252c751da474f19c",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "prior_results_transferred_to_new_sha": false
+  },
+  "release_evidence": {
+    "pr": "https://github.com/gorazana/core/pull/39",
+    "head_sha": "b88db0b83c662890591fbf3a91101248642b4be2",
+    "tree": "0f22c0b746b4b37b3acee31295f8d7c8c0fa4f06",
+    "parents": [
+      "6f8f254c99c57133ede1feee252c751da474f19c"
+    ],
+    "draft": true,
+    "merged": false,
+    "comparison_base": {
+      "branch": "impl/c2-step4-candidate-pins",
+      "sha": "6f8f254c99c57133ede1feee252c751da474f19c"
+    },
+    "local_equivalent": "d4d0d8c80f7990ef2f8cddc47de893ccaabfa64a",
+    "local_tree_independently_checked": true,
+    "files": [
+      {
+        "filename": "CHANGELOG.md",
+        "status": "added",
+        "additions": 24,
+        "deletions": 0
+      },
+      {
+        "filename": "docs/guide/upgrade-v0.7.0.md",
+        "status": "added",
+        "additions": 167,
+        "deletions": 0
+      },
+      {
+        "filename": "internal/upgradepkg/release_rules_test.go",
+        "status": "added",
+        "additions": 66,
+        "deletions": 0
+      },
+      {
+        "filename": "internal/upgradepkg/rules/v0.7.0.json",
+        "status": "added",
+        "additions": 135,
+        "deletions": 0
+      },
+      {
+        "filename": "testing/archtest/api/policy.json",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1
+      }
+    ],
+    "file_count": 5,
+    "additions": 394,
+    "deletions": 1,
+    "rule_records": 13,
+    "new_breaking_entries": 13,
+    "supported_automatic_rewrite": "Direct http.CorrelationID(ctx) value use -> kernel/scope.From(ctx).Correlation",
+    "other_removed_symbols": "Twelve manual diagnostics with migration-guide locations.",
+    "workflow_runs": [
+      {
+        "id": 46856159123,
+        "url": "https://github.com/gorazana/core/actions/runs/46856159123",
+        "name": "core verification",
+        "head_sha": "b88db0b83c662890591fbf3a91101248642b4be2",
+        "status": "queued",
+        "conclusion": null
+      }
+    ],
+    "limits": "Published draft evidence must travel with the actual removals. Publication is not a release or approval to merge the table early."
+  },
+  "final_accepted_main_proof": {
+    "result": "FAIL / BLOCKED",
+    "source_sha": "d4d0d8c80f7990ef2f8cddc47de893ccaabfa64a",
+    "equivalent_public_head": "b88db0b83c662890591fbf3a91101248642b4be2",
+    "tree": "0f22c0b746b4b37b3acee31295f8d7c8c0fa4f06",
+    "comparison_base": "7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1",
+    "test": "TestCore",
+    "go_version": "go1.26.11",
+    "race": true,
+    "duration_seconds": 41.16,
+    "findings": 2879,
+    "baseline_records": 3124,
+    "new_records": 1,
+    "rule_findings": {
+      "G-1": 0,
+      "G-2": 0,
+      "G-3": 0,
+      "G-4": 0,
+      "G-5": 0
+    },
+    "remaining": "C-3 kernel/extension/extension.go:49 [Descriptor.SameDefinition] exported signature exposes an untyped payload",
+    "log_name": "v070-release-testcore-d4d0d8c-main7d7dfc4.log",
+    "log_bytes": 3909,
+    "log_sha256": "d682201aac018b576008c9f7d5b7fff931f80c47e657f1e6e6327b104e6f4444",
+    "log_read_at_utc": "2026-12-02T10:00:02Z",
+    "result_source": "Coordinator executed the exact Go/race invocation with the stated source and explicit accepted-main base; the records append independently read and hashed the completed log.",
+    "prior_e4ee_result_reused": false,
+    "qualification": "G-1 through G-5 zero is whole-cutover evidence against accepted main; the overall architecture result remains FAIL on the held C-3 method. It is not full cohort acceptance or a release."
+  },
+  "held_decision": {
+    "subject": "Descriptor.SameDefinition(other Descriptor) bool and its exact C-3 boundary",
+    "status": "PENDING D1/owner answer",
+    "request": "Presented asynchronously under the common preamble.",
+    "public_coordination": "https://github.com/gorazana/core/pull/12#issuecomment-7341744073",
+    "c3_exception_applied": false
+  },
+  "manual_boundary": {
+    "run_id": 46851218380,
+    "url": "https://github.com/gorazana/core/actions/runs/46851218380",
+    "head_sha": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+    "result": "PASS",
+    "verification_success": 17,
+    "release_minor": false,
+    "tag_minor_release": "skipped",
+    "engine_windows_proof": false
+  },
+  "boundaries": {
+    "pa_complete": false,
+    "v070_release_claimed": false,
+    "tag_created_by_c2": false,
+    "release_tag_owner": "A3",
+    "pc2_started": false,
+    "expanded_step5_complete": false,
+    "intervening_release_prerequisites_complete": false,
+    "vulnerability_clean": false,
+    "vulnerability_advisories": 4,
+    "vulnerability_exception_scopes": 6,
+    "vulnerability_expires_utc": "2026-12-15T00:00:00Z",
+    "baseline_waiver": false
+  },
+  "preparation": {
+    "go_commands_run": false,
+    "parent_test_session_polled": false,
+    "source_or_full_test_logs_copied": false,
+    "remote_edits_performed": false
+  },
+  "github_metadata_at_utc": "2026-12-02T09:58:47Z"
+}
