@@ -1,5 +1,12 @@
 # P-A continuation evidence — 2 December 2026
 
+**Latest append:** [engine merge and final cutover proof status](#engine-merge-and-cutover-foundation--100002-utc)
+records the accepted main and the new candidate/release-evidence identities.
+
+**Later result:** [the appended current outcome](#current-outcome--append-collected-through-095340-utc)
+records final manual acceptance. The original 09:34:49–09:36:00 snapshot below
+and its JSON remain unchanged.
+
 **Provisional snapshot. P-A is not declared complete, no v0.7.0 release is
 claimed, and P-C2 has not started.** Hosted observations below were collected
 between **09:34:49 and 09:36:00 UTC**. Pending jobs require a later result;
@@ -138,3 +145,147 @@ nor the expiry of any exception.
 
 Append later results with their exact source identities. Do not turn this
 timestamped partial record into a blanket completion or release claim.
+
+## Current outcome — append collected through 09:53:40 UTC
+
+The [final-result snapshot](acceptance-2026-12-02T095340Z.json) records independent
+GitHub run/job queries and the identified fixture-test output. The initial
+[observations.json](observations.json) is preserved byte for byte. Its public
+[records PR #3 head `1d47ade52d613399be99353b1de09d7d84676d33`](https://github.com/gorazana/records/commit/1d47ade52d613399be99353b1de09d7d84676d33)
+has tree `62cd7ab7350e16fc0d6fdff628b4944de1db0172`, identical to the original
+local record.
+
+### Exact-main manual acceptance: PASS
+
+[Manual run 46851218380](https://github.com/gorazana/core/actions/runs/46851218380)
+is **completed / success** on exact Core main
+`e4ee89e0bd1cb6607fbdc38901b03bbcecda367a` (tree
+`f5d9d6d22c7978f10834983c37aba9795814ae1d`). All **17 verification jobs passed**,
+including full Windows Go/app/standalone verification, Windows and Linux npm/pnpm
+CLI acceptance, Native installation/packaging and Windows task cancellation.
+GitHub reports the run's final update at **09:46:18 UTC**. The final snapshot
+retains all 18 job IDs and results: the eighteenth, `tag_minor_release`, was
+intentionally **skipped** because **`release_minor=false`**.
+
+The [A3 handoff](https://github.com/gorazana/core/pull/31#issuecomment-7341543421)
+records this acceptance and leaves the v0.6.3 correction/tag decision and
+ui-react acceptance with A3. No tag was created by this run. The earlier
+`ae21b435` run remains historical **FAIL**. PR #38's engine is absent from this
+manual source, so this result does not establish its Windows acceptance.
+
+### Candidate fixture correction: RED → GREEN, cutover still blocked
+
+[PR #36's ordinary follow-up
+`38b14bd1ed3ee1a833ddfd1557297a07a2160c11`](https://github.com/gorazana/core/commit/38b14bd1ed3ee1a833ddfd1557297a07a2160c11)
+has tree `f5241d95578d630032db35b6b7f03b10422a1d77`. It changes **six literal
+expectations in two existing test files**. The generator test now expects the
+intended v0.7.0 identity; the profile test expects that identity and the exact
+public Defender/Tenancy candidates. Runtime code and historical/pseudo-version
+cases are unchanged.
+
+The two affected tests, `TestNewPackageRunsOnCoreTestbench` and
+`TestEducationProfilePins`, passed with Go 1.26.11 and the race detector:
+**2 PASS, zero failures/skips, 1.077 seconds**. The final snapshot identifies
+the equivalent local commit and the original log's SHA-256. On old head
+`16685425fedd30f9de86afc573131bee645e36d6`, the four npm/pnpm job failures in
+[PR run 46851597817](https://github.com/gorazana/core/actions/runs/46851597817)
+and [push run 46851583219](https://github.com/gorazana/core/actions/runs/46851583219)
+remain historical failures. The old push run ended cancelled after its two
+npm/pnpm failures; its Native job was cancelled.
+
+| Follow-up run at exact `38b14bd1ed3ee1a833ddfd1557297a07a2160c11` | Observed outcome |
+| --- | --- |
+| [Core PR verification 46853705667](https://github.com/gorazana/core/actions/runs/46853705667) | **FAIL** — `go` and `architecture` jobs failed; eight other jobs passed, three conditional jobs skipped |
+| [CLI PR verification 46853705608](https://github.com/gorazana/core/actions/runs/46853705608) | **PASS** — npm, pnpm and Native; Windows cancellation conditional job skipped |
+| [Duplicate push CLI verification 46853698404](https://github.com/gorazana/core/actions/runs/46853698404) | **PENDING** — pnpm passed; npm and Native still running at observation |
+
+The coordinator inspected [architecture job
+143364678265](https://github.com/gorazana/core/actions/runs/46853705667/job/143364678265):
+**2,879 findings / 3,124 baseline records / exactly one new C-3 finding** for
+`Descriptor.SameDefinition`, with **G-2 zero**. The independent metadata query
+confirms that job's failure. This hosted PR compares against B3
+`impl/b-kernel` at `7790467cb44926cfe2c4c1862f012981ba2b6515`, whose source
+already includes the removals. **Its G-2 zero does not establish whole-cutover
+upgrade coverage.** That coverage evidence remains the separate explicit-main-base
+local release proof at `557650f63f97a1d3c2b9455d0dcbb40c000dd7fc`, described
+above: G-1–G-5 zero, overall **FAIL / BLOCKED** on held C-3.
+
+### Upgrade engine: hosted PR checks PASS, merge pending
+
+At [PR #38 head `6580dd37b30691813750ac047be2ebafb6d570f1`](https://github.com/gorazana/core/pull/38)
+(tree `c63c832a768fc0bfb6e5b819acef96eef19d7752`), all **13 applicable PR
+checks passed** across [Core 46851928285](https://github.com/gorazana/core/actions/runs/46851928285)
+and [CLI 46851928268](https://github.com/gorazana/core/actions/runs/46851928268).
+The [duplicate branch CLI run 46851920172](https://github.com/gorazana/core/actions/runs/46851920172)
+also completed successfully, updated at **09:51:38 UTC**. Conditional skipped
+jobs are retained in the snapshot. Final merge/integration remains **PENDING**
+in this append; no merge or release is inferred from passing checks.
+
+### Remaining boundaries
+
+The manual acceptance item from the initial outstanding list is now closed
+for exact `e4ee89e0`. P-A as a whole, the held D1 `SameDefinition` decision,
+cutover/coordinated-companion acceptance and releases, the actual expanded step
+5 on main, and the intervening release prerequisites remain incomplete.
+**P-C2 has not started.** A3 owns the release-tag decision. The four vulnerability
+advisories remain under the same six exact exception scopes expiring
+**15 December 2026 at 00:00 UTC**; passing enforcement is not vulnerability-clean
+status. This append makes no v0.7.0 release claim and adds no baseline waiver.
+
+## Engine merge and cutover foundation — 10:00:02 UTC
+
+[The merge snapshot](merge-2026-12-02T100002Z.json) appends independent GitHub
+PR, commit/tree, changed-file and workflow metadata observed at 09:58:47 UTC,
+plus the completed local proof read at 10:00:02 UTC. Both previous JSON
+snapshots and their dated outcomes remain unchanged.
+
+**Engine merged:** [PR #38](https://github.com/gorazana/core/pull/38) merged
+normally at [`7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1`](https://github.com/gorazana/core/commit/7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1),
+at 09:54:04 UTC. Merge tree `c63c832a768fc0bfb6e5b819acef96eef19d7752`
+exactly matches the tested source. All **13 applicable PR checks and three
+duplicate branch CLI checks passed: 16 successes and five conditional skips**.
+This closes the previous append's engine merge item. The successful manual
+run remains tied to earlier `e4ee89e0`; it is not engine Windows proof.
+
+| Published concern | Exact source | Status at this append |
+| --- | --- | --- |
+| [Candidate PR #36](https://github.com/gorazana/core/pull/36) | Head `6f8f254c99c57133ede1feee252c751da474f19c`; tree `3d408a14bec27f8f2d40f37cb6137e634e713bd2` | Open draft; [Core 46855990227](https://github.com/gorazana/core/actions/runs/46855990227) and [CLI 46855990088](https://github.com/gorazana/core/actions/runs/46855990088) running |
+| [Release-evidence PR #39](https://github.com/gorazana/core/pull/39) | Head `b88db0b83c662890591fbf3a91101248642b4be2`; tree `0f22c0b746b4b37b3acee31295f8d7c8c0fa4f06` | Open draft, stacked on exact candidate `6f8f254c`; [Core 46856159123](https://github.com/gorazana/core/actions/runs/46856159123) queued |
+
+Candidate `6f8f254c` is an ordinary merge with parents corrected fixture head
+`38b14bd1ed3ee1a833ddfd1557297a07a2160c11` and accepted main
+`7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1`. Earlier candidate passes and failures
+remain attached to their original heads; they are not assigned to this new
+source.
+
+PR #39 has **five files only, +394/−1**: the 13-record v0.7.0 catalog, migration
+guide, behavior test, policy declaration and fresh Breaking entries. Its tree
+matches local integration `d4d0d8c80f7990ef2f8cddc47de893ccaabfa64a`, independently
+checked from Git. The concrete release evidence must ship with the removals;
+the published draft does not create a release or authorize an early table merge.
+
+**Final explicit accepted-main proof: FAIL / BLOCKED only on held C-3.**
+The coordinator completed `TestCore` with exact Go 1.26.11 and the race detector
+on local `d4d0d8c80f7990ef2f8cddc47de893ccaabfa64a`, equivalent to PR #39's
+public tree, against accepted main `7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1`.
+The completed log reports **2,879 findings / 3,124 baseline records / one new
+record**, in **41.16 seconds**. **G-1 through G-5 each report zero.** The sole
+new finding is C-3 at `kernel/extension/extension.go:49`,
+`Descriptor.SameDefinition`: exported signature exposes an untyped payload.
+
+The append independently read and hashed the complete
+`v070-release-testcore-d4d0d8c-main7d7dfc4.log`: **3,909 bytes**, SHA-256
+`d682201aac018b576008c9f7d5b7fff931f80c47e657f1e6e6327b104e6f4444`.
+This supplies fresh whole-cutover G-2 evidence against the newly accepted main;
+it does not turn the failed overall architecture result into cohort acceptance.
+The older proof against `e4ee89e0` remains separately identifiable.
+
+The [exact D1/owner question](https://github.com/gorazana/core/pull/12#issuecomment-7341744073)
+for `Descriptor.SameDefinition(other Descriptor) bool` and the narrow C-3
+boundary has been asked asynchronously under the common preamble; the answer
+remains pending. No C-3 exception has been applied. A3 retains the release-tag
+decision; C2 has created no tag. P-A, the cutover/coordinated companion gates,
+the actual expanded step 5 and intervening prerequisites remain incomplete.
+**P-C2 has not started; no v0.7.0 release is claimed.** The same four advisories
+and six exact vulnerability exceptions remain in force through their existing
+15 December expiry.
