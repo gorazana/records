@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "status": "C-3 decision and checker accepted; bounded local cutover architecture proof PASS; Step 4 and releases not declared complete",
+  "observed_at_utc": "2026-12-02T10:41:19Z",
+  "evidence_kind": "GitHub PR/check/run metadata, local Git identities and existing log hashes; documentation only, no new test run or release attestation.",
+  "records_base": "6764972dfb705e123a9780acc9cf56dc2a53c900",
+  "previous_snapshots": [
+    {
+      "file": "acceptance-2026-12-02T095340Z.json",
+      "sha256": "89526b03dd4d2e4f576f34073e2a975546d8da30a0e59d1676210a46a8e19ad5",
+      "unchanged": true
+    },
+    {
+      "file": "merge-2026-12-02T100002Z.json",
+      "sha256": "934095434d44cc0437d64d894edf39ab8721686133e88a7a79592487536850d6",
+      "unchanged": true
+    },
+    {
+      "file": "observations.json",
+      "sha256": "3c267af21e5b704dc5a6e300f718b3929bee68b1015f2f24afe47f75513c9149",
+      "unchanged": true
+    }
+  ],
+  "accepted_main": {
+    "sha": "da6045650e4551b3907c312e51d89a3c52a593bd",
+    "tree": "f1d977727a560b10e5fdbf6467d2323602d8f931",
+    "url": "https://github.com/gorazana/core/commit/da6045650e4551b3907c312e51d89a3c52a593bd",
+    "owner_decisions": "https://github.com/gorazana/core/blob/da6045650e4551b3907c312e51d89a3c52a593bd/docs/architecture/owner-decisions.md"
+  },
+  "decision": {
+    "ruling": "https://github.com/gorazana/core/pull/12#issuecomment-7341950888",
+    "pr": "https://github.com/gorazana/core/pull/40",
+    "source_sha": "ed5d5b3047d36899a4cef5800a6122a0be37262b",
+    "merge_sha": "dc5e525274178b283057e1d5e83860e971db6408",
+    "tree": "473784711e56dbbb10286e2f5dfc4acae1b2eb2e",
+    "merged_at": "2026-12-02T10:19:18Z",
+    "adr": "https://github.com/gorazana/core/blob/dc5e525274178b283057e1d5e83860e971db6408/docs/architecture/adr/19-phase-b-shapes.md",
+    "checker_spec": "https://github.com/gorazana/core/blob/dc5e525274178b283057e1d5e83860e971db6408/docs/architecture/architecture-tests.md",
+    "approved_shape": "(Descriptor).SameDefinition(Descriptor) bool in canonical kernel/extension; value receiver, identity of one Define call; no other Descriptor-bearing API or package-wide C-3 exception."
+  },
+  "checker": {
+    "pr": "https://github.com/gorazana/core/pull/41",
+    "source_sha": "e174d25d6de49be1205dbe097fdf060e6969ecc0",
+    "merge_sha": "da6045650e4551b3907c312e51d89a3c52a593bd",
+    "tree": "f1d977727a560b10e5fdbf6467d2323602d8f931",
+    "merged_at": "2026-12-02T10:35:35Z",
+    "merge_tree_matches_verified_source": true,
+    "applicable_success": 13,
+    "conditional_skips": 4,
+    "query": "https://api.github.com/repos/gorazana/core/commits/e174d25d6de49be1205dbe097fdf060e6969ecc0/check-runs?per_page=100",
+    "runs": [
+      {
+        "id": 46861121424,
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424",
+        "name": "core verification",
+        "event": "pull_request",
+        "head_sha": "e174d25d6de49be1205dbe097fdf060e6969ecc0",
+        "status": "completed",
+        "conclusion": "success",
+        "run_attempt": 1,
+        "updated_at": "2026-12-02T10:31:37Z"
+      },
+      {
+        "id": 46861110786,
+        "url": "https://github.com/gorazana/core/actions/runs/46861110786",
+        "name": "CLI verification",
+        "event": "push",
+        "head_sha": "e174d25d6de49be1205dbe097fdf060e6969ecc0",
+        "status": "completed",
+        "conclusion": "success",
+        "run_attempt": 1,
+        "updated_at": "2026-12-02T10:34:51Z"
+      }
+    ],
+    "checks": [
+      {
+        "id": 143393627189,
+        "name": "tag_minor_release",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143393627189"
+      },
+      {
+        "id": 143390374669,
+        "name": "cli_acceptance",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390374669"
+      },
+      {
+        "id": 143390374235,
+        "name": "windows",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390374235"
+      },
+      {
+        "id": 143390372625,
+        "name": "Linux packages (generated)",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390372625"
+      },
+      {
+        "id": 143390372602,
+        "name": "Linux packages (fakeauth-tenancy)",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390372602"
+      },
+      {
+        "id": 143390372587,
+        "name": "Linux packages (profiles)",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390372587"
+      },
+      {
+        "id": 143390372546,
+        "name": "Linux packages (lifecycle)",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390372546"
+      },
+      {
+        "id": 143390372521,
+        "name": "Linux packages (defender-signin)",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390372521"
+      },
+      {
+        "id": 143390372487,
+        "name": "ui_contract",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390372487"
+      },
+      {
+        "id": 143390372388,
+        "name": "govulncheck",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390372388"
+      },
+      {
+        "id": 143390372317,
+        "name": "go",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390372317"
+      },
+      {
+        "id": 143390372215,
+        "name": "staticcheck",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390372215"
+      },
+      {
+        "id": 143390371740,
+        "name": "architecture",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861121424/job/143390371740"
+      },
+      {
+        "id": 143390338338,
+        "name": "Windows Native task cancellation",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/46861110786/job/143390338338"
+      },
+      {
+        "id": 143390335721,
+        "name": "cli (ubuntu-24.04, pnpm)",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861110786/job/143390335721"
+      },
+      {
+        "id": 143390335456,
+        "name": "cli (ubuntu-24.04, npm)",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861110786/job/143390335456"
+      },
+      {
+        "id": 143390335200,
+        "name": "native",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/46861110786/job/143390335200"
+      }
+    ],
+    "skip_basis": {
+      "core_workflow": "https://github.com/gorazana/core/blob/e174d25d6de49be1205dbe097fdf060e6969ecc0/.github/workflows/ci.yml",
+      "cli_workflow": "https://github.com/gorazana/core/blob/e174d25d6de49be1205dbe097fdf060e6969ecc0/.github/workflows/cli.yml",
+      "explanation": "windows and Windows Native task cancellation require manual/tag events; cli_acceptance requires workflow_dispatch; tag_minor_release additionally requires manual release opt-in and all gates. Skips are not Windows/manual/release passes."
+    },
+    "producer": {
+      "sha": "c168944a976d41d86165589ccf9b72ab96fba8c4",
+      "tree": "5cbe5a74519732ddac5113504252466031b6eb06",
+      "comparison_base": "7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1",
+      "toolchain": "go1.26.11",
+      "command": "GORAZANA_ARCHTEST_BASE=7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1 go test -race -count=1 -json ./testing/archtest",
+      "red": {
+        "tree": "762cd481b7481828596a31cace64e2079c4c535c",
+        "passed": 64,
+        "failed": 1,
+        "reason": "Only the newly approved SameDefinition signature was rejected."
+      },
+      "focused_green": {
+        "passed": 65,
+        "failed": 0,
+        "skipped": 0
+      },
+      "architecture_log": {
+        "file": "c3-same-definition-arch-c168944.jsonl",
+        "bytes": 411451,
+        "sha256": "3b579aa983399d50d416f4ddf061022b8b72795924593169a6dfd76f188c47c1",
+        "counts": {
+          "pass": 444,
+          "fail": 0,
+          "skip": 0
+        },
+        "completed_at": "2026-12-02T10:16:58.363260766Z",
+        "elapsed_seconds": 24.06
+      },
+      "core_result": {
+        "findings": 2899,
+        "baseline_records": 3124,
+        "new_records": 0
+      },
+      "publication_equivalence": "All Go changes match the published checker. The only difference from producer commit to e174d25d6de49be1205dbe097fdf060e6969ecc0 is the three approved D1 documentation files.",
+      "independent_review": {
+        "status": "PASS",
+        "scope": "Exact typed boundary and rejection coverage; no actionable finding.",
+        "reviewed_sha": "c168944a976d41d86165589ccf9b72ab96fba8c4",
+        "recorded_in": "https://github.com/gorazana/core/pull/41"
+      }
+    }
+  },
+  "bounded_local_integration": {
+    "source_order": [
+      {
+        "role": "start at stable PR #36",
+        "sha": "6f8f254c99c57133ede1feee252c751da474f19c",
+        "tree": "3d408a14bec27f8f2d40f37cb6137e634e713bd2",
+        "url": "https://github.com/gorazana/core/commit/6f8f254c99c57133ede1feee252c751da474f19c"
+      },
+      {
+        "role": "ordinary merge approved B3",
+        "sha": "b33a4c9d98de7ef6da6009038d0a03797d5780eb",
+        "tree": "876d53ab7d23b1f4d855b0eea21ece3603e60846",
+        "url": "https://github.com/gorazana/core/commit/b33a4c9d98de7ef6da6009038d0a03797d5780eb"
+      },
+      {
+        "role": "ordinary merge checker",
+        "sha": "e174d25d6de49be1205dbe097fdf060e6969ecc0",
+        "tree": "f1d977727a560b10e5fdbf6467d2323602d8f931",
+        "url": "https://github.com/gorazana/core/commit/e174d25d6de49be1205dbe097fdf060e6969ecc0"
+      },
+      {
+        "role": "ordinary merge stable PR #39",
+        "sha": "b88db0b83c662890591fbf3a91101248642b4be2",
+        "tree": "0f22c0b746b4b37b3acee31295f8d7c8c0fa4f06",
+        "url": "https://github.com/gorazana/core/commit/b88db0b83c662890591fbf3a91101248642b4be2"
+      }
+    ],
+    "foundation": {
+      "local_sha": "ff7a82417fcd63facda346341bae62b5d309222e",
+      "tree": "797c470044ca212ce541f7762ce5aa44ffbaa03b",
+      "scope": "Seven files: three approved D1 documents, private definition identity alignment, three checker files."
+    },
+    "final": {
+      "local_sha": "0fec440e77c79565b0145f16a5e614c80e56e5a5",
+      "tree": "3855303769918b0bb3973bf6bf9d2b60a278407c",
+      "release_delta": "Exactly five reviewed release files, 394 insertions and 1 deletion."
+    },
+    "comparison_base": {
+      "sha": "dc5e525274178b283057e1d5e83860e971db6408",
+      "tree": "473784711e56dbbb10286e2f5dfc4acae1b2eb2e",
+      "url": "https://github.com/gorazana/core/commit/dc5e525274178b283057e1d5e83860e971db6408"
+    },
+    "toolchain": "go1.26.11",
+    "execution_environment": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "identity": {
+      "command": "go test -race -count=1 -json -run '^(TestDefinitionIdentityDistinguishesIndependentDefinitions|TestNilAndInvalidBoundariesFailClosed)$' ./kernel/extension",
+      "log": {
+        "file": "step4-approved-identity-0fec440.jsonl",
+        "bytes": 2237,
+        "sha256": "4a9f14223fa9fe3486be625e8cd999e89663d14a1ceeeead31a60ded99138bfb",
+        "counts": {
+          "pass": 2,
+          "fail": 0,
+          "skip": 0
+        },
+        "completed_at": "2026-12-02T10:34:47.02289242Z",
+        "elapsed_seconds": 1.011
+      }
+    },
+    "architecture": {
+      "command": "GORAZANA_ARCHTEST_BASE=dc5e525274178b283057e1d5e83860e971db6408 go test -race -count=1 -json -run '^TestCore$' ./testing/archtest",
+      "log": {
+        "file": "step4-approved-testcore-0fec440.jsonl",
+        "bytes": 12947,
+        "sha256": "2cdd5cfd2a219dccb477a0409ad9c0ab5b81db0615450b0495f8980280251414",
+        "counts": {
+          "pass": 1,
+          "fail": 0,
+          "skip": 0
+        },
+        "completed_at": "2026-12-02T10:35:23.241623581Z",
+        "elapsed_seconds": 19.802
+      },
+      "findings": 2878,
+      "baseline_records": 3124,
+      "new_records": 0,
+      "G1_through_G5_findings": 0
+    },
+    "independent_review": {
+      "status": "PASS",
+      "reviewed_sha": "0fec440e77c79565b0145f16a5e614c80e56e5a5",
+      "scope": "Exact ordinary ancestry and source patches; no merge-resolution additions. Pins, fixtures, baselines and snapshots preserved except the approved release policy declaration."
+    },
+    "reproducibility": "Local commit IDs are provenance identifiers, not public GitHub commits. Recreate ordinary merges in source_order; verify the final tree. Original logs remain in the coordinator workspace and are identified above by byte count and SHA-256; full logs are not copied into this append."
+  },
+  "boundaries": {
+    "earlier_failures": "Historical JSON snapshots and failed results are unchanged; this is a later result on separately identified sources.",
+    "pending": "B3 full/cohort hosted and manual acceptance and coordinated releases are not established by this bounded local proof. PR #36 and PR #39 stay stable during B3 verification.",
+    "completion": "No declaration that P-A, Step 4, any release, expanded Step 5 or P-C2 is complete. P-C2 has not started and retains its actual prior-phase/Step-5 gates.",
+    "vulnerabilities": "Hosted govulncheck success remains under the existing exact, expiring exceptions; no vulnerability-clean claim or exception extension.",
+    "tags": "No tag created by this append; full vX.Y.Z format and no v1.x remain binding."
+  }
+}

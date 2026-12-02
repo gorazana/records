@@ -1,6 +1,10 @@
 # P-A continuation evidence — 2 December 2026
 
-**Latest append:** [engine merge and final cutover proof status](#engine-merge-and-cutover-foundation--100002-utc)
+**Latest append:** [C-3 acceptance and final local proof](#c-3-acceptance-and-final-local-proof--104119-utc)
+closes the former D1 question and records the later local zero-new architecture
+result. Step 4 and coordinated release acceptance remain separate.
+
+**Previous append:** [engine merge and final cutover proof status](#engine-merge-and-cutover-foundation--100002-utc)
 records the accepted main and the new candidate/release-evidence identities.
 
 **Later result:** [the appended current outcome](#current-outcome--append-collected-through-095340-utc)
@@ -289,3 +293,84 @@ the actual expanded step 5 and intervening prerequisites remain incomplete.
 **P-C2 has not started; no v0.7.0 release is claimed.** The same four advisories
 and six exact vulnerability exceptions remain in force through their existing
 15 December expiry.
+
+## C-3 acceptance and final local proof — 10:41:19 UTC
+
+[The C-3 acceptance snapshot](c3-2026-12-02T104119Z.json) records fresh GitHub
+PR, check and workflow metadata, exact Git identities, and hashes of existing
+local logs. The three earlier JSON snapshots remain byte-for-byte unchanged.
+Their failed results remain historical failures on their identified sources.
+
+### D1 decision and checker: accepted on main
+
+The [D1 ruling](https://github.com/gorazana/core/pull/12#issuecomment-7341950888)
+approves only `(Descriptor).SameDefinition(Descriptor) bool` as the fifth C-3
+extension boundary. [Docs PR #40](https://github.com/gorazana/core/pull/40)
+merged at
+[`dc5e525274178b283057e1d5e83860e971db6408`](https://github.com/gorazana/core/commit/dc5e525274178b283057e1d5e83860e971db6408)
+on 2 December at 10:19:18 UTC. Its accepted
+[ADR-19 shape](https://github.com/gorazana/core/blob/dc5e525274178b283057e1d5e83860e971db6408/docs/architecture/adr/19-phase-b-shapes.md)
+and [C-3 rule](https://github.com/gorazana/core/blob/dc5e525274178b283057e1d5e83860e971db6408/docs/architecture/architecture-tests.md)
+resolve the earlier held question without allowing other Descriptor-bearing APIs.
+
+[Checker PR #41](https://github.com/gorazana/core/pull/41) merged normally at
+[`da6045650e4551b3907c312e51d89a3c52a593bd`](https://github.com/gorazana/core/commit/da6045650e4551b3907c312e51d89a3c52a593bd)
+at 10:35:35 UTC. Main tree `f1d977727a560b10e5fdbf6467d2323602d8f931` exactly
+matches verified source
+[`e174d25d6de49be1205dbe097fdf060e6969ecc0`](https://github.com/gorazana/core/commit/e174d25d6de49be1205dbe097fdf060e6969ecc0).
+The [owner decisions at this main](https://github.com/gorazana/core/blob/da6045650e4551b3907c312e51d89a3c52a593bd/docs/architecture/owner-decisions.md)
+were read before preparing this append.
+
+All **13 applicable Core/CLI checks passed** on that exact checker source.
+[Core run 46861121424](https://github.com/gorazana/core/actions/runs/46861121424)
+was a `pull_request` event;
+[CLI run 46861110786](https://github.com/gorazana/core/actions/runs/46861110786)
+was a `push` event. Four jobs were conditionally **skipped**: `windows`,
+`cli_acceptance`, `tag_minor_release`, and Windows Native task cancellation.
+The snapshot retains each job ID, outcome and URL. Those skips do not establish
+Windows, manual-release or tag acceptance. Passing govulncheck enforcement
+retains the existing exact vulnerability exceptions and their expiry.
+
+The C2 producer at local `c168944a976d41d86165589ccf9b72ab96fba8c4`, tree
+`5cbe5a74519732ddac5113504252466031b6eb06`, passed **444 architecture race tests,
+zero failures and zero skips** with Go 1.26.11. Its `TestCore` result was
+2,899 findings / 3,124 baseline records / zero new records against accepted
+main `7d7dfc473e2ffe9d9752d4dc0c517cfa645487b1`. The focused RED had one expected
+failure for the approved method; GREEN had 65 passes. Independent source review
+was **PASS**, with no actionable finding. The published checker has identical
+Go changes; its later integration adds only the three approved D1 documents.
+
+### Bounded final integration: local PASS, cohort acceptance pending
+
+The ordinary merges listed in the snapshot preserve exact public PR #36
+`6f8f254c99c57133ede1feee252c751da474f19c`, approved B3 source
+`b33a4c9d98de7ef6da6009038d0a03797d5780eb`, checker source
+`e174d25d6de49be1205dbe097fdf060e6969ecc0`, and PR #39
+`b88db0b83c662890591fbf3a91101248642b4be2`.
+
+| Local stage | Commit | Tree |
+| --- | --- | --- |
+| Candidate, approved identity and checker foundation | `ff7a82417fcd63facda346341bae62b5d309222e` | `797c470044ca212ce541f7762ce5aa44ffbaa03b` |
+| Final integration, adding the five release files | `0fec440e77c79565b0145f16a5e614c80e56e5a5` | `3855303769918b0bb3973bf6bf9d2b60a278407c` |
+
+On that final tree, the two focused definition-identity and nil/invalid-boundary
+tests passed with the race detector. `TestCore` also passed with Go 1.26.11,
+`-race -count=1`, and explicit accepted main
+`dc5e525274178b283057e1d5e83860e971db6408`: **2,878 findings / 3,124 unchanged
+baseline records / zero new records**, including advisories. **G-1 through G-5
+each report zero.** The snapshot includes both commands and original log hashes.
+These are local provenance commits; the exact public sources and merge order
+allow reconstruction of the final tree.
+
+Independent integration review was **PASS**: exactly seven foundation files
+and the five reviewed release files, with no merge-resolution additions.
+Pins, CLI fixtures, baselines and snapshots remain unchanged apart from the
+approved release policy declaration. No full CLI suite was repeated for this
+integration, and preparing this records append ran no Go verification.
+
+This closes the former C-3 question and records the later bounded local result.
+It does **not** establish B3's full/cohort hosted and manual acceptance or the
+coordinated releases. PR #36 and PR #39 remain stable during that work. P-A,
+Step 4 and any release are not declared complete here; expanded step 5 and the
+intervening prerequisites remain required. **P-C2 has not started.** No tag or
+baseline waiver is created by this append.

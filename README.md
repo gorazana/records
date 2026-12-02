@@ -9,7 +9,7 @@ for Gorazana. Production source and current architecture decisions remain in
 | Record | Entry point |
 | --- | --- |
 | Core P-A security prerequisites, 1 December 2026 | [Compatibility, vulnerability and endpoint evidence](core/architecture/phase-a/security-2026-12-01/README.md) |
-| Core P-A continuation, 2 December 2026 — provisional | [Merged guardrails, pending acceptance and held cutover gates](core/architecture/phase-a/continuation-2026-12-02/README.md) |
+| Core P-A continuation, 2 December 2026 — provisional | [Accepted C-3 boundary and local cutover proof; release acceptance pending](core/architecture/phase-a/continuation-2026-12-02/README.md) |
 
 ## Core record index
 
