@@ -1,10 +1,15 @@
 # P-A continuation evidence — 2 December 2026
 
-**Latest append:** [C-3 acceptance and final local proof](#c-3-acceptance-and-final-local-proof--104119-utc)
+**Latest append:** [tooling acceptance and stable pins](#tooling-acceptance-and-stable-pins--2-december-2026)
+records the accepted tooling fixes, companion releases, A3 tag and stable pin
+adoption into B3. The later main lifecycle failure, bounded local proof and
+pending combined-candidate acceptance remain separately identified.
+
+**Previous append:** [C-3 acceptance and final local proof](#c-3-acceptance-and-final-local-proof--104119-utc)
 closes the former D1 question and records the later local zero-new architecture
 result. Step 4 and coordinated release acceptance remain separate.
 
-**Previous append:** [engine merge and final cutover proof status](#engine-merge-and-cutover-foundation--100002-utc)
+**Earlier append:** [engine merge and final cutover proof status](#engine-merge-and-cutover-foundation--100002-utc)
 records the accepted main and the new candidate/release-evidence identities.
 
 **Later result:** [the appended current outcome](#current-outcome--append-collected-through-095340-utc)
@@ -374,3 +379,129 @@ coordinated releases. PR #36 and PR #39 remain stable during that work. P-A,
 Step 4 and any release are not declared complete here; expanded step 5 and the
 intervening prerequisites remain required. **P-C2 has not started.** No tag or
 baseline waiver is created by this append.
+
+## Tooling acceptance and stable pins — 2 December 2026
+
+**Final receipt snapshot: CI/adoption status observed through 11:39:54 UTC.**
+[The tooling provenance snapshot](tooling-handoff-2026-12-02.json) appends exact
+source identities, commands and existing log hashes. All 50 previously tracked
+JSON files retain their original bytes and outcomes. The
+[owner decisions read before this work](https://github.com/gorazana/core/blob/3e87451bcdec213e8b3b4404715b58e7efb5f460/docs/architecture/owner-decisions.md)
+remain the authority; preparing this record ran no tests or releases.
+The owner file was reread at accepted main
+[`1a708aa915c73f3f1522f533493ad99d1ec15376`](https://github.com/gorazana/core/blob/1a708aa915c73f3f1522f533493ad99d1ec15376/docs/architecture/owner-decisions.md)
+before this update.
+
+### Two tooling fixes accepted on main
+
+| Concern | Actual merge | Verified source/merge tree |
+| --- | --- | --- |
+| [N25 app-owned report, PR #43](https://github.com/gorazana/core/pull/43) | [`0afb16603d30d33a0ba6a0770bb98fa7192e6ee1`](https://github.com/gorazana/core/commit/0afb16603d30d33a0ba6a0770bb98fa7192e6ee1) | `a35ba0bfef12d02b3a08cc7c0d1385e72ed39e2e` |
+| [Real Core guard roots, PR #44](https://github.com/gorazana/core/pull/44) | [`1a708aa915c73f3f1522f533493ad99d1ec15376`](https://github.com/gorazana/core/commit/1a708aa915c73f3f1522f533493ad99d1ec15376) | `8df96c95318949b7e4581a03e409e67c9e4316b8` |
+
+The merges at **11:17:00** and **11:19:38 UTC** respectively match their tested
+public sources `da81c3d0d29b8c9ba32c3bf7563d1d1826eab8be` and
+`8afc46df748100f6f963465239c238f0b871af3d`. Each has **13 applicable checks
+PASS and four event-conditional skips**. The linked PRs retain detailed hosted
+job data; these skips do not establish manual or release acceptance.
+
+**Later current-main lifecycle: FAIL.** [Push run 46870094244](https://github.com/gorazana/core/actions/runs/46870094244)
+on `1a708aa915c73f3f1522f533493ad99d1ec15376` failed in
+[lifecycle job 143421679385](https://github.com/gorazana/core/actions/runs/46870094244/job/143421679385).
+The coordinator's decoded log and [B3's diagnosis](https://github.com/gorazana/core/pull/12#issuecomment-7343829649)
+identify new Defender v0.4.0 selected against pre-kernel Core main through a
+local replacement: `github.com/gorazana/core/kernel/scope` is missing. B3 reports
+the bare-app check passed and source changes were restored. This composition
+awaits the kernel and stable pins; it is not an N25 regression. PR #44's earlier
+13 passing checks do not cover this later failed push run, and no later green
+main lifecycle result is claimed.
+
+N25 now writes `docs/n25-page-audit.md`, creating its parent only for `--write`.
+Its real-command regression was meaningfully RED at the obsolete destination.
+The complete Node test file then passed **12/12, zero failures/skips** on local
+`24848016482e173f1678857c8bf4e6fbb54147fb`, whose tree matches PR #43. The earlier
+**11 PASS / one FAIL** remains a historical fixture/environment result: the
+bare stub checkout lacked the existing breakpoint test's installed-app Core
+token path. Restoring that layout, with unchanged source, produced the clean
+full-file run. Temporary links were removed afterward.
+
+The restored Go guards passed **646 test/subtest events, zero failures and two
+unchanged opt-in skips** on local `25d5ee7a66fd0c1538545c56e5008f266c344049`,
+whose tree matches PR #44. Independent review caught a P2 same-line bypass:
+an allowed generated-path literal could hide another forbidden path. The
+permanent regression failed before the narrow correction and passed afterward;
+independent follow-up review found no remaining actionable issue. No baseline,
+API or dependency policy changed.
+
+### Bounded cutover proof and public pin handoff
+
+Local `543a0f9a367dcdfaad6222d190023ea55ec950e2`, tree
+`e4b252fa4bc6779c5598aeb349d38e9ca35ad85d`, ordinarily merges the prepared
+stable pins and exact PR #44 source. All **six restored guards passed** with
+Go 1.26.11 and `-race -count=1`. `TestCore` against explicit accepted main
+`3e87451bcdec213e8b3b4404715b58e7efb5f460` passed with **2,878 findings / 3,124
+unchanged baseline records / zero new records**; G-1 through G-5 each report
+zero. The snapshot retains both exact commands and complete log hashes.
+
+A separate later `TestCore` run on that **unchanged source/tree** also passed
+against current accepted main `1a708aa915c73f3f1522f533493ad99d1ec15376`:
+**2,878 / 3,124 / zero new**, G-1 through G-5 zero, **25.382 seconds**. Its
+command and log hash are separate; the earlier proof keeps its original base.
+
+Prepared pin commit `1af1455a395dab1c26689fa554c37d85e8b25a57`, tree
+`f3b3971dca7baca9ec2f6ec3b98650ffe70be474`, passed independent source review
+and the two focused CLI fixture tests. [Public PR #45](https://github.com/gorazana/core/pull/45)
+has exact head `2410fc8764d310a7455570c25219b3dc5d1ce7f5` and that same tree,
+with the same parent and four-file scope. **All 21 check runs completed: 16
+successes, zero failures and five conditional skips**. The successes comprise
+13 applicable unique checks and three repeated push CLI checks; final Native
+installation/build passed. [The final C2 handoff](https://github.com/gorazana/core/pull/12#issuecomment-7344252011)
+records these results and their acceptance boundaries.
+
+PR #45 merged into **B3's branch** at **11:38:53 UTC**, through ordinary
+integration `40546302c5ca51fde8fa08d957a0aefe2f12aed3`, tree
+`1eccde5b6adb9f505eb4fd038f2d3bb1a119e6e3`. This also integrates accepted main
+and regenerated HTTP types. It is not a merge into Core main or a Core release.
+The snapshot retains all three parents and the separate running checks for
+that combined candidate; the passing pin-source checks do not establish its
+overall acceptance.
+
+[B3's adoption receipt](https://github.com/gorazana/core/pull/12#issuecomment-7344251990)
+confirms the integration. The coordinator's **11:42 UTC** comparison against
+tested local `543a0f9a367dcdfaad6222d190023ea55ec950e2` found only
+`resources/js/types/generated.ts` differs; all nine C2 pin/guard/N25 files and
+architecture baselines are unchanged. The local proofs retain their original
+source identity.
+
+[B3's release receipt](https://github.com/gorazana/core/pull/12#issuecomment-7343804421)
+and the coordinator's independent tag/module checks establish all three actual
+companion releases. Their workflows passed **including tag jobs**:
+
+| Companion release | Exact public source |
+| --- | --- |
+| [Defender v0.4.0](https://github.com/gorazana/defender/actions/runs/46866762457) | `ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b` |
+| [Tenancy v0.4.0](https://github.com/gorazana/tenancy/actions/runs/46867418738) | `80d81317f5c257f2a6ebcd0ffc72369efeb0ed32` |
+| [Native v0.3.0](https://github.com/gorazana/native/actions/runs/46867802279) | `cb4aac11a0cfcb12f882b2ee4bf2ff724dae64d6` |
+
+Fresh normal public module downloads have matching `Origin.Hash` and tag `Ref`,
+with no errors or replacements; their downloaded manifests declare Core
+`^0.7`. The snapshot preserves `Sum`, `GoModSum`, commands and provenance-file
+hashes. Native mobile evidence remains **package-build only**.
+
+The [actual Core v0.6.3 tag](https://api.github.com/repos/gorazana/core/git/ref/tags/v0.6.3)
+now points directly to commit `e4ee89e0bd1cb6607fbdc38901b03bbcecda367a`, the
+same source as the recorded 17-job manual PASS. The coordinator verified it at
+**11:31 UTC**, and this append independently reread it at **11:32:04 UTC**.
+This resolves the A3 tag prerequisite; the earlier **10:55 UTC** absent-tag
+observation remains historical in the snapshot.
+
+[B3 PR #12](https://github.com/gorazana/core/pull/12) remains open/unmerged at
+`40546302c5ca51fde8fa08d957a0aefe2f12aed3`; its combined checks were **running**
+at the final refresh. Core main remains `1a708aa915c73f3f1522f533493ad99d1ec15376`,
+with the separate failed push run above. P-A's recorded implementation
+acceptance remains separate. Neither the bounded local proof nor adoption into
+B3 establishes Step 4, whole-cohort/main/manual acceptance or Core v0.7.0 release.
+
+**P-C2 has not started.** It awaits the B4 release, expanded B5 release, ports
+steps 14/15 releases and then the step 17 release. C8 can run in parallel; it
+adds no prerequisite to P-C2.
