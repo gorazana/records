@@ -1,0 +1,2 @@
+    core_test.go:15: architecture: 2369 findings, 3124 baseline records, 0 new records (including advisory)
+    loader_integration_test.go:72: architecture: 0 findings, 0 baseline records, 0 new records (including advisory)

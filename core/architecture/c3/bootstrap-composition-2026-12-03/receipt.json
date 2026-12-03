@@ -1,0 +1,53 @@
+{
+  "repository": "gorazana/core",
+  "pull_request": 89,
+  "base": {
+    "sha": "734efc0ad702ec888ada9b145aad24c3017b4205",
+    "tree": "81ff746233c479871e2abe6deff7a874d11b1c4a",
+    "parents": [
+      "14d06f40d946f258c940088a6ed9c6c0dceaf216",
+      "d894328137dba5f835ca71ad5816fcd5f603ab72"
+    ],
+    "committed_at": "2026-12-03T10:42:41Z"
+  },
+  "published_source": {
+    "sha": "cc919fe846a4f218dd8f2498795328851d1f50b3",
+    "tree": "ed97301080532ddaf564eaaa51bbebdec8442a56",
+    "parents": [
+      "734efc0ad702ec888ada9b145aad24c3017b4205"
+    ],
+    "committed_at": "2026-12-03T11:26:44Z"
+  },
+  "local_producer": {
+    "sha": "3e8582b86fa0b003a8ec76a4490dd4abefb46c25",
+    "tree": "ed97301080532ddaf564eaaa51bbebdec8442a56",
+    "parents": [
+      "734efc0ad702ec888ada9b145aad24c3017b4205"
+    ],
+    "committed_at": "2026-12-03T11:23:38Z"
+  },
+  "merge": {
+    "sha": "b874fffe1afa7587a26b7fe11b0857971200724b",
+    "tree": "ed97301080532ddaf564eaaa51bbebdec8442a56",
+    "parents": [
+      "734efc0ad702ec888ada9b145aad24c3017b4205",
+      "cc919fe846a4f218dd8f2498795328851d1f50b3"
+    ],
+    "committed_at": "2026-12-03T11:42:13Z"
+  },
+  "changed_files": [
+    {
+      "path": "internal/apppackages/composition.go",
+      "sha256": "2cd501a4e61ca29b412d0833b622d0cc55630b98431d5fc8b4f1ef4ae54605b7",
+      "git_blob": "e49eaddca0ef9cffc4b6e76fef434a8d9b002496"
+    },
+    {
+      "path": "internal/apppackages/composition_test.go",
+      "sha256": "770b3f8250e63a5e9e52ce4984da96408de88ff4aa3aac51d905f6549a74257a",
+      "git_blob": "471e84938a0fa93f7ffe96b49b8d279d499a7c63"
+    }
+  ],
+  "published_v07_rules_sha256": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80",
+  "protected_changes": [],
+  "protected_changes_basis": "The complete diff has exactly the two recorded composition source/test paths; no baseline, allow-list, policy, snapshot, dependency, workflow or historical rule file changes."
+}
