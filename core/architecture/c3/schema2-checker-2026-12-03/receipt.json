@@ -1,0 +1,147 @@
+{
+  "repository": "gorazana/core",
+  "pull_request": 90,
+  "base": {
+    "sha": "b874fffe1afa7587a26b7fe11b0857971200724b",
+    "tree": "ed97301080532ddaf564eaaa51bbebdec8442a56",
+    "parents": [
+      "734efc0ad702ec888ada9b145aad24c3017b4205",
+      "cc919fe846a4f218dd8f2498795328851d1f50b3"
+    ],
+    "committed_at": "2026-12-03T11:42:13Z"
+  },
+  "published_source": {
+    "sha": "a2802c844eb3af080a46518abc841b55f63dcf10",
+    "tree": "53d07bd9d9e7b56b45787c21610669674301c167",
+    "parents": [
+      "b874fffe1afa7587a26b7fe11b0857971200724b"
+    ],
+    "committed_at": "2026-12-03T11:51:21Z"
+  },
+  "local_producer": {
+    "sha": "1394e7b08eff83c4a9f721e38d5ddaa479860615",
+    "tree": "53d07bd9d9e7b56b45787c21610669674301c167",
+    "parents": [
+      "39d5c16664d48815945645a9369f4a287813c141",
+      "b874fffe1afa7587a26b7fe11b0857971200724b"
+    ],
+    "committed_at": "2026-12-03T11:43:55Z"
+  },
+  "merge": {
+    "sha": "1c284f8424f8649b450792e5cbd65537a9ea511d",
+    "tree": "53d07bd9d9e7b56b45787c21610669674301c167",
+    "parents": [
+      "b874fffe1afa7587a26b7fe11b0857971200724b",
+      "a2802c844eb3af080a46518abc841b55f63dcf10"
+    ],
+    "committed_at": "2026-12-03T12:23:19Z"
+  },
+  "changed_files": [
+    {
+      "status": "M",
+      "path": "testing/archtest/README.md",
+      "bytes": 14396,
+      "sha256": "aa7cd70b6eaa09576980d27c93f9ac71f908cb6cc71c8091111171d514bcb17f",
+      "git_blob": "08f0e81b55a0e07f3a809694b81a2e82fbb33ec0"
+    },
+    {
+      "status": "M",
+      "path": "testing/archtest/loader_integration_test.go",
+      "bytes": 6940,
+      "sha256": "d0a9e2aa6b48b7c793d990d246a8ea08c483af625c60813e8011aeb71cad7261",
+      "git_blob": "70e067516aa8e9d12e2a22f48379382107b72e20"
+    },
+    {
+      "status": "D",
+      "path": "testing/archtest/rules_folders.go",
+      "previous_sha256": "74dc36b69d33de87ed7fbd807a40871a146899b121d0ee51d2cbffebcfbb613b"
+    },
+    {
+      "status": "M",
+      "path": "testing/archtest/rules_layers.go",
+      "bytes": 13562,
+      "sha256": "d5aa4b52ae7496f61c4223cbae850b888590ad07d00096dd6dd711f325ae8b56",
+      "git_blob": "d8264d3dc13178f25b1bf364047d9bc6f10f23ab"
+    },
+    {
+      "status": "M",
+      "path": "testing/archtest/rules_package.go",
+      "bytes": 15468,
+      "sha256": "1c5fecceb1209ed9fe389ba068d0de0d67d3027798d61dac60f7cdd998749eb7",
+      "git_blob": "3cf85ba0de3cf4c756abc8e9aef8401ed2a60abb"
+    },
+    {
+      "status": "M",
+      "path": "testing/archtest/rules_package_manifest.go",
+      "bytes": 16739,
+      "sha256": "0f71d8c85dc6b63773c8a88cd09e045e1d5b7e74135f3be7ab1e1312e676b247",
+      "git_blob": "3f56819f9b1546e26d3f1037d58491c7ceb2428f"
+    },
+    {
+      "status": "A",
+      "path": "testing/archtest/rules_package_migrations_test.go",
+      "bytes": 6261,
+      "sha256": "888594fee2d6e20522d9f9017c1d14745dac1d165ca40c90f5b1bd1bc0c7d37a",
+      "git_blob": "8acb204f50232d1e0fe465fd5d78356715eb0789"
+    },
+    {
+      "status": "A",
+      "path": "testing/archtest/rules_package_points_test.go",
+      "bytes": 3916,
+      "sha256": "d2a83207d87bcb41261549616975f69c86fef42384a519595312ae3e09f77691",
+      "git_blob": "a9d034f69e9637fabdffa478bd057ea0aee13cc7"
+    },
+    {
+      "status": "A",
+      "path": "testing/archtest/rules_package_providers.go",
+      "bytes": 18118,
+      "sha256": "7dd225c02f7dc5ad18803abc6de239b6f2734f0fdc0fe0290609984b19e53781",
+      "git_blob": "28631dcb297a519b1656705f03a65d89ebc8947f"
+    },
+    {
+      "status": "A",
+      "path": "testing/archtest/rules_package_providers_test.go",
+      "bytes": 18825,
+      "sha256": "a7e5d714ad16b41458cf7c81598577794099c8d63d4e9ec3b8c43e4aed685f51",
+      "git_blob": "6a456d427b67241db66802f5dd94cee69c08ed38"
+    },
+    {
+      "status": "A",
+      "path": "testing/archtest/rules_package_schema2_test.go",
+      "bytes": 5552,
+      "sha256": "137d99b0ba3108559fe0586d718e07af8928fdae86afb9b63a8870d5ae45b810",
+      "git_blob": "2153075fe5ca88e46b5218f8ebb4464f253f48ba"
+    },
+    {
+      "status": "M",
+      "path": "testing/archtest/rules_package_test.go",
+      "bytes": 18297,
+      "sha256": "bf0d074f0de72830ce8abb46b3662f31da5cc0faae5e2dde45d1e27fd486cb48",
+      "git_blob": "a657fa1446800d9246da3d5122c6b400c44909d0"
+    },
+    {
+      "status": "M",
+      "path": "testing/archtest/surface.go",
+      "bytes": 14413,
+      "sha256": "b539fa571ac0e677d8a708b99b9587352e107b473b56d4c44d9280e3443ff591",
+      "git_blob": "a97cc5ebbe73878b4a78da1db590a0c0eadd688a"
+    },
+    {
+      "status": "A",
+      "path": "testing/archtest/surface_migrations_test.go",
+      "bytes": 2453,
+      "sha256": "1a29e48beb463f2ced039ddb23762d125846177a3bfb9c6a0119c604fdcab4e0",
+      "git_blob": "2ca74454ce676c23110e0940bb0ec0d68fcfb463"
+    },
+    {
+      "status": "M",
+      "path": "testing/archtest/surface_test.go",
+      "bytes": 7078,
+      "sha256": "04747d95ca85f7d6aa1544bc3dfe3fc134c8f70c622f202f904eb199488ed63a",
+      "git_blob": "73c53f4c5ce65b7011077bbcbc6fa83924fcba88"
+    }
+  ],
+  "published_v070_rules_sha256": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80",
+  "protected_changes": [],
+  "protection_basis": "Complete 15-path diff is confined to checker source, tests and README; no policy, mapping, baseline, allow-list, snapshot, dependency, workflow or runtime API changes."
+}

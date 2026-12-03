@@ -1,0 +1,82 @@
+{
+  "scope": "Historical failing probes are preserved separately from final acceptance. Counts from different phases are not added together.",
+  "logs": [
+    {
+      "name": "schema2-checker-first-review-red.log",
+      "bytes": 742,
+      "sha256": "0ee4f56996ce66ff31f30a8d5ed5bf1c909fa24d1ee9a41af46a56bea63d8095"
+    },
+    {
+      "name": "schema2-checker-first-review-green.log",
+      "bytes": 429,
+      "sha256": "d93d6b3d9750404300bfff2b5214a7cc25376a1fe46de92ade3d5b591bf900b2"
+    },
+    {
+      "original_log": "schema2-checker-providers-escape-red.jsonl",
+      "bytes": 14616,
+      "sha256": "f6531555881f9871c33b7829d1ce9159b9a94b177ffcf38e28002be346e1e7c5",
+      "named_events": {
+        "pass": 8,
+        "fail": 5
+      },
+      "failures": [
+        {
+          "test": "TestPackageProviderInventoryComputedNeedsObservedContract/mutated_slice_view",
+          "action": "fail"
+        },
+        {
+          "test": "TestPackageProviderInventoryComputedNeedsObservedContract/escaped_slice_view",
+          "action": "fail"
+        },
+        {
+          "test": "TestPackageProviderInventoryComputedNeedsObservedContract/aggregate_alias",
+          "action": "fail"
+        },
+        {
+          "test": "TestPackageProviderInventoryComputedNeedsObservedContract/returned_alias",
+          "action": "fail"
+        },
+        {
+          "test": "TestPackageProviderInventoryComputedNeedsObservedContract",
+          "action": "fail"
+        }
+      ]
+    },
+    {
+      "original_log": "schema2-checker-review-red.jsonl",
+      "bytes": 12733,
+      "sha256": "09c8684e3b0b029edb5893b26258308b97412bef69f6eaf7863299a0fa057832",
+      "named_events": {
+        "fail": 4,
+        "pass": 7
+      },
+      "failures": [
+        {
+          "test": "TestPackageMigrationWrittenOrEscapedValueNeedsProof",
+          "action": "fail"
+        },
+        {
+          "test": "TestSurfaceMigrationConstantRangeUsesExactVariable/parenthesized_assigned_loop_variable_is_computed",
+          "action": "fail"
+        },
+        {
+          "test": "TestSurfaceMigrationConstantRangeUsesExactVariable",
+          "action": "fail"
+        },
+        {
+          "test": "TestSurfaceMigrationNamedCallbackOutsideMigrationDirectory",
+          "action": "fail"
+        }
+      ]
+    },
+    {
+      "original_log": "schema2-checker-review-green.jsonl",
+      "bytes": 24895,
+      "sha256": "b48d8a737464cb2ffd358f4bd4c0bd1068c6361abb22ef3f0a253fe0d2879328",
+      "named_events": {
+        "pass": 26
+      },
+      "failures": []
+    }
+  ]
+}

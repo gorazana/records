@@ -1,0 +1,8 @@
+=== RUN   TestToolchainCheckerReviewNamedCallbackSurface
+--- PASS: TestToolchainCheckerReviewNamedCallbackSurface (0.03s)
+=== RUN   TestToolchainCheckerReviewReassignedMigration
+--- PASS: TestToolchainCheckerReviewReassignedMigration (0.00s)
+=== RUN   TestToolchainCheckerReviewParenthesizedRangeWrite
+--- PASS: TestToolchainCheckerReviewParenthesizedRangeWrite (0.00s)
+PASS
+ok  	github.com/gorazana/core/testing/archtest	0.036s
