@@ -1,0 +1,1796 @@
+{
+  "Base": "1ea0e811ee096c77a08da8f50e36b662b67f20e3",
+  "Tag": "v0.7.2",
+  "CurrentPackages": 100,
+  "CurrentPublic": 82,
+  "BasePublic": 84,
+  "Changes": 489,
+  "PublishedChanges": 489,
+  "Excluded": {
+    "github.com/gorazana/core/cmd/gorazana": [],
+    "github.com/gorazana/core/testbench": [
+      "-: # github.com/gorazana/core/testbench\ntestbench/fixtures.go:30:38: real.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)\ntestbench/fixtures.go:33:29: real.Permissions undefined (type localPackage has no field or method Permissions)\ntestbench/fixtures.go:39:49: real.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)\ntestbench/fixtures.go:39:65: real.RuntimeRequires undefined (type localPackage has no field or method RuntimeRequires)\ntestbench/fixtures.go:41:43: real.Routes undefined (type localPackage has no field or method Routes)\ntestbench/fixtures.go:43:23: undefined: module.ValidateOwnedRoutePath\ntestbench/fixtures.go:43:64: real.LegacyNames undefined (type localPackage has no field or method LegacyNames)\ntestbench/fixtures.go:75:19: unknown field Key in struct literal of type localPackage\ntestbench/fixtures.go:75:38: unknown field Group in struct literal of type localPackage\ntestbench/fixtures.go:75:80: undefined: catalogue.Provides\ntestbench/fixtures.go:75:80: too many errors",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:30:38: real.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:33:29: real.Permissions undefined (type localPackage has no field or method Permissions)",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:39:49: real.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:39:65: real.RuntimeRequires undefined (type localPackage has no field or method RuntimeRequires)",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:41:43: real.Routes undefined (type localPackage has no field or method Routes)",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:41:60: real.Routes undefined (type localPackage has no field or method Routes)",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:41:77: real.Routes undefined (type localPackage has no field or method Routes)",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:43:23: undefined: module.ValidateOwnedRoutePath",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:43:64: real.LegacyNames undefined (type localPackage has no field or method LegacyNames)",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:75:19: unknown field Key in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:75:38: unknown field Group in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:75:80: undefined: catalogue.Provides",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:75:60: unknown field Provides in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:75:112: unknown field Permissions in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:75:140: unknown field mod in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:75:166: unknown field name in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:82:48: p.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)",
+      "/workspace/scratch/f71682a25aad/core-acquisition22/testbench/fixtures.go:82:73: p.Permissions undefined (type localPackage has no field or method Permissions)"
+    ]
+  },
+  "Gaps": [
+    {
+      "Change": "./authz.RegisterPermissions: changed from func(github.com/goravel/framework/contracts/auth/access.Gate, []github.com/gorazana/core/contracts.PermissionDefinition, func(context.Context) (uint, error), github.com/gorazana/core/contracts.PermissionChecker, github.com/goravel/framework/contracts/log.Log) to func(github.com/goravel/framework/contracts/foundation.Application, github.com/goravel/framework/contracts/auth/access.Gate, string, []github.com/gorazana/core/contracts/security.Permission, func(context.Context) (uint, error), github.com/gorazana/core/contracts.PermissionChecker, github.com/goravel/framework/contracts/log.Log) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./authz.SeedPermissions: changed from func([]github.com/gorazana/core/contracts.PermissionDefinition) error to func(string, []github.com/gorazana/core/contracts/security.Permission) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./brand.Normalise: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./brand.TokenDefinition: changed from func() github.com/gorazana/core/contracts.SettingDefinition to func() github.com/gorazana/core/contracts/settings.Definition",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console.MakeModule: old is comparable, new is not",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console.RetiredPurgeTarget: changed from func(github.com/gorazana/core/module.RetiredModule) github.com/gorazana/core/console/moduletools/purge.Target to func(string, github.com/gorazana/core/console/moduletools/catalogue.RetiredModule) github.com/gorazana/core/console/moduletools/purge.Target",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console.RoutesGenerate: old is comparable, new is not",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console.WriteRoutes: changed from func(string, []github.com/gorazana/core/module.NamedRoute, bool) ([]string, error) to func(string, map[string]string, []github.com/gorazana/core/module.NamedRoute, bool) ([]string, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/catalogue.Index.Closure: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/catalogue.IndexEntry.Area: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/catalogue.IndexEntry.Enhances: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/catalogue.IndexEntry.Requires: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/catalogue.ProfileModule.Area: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/catalogue.PurgedTables: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/catalogue.RetiredModules: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/catalogue.SourceCheckOptions: changed from func(string) (ManifestCheckOptions, []Diagnostic) to func(context.Context, string, *github.com/gorazana/core/module/manifest.Manifest) (ManifestCheckOptions, []Diagnostic)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/catalogue.Suggestion.Area: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/moduleops.AddOptions.WithEnhancements: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/moduleops.LiveModule: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/moduleops.RemoveDeps.Live: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/moduleops.Toolchain.Observe: added",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/purge.Dependencies.Handlers: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/purge.Dependencies.Tenants: changed from github.com/gorazana/core/contracts.TenantModulePurges to github.com/gorazana/core/contracts/tenancy.StorePurges",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/scaffold.AddComposition: changed from func([]byte, string, string, []string) ([]byte, error) to func([]byte, string, string) ([]byte, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/scaffold.CorePath: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/scaffold.Generate: changed from func(context.Context, string, string, string, func(context.Context, string) error) error to func(context.Context, string, map[string]string, string, string, func(context.Context, string) error) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/setup.(*Selection).Dependents: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/setup.BaseKeys: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/setup.CheckModuleSelection: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/setup.Host.CheckModules: changed from func(ModulePlan) []string to func(ModulePlan) ([]string, []string)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/setup.ModuleOffer.Area: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/setup.ModuleOffer.DefaultGroup: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/setup.ModuleOffer.Demo: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/setup.ModulePlan.Demo: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/setup.StarterVersion: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./console/moduletools/setup.System.CheckModules: changed from func(ModulePlan) []string to func(ModulePlan) ([]string, []string)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.APIPermissionCatalogue.Available: changed from func(context.Context, uint) ([]PermissionDefinition, error) to func(context.Context, uint) ([]github.com/gorazana/core/contracts/security.Permission, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.AuditEventType: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.ErrHelpCheckUnauthorized: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.EventSubscriber: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.Feature: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.FilePolicy: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpActor: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpArticle: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpAudience: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpDefinitions: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpGuide: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpMember: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpPlatformOperator: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpReader: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpReaderBinding: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpRealmAny: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpRealmPlatform: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpRealmTenant: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpRegistry: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpRegistryBinding: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpStep: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpTask: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpTenantAdmin: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpTenantOwnerStatus: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.HelpTenantOwnerStatusBinding: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.JobDefinition: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.LandlordPermissionCatalogue.SeedLandlordPermissions: changed from func(context.Context, []PermissionDefinition) error to func(context.Context, string, []github.com/gorazana/core/contracts/security.Permission) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.ModulePurge: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.ModulePurger: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.NewHelpActor: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.NotificationResolver: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.NotificationType: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.PermissionDefinition: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.PermissionDirectory.Installed: changed from func(context.Context) ([]PermissionDefinition, error) to func(context.Context) ([]github.com/gorazana/core/contracts/security.Permission, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.RolePresetDefinition: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.ScheduledTask: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.SearchProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.SequenceDefinition: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.TenantModulePurges: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.TenantModulePurgesBinding: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.TenantPermissionInstaller.Install: changed from func(context.Context, []PermissionDefinition, bool) (int, error) to func(context.Context, []github.com/gorazana/core/contracts/security.Permission, bool) (int, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.TenantPurgeReport: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.TenantPurgeStore: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./contracts.TenantPurgeTenant: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./database.OwnedApp: changed from func(string, github.com/gorazana/core/contracts.ModulePurge) (string, []any) to func(string, github.com/gorazana/core/module.PurgeRequest) (string, []any)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./database.OwnedBy: changed from func(string, github.com/gorazana/core/contracts.ModulePurge) (string, []any) to func(string, github.com/gorazana/core/module.PurgeRequest) (string, []any)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./database.PurgeLandlordTable: changed from func(func() github.com/goravel/framework/contracts/database/orm.Query, string, any, github.com/gorazana/core/contracts.ModulePurge, bool) (int64, error) to func(func() github.com/goravel/framework/contracts/database/orm.Query, string, any, github.com/gorazana/core/module.PurgeRequest) (int64, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./database.PurgeTenantTable: changed from func(TenantDB, string, TenantOwned, github.com/gorazana/core/contracts.ModulePurge, bool) (int64, error) to func(TenantDB, string, TenantOwned, github.com/gorazana/core/module.PurgeRequest) (int64, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./facades.ConfigFor: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./facades.GuardConfigWrites: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.BearerCSRF: changed from func(github.com/goravel/framework/contracts/http.Middleware) github.com/goravel/framework/contracts/http.Middleware to func(github.com/goravel/framework/contracts/foundation.Application, github.com/goravel/framework/contracts/http.Middleware, func(method string, pattern string) (public bool, permission string, anyActor bool, found bool, err error)) github.com/goravel/framework/contracts/http.Middleware",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.BrandIconFS: changed from func(string, []string) (net/http.FileSystem, error) to func(string, []string, map[string]string) (net/http.FileSystem, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.BrandIconFSWithResources: changed from func(string, string, []string) (net/http.FileSystem, error) to func(string, string, []string, map[string]string) (net/http.FileSystem, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.BrandIconFiles: changed from func(string, []string) (map[string][]byte, error) to func(string, []string, map[string]string) (map[string][]byte, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.HelpArticleView.Feedback: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.HelpArticleView.Guides: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.HelpArticleView.Summary: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.HelpChecklistView: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.HelpGuideView: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.HelpProgressView: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.HelpSearchResult.Summary: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.HelpStepView: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.HelpTaskView: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.HomeAbility: value changed from \"access.dashboard.view\" to \"core.home.view\"",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.ModuleRoutes: changed from func() github.com/goravel/framework/contracts/http.Middleware to func(github.com/goravel/framework/contracts/foundation.Application) github.com/goravel/framework/contracts/http.Middleware",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.RequireFeature: changed from func(string) github.com/goravel/framework/contracts/http.Middleware to func(github.com/goravel/framework/contracts/foundation.Application, string) github.com/goravel/framework/contracts/http.Middleware",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http.ShowHostTenantOn: changed from func(...string) to func(github.com/goravel/framework/contracts/foundation.Application, ...string) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http/featuretest.ModuleInstalled: changed from func(string) bool to func(github.com/goravel/framework/contracts/foundation.Application, string) bool",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./http/pipeline.Install: changed from func(github.com/goravel/framework/contracts/foundation/configuration.Middleware, github.com/gorazana/core/module.Contributions) to func(github.com/goravel/framework/contracts/foundation.Application, github.com/goravel/framework/contracts/foundation/configuration.Middleware) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).APIOperationFor: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).APIOperationList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).APIOperations: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).AuditTypeList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).AuditTypes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).CatalogueList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Catalogues: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).ClientRoutes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).CollectUIDescriptions: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Commands: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).ConfigWriteClaim: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).ConversionTargetReader: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).ConversionTargets: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).CoreLandlordTables: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).CustomFieldTarget: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).CustomFieldTargets: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).CustomFields: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Definitions: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).DemoTasks: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).EventSubscriberList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).EventSubscribers: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Feature: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).FeatureList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Features: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).FilePolicies: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).FilePolicyList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Finalize: changed from func(github.com/goravel/framework/contracts/foundation.Application) error to func() error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).HasCommand: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Help: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).HelpDefinitions: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).JobTypeList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).JobTypes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).LandlordTableList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).LandlordTables: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).MigrationList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Migrations: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).ModuleList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).NamedRoute: changed from func(string) (NamedRoute, bool) to func(string) (NamedRoute, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).NamedRoutes: changed from func() []NamedRoute to func() ([]NamedRoute, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).NotificationResolverList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).NotificationResolvers: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).NotificationTypeList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).NotificationTypes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).ObservePermissions: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).OpenAPI: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).OwnedHelpRegistry: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).OwnedNames: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).PayrollPackReader: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).PayrollPacks: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).PurgeHandlerList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).PurgeHandlers: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).PurgedTables: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).PurgedTenantTables: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RegisterRoutes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RegisteredNames: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RegisteredPermission: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RetiredLandlordTables: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RetiredModuleList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RetiredTables: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RetiredTenantTables: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RolePresetList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RolePresets: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RouteOwner: changed from func(string) string to func(string, string) (string, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Routes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RuleFactReader: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).RuleFacts: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).ScheduledTaskList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).ScheduledTaskOwner: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).ScheduledTasks: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).SearchProviderList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).SearchProviders: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).SeederList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Seeders: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).SequenceList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Sequences: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).SetDescriptors: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).SetModules: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).SettingList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Settings: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Snapshot: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).TenantMigrationList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).TenantMigrations: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).TenantPermissionList: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).TenantPermissions: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).UIDescriptions: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).UIInputs: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).UIRoutes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).Validate: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).ValidateAPIRoutes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.(*Registry).ValidateWorkspaceApp: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.APIError: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.APIOperation: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.APIOperationFor: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.APIOperations: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.APIParameter: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.APIResponse: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.APIRoute: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.AccountSeeds: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Allows: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.AuditTypes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.AutoAccounts: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Base: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.BodyLimitProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Catalogue: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.CatalogueMetadata: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.CatalogueSeeds: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.CatalogueSnapshot: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Catalogues: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ClientRoutes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Collect: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Commands: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Configurer.Configure: changed from func() to func(github.com/goravel/framework/contracts/config.Config) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Contributions: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ConversionTargets: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.CoreLandlordTableNames: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.CoreTenantMigrations: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.CoreTenantTableNames: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Current: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.CustomFields: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Definition: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.DemoSeeder: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.DemoSeeds: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.DemoTask: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.DescribeModuleBindings: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.DescribeModules: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Directories: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.DirectoriesWithExamples: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Enabled: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.EntitlementsService: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.EntrySeeds: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.EnvironmentVariable: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ErrNoPayrollRules: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.EventSubscribers: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ExamplesGroup: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.FeatureMigrations: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Features: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.FilePolicies: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Finalize: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.GrantableRoleKeys: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.HasCommand: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Help: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.IdentityMigrations: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.InfrastructureMigrations: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.InviteAutomatically: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.JobTypes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Kernel: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.LandlordTables: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.LogContextProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.MetadataProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.MiddlewareProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.MigrationPhase: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.MigrationSnapshot: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Migrations: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Module.Manifest: added",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Module.Name: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ModuleBindings: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ModuleSnapshot: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.NamePattern: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.NameRules: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.NamedRoutes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.NamingRules: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.New: changed from func(...string) *Registry to func([]byte, ...github.com/goravel/framework/contracts/foundation.ServiceProvider) Module",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.NotificationResolvers: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.NotificationTypes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.OwnerOf: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.PackageManifestProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.PayrollPacks: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.PayrollRulesFor: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ProbeProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ProviderSnapshot: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.PurgeHandler: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.PurgeHandlers: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.RegisterRoutes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ReservedNames: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Reset: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.RetainedTableProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.RetiredModule: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.RetiredNames: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.RetiredTables: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.RolePresets: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.RouteModule: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.RouteSnapshot: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Routes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.RuleFactReader: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.RuleFactSource: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.RuleFacts: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ScheduledTasks: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.SearchProviders: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.SeedPhase: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.SeederSnapshot: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Seeders: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Sequences: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.SessionMiddlewareProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.Settings: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.SignedEndpointProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.StarterVersion: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.StaticAssetProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.SyncEntityMetadata: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.SyncMetadata: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.TargetFileMetadata: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.TargetMetadata: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.TenantMigrationSnapshot: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.TenantMigrations: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.TenantPermissions: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.UIDescriptionProvider: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.UIDescriptions: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.UIInputs: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.UIRoute: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.UIRoutes: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.URL: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.URLWithQuery: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ValidateGroup: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ValidateKey: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.ValidateOwnedRoutePath: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./module.WorkspaceMigrations: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./providers.CoreProvider: old is comparable, new is not",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./routes.Web: changed from func() to func(github.com/goravel/framework/contracts/foundation.Application, github.com/goravel/framework/contracts/route.Router, map[string]string) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.(*Options).Validate: changed from func() error to func(*github.com/gorazana/core/module.Registry) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.Client: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.Local: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.Lookup: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.Mode: changed from string to struct{Name string; Capabilities []Capability}",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.NewRegistry: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.Options.ApplyConfiguration: changed from func(github.com/goravel/framework/contracts/config.Config) error to func(github.com/goravel/framework/contracts/foundation.Application) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.Options.ApplyPaths: changed from func(github.com/goravel/framework/contracts/foundation/configuration.Paths) error to func(*github.com/gorazana/core/module.Registry, github.com/goravel/framework/contracts/foundation/configuration.Paths) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.Options.Mode: changed from Mode to string",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.Options.Validate: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.Register: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.Registry: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.RemoteDB: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./target.Synced: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./testbench/standins.(*Identity).Install: changed from func(context.Context, []github.com/gorazana/core/contracts.PermissionDefinition, bool) (int, error) to func(context.Context, []github.com/gorazana/core/contracts/security.Permission, bool) (int, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./testbench/standins.(*Identity).SeedLandlordPermissions: changed from func(context.Context, []github.com/gorazana/core/contracts.PermissionDefinition) error to func(context.Context, string, []github.com/gorazana/core/contracts/security.Permission) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./uihttp.(*Adapter).Compile: changed from func(*github.com/gorazana/core/module.Registry) error to func() error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./uihttp.Configure: changed from func(Configuration) error to func(github.com/goravel/framework/contracts/foundation.Application, Configuration) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./uihttp.Current: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./uihttp.Finalize: changed from func() error to func(github.com/goravel/framework/contracts/foundation.Application) error",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./uihttp.New: changed from func(Configuration) (*Adapter, error) to func(github.com/goravel/framework/contracts/foundation.Application, Configuration) (*Adapter, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./uihttp.Reset: removed",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./workspace.PlaceholderAbility: value changed from \"access.dashboard.view\" to \"core.home.view\"",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./workspace/database/migrations/tenant.CreateTenantWorkspacePreferences: changed from func() github.com/gorazana/core/contracts.TenantMigration to func() github.com/gorazana/core/database.ScopedMigration",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./workspace/database/migrations/tenant.CreateTenantWorkspaceSettings: changed from func() github.com/gorazana/core/contracts.TenantMigration to func() github.com/gorazana/core/database.ScopedMigration",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./workspace/database/migrations/tenant.DetachTenantWorkspaceAccounts: changed from func() github.com/gorazana/core/contracts.TenantMigration to func() github.com/gorazana/core/database.ScopedMigration",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./workspace/database/repositories.PurgeMemberApps: changed from func(context.Context, github.com/gorazana/core/contracts.ModulePurge, bool) (int64, error) to func(context.Context, github.com/gorazana/core/module.PurgeRequest) (int64, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./workspace/database/repositories.PurgePlatformApps: changed from func(context.Context, github.com/gorazana/core/contracts.ModulePurge, bool) (int64, error) to func(context.Context, github.com/gorazana/core/module.PurgeRequest) (int64, error)",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./workspace/http/controllers.NewWorkspaceController: changed from func(*github.com/gorazana/core/workspace/usecases.Workspace) *WorkspaceController to func(github.com/goravel/framework/contracts/foundation.Application, *github.com/gorazana/core/workspace/usecases.Workspace) *WorkspaceController",
+      "Rule": false,
+      "Breaking": false
+    },
+    {
+      "Change": "./workspace/providers.Routes: changed from func() to func(github.com/goravel/framework/contracts/foundation.Application, github.com/goravel/framework/contracts/route.Router) error",
+      "Rule": false,
+      "Breaking": false
+    }
+  ],
+  "CohortOnly": null
+}

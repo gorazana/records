@@ -1,0 +1,11 @@
+{
+  "commit": "b4c73d6f33730d1d7140a38be08e6b437324779b",
+  "tree": "7affa079cca87c067403251cb7b991598b19f908",
+  "parents": [
+    "2ceaf97b40323cd4b6190d8542b676dfdc995729",
+    "0d6d3e7b9f2cc86b49a12fdb661c6aeb5840b9b5"
+  ],
+  "worktree": "/workspace/scratch/f71682a25aad/core-resumed-verify2",
+  "detached": true,
+  "status_before": ""
+}

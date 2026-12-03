@@ -1,0 +1,35 @@
+{
+  "scope": "Core pin and schema2 verifier followup; CLI profile is only a file closure. Full published-companion profile remains pending; actual testbench still fails held projection.",
+  "files": [
+    {
+      "file": "proofs/profile-followup/profile-core-pin.jsonl.gz",
+      "source_commit": "0d6d3e7b9f2cc86b49a12fdb661c6aeb5840b9b5",
+      "raw_sha256": "3751bca3595e577f0fddb2bf2c8b310922e0d93febe8a4f3184a6ec21e55db8b",
+      "raw_bytes": 1942
+    },
+    {
+      "file": "proofs/profile-followup/profile-command-closure.jsonl.gz",
+      "source_commit": "0d6d3e7b9f2cc86b49a12fdb661c6aeb5840b9b5",
+      "raw_sha256": "3057c3dab2ca2892cc00911d7bcfc5e8039adcedace66f645ad930152ad5b3a0",
+      "raw_bytes": 1088
+    },
+    {
+      "file": "proofs/profile-followup/profile-verifier-red.log.gz",
+      "source_commit": "0d6d3e7b9f2cc86b49a12fdb661c6aeb5840b9b5",
+      "raw_sha256": "fa022841ddbe6e7daecb4de5e4c08303512cdad91984ac4e97eec66032d49c67",
+      "raw_bytes": 19024
+    },
+    {
+      "file": "proofs/profile-followup/profile-verifier-green.log.gz",
+      "source_commit": "0d6d3e7b9f2cc86b49a12fdb661c6aeb5840b9b5",
+      "raw_sha256": "0324bbd57e8712e6289d1dc4be0f5a4ba1075df256e17275313418378febabef",
+      "raw_bytes": 1418
+    },
+    {
+      "file": "proofs/profile-followup/bench-authoritative-lock-callers.jsonl.gz",
+      "source_commit": "0d6d3e7b9f2cc86b49a12fdb661c6aeb5840b9b5",
+      "raw_sha256": "2ca3560d43dfd4a9ebb0ed7eb37c67dee6aaed813abf8ec310d7410a1fb14425",
+      "raw_bytes": 22726
+    }
+  ]
+}

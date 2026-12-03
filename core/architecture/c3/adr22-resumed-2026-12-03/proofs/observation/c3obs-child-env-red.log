@@ -1,0 +1,8 @@
+--- FAIL: TestObserveLivePinsTheOwningModuleAndToolchainBeforeRunner (0.00s)
+    observed_test.go:87: GIT_TERMINAL_PROMPT = "", want "0"
+    observed_test.go:87: GOWORK = "/tmp/TestObserveLivePinsTheOwningModuleAndToolchainBeforeRunner2673604659/001/foreign.work", want "off"
+    observed_test.go:87: GOTOOLCHAIN = "go99.0.0", want "local"
+    observed_test.go:87: GOFLAGS = "-modfile=foreign.mod -toolexec=unconfigured-wrapper -overlay=foreign.json -mod=readonly", want "-mod=readonly"
+FAIL
+FAIL	github.com/gorazana/core/console/moduletools/catalogue	0.015s
+FAIL

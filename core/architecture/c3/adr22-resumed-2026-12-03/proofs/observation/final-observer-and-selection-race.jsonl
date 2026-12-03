@@ -1,0 +1,15 @@
+{"Time": "2026-12-03T21:14:22.755831321Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradeChecksTheRecordedExternalModuleBeforeObservation", "Elapsed": 0.04}
+{"Time": "2026-12-03T21:14:24.74438979Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Elapsed": 2.107}
+{"Time": "2026-12-03T21:14:41.095801646Z", "Action": "pass", "Package": "github.com/gorazana/core/console/moduletools/catalogue", "Test": "TestLinkedActivationUsesGoSelectionAndLeavesTheHostUnchanged/replace_without_requirement", "Elapsed": 0.02}
+{"Time": "2026-12-03T21:14:41.117221773Z", "Action": "pass", "Package": "github.com/gorazana/core/console/moduletools/catalogue", "Test": "TestLinkedActivationUsesGoSelectionAndLeavesTheHostUnchanged/transitive_winner_overrides_fallback", "Elapsed": 0.02}
+{"Time": "2026-12-03T21:14:41.138887032Z", "Action": "pass", "Package": "github.com/gorazana/core/console/moduletools/catalogue", "Test": "TestLinkedActivationUsesGoSelectionAndLeavesTheHostUnchanged/transitive_winner_selects_checkout", "Elapsed": 0.02}
+{"Time": "2026-12-03T21:14:41.15900456Z", "Action": "pass", "Package": "github.com/gorazana/core/console/moduletools/catalogue", "Test": "TestLinkedActivationUsesGoSelectionAndLeavesTheHostUnchanged/stale_textual_lower_requirement", "Elapsed": 0.02}
+{"Time": "2026-12-03T21:14:41.159014184Z", "Action": "pass", "Package": "github.com/gorazana/core/console/moduletools/catalogue", "Test": "TestLinkedActivationUsesGoSelectionAndLeavesTheHostUnchanged", "Elapsed": 0.08}
+{"Time": "2026-12-03T21:14:42.245749083Z", "Action": "pass", "Package": "github.com/gorazana/core/console/moduletools/catalogue", "Test": "TestObserveLivePinsTheOwningModuleAndToolchainBeforeRunner", "Elapsed": 0}
+{"Time": "2026-12-03T21:14:42.3284615Z", "Action": "pass", "Package": "github.com/gorazana/core/console/moduletools/catalogue", "Test": "TestSourceLookupRefusesInvalidModuleOperandBeforeIO", "Elapsed": 0}
+{"Time": "2026-12-03T21:14:46.818573887Z", "Action": "pass", "Package": "github.com/gorazana/core/console/moduletools/catalogue", "Elapsed": 25.621}
+{"Time": "2026-12-03T21:15:24.399094772Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appui", "Test": "TestGeneratedApplicationStartup/first_contextual_logs", "Elapsed": 10.92}
+{"Time": "2026-12-03T21:15:28.586232605Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appui", "Test": "TestGeneratedApplicationStartup/broken_composition", "Elapsed": 4.19}
+{"Time": "2026-12-03T21:15:28.589242953Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appui", "Test": "TestGeneratedApplicationStartup", "Elapsed": 15.21}
+{"Time": "2026-12-03T21:15:29.601127561Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appui", "Elapsed": 39.728}
+{"Time": "2026-12-03T21:15:30.441523958Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/apppackages", "Elapsed": 65.576}

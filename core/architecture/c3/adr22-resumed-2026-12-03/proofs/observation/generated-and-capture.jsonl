@@ -1,0 +1,12 @@
+{"Time": "2026-12-03T20:48:52.836627358Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Elapsed": 0.73}
+{"Time": "2026-12-03T20:48:53.697489094Z", "Action": "run", "Package": "github.com/gorazana/core/internal/appui", "Test": "TestGeneratedHostRunsRealBootstrapWithoutStorage"}
+{"Time": "2026-12-03T20:48:56.169133902Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/apppackages", "Elapsed": 0.953}
+{"Time": "2026-12-03T20:49:04.082818728Z", "Action": "pass", "Package": "github.com/gorazana/core/console/moduletools/moduleops", "Elapsed": 6.714}
+{"Time": "2026-12-03T20:49:06.348148368Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appui", "Test": "TestGeneratedHostRunsRealBootstrapWithoutStorage", "Elapsed": 12.65}
+{"Time": "2026-12-03T20:49:09.934816947Z", "Action": "run", "Package": "github.com/gorazana/core/internal/appui", "Test": "TestGeneratedApplicationStartup"}
+{"Time": "2026-12-03T20:49:10.011193599Z", "Action": "run", "Package": "github.com/gorazana/core/internal/appui", "Test": "TestGeneratedApplicationStartup/first_contextual_logs"}
+{"Time": "2026-12-03T20:49:21.64017989Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appui", "Test": "TestGeneratedApplicationStartup/first_contextual_logs", "Elapsed": 11.63}
+{"Time": "2026-12-03T20:49:21.640452569Z", "Action": "run", "Package": "github.com/gorazana/core/internal/appui", "Test": "TestGeneratedApplicationStartup/broken_composition"}
+{"Time": "2026-12-03T20:49:26.102092256Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appui", "Test": "TestGeneratedApplicationStartup/broken_composition", "Elapsed": 4.46}
+{"Time": "2026-12-03T20:49:26.103997949Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appui", "Test": "TestGeneratedApplicationStartup", "Elapsed": 16.17}
+{"Time": "2026-12-03T20:49:26.106162941Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appui", "Elapsed": 34.754}

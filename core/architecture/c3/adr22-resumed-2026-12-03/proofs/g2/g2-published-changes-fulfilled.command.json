@@ -1,0 +1,20 @@
+{
+  "command": [
+    "go",
+    "test",
+    "-overlay",
+    "../c3-work/acquisition22/g2_overlay.json",
+    "-count=1",
+    "-run",
+    "^TestC3LocalBoundedG2$",
+    "-v",
+    "./testing/archtest"
+  ],
+  "cwd": "/workspace/scratch/f71682a25aad/core-acquisition22",
+  "started_utc": "2026-12-03T20:56:12.184722+00:00",
+  "environment": {
+    "GOROOT": "/workspace/scratch/f71682a25aad/c3-work/toolchain/go1.26.11",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off"
+  }
+}

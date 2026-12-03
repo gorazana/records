@@ -41,6 +41,7 @@ for Gorazana. Production source and current architecture decisions remain in
 | --- | --- |
 | C3 tooling checkpoint, 3 December 2026 — partial passes; full integration FAIL/PENDING | [Published sources, scoped proofs, exact hosted failures, withdrawn proposals and remaining owner questions](core/architecture/c3/step5-tooling-2026-12-03/README.md) |
 | C3 ADR-22 tooling, 3 December 2026 — focused PASS; cohort PENDING | [Exact composed source, checker/diagnostics/helper proofs and bounded unresolved questions](core/architecture/c3/adr22-tooling-2026-12-03/README.md) |
+| C3 resumed ADR-22 integration, 3 December 2026 — focused PASS; full integration FAIL/PENDING | [Recovered checkpoint, resumed source, generated-app and migration proofs, hosted failures and remaining owner decisions](core/architecture/c3/adr22-resumed-2026-12-03/README.md) |
 | A4 initial UI/Core integration, 3 December 2026 — FAIL with partial passes | [Separate UI initial/follow-up and Core fixture snapshots, exact job scopes and verified artifact hashes](a4/step5/integration-diagnostics-2026-12-03/README.md) |
 
 ## Core record index

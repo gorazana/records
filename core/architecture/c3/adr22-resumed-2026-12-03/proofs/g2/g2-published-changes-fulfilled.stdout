@@ -1,0 +1,5 @@
+=== RUN   TestC3LocalBoundedG2
+published tag v0.7.2, PR base 1ea0e811ee096c77a08da8f50e36b662b67f20e3; 98/100 current packages typed; 489 release changes, 0 findings, 0 identifiable cohort-only rules
+--- PASS: TestC3LocalBoundedG2 (18.98s)
+PASS
+ok  	github.com/gorazana/core/testing/archtest	18.994s
