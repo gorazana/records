@@ -1,0 +1,36 @@
+{
+  "parent": "3902699680c5a1993c9701094854f707448a135d",
+  "parent_tree": "9c41a59ab9b37ebce212b1468540d123e22130a0",
+  "candidate_tree": "2ca5623cf0ff04f5942a5cd5f1fdf7f0cec4026b",
+  "branch": "c3/routes-publication-links",
+  "binding_decisions": "30b23902d6eeb6f0afcb08ffcc2bb8824f2a2e6e",
+  "source_status": "local-only frozen reviewed commit; no publication",
+  "files": [
+    {
+      "path": "console/routes_generate.go",
+      "sha256": "e71b65cb39fd8f2c9f64face5b69bdb015ec8aec1db81ed0ee7d80154d969533",
+      "bytes": 10867
+    },
+    {
+      "path": "console/routes_publication_test.go",
+      "sha256": "a853b60d2025ef39d4f592eff0a20c5b8b2162de53ad59e791038ad9aa900a53",
+      "bytes": 8921
+    }
+  ],
+  "unchanged_original_test_sha256": "0ea52aa11bb34cc93218b2880b34ed9070f587d3aa62c4e0eb575bf5c288ddf9",
+  "original_external_probe": "../bootstrap-maps-review-20261203/routes_output_link_probe_test.go",
+  "original_external_probe_sha256": "0a43aaddbde9cfa89c6a4b3071f7c01230b470ceb9cdb7b1368f9bce439fac10",
+  "go_mod_sha256": "505afa412c7d1b876b716c954d50f10bfe2d324b3935d8dc57e5a951278dc149",
+  "go_sum_sha256": "7ebc64c7288ce5b197da620fa09f55b149c2b64280c7fef0040fef1a0bd77497",
+  "dependency_manifests_unchanged": true,
+  "source": "ac5d3b5fb25819df6b44ed972d8f6d81d686895d",
+  "tree": "2ca5623cf0ff04f5942a5cd5f1fdf7f0cec4026b",
+  "worktree_clean": true,
+  "independent_review": {
+    "reviewer": "/root/toolchain",
+    "result": "PASS; no actionable finding",
+    "source_hashes_match": true,
+    "focused_normal_receipt": "toolchain-review.jsonl",
+    "no_source_edits": true
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "commit": "d4db44dcb50997a62add7fb6ff541465e47847f8",
+  "tree": "9712472e6d94360aed54735de91b921b27ffe15d",
+  "parent": "2e2e3d11fda666212e163db090eb0d9c0a402f11",
+  "parent_tree": "3da0dfc432388cff45fbfa475f52c1f52f4eeb4c",
+  "branch": "c3/catalogue-core-source",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "parent_blob": "6553b0236b2288faa9991f8131d29b5820b08ac9",
+      "blob": "e5a848b5c3199a0f22704d41b8869f4f5e0c91c7",
+      "sha256": "a3025e08f603079b1660af90f48e6a657cf7e65be0856269f1dd6d8e015cf32a",
+      "deleted": false
+    },
+    {
+      "path": "console/module_catalogue.go",
+      "parent_blob": "a3bfad2ac7280db3e588ed1625c576587e6afc1d",
+      "blob": "9ca53915cbbd628996891d46185c00b38de0709f",
+      "sha256": "ac9605ee5f0fac20cb0d4274e3e0194d432dc6fc3f8a579d5361dd2f023e60cb",
+      "deleted": false
+    },
+    {
+      "path": "console/module_catalogue_test.go",
+      "parent_blob": "54be7a17d1962f21d349546975bdb6ee1a74dc64",
+      "blob": "f2d7cfdd9c00308225ef654d113380e3e9efa739",
+      "sha256": "0c6565c4cd2690029fe36747daf0e1049fa8319c4ffef568ef1b9f2c04856b14",
+      "deleted": false
+    },
+    {
+      "path": "console/moduletools/catalogue/README.md",
+      "parent_blob": "b29bb8dc13b69f5bbf53395ae2aeb6fc5caa3bce",
+      "blob": "f0f21b5edeede21f2bdd16ba56c83475fb68f26b",
+      "sha256": "40a86c6e09e70a27261e76a2094a8b58cdbb0197301899e615f1ab3ad8d10125",
+      "deleted": false
+    },
+    {
+      "path": "console/moduletools/catalogue/command.go",
+      "parent_blob": "49b090ae4d5ba33eeb2d149c07ce050ca6266b8a",
+      "blob": "4b9196802ae020a199682adcf3cfd2841c07df9a",
+      "sha256": "47a3f4ac824aeaeb437335b8bb8473955b9db923ca8748dc8b3108f24e9045c0",
+      "deleted": false
+    },
+    {
+      "path": "console/moduletools/catalogue/source_metadata.go",
+      "parent_blob": "22ec9b98cc8a4f488affbdecde754b88d328a3e4",
+      "blob": "07c5f8654320f832605f5ea5fd4d683581774121",
+      "sha256": "fb3032e86e7cb8354ec6b43302e83eee2f8be13be4b024b1592277b6662fbdc1",
+      "deleted": false
+    },
+    {
+      "path": "console/moduletools/catalogue/source_paths_test.go",
+      "parent_blob": "991027e63e5919cbb08f648310ddb3962b4a8d3f",
+      "deleted": true
+    },
+    {
+      "path": "docs/guide/upgrade-v0.8.0.md",
+      "parent_blob": "ac78ee5ae3e088434c13fcf9caa3cfcbc09ee577",
+      "blob": "a03829d8e65129bb770d3ecd962adebaa532b51d",
+      "sha256": "eee43249c79264e2d49c100855490a10e4fcc3fa15d5f870bd7066e270271c66",
+      "deleted": false
+    },
+    {
+      "path": "internal/upgradepkg/rules/v0.8.0.json",
+      "parent_blob": "7ce83b73a4c8fc7e9224002e504a8699b3e705bc",
+      "blob": "e346dd1ba67ddb46d7681118bd885eb95e70ded0",
+      "sha256": "751f82259f69dd46228de9fdec7d8d146e92a5532ea9cb1deaad935ab09cf065",
+      "deleted": false
+    },
+    {
+      "path": "providers/core_provider.go",
+      "parent_blob": "e72fc255bd09dff546855d694448eda78fa91d80",
+      "blob": "0f8f2dd36c1b5352091f754e6f512a7b0fa710b8",
+      "sha256": "bb2ecfa89fbbea04875de8352dd09cd4fa58643e6d598ef2472d541ff7396ad4",
+      "deleted": false
+    },
+    {
+      "path": "stubs/main.go.stub",
+      "parent_blob": "7cab0879fa2e8a699608a9f8499efa8eb456c8ab",
+      "blob": "3f2a8006c78ec224327979db2c98e08c4ab475e3",
+      "sha256": "44c7e488f829713807a475f6984993fff41ed0b9eb62723a4070678295130b8e",
+      "deleted": false
+    },
+    {
+      "path": "stubs/tools/modules/main.go.stub",
+      "parent_blob": "8b6e23e5c9da121cc6faf1ff2accaaea075a4b5c",
+      "blob": "86fc43e8f4c91fa5e124b919ef156559a95c1fa7",
+      "sha256": "98e38d390f18a0851b14feacc3eda47fa99b420156f17c43fea33a57c219538c",
+      "deleted": false
+    }
+  ],
+  "clean": true
+}

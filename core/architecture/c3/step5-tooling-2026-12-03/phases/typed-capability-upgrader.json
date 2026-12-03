@@ -1,0 +1,132 @@
+{
+  "concern": "Complete unpublished v0.8 typed capability consumer guidance",
+  "head": "48498c8f3ec6c3e2a2da3792a67db3c979a0461f",
+  "tree": "13337e008d592b24f089cd13c26cd6d603c5c0e0",
+  "parents": [
+    "9165c01c73da043bcd7bc31b8978a907e93d5bb3"
+  ],
+  "worktree": "/workspace/scratch/f71682a25aad/core-upgrade-typed-api",
+  "branch": "c3/upgrade-typed-api",
+  "changed_files": [
+    "CHANGELOG.md",
+    "cmd/gorazana/upgradepackage_manual_test.go",
+    "docs/guide/upgrade-v0.8.0.md",
+    "internal/upgradepkg/manual_test.go",
+    "internal/upgradepkg/rules/v0.8.0.json"
+  ],
+  "file_sha256": {
+    "CHANGELOG.md": "ce0910cf8dcf09565ed9f2df1c775a0c1e96a9fab2bf6c9e56a0d07e79aa163b",
+    "cmd/gorazana/upgradepackage_manual_test.go": "955406476227edf397e00120e6b2cac24af2fd20b8b0b1c08551e5636cf96828",
+    "docs/guide/upgrade-v0.8.0.md": "c64ddc6287f093851240253097298a5e61bbcd3cad592b6177109fcb8195500e",
+    "internal/upgradepkg/manual_test.go": "97846d292a97ef85fd0d76b48f86c6b50fdf7c54a79a56acf851ed84c4cb526c",
+    "internal/upgradepkg/rules/v0.8.0.json": "f6d636b69625aef90994f2ad0c0443beb97e801640eb03583cf3296b5b996c1f"
+  },
+  "rule_count": 96,
+  "rule_changes": [
+    {
+      "id": "v0.8.0-step5-capability-api-version",
+      "fields": [
+        "replacement"
+      ]
+    }
+  ],
+  "semantic_guidance": [
+    "Construct APIVersion from existing Major/Minor components.",
+    "Read decoded Version.Major/Minor directly instead of string splitting.",
+    "Form provider requirement from its declared interface Major, never its package release.",
+    "Use json.Unmarshal for quoted JSON wire versions; API has no exported parser or String method.",
+    "Preserve R6 authority order and existing schema-2 versions."
+  ],
+  "guidance_red": {
+    "exit": 1,
+    "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-guidance-red.log",
+    "reason": "Existing published-record assertion expected the completed replacement before rule content changed."
+  },
+  "validation": {
+    "normal": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-guidance-normal.jsonl",
+      "sha256": "f2cab2e02aa88182e7b8f90f0fcc5f9f7dd609dc1ae5d1c256185a801bb518a6",
+      "test_events": {
+        "pass": 377
+      },
+      "package_results": [
+        {
+          "Time": "2026-12-03T10:46:59.667976287Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/internal/upgradepkg",
+          "Elapsed": 0.363
+        }
+      ],
+      "architecture_findings": []
+    },
+    "cli": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-guidance-cli.jsonl",
+      "sha256": "ec24e0b0a00435a8170295751c6fc44a8ba83761687d97fe71e8b44c397d263d",
+      "test_events": {
+        "pass": 5
+      },
+      "package_results": [
+        {
+          "Time": "2026-12-03T10:47:04.477075081Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Elapsed": 1.188
+        }
+      ],
+      "architecture_findings": []
+    },
+    "architecture-release": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-guidance-architecture-release.jsonl",
+      "sha256": "cbf71e33426417eac30b541a0e53a3cf5e7cd5ee1301b29435dfa6f828668083",
+      "test_events": {
+        "pass": 582,
+        "fail": 1
+      },
+      "package_results": [
+        {
+          "Time": "2026-12-03T10:47:16.057109015Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/testing/archtest",
+          "Elapsed": 17.109
+        }
+      ],
+      "architecture_findings": [
+        "core_test.go:15: G-2 testing/archtest/api:0 [674d852bd5ca023bb3821f0b5c7f954ac5a970c5] breaking release lacks a new release-bound upgrade rule and Breaking changelog entry: ./module/manifest.Capability.Version: changed from string to APIVersion",
+        "core_test.go:15: architecture: 2371 findings, 3124 baseline records, 1 new records (including advisory)"
+      ]
+    },
+    "architecture-main": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-guidance-architecture-main.jsonl",
+      "sha256": "3bb5cb0b63a939e382888184fa06c091ba6bea7665c92d183c417a4a985bca69",
+      "test_events": {
+        "pass": 583
+      },
+      "package_results": [
+        {
+          "Time": "2026-12-03T10:47:20.66676595Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/testing/archtest",
+          "Elapsed": 21.714
+        }
+      ],
+      "architecture_findings": [
+        "core_test.go:15: architecture: 2370 findings, 3124 baseline records, 0 new records (including advisory)"
+      ]
+    }
+  },
+  "release_gate_resolved": false,
+  "release_gate_blocker": {
+    "comparison_base": "674d852bd5ca023bb3821f0b5c7f954ac5a970c5",
+    "rule_id": "v0.8.0-step5-capability-api-version",
+    "condition": "hasUpgradeRecord requires both !oldIDs[rule.ID] and !oldMeaning[rule.meaning()].",
+    "history": "historicalUpgradeRecords includes comparison-base rule tables, including unpublished v0.8.",
+    "consequence": "Keeping this existing ID prevents the gate from passing even after substantive replacement and Breaking-line updates. No checker or baseline change was made."
+  },
+  "independent_review": "security_preflight read-only guidance review PASS; no actionable issue; confirmed actual API, authority preservation, single replacement-only record change and matching fixtures.",
+  "preserved_sha256": {
+    "internal/upgradepkg/rules/v0.7.0.json": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80",
+    "module/manifest/capabilities.json": "5c5c1cf059cf97cd8538c3eeb163f91901482ee6e7f46decf3b84b473afbbce1"
+  },
+  "prior_consumer_evidence": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-evidence.json",
+  "published": false
+}

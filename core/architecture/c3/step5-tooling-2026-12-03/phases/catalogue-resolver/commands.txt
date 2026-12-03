@@ -1,0 +1,22 @@
+Exact working directory: console/moduletools/catalogue within source commit 2e2e3d11fda666212e163db090eb0d9c0a402f11
+Environment: task c3-env.sh; see toolchain.txt (no environment values archived).
+
+Final normal:
+go test -count=1 -json manifest.go hash.go check_manifests.go source_metadata.go child.go child_unix.go source_declarations_test.go source_resolution_test.go
+
+Final race:
+go test -race -count=1 -json manifest.go hash.go check_manifests.go source_metadata.go child.go child_unix.go source_declarations_test.go source_resolution_test.go
+
+Final vet:
+go vet manifest.go hash.go check_manifests.go source_metadata.go child.go child_unix.go source_declarations_test.go source_resolution_test.go
+
+Initial API RED and first/second/third normal attempts used the final normal command against their then-current worktree. They are historical pre-freeze attempts, not checks of the final commit.
+
+Fixture-only versioned replacement preparation:
+go mod download -json github.com/gorazana/core
+The fixture uses only its local file proxy and an isolated module cache; fixture preparation sets GOFLAGS=-modcacherw so t.TempDir can remove extracted directories. The diagnostic never invokes this command.
+
+Production child arguments, in the parsed target application root:
+go env GOFLAGS
+go list -m -json -mod=readonly github.com/gorazana/core
+The production children use their existing Go environment with GOWORK=off, GOTOOLCHAIN=local, GIT_TERMINAL_PROMPT=0, and pin the checked effective GOFLAGS on the module lookup.

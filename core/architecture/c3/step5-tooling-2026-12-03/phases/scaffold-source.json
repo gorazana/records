@@ -1,0 +1,175 @@
+{
+  "commit": "bbb095d4ee10e42c70181a68503a7262b63c8df2",
+  "tree": "3043b08b34fc5b90c8aa9fee093135decdcbe9c1",
+  "parents": [
+    "9a1c54f54671f213e19c16ca440757f4fa32101d"
+  ],
+  "branch": "c3/schema2-newpackage",
+  "clean": true,
+  "files": [
+    {
+      "status": "M",
+      "path": "cmd/gorazana/newpackage_test.go",
+      "sha256": "eb181f76a9355cebe0f1f7840ad51c8976a4a7f6cdb4ffa11e35eb6741076a3d",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "cmd/gorazana/package_facades.go",
+      "sha256": "61808d720c1cd3275fdfee0a742b8e2b02cc95b15f9f8bd62daea6cf5a0aab83",
+      "mode": "0o644"
+    },
+    {
+      "status": "A",
+      "path": "cmd/gorazana/package_facades_test.go",
+      "sha256": "9b8e1bb241466029579661929c301392a4c7df3595e3e2d49fbddcb0fb199a00",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/README.md",
+      "sha256": "0321792d2358a734fa513283724a087d9cfcca51269ff144710c40036e56f79c",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/generator.go",
+      "sha256": "8b81efc1b258fef92131248d6696565ad79e59c92203adc52cc6b8ed647b5732",
+      "mode": "0o644"
+    },
+    {
+      "status": "A",
+      "path": "console/moduletools/scaffold/generator_paths_test.go",
+      "sha256": "71d34a73736cbc5a43368652b6d9720a493a890c3dd5f24ea0128a656d1f0438",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/generator_test.go",
+      "sha256": "830de57639d3523189e0a7242844a7702cdcce8634422c972f27878e91f6c22d",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/manifest_generation_test.go",
+      "sha256": "e56c99ba08e7ca32eddae0aec89aaaa4b4d176b490905a475bbc39f2cea9efbc",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/plain/README.md.tmpl",
+      "sha256": "d20415595733e193f9ba8207326642609dc3619516003641e01c580513dc1d5a",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/plain/database/migrations/items.go.tmpl",
+      "sha256": "d18629e8582074246dd0fdcfead24d2503cff3daf2a15b8b2e6f8140ae11b7b9",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/plain/database/seeders/permissions.go.tmpl",
+      "sha256": "fe71bde4636dfed40408d67f8d1a72de6de759f74c03b9874093f4c32eeb96e5",
+      "mode": "0o644"
+    },
+    {
+      "status": "D",
+      "path": "console/moduletools/scaffold/plain/module.go.tmpl"
+    },
+    {
+      "status": "D",
+      "path": "console/moduletools/scaffold/plain/providers/modulename_provider.go.tmpl"
+    },
+    {
+      "status": "A",
+      "path": "console/moduletools/scaffold/render.go",
+      "sha256": "b33589628670ae16d64c310a2a072a30a98ba55cd6f4a4148ae72b90f0b0f965",
+      "mode": "0o644"
+    },
+    {
+      "status": "A",
+      "path": "console/moduletools/scaffold/render_runtime_test.go",
+      "sha256": "d865e6170454c31a2910867bf65347b9d73c7c7582a03c16e172449bd9c18950",
+      "mode": "0o644"
+    },
+    {
+      "status": "A",
+      "path": "console/moduletools/scaffold/render_schema2_test.go",
+      "sha256": "27f1e73602faf78a415ebd722bdb4adaad45649e6b33246f4ddf242835e1a86b",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/standalone/README.md.tmpl",
+      "sha256": "0fd14e0f163c921338a5952e83a92f8ce5fcd9f46157f75c41aa9ca42c67aa53",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/templates/README.md.tmpl",
+      "sha256": "9913fafe3f2db2f6eadd9b50e9faa89052a6a15f8d52efb91807b69312a539d9",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/templates/console/permissions.go.tmpl",
+      "sha256": "0c58b6c4b4659d260e5aae7cd757b695f8ba048cb503b49592e0177afe2da911",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/templates/database/migrations/tenant/items.go.tmpl",
+      "sha256": "2ee08ac53b94f89aa029aae057d73cf77e935875bc441f0e528e2722803d67a1",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/templates/module.go.tmpl",
+      "sha256": "e3ac79f30850192aa961ee06e094e3df5ba8d4c583f3d04bdb08c012d0d56032",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/templates/permissions.go.tmpl",
+      "sha256": "a8059ee0c253defe9f0c70ae384148610b69602688ac7353f39f7d06f8c7bb71",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/templates/providers/modulename_provider.go.tmpl",
+      "sha256": "5b391807ad904f47228cdf5a27ba7a200a9bedf888ceb4bb067d965d0319aefd",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/templates/resources/lang/en.json.tmpl",
+      "sha256": "ad3734aeafa870b57c688cb8ec192ef842c1336800ef146690f2d9ee7751ae60",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/templates/resources/lang/fr.json.tmpl",
+      "sha256": "c657ec84198ba14261008991aa8c9b9166d4d000dd450768486fbe54f7485666",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/templates/routes/web.go.tmpl",
+      "sha256": "96b1dcfa681d1cb2c2666869f4be216ab54b7c46b0b723127889dfc6f5531cf9",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/scaffold/testdata/inventory.golden.json",
+      "sha256": "fec47b10096cd69b01037e9e48275523cb3d672750f71c4d1577836cad9f8c21",
+      "mode": "0o644"
+    },
+    {
+      "status": "M",
+      "path": "internal/corecompat/range.go",
+      "sha256": "d9372e1ebddbfba85539945f3fde39c29399bad6f14ac84017bfd947d6ff189e",
+      "mode": "0o644"
+    }
+  ]
+}

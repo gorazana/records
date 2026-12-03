@@ -1,0 +1,548 @@
+[
+  {
+    "command": "cli-full-attempt",
+    "exit": 1,
+    "events": {
+      "pass": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "corecompat",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 4,
+        "subtests": 0,
+        "total": 4
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "facade-baseline-red",
+    "exit": 1,
+    "events": {
+      "pass": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "fail": {
+        "top_level": 1,
+        "subtests": 0,
+        "total": 1
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "focused-vet",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "freeze-render-race",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 10,
+        "subtests": 18,
+        "total": 28
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "freeze-render",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 10,
+        "subtests": 18,
+        "total": 28
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "freeze-vet",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "freeze-writer",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 6,
+        "subtests": 25,
+        "total": 31
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "generated-dependencies-attempt",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "permission-label-golden-update",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 1,
+        "subtests": 0,
+        "total": 1
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "permission-label-red",
+    "exit": 1,
+    "events": {
+      "pass": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "fail": {
+        "top_level": 1,
+        "subtests": 0,
+        "total": 1
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "render-behavior-red",
+    "exit": 1,
+    "events": {
+      "pass": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "fail": {
+        "top_level": 1,
+        "subtests": 5,
+        "total": 6
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "render-final",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 8,
+        "subtests": 15,
+        "total": 23
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "render-golden-red",
+    "exit": 1,
+    "events": {
+      "pass": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "fail": {
+        "top_level": 1,
+        "subtests": 0,
+        "total": 1
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "render-golden-update",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 1,
+        "subtests": 0,
+        "total": 1
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "render-green",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 1,
+        "subtests": 5,
+        "total": 6
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "render-race",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 8,
+        "subtests": 15,
+        "total": 23
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "render-red",
+    "exit": 1,
+    "events": {
+      "pass": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "render-runtime-attempt",
+    "exit": 1,
+    "events": {
+      "pass": {
+        "top_level": 2,
+        "subtests": 7,
+        "total": 9
+      },
+      "fail": {
+        "top_level": 1,
+        "subtests": 0,
+        "total": 1
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "render-runtime-green",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 3,
+        "subtests": 7,
+        "total": 10
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "reviewed-render-race",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 10,
+        "subtests": 18,
+        "total": 28
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "reviewed-render-vet",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "reviewed-render",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 10,
+        "subtests": 18,
+        "total": 28
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "scaffold-full-attempt",
+    "exit": 1,
+    "events": {
+      "pass": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "standalone-writer-facades-race",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 6,
+        "subtests": 25,
+        "total": 31
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  },
+  {
+    "command": "standalone-writer-facades",
+    "exit": 0,
+    "events": {
+      "pass": {
+        "top_level": 6,
+        "subtests": 25,
+        "total": 31
+      },
+      "fail": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      },
+      "skip": {
+        "top_level": 0,
+        "subtests": 0,
+        "total": 0
+      }
+    }
+  }
+]

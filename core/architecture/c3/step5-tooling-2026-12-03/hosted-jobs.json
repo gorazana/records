@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "repository": "gorazana/core",
+  "event": "pull_request",
+  "qualification": "Exact-head queries. Job skips do not count as successful Windows/release gates. Source-qualified pre-integration snapshots, including failures.",
+  "sources": [
+    {
+      "pr": 80,
+      "sha": "10e1ff849bfafc3a34d4a9bc13310c174aa0a93f",
+      "pr_url": "https://github.com/gorazana/core/pull/80",
+      "runs": [
+        {
+          "id": 47110953036,
+          "record": "hosted/run-47110953036.json"
+        },
+        {
+          "id": 47110953040,
+          "record": "hosted/run-47110953040.json"
+        }
+      ]
+    },
+    {
+      "pr": 84,
+      "sha": "6d1bdde8fd5f2c2473c4dba0c791267f43de271c",
+      "pr_url": "https://github.com/gorazana/core/pull/84",
+      "runs": [
+        {
+          "id": 47090351005,
+          "record": "hosted/run-47090351005.json"
+        },
+        {
+          "id": 47090350828,
+          "record": "hosted/run-47090350828.json"
+        }
+      ]
+    },
+    {
+      "pr": 85,
+      "sha": "3241ea72b4f0b24df37b40757d54cd2186e990cb",
+      "pr_url": "https://github.com/gorazana/core/pull/85",
+      "runs": [
+        {
+          "id": 47090516565,
+          "record": "hosted/run-47090516565.json"
+        }
+      ]
+    },
+    {
+      "pr": 86,
+      "sha": "b4ee7621da8c61e3febed1ccf9b698adfd04d536",
+      "pr_url": "https://github.com/gorazana/core/pull/86",
+      "runs": [
+        {
+          "id": 47092419166,
+          "record": "hosted/run-47092419166.json"
+        }
+      ]
+    },
+    {
+      "pr": 87,
+      "sha": "7922861cffc022d8518366f9271ab31044ebb11f",
+      "pr_url": "https://github.com/gorazana/core/pull/87",
+      "runs": [
+        {
+          "id": 47094779108,
+          "record": "hosted/run-47094779108.json"
+        },
+        {
+          "id": 47094779115,
+          "record": "hosted/run-47094779115.json"
+        }
+      ]
+    },
+    {
+      "pr": 91,
+      "sha": "ba07823b3a3663f7bebabc10a721603fb5b7ba47",
+      "pr_url": "https://github.com/gorazana/core/pull/91",
+      "runs": [
+        {
+          "id": 47105824414,
+          "record": "hosted/run-47105824414.json"
+        },
+        {
+          "id": 47105824318,
+          "record": "hosted/run-47105824318.json"
+        }
+      ]
+    },
+    {
+      "pr": 92,
+      "sha": "7479e84654f75afa13cefc7b3974fefa026e4c2c",
+      "pr_url": "https://github.com/gorazana/core/pull/92",
+      "runs": [
+        {
+          "id": 47109564949,
+          "record": "hosted/run-47109564949.json"
+        },
+        {
+          "id": 47109564965,
+          "record": "hosted/run-47109564965.json"
+        }
+      ]
+    },
+    {
+      "pr": 93,
+      "sha": "57f7e441fa8e2f69daa0eb223f73d5a1c337ec78",
+      "pr_url": "https://github.com/gorazana/core/pull/93",
+      "runs": [
+        {
+          "id": 47115779091,
+          "record": "hosted/run-47115779091.json"
+        },
+        {
+          "id": 47115779146,
+          "record": "hosted/run-47115779146.json"
+        }
+      ]
+    },
+    {
+      "pr": 94,
+      "sha": "6dc0b787d2dae212de6c531bc526e59b5ad93d1c",
+      "pr_url": "https://github.com/gorazana/core/pull/94",
+      "runs": [
+        {
+          "id": 47115154435,
+          "record": "hosted/run-47115154435.json"
+        }
+      ]
+    },
+    {
+      "pr": 95,
+      "sha": "cc9c51ebfa652dfa28dbfa3a0e5676673a2df281",
+      "pr_url": "https://github.com/gorazana/core/pull/95",
+      "runs": [
+        {
+          "id": 47118260460,
+          "record": "hosted/run-47118260460.json"
+        }
+      ]
+    }
+  ],
+  "no_runs_returned": [
+    {
+      "pr": 82,
+      "sha": "de5dad22f15905dd003d58ce008b57f5176d8778",
+      "query_result": {
+        "workflow_runs": []
+      }
+    }
+  ],
+  "partition": {
+    "original_scratch_path": "step5-hosted-checkpoint.json",
+    "original_bytes": 433861,
+    "original_sha256": "93eadf1f6427b7415953cac4ab86dfe2d0de66f442a8b568fcc06cea6b62abb1",
+    "method": "Each exact run object is retained in its own JSON file. Replace index run references with those objects to reconstruct the original structured snapshot."
+  }
+}

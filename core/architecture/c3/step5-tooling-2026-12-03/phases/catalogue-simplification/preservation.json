@@ -1,0 +1,97 @@
+{
+  "parent": "2e2e3d11fda666212e163db090eb0d9c0a402f11",
+  "adapter_tests_equal_preproposal_after_gofmt": true,
+  "resolver_and_strict_reader_bodies_unchanged": true,
+  "protected_files": [
+    {
+      "path": "console/moduletools/catalogue/hash.go",
+      "sha256": "b0ffd097fd7e2014c990d0d4fb2977fc42f8f36f3909c20f83a2c0643e816e7f",
+      "unchanged": true
+    },
+    {
+      "path": "console/moduletools/catalogue/hash_test.go",
+      "sha256": "9571bac92bc4a0cf9763284d5c97fa53612063bdcd2354c9fc8175ad462a9157",
+      "unchanged": true
+    },
+    {
+      "path": "console/moduletools/catalogue/inventory.go",
+      "sha256": "3e557c38cb7402fb7be9981ad257ca8c0592e4b12bc48567ce4fcabae57167ea",
+      "unchanged": true
+    },
+    {
+      "path": "console/moduletools/catalogue/inventory_test.go",
+      "sha256": "0d988a944f58f4fa963b50a9afd5f7520fe6209712f4c652f5c2c24f1d3f7d5d",
+      "unchanged": true
+    },
+    {
+      "path": "console/moduletools/catalogue/inventory_activation.go",
+      "sha256": "100c7dc0f9368d1dd576265d88762d325cd341269ea8893f9f7663744e32ed04",
+      "unchanged": true
+    },
+    {
+      "path": "console/moduletools/catalogue/inventory_activation_test.go",
+      "sha256": "c41a08ec73d5f8a97bbd942e2d770578c79197cd0ae7d4298208281126e5f849",
+      "unchanged": true
+    },
+    {
+      "path": "console/moduletools/catalogue/source_declarations_test.go",
+      "sha256": "266a9fde631a0a2a4f15d00ff48669f91d1e753ffb76c5512aa0bfa20400d8e3",
+      "unchanged": true
+    },
+    {
+      "path": "console/moduletools/catalogue/source_resolution_test.go",
+      "sha256": "926453015a094976c0dbc60414a1a7f31673c321874fa6371cbd3aefc2ada395",
+      "unchanged": true
+    },
+    {
+      "path": "console/moduletools/catalogue/declared_checks_test.go",
+      "sha256": "683f35f22519cdc9cf5722c234203234ebfd5f589b024d96bd862ab1f859deff",
+      "unchanged": true
+    },
+    {
+      "path": "console/moduletools/catalogue/check_source.go",
+      "sha256": "15e494a6f74427faae5debe0e84ea894a46fdcf632a1bd6a2464ccc2c15ec134",
+      "unchanged": true
+    },
+    {
+      "path": "console/moduletools/catalogue/index.go",
+      "sha256": "3d92ac95d72a46974b49357d7a6766111f2e2377c8645a4e29034bc68d9280ef",
+      "unchanged": true
+    },
+    {
+      "path": "stubs/scripts/module-discovery.mjs",
+      "sha256": "73c670589abaf6cdfee7ebb19cba9092980859b793ae49ee5a0f42919fb3ef28",
+      "unchanged": true
+    },
+    {
+      "path": "stubs/bootstrap/package_paths.generated.go.stub",
+      "sha256": "a3d9bdf102b8931a062f763a15c49a421ee6e0744f83d6ebf829c2c195bf0930",
+      "unchanged": true
+    },
+    {
+      "path": "stubs/bootstrap/modules.go.stub",
+      "sha256": "bcbde73b12c5394d2508803b40eb84f6b83a87d1d3d4abe21cd56742f8e75134",
+      "unchanged": true
+    },
+    {
+      "path": "providers/module.go",
+      "sha256": "db58684dcc881384c9489781c9ced1e29cd9acd4624fb2b0643f6de4da5f0760",
+      "unchanged": true
+    },
+    {
+      "path": "internal/upgradepkg/rules/v0.7.0.json",
+      "sha256": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80",
+      "unchanged": true
+    },
+    {
+      "path": "go.mod",
+      "sha256": "505afa412c7d1b876b716c954d50f10bfe2d324b3935d8dc57e5a951278dc149",
+      "unchanged": true
+    },
+    {
+      "path": "go.sum",
+      "sha256": "7ebc64c7288ce5b197da620fa09f55b149c2b64280c7fef0040fef1a0bd77497",
+      "unchanged": true
+    }
+  ]
+}

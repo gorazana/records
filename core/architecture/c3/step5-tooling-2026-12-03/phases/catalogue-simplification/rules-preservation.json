@@ -1,0 +1,11 @@
+{
+  "parent": "2e2e3d11fda666212e163db090eb0d9c0a402f11",
+  "before_count": 126,
+  "after_count": 124,
+  "removed_ids": [
+    "v0.8.0-schema2-catalogue-module-catalogue-commands",
+    "v0.8.0-schema2-catalogue-run"
+  ],
+  "all_remaining_rule_objects_equal": true,
+  "changelog_only_matching_two_lines_removed": true
+}

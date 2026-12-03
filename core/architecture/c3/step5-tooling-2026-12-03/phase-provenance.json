@@ -1,0 +1,149 @@
+[
+  {
+    "record": "hosted-excerpts.json",
+    "original_scratch_path": "step5-hosted-excerpts.json",
+    "bytes": 31315,
+    "sha256": "0d68ae9186a104b91493cb741ff646b207a527a48e3b7f0c4e776b66488ecd6d",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/integration-upgrader.json",
+    "original_scratch_path": "integration-upgrade-evidence.json",
+    "bytes": 12704,
+    "sha256": "04238075ac756683cb8f4592370775421d727121ab6a494f5b5d650f89bdd8e8",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/typed-capability-upgrader.json",
+    "original_scratch_path": "upgrade-typed-api-guidance-evidence.json",
+    "bytes": 5792,
+    "sha256": "61b63ce8fee40e097f472e9ad99fd905eb271d72840471783da4e8e312b1c41d",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/ui-inputs.json",
+    "original_scratch_path": "ui-step5-inputs-evidence.json",
+    "bytes": 4417,
+    "sha256": "11fbc87fe362fa4522cdcd3cfc99af322344052330a3a5de3d4045520366f5cb",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/ui-real-compiler.json",
+    "original_scratch_path": "ui-generated-contract-proof/evidence/result.json",
+    "bytes": 9041,
+    "sha256": "d9241890e7923cf52c822f4b85c6b9e1f1387ac66f97c025e64ec245039680e1",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/bootstrap-maps-initial.json",
+    "original_scratch_path": "bootstrap-runtime-evidence.json",
+    "bytes": 17330,
+    "sha256": "8c46ca8b5037d796cbc9848870407cfbd0301e1569298e2430c6c2ac11c1cdf9",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/bootstrap-map-ancestor-correction.json",
+    "original_scratch_path": "bootstrap-ancestor-evidence.json",
+    "bytes": 4324,
+    "sha256": "63afe1141b3eaf27c015f2f07c1a1d5fd706ea8a74d595cf33e8dcc598fbfa5b",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-map-reader-withdrawn.json",
+    "original_scratch_path": "bootstrap-sources-evidence.json",
+    "bytes": 8982,
+    "sha256": "312e72b3271201aad8ebdf119990910bd5e86a33b5572238bbfefcafa5cc4cfa",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/scaffold-source.json",
+    "original_scratch_path": "scaffold-step5-20261203/source-state.json",
+    "bytes": 5956,
+    "sha256": "8ea0a5169375c31bc4df988703877c941fbdf524d577d5078e4669d42dfdf117",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/scaffold-results.json",
+    "original_scratch_path": "scaffold-step5-20261203/results.json",
+    "bytes": 9251,
+    "sha256": "ba78ea488c8549fe2212e581ec049f49a60c4527ee4d01045a5afde314f4cbd9",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/scaffold-commands.json",
+    "original_scratch_path": "scaffold-step5-20261203/commands.json",
+    "bytes": 2898,
+    "sha256": "6fd03fc53a6fc0c3544a6bc60466576a52418d4ddfcc0e2df6c370bc9ee62791",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/scaffold-review.md",
+    "original_scratch_path": "scaffold-step5-20261203/review.md",
+    "bytes": 1469,
+    "sha256": "a859a91ae120c473469542d8abb7d6d62c3d9514d7db041bf592ef8cad2c22ac",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/routes-source.json",
+    "original_scratch_path": "routes-publication-20261203/source-state.json",
+    "bytes": 1601,
+    "sha256": "da3402e94a359dd82741d419f9c9ff2f28183a7af8d34c19f7d5bba580c01c11",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/routes-results.json",
+    "original_scratch_path": "routes-publication-20261203/results.json",
+    "bytes": 1823,
+    "sha256": "fc3b9bdd5ec7699592a89d3d5be18b09c1982d5bb09121a796ce4d9d8b99b269",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/routes-commands.json",
+    "original_scratch_path": "routes-publication-20261203/commands.json",
+    "bytes": 1047,
+    "sha256": "9e1b0933e488779f4f522b6947d0969603a25992d8b7814839ac817c6cbc6d82",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/ci-format-controls.json",
+    "original_scratch_path": "ci-format-20261203/results.json",
+    "bytes": 942,
+    "sha256": "d2370fbce5479236fa18766a0d878bcab916b7b33cecd6e5770e62dde727000f",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/ci-format-command.sh.txt",
+    "original_scratch_path": "ci-format-20261203/check-format.sh",
+    "bytes": 763,
+    "sha256": "fdcbd134ce93f86c2dc383d7d5a222d7b05475f60b2e189ac6db69e39a1031b1",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "review-only-bootstrap/status.json",
+    "original_scratch_path": "bootstrap-runtime-proposal/status.json",
+    "bytes": 1505,
+    "sha256": "b0518d9c0699989a21035ab3d5f3d9d3dc4da8b9b08107e08c92570b07187efa",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "review-only-bootstrap/app.go.stub.txt",
+    "original_scratch_path": "bootstrap-runtime-proposal/app.go.stub",
+    "bytes": 5281,
+    "sha256": "7165ea86b7fb72d063ff777ecfc1361301494c79aa680971d4192a371f9f254c",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "review-only-bootstrap/providers.go.stub.txt",
+    "original_scratch_path": "bootstrap-runtime-proposal/providers.go.stub",
+    "bytes": 1966,
+    "sha256": "b685087e64547730f4a788e7488de2705679eace06ad13b3cd175323c5405244",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "review-only-bootstrap/middleware.go.stub.txt",
+    "original_scratch_path": "bootstrap-runtime-proposal/middleware.go.stub",
+    "bytes": 531,
+    "sha256": "aad4a9bf18431f66f53923a3dcca0141a65ec6a637a786793330b6036acd82a6",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "source": "b680cbe07ad24b3ab8cc4208e1579045350acf35",
+  "tree": "a54f885d95b138ca8793e21d9294066023d96bd6",
+  "parent": "09a875d45593da6a8ce924ee69656057e11574ce",
+  "ui_source": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+  "verified_go_version": "v0.1.1-0.20261203112914-e2122ccec4b2",
+  "runs": [
+    {
+      "phase": "hook_review_red",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/logs/ui-host-hook-review-red.jsonl",
+      "sha256": "8908c20408270b996c92b5e5756f91d916879e1450f2670a52c726ec71684b85",
+      "bytes": 35169,
+      "named_events": {
+        "pass": 16,
+        "fail": 10
+      },
+      "failed_tests": [
+        "TestHostConfigurationRejectsUnprovedApplicationHooks/escaped_app",
+        "TestHostConfigurationRejectsUnprovedApplicationHooks/import_alias",
+        "TestHostConfigurationRejectsUnprovedApplicationHooks",
+        "TestHostReviewParenthesizedUIIsNotDuplicated",
+        "TestHostReviewRejectsConfigureUIShadow/named_result",
+        "TestHostReviewRejectsConfigureUIShadow/local_type",
+        "TestHostReviewRejectsConfigureUIShadow",
+        "TestHostReviewRejectsOtherAppWrites/captured_assignment",
+        "TestHostReviewRejectsOtherAppWrites/range_assignment",
+        "TestHostReviewRejectsOtherAppWrites"
+      ]
+    },
+    {
+      "phase": "hook_review_green",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/logs/ui-host-hook-review-green.jsonl",
+      "sha256": "79da0642b6997bacd796377a34b9341fe35d90df5972170f880416a918006a25",
+      "bytes": 22056,
+      "named_events": {
+        "pass": 26
+      },
+      "failed_tests": []
+    },
+    {
+      "phase": "focused_with_real_node",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/logs/ui-source-hook-node-green.jsonl",
+      "sha256": "2d38f1538411fa6de6e94fa18bf8db704e241680726dc00e21a866b96da2f9c6",
+      "bytes": 28778,
+      "named_events": {
+        "pass": 32
+      },
+      "failed_tests": []
+    },
+    {
+      "phase": "final_complete_package",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/logs/ui-step5-final-full.jsonl",
+      "sha256": "01ae45e339ba4996aca228349e07c57c20673ff45dfcc3e6a765077e4be1c921",
+      "bytes": 115575,
+      "named_events": {
+        "pass": 105,
+        "fail": 20
+      },
+      "failed_tests": [
+        "TestManagedUILockCannotDropOwnedFiles",
+        "TestUsePreservesCompatibleCorePatch",
+        "TestUseNormalizesOnlyLocalCorePlaceholder",
+        "TestUsePreservesCorepackManagerIntegrityDeclaration",
+        "TestUsePreservesEvolvingModuleTypeScriptPaths",
+        "TestGeneratedHostSynchronizesBothMessageStores",
+        "TestRenderHostPreservesBootstrapAndProducesCodegen",
+        "TestGeneratedHostRunsRealBootstrapWithoutStorage",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication/current",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication/v0.7.0",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication",
+        "TestUseStagesOneManagerAndIsIdempotent/npm",
+        "TestUseStagesOneManagerAndIsIdempotent/pnpm",
+        "TestUseStagesOneManagerAndIsIdempotent",
+        "TestUseFailureLeavesAppAndDependencyLocksIntact",
+        "TestUseRefusesIdentityChangedByBuildScript",
+        "TestVerifiedGeneratedWireRequiresIdentityHashAndMarker",
+        "TestRegenerationScriptValidatesOwnedToolAndRecordedManager/npm",
+        "TestRegenerationScriptValidatesOwnedToolAndRecordedManager/pnpm",
+        "TestRegenerationScriptValidatesOwnedToolAndRecordedManager"
+      ]
+    }
+  ],
+  "limitations": [
+    "The focused normal suite uses actual Node 22.23.5 and Go 1.26.11. No whole-package or race pass is claimed.",
+    "Final complete package is FAIL at the unchanged old bootstrap hook. Its versioned v0.7.0 leg remains explicitly pending coherent target replacement.",
+    "Generator APIs were independently reviewed against published Core #74/#64; no generated-app run or Windows acceptance is inferred."
+  ],
+  "review": {
+    "unchanged_probe_sha256": "1e5620b698cb3124b06758a8cf0a7bfcd3c503344036ec324490545cfa80c355",
+    "fixed_host_sha256": "b8c39d65366c11169b6fb8790da3166bfafb4daafe4e6f98d5a509ca5a536a86",
+    "independent_probe_passes": 7,
+    "result": "No remaining actionable finding in the bounded hook/route API review"
+  },
+  "verification": [
+    "Focused package vet exit 0",
+    "Pinned Staticcheck ./internal/appui exit 0",
+    "git diff --check exit 0"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "cwd": "core-schema2-newpackage",
+  "toolchain": "Go 1.26.11; Node 22.23.5; existing task environment",
+  "commands": {
+    "reviewed-render": "go test -count=1 -json console/moduletools/scaffold/render.go console/moduletools/scaffold/render_schema2_test.go console/moduletools/scaffold/render_runtime_test.go",
+    "reviewed-render-race": "go test -race -count=1 -json console/moduletools/scaffold/render.go console/moduletools/scaffold/render_schema2_test.go console/moduletools/scaffold/render_runtime_test.go",
+    "reviewed-render-vet": "go vet console/moduletools/scaffold/render.go console/moduletools/scaffold/render_schema2_test.go console/moduletools/scaffold/render_runtime_test.go",
+    "freeze-writer": "go test -count=1 -json cmd/gorazana/package_facades.go cmd/gorazana/package_facades_test.go cmd/gorazana/newpackage_manifest.go cmd/gorazana/newpackage_manifest_schema2_test.go",
+    "standalone-writer-facades-race": "go test -race -count=1 -json cmd/gorazana/package_facades.go cmd/gorazana/package_facades_test.go cmd/gorazana/newpackage_manifest.go cmd/gorazana/newpackage_manifest_schema2_test.go",
+    "freeze-vet": "go vet console/moduletools/scaffold/render.go console/moduletools/scaffold/render_schema2_test.go console/moduletools/scaffold/render_runtime_test.go && go vet cmd/gorazana/package_facades.go cmd/gorazana/package_facades_test.go cmd/gorazana/newpackage_manifest.go cmd/gorazana/newpackage_manifest_schema2_test.go && go vet ./internal/corecompat",
+    "corecompat": "go test -count=1 -json ./internal/corecompat",
+    "scaffold-full-attempt": "go test -count=1 -json ./console/moduletools/scaffold",
+    "cli-full-attempt": "go test -count=1 -json ./cmd/gorazana -run 'TestNewPackage|TestPackageManifest|TestPackageCoreVersion|TestStandalonePackageManifest|TestGeneratedPackageAcceptsEitherPublishedSecurityProvider'",
+    "permission-label-red": "go test -count=1 -json -run '^TestRenderedPlainPackageCompilesAndRegistersTypedContributions$' console/moduletools/scaffold/render.go console/moduletools/scaffold/render_schema2_test.go console/moduletools/scaffold/render_runtime_test.go",
+    "render-golden-red": "go test -count=1 -json -run '^TestRenderGolden$' console/moduletools/scaffold/render.go console/moduletools/scaffold/render_schema2_test.go console/moduletools/scaffold/render_runtime_test.go",
+    "permission-label-golden-update": "UPDATE_GOLDEN=1 go test -count=1 -json -run '^TestRenderGolden$' console/moduletools/scaffold/render.go console/moduletools/scaffold/render_schema2_test.go console/moduletools/scaffold/render_runtime_test.go",
+    "facade-baseline-red": "go test -count=1 -json <evidence>/facade-baseline-red/package_facades.go <evidence>/facade-baseline-red/package_facades_test.go"
+  },
+  "nested": "The render runtime tests invoke go test -count=1 normally. The outer -race flag is not forwarded to those subprocesses."
+}

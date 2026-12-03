@@ -1,0 +1,149 @@
+package bootstrap
+
+import (
+	"fmt"
+	"os"
+
+	contractsfoundation "github.com/goravel/framework/contracts/foundation"
+	contractsconfiguration "github.com/goravel/framework/contracts/foundation/configuration"
+	"github.com/goravel/framework/foundation"
+	"github.com/goravel/framework/support/path"
+
+	"github.com/gorazana/core/console"
+	"github.com/gorazana/core/console/moduletools/setup"
+	coredatabase "github.com/gorazana/core/database"
+	"github.com/gorazana/core/http/pipeline"
+	"github.com/gorazana/core/module"
+	"github.com/gorazana/core/target"
+	"github.com/gorazana/core/uihttp"
+	"starter/app/facades"
+	"starter/config"
+)
+
+func Boot() contractsfoundation.Application { return Setup().Create() }
+
+// Setup exposes the configured builder for process-specific runner selection.
+func Setup() contractsfoundation.ApplicationBuilder {
+	return SetupFor(target.Options{})
+}
+
+// SetupFor configures an explicitly selected entry point before providers and
+// runners are created. Its zero options preserve ordinary web startup. Client
+// targets open a remote application and must not create a local backend.
+func SetupFor(options target.Options) contractsfoundation.ApplicationBuilder {
+	if err := options.Validate(); err != nil {
+		panic(err)
+	}
+	if options.Mode == target.Client {
+		panic("client target must not create the local application")
+	}
+	registry := module.NewRegistry(Modules()...)
+	var app contractsfoundation.Application
+	builder := foundation.Setup().
+		WithConfig(config.Boot).
+		WithRouting(func() {
+			for _, register := range pipeline.Routes.All(registry) {
+				register(app.MakeRoute())
+			}
+		}).
+		WithCallback(func() {
+			if err := registry.Finalize(); err != nil {
+				panic(err)
+			}
+			if err := uihttp.Finalize(app); err != nil {
+				panic(err)
+			}
+			refuseProductionCommand()
+		}).
+		WithMiddleware(func(stack contractsconfiguration.Middleware) { Middleware(app, stack) }).
+		WithPaths(func(paths contractsconfiguration.Paths) {
+			paths.
+				App("core").
+				Facades("app/facades").
+				Database("core/database").
+				Migrations("core/database/migrations").
+				Routes("core/routes").
+				Resources("core/resources")
+			if err := options.ApplyPaths(paths); err != nil {
+				panic(err)
+			}
+		}).
+		WithProviders(func() []contractsfoundation.ServiceProvider {
+			app = facades.App()
+			module.Bind(app, registry)
+			if err := configureFor(app); err != nil {
+				panic(err)
+			}
+			if err := options.ApplyConfiguration(app.MakeConfig()); err != nil {
+				panic(err)
+			}
+			prepareSQLite()
+			return append(frameworkProviders(), registry.Providers(app.MakeConfig())...)
+		}).
+		WithCommandsFilter(CommandsFilter)
+	if !options.IsWeb() {
+		builder.WithRunners(func() []contractsfoundation.Runner {
+			runners, err := target.JobRunners(facades.App())
+			if err != nil {
+				panic(err)
+			}
+			return runners
+		})
+	}
+	return builder
+}
+
+// configureFor is the explicit application hook for managed UI setup.
+// BLOCKED REVIEW PROPOSAL: the final body must preserve configurer write
+// attribution, sensitive-key timing and retired/purged registration after the
+// recorded architecture rulings. No replacement for those behaviors is chosen.
+func configureFor(app contractsfoundation.Application) error {
+	return nil
+}
+
+// prepareSQLite gives the configured SQLite database its directory before the
+// database provider opens it, so a fresh checkout's first command (often
+// key:generate) does not warn "sqlite3: unable to open database file".
+// Failures are left to the driver, whose warning then names the problem.
+// Nothing happens unless SQLite is the default connection.
+func prepareSQLite() {
+	config := facades.Config()
+	database := coredatabase.DefaultSQLiteDatabase(func(key string) string { return config.GetString(key) })
+	if database == "" {
+		return
+	}
+	_, _ = coredatabase.PrepareSQLite(database, config.GetString("app.env"), setup.FreshCheckout(path.Base()))
+}
+
+// CommandsFilter keeps every Artisan command outside production. With
+// APP_ENV=production it keeps only core/console's allowlist and each
+// module's own namespace, so destructive framework commands (migrate:fresh,
+// migrate:reset, migrate:refresh, migrate:rollback, db:wipe, deploy,
+// key:generate, …) are not registered. Goravel runs it once at Build, after
+// WithConfig, so configuration is loaded.
+func CommandsFilter() []string {
+	modules := Modules()
+	names := make([]string, 0, len(modules))
+	for _, m := range modules {
+		names = append(names, m.Manifest().Key)
+	}
+	filter := console.CommandsFilter(facades.Config().GetString("app.env"), names)
+	return console.FreshCheckoutFilter(filter, setup.FreshCheckout(path.Base()))
+}
+
+// GuardArtisan refuses, with APP_ENV=production, an Artisan command the
+// CommandsFilter allowlist excludes. It covers the commands Goravel
+// providers register directly, which WithCommandsFilter cannot remove.
+func GuardArtisan(args []string) error {
+	return console.GuardArtisan(args, CommandsFilter())
+}
+
+// refuseProductionCommand runs in WithCallback, the last step before Goravel
+// runs the Artisan command in os.Args (framework foundation/application.go
+// Build: configureCallback, then bootArtisan).
+func refuseProductionCommand() {
+	if err := GuardArtisan(os.Args); err != nil {
+		fmt.Fprintln(os.Stderr, err)
+		os.Exit(1)
+	}
+}

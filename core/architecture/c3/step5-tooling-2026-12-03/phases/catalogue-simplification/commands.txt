@@ -1,0 +1,19 @@
+Exact working directory: console/moduletools/catalogue within d4db44dcb50997a62add7fb6ff541465e47847f8
+Environment: task c3-env.sh; no environment values archived.
+
+Normal:
+go test -count=1 -json hash.go source_metadata.go check_manifests.go live.go child.go child_unix.go hash_test.go source_declarations_test.go declared_checks_test.go live_test.go declarations_test.go target_sync_test.go source_resolution_test.go
+
+Race:
+go test -race -count=1 -json hash.go source_metadata.go check_manifests.go live.go child.go child_unix.go hash_test.go source_declarations_test.go declared_checks_test.go live_test.go declarations_test.go target_sync_test.go source_resolution_test.go
+
+Vet:
+go vet hash.go source_metadata.go check_manifests.go live.go child.go child_unix.go hash_test.go source_declarations_test.go declared_checks_test.go live_test.go declarations_test.go target_sync_test.go source_resolution_test.go
+
+Staticcheck (existing pinned task binary; version in toolchain.txt):
+staticcheck hash.go source_metadata.go check_manifests.go live.go child.go child_unix.go hash_test.go source_declarations_test.go declared_checks_test.go live_test.go declarations_test.go target_sync_test.go source_resolution_test.go
+
+Formatting/whitespace:
+git diff --check
+
+The canonical-reader test file was intentionally withdrawn with its unused feature. Independent lock/profile JSON helpers in manifest.go are no longer needed by this actual file-list closure; their unchanged full-package integration remains held.

@@ -1,0 +1,206 @@
+{
+  "source": "b680cbe07ad24b3ab8cc4208e1579045350acf35",
+  "source_tree": "a54f885d95b138ca8793e21d9294066023d96bd6",
+  "core_source": "f707e3a1c2d8c59fc9f8a5a530fb0e86d3a7b38a",
+  "core_tree": "b0276422a4f4245c0fd2b91ab8096dd29648bc28",
+  "scope": "Generated contract assertions and emitted wire packages only; controlled nil Setup builder; run() and actual boot are not invoked",
+  "template_sha256": "7682cc8a80d02c138021567d30a68c7645e6cc2016e54da7df87e58779080da7",
+  "rendered_command_sha256": "915b822134152b73ee883195049f3df18a9f380da5deee72ca6e52a0f0a900ae",
+  "assertion_constants": {
+    "generatedHostContractTest": "1d67629d87b945ebcc2107d0c48925c03c914d5e9243d3f5abe839095e4803f3",
+    "generatedHostVariantContractTest": "424c4c799fd9bfc9389a04d507908e4150f2c09a236567a77c4d39e6379dc733",
+    "generatedHostRuntimeTest": "74af4144a3cc99b66ae3520997b2d2cf04fce4f5ef4293072bac0791e7956171",
+    "generatedHostVariantRuntimeTest": "3821d5b6a019247d2779849a8cd182e85cbda834337777c83ee359e02e00710e"
+  },
+  "test_concatenation_sha256": "d0a21895549b4d607fa702f32b9cf9f36e3bbd9c41ecbe88da126fc73235a660",
+  "copied_fixture_sources": [
+    {
+      "source": "internal/appui/testdata/react-go/kit/contract/catalog.go",
+      "copy": "deps/kit/contract/catalog.go",
+      "sha256": "4e53617795a3e0419292fcecc498399a479c890119109509ff3e506a50e7b739"
+    },
+    {
+      "source": "internal/appui/testdata/react-go/kit/contract/fields.go",
+      "copy": "deps/kit/contract/fields.go",
+      "sha256": "4d862bcdf7521858bb94afb0740c8a76fd0c903b18d8b7d914c82b6458de42c6"
+    },
+    {
+      "source": "internal/appui/testdata/react-go/kit/go.mod",
+      "copy": "deps/kit/go.mod",
+      "sha256": "6c5442147585bb04874e4c28f977378a80cd727d3b490af0e00f2b88ba354b33"
+    },
+    {
+      "source": "internal/appui/testdata/react-go/fixture/descriptions.go",
+      "copy": "deps/fixture/descriptions.go",
+      "sha256": "31ad38e40c29747cc5ed8b5233a83e25855b4e23f4ffa2863c74f78a802996eb"
+    },
+    {
+      "source": "internal/appui/testdata/react-go/fixture/go.mod",
+      "copy": "deps/fixture/go.mod",
+      "sha256": "4bb1ca85fcfe0795f8d8875da552754c3f56c627a43c9d6f94e030b975b2d12d"
+    },
+    {
+      "source": "internal/appui/testdata/react-go/fixture/module.go",
+      "copy": "deps/fixture/module.go",
+      "sha256": "2663834c612c11b924485d60abde7d27237e6831d13c5d60820539d51bdf7e5e"
+    },
+    {
+      "source": "internal/appui/testdata/react-go/fixture/module.json",
+      "copy": "deps/fixture/module.json",
+      "sha256": "6abd255df8bf07d53406ef4b6c836e9daa031b0674ad923cea5beac30eb37c2c"
+    },
+    {
+      "source": "internal/appui/testdata/react-go/fixture/records.go",
+      "copy": "deps/fixture/records.go",
+      "sha256": "1591b0bc5cef0cf36cb208f5bd07bb1dfcebcde84531b244cc529f1dfc597b6c"
+    },
+    {
+      "source": "internal/appui/testdata/react-go/fixture/resources/lang/en.json",
+      "copy": "deps/fixture/resources/lang/en.json",
+      "sha256": "df77298d808af662cf4c137657fd0070a1f8fdaccff5ef2271a3ba6af4b84cb4"
+    }
+  ],
+  "input_modules": {
+    "go.mod": "2a48be6676f2a85397202c20c472fac0ef9308e9981bc6a646ffd7927ddbb3ee",
+    "go.sum": "7ebc64c7288ce5b197da620fa09f55b149c2b64280c7fef0040fef1a0bd77497"
+  },
+  "result": "PASS for bounded generated Go contract and wire compilation scope",
+  "tools": {
+    "go": "go version go1.26.11 linux/amd64",
+    "network": "Go proxy and sum database disabled for every compiler command"
+  },
+  "checks": [
+    {
+      "command": "GOPROXY=off GOSUMDB=off go test -mod=mod -count=1 -json ./tools/gorazana-ui",
+      "cwd": "/workspace/scratch/f71682a25aad/c3-work/ui-generated-contract-proof",
+      "exit": 0,
+      "log": "/workspace/scratch/f71682a25aad/c3-work/ui-generated-contract-proof/evidence/go-generated-contracts.jsonl",
+      "sha256": "8911a895707b0578b87a238960e821a6765e81b5b19b071b612bbc5a071b7639",
+      "test_events": {
+        "run": 5,
+        "output": 10,
+        "pass": 5
+      },
+      "package_results": [
+        {
+          "package": "example.test/uiapp/tools/gorazana-ui",
+          "action": "pass",
+          "elapsed": 0.108
+        }
+      ]
+    },
+    {
+      "command": "GOPROXY=off GOSUMDB=off go test -mod=mod -count=1 -json ./internal/uiassets/wire ./react-proof/internal/uiassets/wire ./variant-proof/legacy-default/internal/uiassets/wire ./variant-proof/modern-default/internal/uiassets/wire",
+      "cwd": "/workspace/scratch/f71682a25aad/c3-work/ui-generated-contract-proof",
+      "exit": 0,
+      "log": "/workspace/scratch/f71682a25aad/c3-work/ui-generated-contract-proof/evidence/go-emitted-wires.jsonl",
+      "sha256": "cc5e6981503273c994c1497d598b3025317f43d2a8463c137cefb98dd76eee4c",
+      "test_events": {},
+      "package_results": [
+        {
+          "package": "example.test/uiapp/internal/uiassets/wire",
+          "action": "skip",
+          "elapsed": 0
+        },
+        {
+          "package": "example.test/uiapp/react-proof/internal/uiassets/wire",
+          "action": "skip",
+          "elapsed": 0
+        },
+        {
+          "package": "example.test/uiapp/variant-proof/legacy-default/internal/uiassets/wire",
+          "action": "skip",
+          "elapsed": 0
+        },
+        {
+          "package": "example.test/uiapp/variant-proof/modern-default/internal/uiassets/wire",
+          "action": "skip",
+          "elapsed": 0
+        }
+      ]
+    }
+  ],
+  "generated_artifacts": [
+    {
+      "path": "ui/generated/wire.ts",
+      "sha256": "3b2e0f9e9301a440ea5c96d30fed16fed7c376e48ea2748d83d3b4ec8e420a0b"
+    },
+    {
+      "path": "ui/generated/registry.ts",
+      "sha256": "10d3be3be3fdf4b595248685e73ed878e93f90d04f1bec06130b6f0580f831d5"
+    },
+    {
+      "path": "internal/uiassets/wire/wire_gen.go",
+      "sha256": "571e1201f720c6ace08d62d3292f4ab4287a12726a42ee6a9e41c860125fcc35"
+    },
+    {
+      "path": "fixtures.json",
+      "sha256": "48bab282faa14857f07057f75500ce4d39db732f9a6bfb9d6e2afe44a358c9f6"
+    },
+    {
+      "path": "react-proof/ui/generated/wire.ts",
+      "sha256": "fb2ac1fe9cfd389b45932632a2279b9b372c3cd8dfd2327fa45a2851eac02109"
+    },
+    {
+      "path": "react-proof/ui/generated/registry.ts",
+      "sha256": "8ea3f53a83835832a03964ed805e58b8766296f2ed22e1d64c33b0a914c60ac6"
+    },
+    {
+      "path": "react-proof/internal/uiassets/wire/wire_gen.go",
+      "sha256": "4fc30a1f5f417d2e7dd4c8b6e2b1923a2012775d4d8dec2a5b999d8c595ea228"
+    },
+    {
+      "path": "react-proof/fixtures.json",
+      "sha256": "5d5e89af7ed152bc91e1375845b31b9412fbcdff06167313a86d1d9077227f01"
+    },
+    {
+      "path": "variant-proof/legacy-default/ui/generated/wire.ts",
+      "sha256": "3b2e0f9e9301a440ea5c96d30fed16fed7c376e48ea2748d83d3b4ec8e420a0b"
+    },
+    {
+      "path": "variant-proof/legacy-default/ui/generated/registry.ts",
+      "sha256": "647b23f5ea96004122e4c6aed10eea7f4b873d15676adcd387220862a7ebd1ba"
+    },
+    {
+      "path": "variant-proof/legacy-default/internal/uiassets/wire/wire_gen.go",
+      "sha256": "571e1201f720c6ace08d62d3292f4ab4287a12726a42ee6a9e41c860125fcc35"
+    },
+    {
+      "path": "variant-proof/legacy-default/variant-fixtures.json",
+      "sha256": "67790cc35a5fd74100b5fcdee85b118d7611067ec49dbd332accaf2e01474f16"
+    },
+    {
+      "path": "variant-proof/modern-default/ui/generated/wire.ts",
+      "sha256": "3b2e0f9e9301a440ea5c96d30fed16fed7c376e48ea2748d83d3b4ec8e420a0b"
+    },
+    {
+      "path": "variant-proof/modern-default/ui/generated/registry.ts",
+      "sha256": "dcaeeb1c3dade7625630aa74f77a3a57541b221b8e476f0220567679e7932051"
+    },
+    {
+      "path": "variant-proof/modern-default/internal/uiassets/wire/wire_gen.go",
+      "sha256": "571e1201f720c6ace08d62d3292f4ab4287a12726a42ee6a9e41c860125fcc35"
+    },
+    {
+      "path": "variant-proof/modern-default/variant-fixtures.json",
+      "sha256": "997d92ff02f934c0fb9bbc4171151c341d787112721ede859d63a4b882864670"
+    }
+  ],
+  "selected_modules": {
+    "path": "/workspace/scratch/f71682a25aad/c3-work/ui-generated-contract-proof/evidence/selected-modules.json",
+    "sha256": "49b7eb51d5f54d1a25f08b0db7e046312eac624badc84d7410d80803a9fc16c7"
+  },
+  "source_mutation_checks": {
+    "owned_ui_source_clean": true,
+    "exact_core_source_clean": true,
+    "all_nine_copied_fixture_files_byte_exact": true,
+    "both_requested_assertion_constants_unchanged_except_existing_variants_true_placeholder": true
+  },
+  "limitations": [
+    "Controlled bootstrap returns a nil ApplicationBuilder exactly as the existing isolated test does; Setup, run() and actual application boot are not invoked",
+    "Four wire packages compile successfully but have no test files; their Go JSON skip events are not prerequisite skips and are not added to the five passing test events",
+    "Selected Core is a local replacement at exact published f707e3a source; this is not released-v0.7.0 compatibility or full cohort proof",
+    "No npm/Vite/TypeScript compiler, browser, Windows or full generated-host acceptance claim",
+    "No owned repository source was edited"
+  ]
+}

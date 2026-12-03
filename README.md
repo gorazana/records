@@ -39,6 +39,7 @@ for Gorazana. Production source and current architecture decisions remain in
 
 | Record | Entry point |
 | --- | --- |
+| C3 tooling checkpoint, 3 December 2026 — partial passes; full integration FAIL/PENDING | [Published sources, scoped proofs, exact hosted failures, withdrawn proposals and remaining owner questions](core/architecture/c3/step5-tooling-2026-12-03/README.md) |
 | A4 initial UI/Core integration, 3 December 2026 — FAIL with partial passes | [Separate UI initial/follow-up and Core fixture snapshots, exact job scopes and verified artifact hashes](a4/step5/integration-diagnostics-2026-12-03/README.md) |
 
 ## Core record index

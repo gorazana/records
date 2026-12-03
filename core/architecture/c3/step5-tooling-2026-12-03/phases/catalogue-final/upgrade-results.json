@@ -1,0 +1,100 @@
+{
+  "source": "52c89c003cb4e89fccde439f914e6d243cb2f861",
+  "tree": "0fcc9766631e328d3e8ddb23516fbdb31ad07038",
+  "results": [
+    {
+      "name": "normal",
+      "command": [
+        "go",
+        "test",
+        "-count=1",
+        "-json",
+        "./internal/upgradepkg/..."
+      ],
+      "cwd": ".",
+      "exit": 0,
+      "expected": 0,
+      "events": {
+        "pass": 430
+      },
+      "retained_completed_command_without_rerun": true,
+      "stdout": {
+        "file": "upgrade-normal.jsonl",
+        "sha256": "bca0e9c98dc958ba2044b6fbdddc247b40f8ca4b5abf93b3c8ab6141316a5ba8"
+      },
+      "stderr": {
+        "file": "upgrade-normal.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "race",
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "-count=1",
+        "-json",
+        "./internal/upgradepkg/..."
+      ],
+      "cwd": ".",
+      "exit": 0,
+      "expected": 0,
+      "events": {
+        "pass": 430
+      },
+      "retained_completed_command_without_rerun": true,
+      "stdout": {
+        "file": "upgrade-race.jsonl",
+        "sha256": "20a468635a9bd4b790899dd8ea7c294c172cc9f004b4abcebe2f932671de8c55"
+      },
+      "stderr": {
+        "file": "upgrade-race.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "vet",
+      "command": [
+        "go",
+        "vet",
+        "./internal/upgradepkg/..."
+      ],
+      "cwd": ".",
+      "exit": 0,
+      "expected": 0,
+      "events": {},
+      "retained_completed_command_without_rerun": true,
+      "stdout": {
+        "file": "upgrade-vet.stdout",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "upgrade-vet.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "staticcheck",
+      "command": [
+        "/workspace/scratch/f71682a25aad/c3-work/gopath/bin/staticcheck",
+        "./internal/upgradepkg/..."
+      ],
+      "cwd": ".",
+      "exit": 0,
+      "expected": 0,
+      "events": {},
+      "retained_completed_command_without_rerun": false,
+      "stdout": {
+        "file": "upgrade-staticcheck.stdout",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "upgrade-staticcheck.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "architecture_comparison_base": null,
+  "qualification": "Selected actual file closure or named package only. Outer race does not instrument nested Go tool/application commands. Integration attempts expected to expose remaining cohort compile/load holds."
+}

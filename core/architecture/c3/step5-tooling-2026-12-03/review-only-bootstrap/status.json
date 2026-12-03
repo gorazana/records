@@ -1,0 +1,22 @@
+{
+  "status": "review-only; not installed, committed or claimed runnable",
+  "base": "bb77e507fa0f2e238d7c30a3f079ced73d4f5b6f",
+  "hook": "func configureFor(app contractsfoundation.Application) error",
+  "sequence": [
+    "NewRegistry(Modules()...)",
+    "WithConfig(config.Boot)",
+    "WithProviders: Bind actual app",
+    "configureFor(app) hook; explicit error return",
+    "target options applied before Registry.Providers(actual cfg)",
+    "provider registration and route callbacks",
+    "registry.Finalize() before uihttp.Finalize(app)"
+  ],
+  "blockers": [
+    "ADR21 Registry.Providers is approved but absent from published module API in this exact cohort.",
+    "Existing ConfigWriteClaim-based guard must retain configurer write attribution; no approved final replacement yet (#54 comment7375776032).",
+    "Existing ConfigureLogContext consumes pre-provider sensitive-key metadata; final observe.SensitiveKeys timing versus Goravel first-log sync.Once caching is held (#54 comment7375776032).",
+    "Existing RetiredModules/PurgedTables bootstrap registration has no final consumer contract in the published API. Existing live stub body remains unchanged until that ruling.",
+    "Actual published dependency cohort also has unconverted catalogue, provider and stand-in consumers; this proposal is not a full-application compilation proof."
+  ],
+  "preservation": "Committed app.go, providers.go and middleware.go stubs are unchanged; this proposal makes the pending review concrete only."
+}
