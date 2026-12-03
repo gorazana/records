@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "source": "892939bbd3649be6aeb1dfc85642bd553a94a293",
+  "source_tree": "56f7efc2a221a68817af9a1f558d57435e4b1955",
+  "scope": [
+    "./internal/upgradepkg",
+    "./cmd/gorazana"
+  ],
+  "environment": {
+    "go": "go1.26.11 linux/amd64",
+    "staticcheck": "2026.2.2 (0.8.2)",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=2"
+  },
+  "tests": [
+    {
+      "kind": "normal",
+      "command": "go test -count=1 -json ./internal/upgradepkg ./cmd/gorazana",
+      "exit_code": 0,
+      "start_utc": "2026-12-03T09:23:29.806009605Z",
+      "end_utc": "2026-12-03T09:23:48.872003001Z",
+      "test_and_subtest_events": {
+        "pass": 608,
+        "skip": 4,
+        "fail": 0
+      },
+      "top_level_test_events": {
+        "pass": 130,
+        "skip": 4
+      },
+      "package_outcomes": [
+        {
+          "Time": "2026-12-03T09:23:30.284311423Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/internal/upgradepkg",
+          "Elapsed": 0.478
+        },
+        {
+          "Time": "2026-12-03T09:23:48.872003001Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Elapsed": 16.666
+        }
+      ],
+      "conditional_native_prerequisite_skips": [
+        {
+          "test": "TestNativeManagerRealBuild",
+          "reason": [
+            "native_manager_test.go:148: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+          ]
+        },
+        {
+          "test": "TestNativeManagerRealBuildFailureCleansAdapter",
+          "reason": [
+            "native_manager_test.go:317: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+          ]
+        },
+        {
+          "test": "TestNativeManagerRealDevCleansAdapterOnCancel",
+          "reason": [
+            "native_manager_test.go:333: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+          ]
+        },
+        {
+          "test": "TestNativePackagingRealTaskCancellation",
+          "reason": [
+            "native_packaging_cancel_test.go:24: real task cancellation requires the pinned Wails v3.0.0 CLI"
+          ]
+        }
+      ],
+      "archive": "local-normal.results.jsonl",
+      "original_jsonl": {
+        "filename": "manual-rule-green.jsonl",
+        "bytes": 615251,
+        "sha256": "ea87875366c2c70fccadf9c8b2f542da2e94abaafafde20ab73cc2c125b823ad",
+        "transformation": "archive retains every original pass/fail/skip result event, including package events; repetitive run/output events are omitted"
+      },
+      "real_go_result_events": [
+        {
+          "Time": "2026-12-03T09:23:43.132248439Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Test": "TestUpgradePackageAdvisoryRunsRealVerification/complete",
+          "Elapsed": 0.4
+        },
+        {
+          "Time": "2026-12-03T09:23:43.479906969Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Test": "TestUpgradePackageAdvisoryRunsRealVerification/build",
+          "Elapsed": 0.35
+        },
+        {
+          "Time": "2026-12-03T09:23:43.638759488Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Test": "TestUpgradePackageAdvisoryRunsRealVerification/vet",
+          "Elapsed": 0.16
+        },
+        {
+          "Time": "2026-12-03T09:23:43.934414018Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Test": "TestUpgradePackageAdvisoryRunsRealVerification/test",
+          "Elapsed": 0.3
+        },
+        {
+          "Time": "2026-12-03T09:23:43.934696875Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Test": "TestUpgradePackageAdvisoryRunsRealVerification",
+          "Elapsed": 1.2
+        }
+      ]
+    },
+    {
+      "kind": "race",
+      "command": "go test -race -count=1 -json ./internal/upgradepkg ./cmd/gorazana",
+      "exit_code": 0,
+      "start_utc": "2026-12-03T09:23:30.328749266Z",
+      "end_utc": "2026-12-03T09:24:02.662406013Z",
+      "test_and_subtest_events": {
+        "pass": 608,
+        "skip": 4,
+        "fail": 0
+      },
+      "top_level_test_events": {
+        "pass": 130,
+        "skip": 4
+      },
+      "package_outcomes": [
+        {
+          "Time": "2026-12-03T09:23:31.764038678Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/internal/upgradepkg",
+          "Elapsed": 1.435
+        },
+        {
+          "Time": "2026-12-03T09:24:02.662406013Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Elapsed": 19.191
+        }
+      ],
+      "conditional_native_prerequisite_skips": [
+        {
+          "test": "TestNativeManagerRealBuild",
+          "reason": [
+            "native_manager_test.go:148: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+          ]
+        },
+        {
+          "test": "TestNativeManagerRealBuildFailureCleansAdapter",
+          "reason": [
+            "native_manager_test.go:317: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+          ]
+        },
+        {
+          "test": "TestNativeManagerRealDevCleansAdapterOnCancel",
+          "reason": [
+            "native_manager_test.go:333: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+          ]
+        },
+        {
+          "test": "TestNativePackagingRealTaskCancellation",
+          "reason": [
+            "native_packaging_cancel_test.go:24: real task cancellation requires the pinned Wails v3.0.0 CLI"
+          ]
+        }
+      ],
+      "archive": "local-race.results.jsonl",
+      "original_jsonl": {
+        "filename": "manual-rule-race.jsonl",
+        "bytes": 615254,
+        "sha256": "4b700770271c53dbe050c90b2226abe8a7da22ad2a09a493d3d3a153091d3d33",
+        "transformation": "archive retains every original pass/fail/skip result event, including package events; repetitive run/output events are omitted"
+      },
+      "real_go_result_events": [
+        {
+          "Time": "2026-12-03T09:23:56.31453192Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Test": "TestUpgradePackageAdvisoryRunsRealVerification/complete",
+          "Elapsed": 0.3
+        },
+        {
+          "Time": "2026-12-03T09:23:56.591518073Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Test": "TestUpgradePackageAdvisoryRunsRealVerification/build",
+          "Elapsed": 0.28
+        },
+        {
+          "Time": "2026-12-03T09:23:56.736238604Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Test": "TestUpgradePackageAdvisoryRunsRealVerification/vet",
+          "Elapsed": 0.14
+        },
+        {
+          "Time": "2026-12-03T09:23:57.035245768Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Test": "TestUpgradePackageAdvisoryRunsRealVerification/test",
+          "Elapsed": 0.3
+        },
+        {
+          "Time": "2026-12-03T09:23:57.035569136Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Test": "TestUpgradePackageAdvisoryRunsRealVerification",
+          "Elapsed": 1.04
+        }
+      ]
+    }
+  ],
+  "red": {
+    "phase": "new tests in the pre-implementation worktree; this is not an extra committed revision",
+    "expected_exit_code": 1,
+    "observed_exit_code": 1,
+    "archive": "manual-rule-red.log",
+    "sha256": "12d23aa824c2bd7b160cc02ebe6cbb9e29fc2cf1bbd41d5ddcb742f1f87772fc",
+    "bytes": 18870,
+    "observed_failures": [
+      "--- FAIL: TestManualRuleCatalogAcceptsNonremovalChanges (0.00s)",
+      "--- FAIL: TestManualRuleReportsExactImportsWithoutEditing (0.00s)",
+      "--- FAIL: TestManualRulePreservesEveryChangeAndStableOrdering (0.00s)",
+      "--- FAIL: TestManualRuleLocationFollowsAutomaticRewrite (0.00s)",
+      "--- FAIL: TestSameSymbolBlockingRulesAreNotOverwritten (0.00s)",
+      "--- FAIL: TestCapabilityVersionReleaseEvidence (0.00s)",
+      "--- FAIL: TestUpgradePackageAdvisoryRunsRealVerification (0.82s)"
+    ],
+    "reproduction_selector": "go test -count=1 -v ./internal/upgradepkg ./cmd/gorazana -run '^(TestManualRule|TestSameSymbol|TestRepeatedCall|TestCapabilityVersion|TestUpgradePackageAdvisory)'",
+    "producer_command_capture": "The saved RED output does not contain its shell command; the selector is supplied for reproduction rather than claimed as a captured command."
+  },
+  "independent_review": {
+    "reviewer": "/root/checker_review",
+    "result": "PASS; no actionable finding",
+    "evidence_type": "independent local source review and tool transcript, reconfirmed by reviewer on 2026-12-03; not a GitHub approval",
+    "commands": [
+      {
+        "command": "go test -count=1 ./internal/upgradepkg -run '^(TestManualRule|TestSameSymbol|TestRepeatedCall|TestCapabilityVersion)'",
+        "exit_code": 0
+      },
+      {
+        "command": "go test -count=1 ./cmd/gorazana -run '^TestUpgradePackageAdvisoryRunsRealVerification$'",
+        "exit_code": 0
+      },
+      {
+        "command": "git diff --check",
+        "exit_code": 0
+      },
+      {
+        "command": "git diff --exit-code -- testing/archtest internal/upgradepkg/rules/v0.7.0.json",
+        "exit_code": 0
+      }
+    ],
+    "reviewed_files": 8,
+    "scope": "manual exact-import guidance, unchanged caller bytes, blocking removals, duplicate rewrite prevention, recomputed locations, real build/vet/test failure and retry behavior",
+    "separate_saved_log": null,
+    "claims_full_race_or_architecture_rerun": false
+  },
+  "focused_static_checks": [
+    {
+      "command": "go vet ./internal/upgradepkg ./cmd/gorazana",
+      "exit_code": 0,
+      "output": "",
+      "freshly_rechecked_at_utc": "2026-12-03T09:55:47Z"
+    },
+    {
+      "command": "staticcheck ./internal/upgradepkg ./cmd/gorazana",
+      "exit_code": 0,
+      "output": "",
+      "freshly_rechecked_at_utc": "2026-12-03T09:55:47Z"
+    }
+  ],
+  "architecture": {
+    "command": "go test -count=1 -v ./testing/archtest/...",
+    "exit_code": 0,
+    "findings": 2371,
+    "baseline_records": 3124,
+    "new_records_including_advisory": 0,
+    "baseline_or_allow_growth": false,
+    "archive": "architecture-audit.txt",
+    "original_log": {
+      "filename": "manual-rule-architecture.log",
+      "bytes": 82773,
+      "sha256": "fe8167bc551bb53502609f54c6d01c0d6abe9866c6e44b547c1ac7981c2b112b"
+    },
+    "transformation": "exact TestCore output and final package result; unrelated checker unit-test progress is omitted"
+  },
+  "real_go_acceptance": {
+    "test": "TestUpgradePackageAdvisoryRunsRealVerification",
+    "source_url": "https://github.com/gorazana/core/blob/892939bbd3649be6aeb1dfc85642bd553a94a293/cmd/gorazana/upgradepackage_manual_test.go",
+    "toolchain_assertion": "real exec.LookPath(go) executable must report go1.26.11",
+    "dependency_source": "temporary local file GOPROXY containing a minimal target Core API fixture; isolated module cache; GOSUMDB=off and GOVCS=*:off",
+    "scope_limit": "real Go processes verify CLI completion behavior; the proxy module is a synthetic target API fixture, not a published Core v0.8.0 artifact",
+    "cases": [
+      {
+        "subtest": "complete",
+        "observed": "adapted caller prints located advisory; real build, vet and tests pass; actual-test-ran marker proves test execution; completion is printed"
+      },
+      {
+        "subtest": "build",
+        "observed": "old string value fails real build and prints no completion; later verification does not execute; corrected typed caller successfully retries the already-advanced attempted pin and completes"
+      },
+      {
+        "subtest": "vet",
+        "observed": "mismatched fmt.Printf argument fails real vet; no test marker and no completion"
+      },
+      {
+        "subtest": "test",
+        "observed": "actual test writes its marker then fails an application invariant; completion is not printed"
+      }
+    ],
+    "common_assertions": [
+      "advisory carries original file/line/column, rule ID, exact change, replacement and guide",
+      "manual guidance does not rewrite source bytes",
+      "normal and race suites each pass every acceptance subtest"
+    ]
+  }
+}

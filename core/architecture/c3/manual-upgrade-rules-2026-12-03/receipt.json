@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "recorded_date": "2026-12-03",
+  "concern": "C3 executable nonremoval manual upgrade rules",
+  "core_pull_request": {
+    "number": 71,
+    "url": "https://github.com/gorazana/core/pull/71",
+    "target_branch": "release/v0.8",
+    "merged_at_utc": "2026-12-03T09:50:30Z"
+  },
+  "identities": {
+    "source": {
+      "commit": "892939bbd3649be6aeb1dfc85642bd553a94a293",
+      "tree": "56f7efc2a221a68817af9a1f558d57435e4b1955",
+      "parents": [
+        "e96d9f00884d497404d49c128d42599d728b76bd"
+      ],
+      "url": "https://github.com/gorazana/core/commit/892939bbd3649be6aeb1dfc85642bd553a94a293"
+    },
+    "merge": {
+      "commit": "a6db537135bade8058d9b357693b60d45e4f5c65",
+      "tree": "712d6f71ba70d207dc50accdb2cbf1bfebf79cd9",
+      "parents": [
+        "5ef504807fa94ab1b4c4bd72d88ea5fdffe0d34a",
+        "892939bbd3649be6aeb1dfc85642bd553a94a293"
+      ],
+      "url": "https://github.com/gorazana/core/commit/a6db537135bade8058d9b357693b60d45e4f5c65"
+    }
+  },
+  "tested_identity_note": "local and hosted checks belong to the source commit/tree. The eventual normal merge has a different tree because release/v0.8 advanced with other accepted concerns. This receipt does not relabel source checks as a merge-tree rerun.",
+  "original_parent": "e96d9f00884d497404d49c128d42599d728b76bd",
+  "records_base_main": "5e99a89fafc1673125010592132e3a8ba30ecca7",
+  "source_files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 13653,
+      "sha256": "582603b2404618b54f0344ee1c0ad52227db6dbb7bd7162859a60b75d9f3bc01"
+    },
+    {
+      "path": "cmd/gorazana/upgradepackage.go",
+      "bytes": 13189,
+      "sha256": "4aaf50ec35927f6025b2687e21285d458889ac386fed11d2ff8fdfafab38a1ab"
+    },
+    {
+      "path": "cmd/gorazana/upgradepackage_manual_test.go",
+      "bytes": 6115,
+      "sha256": "2994ffabdf4efb92a53142d0d9b3532ff0cadd9e404818003201f41fec4f3ccb"
+    },
+    {
+      "path": "docs/guide/upgrade-v0.8.0.md",
+      "bytes": 8813,
+      "sha256": "309f8727ddef725664f805c815ebe207cf39fad906730571d9c4c57c0612acff"
+    },
+    {
+      "path": "internal/upgradepkg/manual_test.go",
+      "bytes": 10640,
+      "sha256": "b46bdbdcdda2ad40aa4ff07605189982abf78e839ab3015c1ccfad2c4acfbadb"
+    },
+    {
+      "path": "internal/upgradepkg/rewrite.go",
+      "bytes": 9636,
+      "sha256": "72bd0735b4c9a9cba5b8e2747a11656f2da0ef50e740d46611494eb4362345e7"
+    },
+    {
+      "path": "internal/upgradepkg/rules.go",
+      "bytes": 5265,
+      "sha256": "13a4d76eef47461747d3e3ee4d311bda68b9082ee98bb373a81df79b85d6c7ef"
+    },
+    {
+      "path": "internal/upgradepkg/rules/v0.8.0.json",
+      "bytes": 54030,
+      "sha256": "23ea87b856e20366f28938ba1fc0445fbb7bf2b78aa6ffeab996cce2e25de365"
+    }
+  ],
+  "release_bound_rule": {
+    "id": "v0.8.0-step5-capability-api-version",
+    "kind": "manual",
+    "package": "github.com/gorazana/core/module/manifest",
+    "symbol": "Capability.Version",
+    "change": "./module/manifest.Capability.Version: changed from string to APIVersion",
+    "guide": "docs/guide/upgrade-v0.8.0.md#capability-api-version",
+    "step": 5
+  },
+  "behavior": {
+    "selection": "exact AST import path, including default, renamed, blank, dot, unused, raw-string and escaped imports",
+    "advisory": "Diagnostic.Advisory is true; reports are located after any automatic rewrite; manual rules do not rewrite caller source",
+    "completion": "advisory guidance is printed; actual build, vet and tests determine completion; corrected callers may keep importing the changed package",
+    "blocking": "removed-symbol diagnostics remain blocking; unknown rule kinds remain rejected; manual rules reject removals, wildcard symbols, invalid imports and invalid symbols",
+    "record_retention": "every same-symbol rule remains visible in deterministic order; equivalent automatic call edits are not duplicated",
+    "version_guidance": "preserve existing Major and Minor values in manifest.APIVersion; decode JSON strings into the typed value; JSON wire remains major.minor; package semantic versions do not set interface versions"
+  },
+  "immutable_history": {
+    "path": "internal/upgradepkg/rules/v0.7.0.json",
+    "checks": {
+      "v0.7.0": {
+        "bytes": 5729,
+        "sha256": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80"
+      },
+      "e96d9f00884d497404d49c128d42599d728b76bd": {
+        "bytes": 5729,
+        "sha256": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80"
+      },
+      "892939bbd3649be6aeb1dfc85642bd553a94a293": {
+        "bytes": 5729,
+        "sha256": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80"
+      },
+      "a6db537135bade8058d9b357693b60d45e4f5c65": {
+        "bytes": 5729,
+        "sha256": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80"
+      }
+    }
+  },
+  "unchanged_protected_paths": [
+    "testing/archtest",
+    "go.mod",
+    "go.sum",
+    ".github/workflows"
+  ],
+  "local_verification": "local-verification.json",
+  "hosted_verification": "hosted.json",
+  "limitations": [
+    "local full focused normal/race suites cover two packages, not the entire repository",
+    "four existing opt-in Native tests skipped locally because pinned Wails v3.0.0 was unavailable",
+    "four hosted conditional jobs skipped; no Windows, strict manual release acceptance, release or tag claim",
+    "historical schema2 conversion is a separate concern and is not proven by this source receipt"
+  ],
+  "mutations_in_this_records_pr": "new dated receipt directory plus root index link only; no previous evidence directory changes"
+}

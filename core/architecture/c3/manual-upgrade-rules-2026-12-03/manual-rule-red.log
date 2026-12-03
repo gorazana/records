@@ -1,0 +1,184 @@
+=== RUN   TestManualRuleCatalogAcceptsNonremovalChanges
+    manual_test.go:31: manual table = []upgradepkg.RuleSet(nil), rules/v0.8.0.json: rule "v0.8.0-step5-capability-api-version" has unsupported kind "manual"; update the CLI
+--- FAIL: TestManualRuleCatalogAcceptsNonremovalChanges (0.00s)
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/removed_field
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/removed_field_padded
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/removed_package
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/package_wildcard
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/member_wildcard
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/package_pattern
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/invalid_import
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/import_whitespace
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/lowercase_owner
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/lowercase_field
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/keyword
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/blank
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/leading_dot
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/trailing_dot
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/empty_component
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/nested_selector
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/call_expression
+=== RUN   TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/pointer_expression
+--- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/removed_field (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/removed_field_padded (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/removed_package (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/package_wildcard (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/member_wildcard (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/package_pattern (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/invalid_import (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/import_whitespace (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/lowercase_owner (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/lowercase_field (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/keyword (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/blank (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/leading_dot (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/trailing_dot (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/empty_component (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/nested_selector (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/call_expression (0.00s)
+    --- PASS: TestManualRuleCatalogRejectsAmbiguousOrRemovedSymbols/pointer_expression (0.00s)
+=== RUN   TestManualRuleReportsExactImportsWithoutEditing
+=== RUN   TestManualRuleReportsExactImportsWithoutEditing/default
+    manual_test.go:92: manual plan: edits=[]upgradepkg.Edit(nil) reports=[]upgradepkg.Diagnostic(nil) error=<nil>
+=== RUN   TestManualRuleReportsExactImportsWithoutEditing/alias
+    manual_test.go:92: manual plan: edits=[]upgradepkg.Edit(nil) reports=[]upgradepkg.Diagnostic(nil) error=<nil>
+=== RUN   TestManualRuleReportsExactImportsWithoutEditing/blank
+    manual_test.go:92: manual plan: edits=[]upgradepkg.Edit(nil) reports=[]upgradepkg.Diagnostic(nil) error=<nil>
+=== RUN   TestManualRuleReportsExactImportsWithoutEditing/dot
+    manual_test.go:92: manual plan: edits=[]upgradepkg.Edit(nil) reports=[]upgradepkg.Diagnostic(nil) error=<nil>
+=== RUN   TestManualRuleReportsExactImportsWithoutEditing/unused
+    manual_test.go:92: manual plan: edits=[]upgradepkg.Edit(nil) reports=[]upgradepkg.Diagnostic(nil) error=<nil>
+=== RUN   TestManualRuleReportsExactImportsWithoutEditing/raw_import
+    manual_test.go:92: manual plan: edits=[]upgradepkg.Edit(nil) reports=[]upgradepkg.Diagnostic(nil) error=<nil>
+=== RUN   TestManualRuleReportsExactImportsWithoutEditing/escaped_import
+    manual_test.go:92: manual plan: edits=[]upgradepkg.Edit(nil) reports=[]upgradepkg.Diagnostic(nil) error=<nil>
+=== RUN   TestManualRuleReportsExactImportsWithoutEditing/already_adapted
+    manual_test.go:92: manual plan: edits=[]upgradepkg.Edit(nil) reports=[]upgradepkg.Diagnostic(nil) error=<nil>
+--- FAIL: TestManualRuleReportsExactImportsWithoutEditing (0.00s)
+    --- FAIL: TestManualRuleReportsExactImportsWithoutEditing/default (0.00s)
+    --- FAIL: TestManualRuleReportsExactImportsWithoutEditing/alias (0.00s)
+    --- FAIL: TestManualRuleReportsExactImportsWithoutEditing/blank (0.00s)
+    --- FAIL: TestManualRuleReportsExactImportsWithoutEditing/dot (0.00s)
+    --- FAIL: TestManualRuleReportsExactImportsWithoutEditing/unused (0.00s)
+    --- FAIL: TestManualRuleReportsExactImportsWithoutEditing/raw_import (0.00s)
+    --- FAIL: TestManualRuleReportsExactImportsWithoutEditing/escaped_import (0.00s)
+    --- FAIL: TestManualRuleReportsExactImportsWithoutEditing/already_adapted (0.00s)
+=== RUN   TestManualRuleIgnoresImportLookalikesAndText
+=== RUN   TestManualRuleIgnoresImportLookalikesAndText/github.com/gorazana/core/module/manifestx
+=== RUN   TestManualRuleIgnoresImportLookalikesAndText/github.com/gorazana/core/module/manifest/internal
+=== RUN   TestManualRuleIgnoresImportLookalikesAndText/github.com/gorazana/core/Module/manifest
+=== RUN   TestManualRuleIgnoresImportLookalikesAndText/example.test/core/module/manifest
+--- PASS: TestManualRuleIgnoresImportLookalikesAndText (0.00s)
+    --- PASS: TestManualRuleIgnoresImportLookalikesAndText/github.com/gorazana/core/module/manifestx (0.00s)
+    --- PASS: TestManualRuleIgnoresImportLookalikesAndText/github.com/gorazana/core/module/manifest/internal (0.00s)
+    --- PASS: TestManualRuleIgnoresImportLookalikesAndText/github.com/gorazana/core/Module/manifest (0.00s)
+    --- PASS: TestManualRuleIgnoresImportLookalikesAndText/example.test/core/module/manifest (0.00s)
+=== RUN   TestManualRulePreservesEveryChangeAndStableOrdering
+    manual_test.go:125: same-symbol records lost: []upgradepkg.Edit(nil) []upgradepkg.Diagnostic(nil) <nil>
+--- FAIL: TestManualRulePreservesEveryChangeAndStableOrdering (0.00s)
+=== RUN   TestManualRuleLocationFollowsAutomaticRewrite
+    manual_test.go:147: combined plan: []upgradepkg.Edit{upgradepkg.Edit{File:"p.go", Before:[]uint8{0x70, 0x61, 0x63, 0x6b, 0x61, 0x67, 0x65, 0x20, 0x70, 0xa, 0x69, 0x6d, 0x70, 0x6f, 0x72, 0x74, 0x20, 0x28, 0x68, 0x20, 0x22, 0x67, 0x69, 0x74, 0x68, 0x75, 0x62, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x67, 0x6f, 0x72, 0x61, 0x7a, 0x61, 0x6e, 0x61, 0x2f, 0x63, 0x6f, 0x72, 0x65, 0x2f, 0x68, 0x74, 0x74, 0x70, 0x22, 0x3b, 0x20, 0x6d, 0x20, 0x22, 0x67, 0x69, 0x74, 0x68, 0x75, 0x62, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x67, 0x6f, 0x72, 0x61, 0x7a, 0x61, 0x6e, 0x61, 0x2f, 0x63, 0x6f, 0x72, 0x65, 0x2f, 0x6d, 0x6f, 0x64, 0x75, 0x6c, 0x65, 0x2f, 0x6d, 0x61, 0x6e, 0x69, 0x66, 0x65, 0x73, 0x74, 0x22, 0x29, 0xa, 0x76, 0x61, 0x72, 0x20, 0x5f, 0x20, 0x3d, 0x20, 0x6d, 0x2e, 0x43, 0x61, 0x70, 0x61, 0x62, 0x69, 0x6c, 0x69, 0x74, 0x79, 0x7b, 0x7d, 0xa, 0x66, 0x75, 0x6e, 0x63, 0x20, 0x66, 0x28, 0x63, 0x74, 0x78, 0x20, 0x61, 0x6e, 0x79, 0x29, 0x20, 0x73, 0x74, 0x72, 0x69, 0x6e, 0x67, 0x20, 0x7b, 0x20, 0x72, 0x65, 0x74, 0x75, 0x72, 0x6e, 0x20, 0x68, 0x2e, 0x43, 0x6f, 0x72, 0x72, 0x65, 0x6c, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x49, 0x44, 0x28, 0x63, 0x74, 0x78, 0x29, 0x20, 0x7d, 0xa}, After:[]uint8{0x70, 0x61, 0x63, 0x6b, 0x61, 0x67, 0x65, 0x20, 0x70, 0xa, 0xa, 0x69, 0x6d, 0x70, 0x6f, 0x72, 0x74, 0x20, 0x28, 0xa, 0x9, 0x22, 0x67, 0x69, 0x74, 0x68, 0x75, 0x62, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x67, 0x6f, 0x72, 0x61, 0x7a, 0x61, 0x6e, 0x61, 0x2f, 0x63, 0x6f, 0x72, 0x65, 0x2f, 0x6b, 0x65, 0x72, 0x6e, 0x65, 0x6c, 0x2f, 0x73, 0x63, 0x6f, 0x70, 0x65, 0x22, 0xa, 0x9, 0x6d, 0x20, 0x22, 0x67, 0x69, 0x74, 0x68, 0x75, 0x62, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x67, 0x6f, 0x72, 0x61, 0x7a, 0x61, 0x6e, 0x61, 0x2f, 0x63, 0x6f, 0x72, 0x65, 0x2f, 0x6d, 0x6f, 0x64, 0x75, 0x6c, 0x65, 0x2f, 0x6d, 0x61, 0x6e, 0x69, 0x66, 0x65, 0x73, 0x74, 0x22, 0xa, 0x29, 0xa, 0xa, 0x76, 0x61, 0x72, 0x20, 0x5f, 0x20, 0x3d, 0x20, 0x6d, 0x2e, 0x43, 0x61, 0x70, 0x61, 0x62, 0x69, 0x6c, 0x69, 0x74, 0x79, 0x7b, 0x7d, 0xa, 0xa, 0x66, 0x75, 0x6e, 0x63, 0x20, 0x66, 0x28, 0x63, 0x74, 0x78, 0x20, 0x61, 0x6e, 0x79, 0x29, 0x20, 0x73, 0x74, 0x72, 0x69, 0x6e, 0x67, 0x20, 0x7b, 0x20, 0x72, 0x65, 0x74, 0x75, 0x72, 0x6e, 0x20, 0x73, 0x63, 0x6f, 0x70, 0x65, 0x2e, 0x46, 0x72, 0x6f, 0x6d, 0x28, 0x63, 0x74, 0x78, 0x29, 0x2e, 0x43, 0x6f, 0x72, 0x72, 0x65, 0x6c, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x20, 0x7d, 0xa}}} []upgradepkg.Diagnostic(nil) <nil>
+--- FAIL: TestManualRuleLocationFollowsAutomaticRewrite (0.00s)
+=== RUN   TestSameSymbolBlockingRulesAreNotOverwritten
+    manual_test.go:171: blocking records lost: []upgradepkg.Edit(nil) []upgradepkg.Diagnostic{upgradepkg.Diagnostic{Release:"v0.8.0", RuleID:"a-removal", File:"p.go", Message:"manual update of Old: Choose the replacement.", Guide:"docs/guide/upgrade.md#old", Line:3, Column:9}} <nil>
+--- FAIL: TestSameSymbolBlockingRulesAreNotOverwritten (0.00s)
+=== RUN   TestRepeatedCallRulesDoNotDuplicateRewrites
+--- PASS: TestRepeatedCallRulesDoNotDuplicateRewrites (0.00s)
+=== RUN   TestCapabilityVersionReleaseEvidence
+    manual_test.go:195: exact field-change release record = []upgradepkg.Rule(nil); want upgradepkg.Rule{ID:"v0.8.0-step5-capability-api-version", Kind:"manual", Package:"github.com/gorazana/core/module/manifest", Symbol:"Capability.Version", Change:"./module/manifest.Capability.Version: changed from string to APIVersion", Replacement:"Use manifest.APIVersion{Major: 1, Minor: 0} for typed literals; decode JSON input into manifest.APIVersion. The JSON major.minor string is unchanged.", Guide:"docs/guide/upgrade-v0.8.0.md#capability-api-version", Step:5}
+--- FAIL: TestCapabilityVersionReleaseEvidence (0.00s)
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/ErrUnavailable
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/LocaleFrom
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/TenantScope
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/TenantScopeFrom
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/WithLocale
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/WithTenantScope
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/http/LogCorrelation
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/http/LogField
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/http/LogTenant
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/uihttp/ErrBadRequest
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/uihttp/ErrForbidden
+=== RUN   TestManualRulesReportEveryReferenceWithoutChangingSource/uihttp/ErrUnavailable
+--- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/ErrUnavailable (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/LocaleFrom (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/TenantScope (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/TenantScopeFrom (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/WithLocale (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/contracts/WithTenantScope (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/http/LogCorrelation (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/http/LogField (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/http/LogTenant (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/uihttp/ErrBadRequest (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/uihttp/ErrForbidden (0.00s)
+    --- PASS: TestManualRulesReportEveryReferenceWithoutChangingSource/uihttp/ErrUnavailable (0.00s)
+FAIL
+FAIL	github.com/gorazana/core/internal/upgradepkg	0.005s
+=== RUN   TestUpgradePackageAdvisoryRunsRealVerification
+=== RUN   TestUpgradePackageAdvisoryRunsRealVerification/complete
+Wrote 27 files to /tmp/TestUpgradePackageAdvisoryRunsRealVerificationcomplete2007651029/001/inventory (github.com/gorazana/inventory).
+Next: git init, then use the core testbench:
+  gorazana testbench init --version v0.7.0
+  gorazana testbench add /tmp/TestUpgradePackageAdvisoryRunsRealVerificationcomplete2007651029/001/inventory
+  gorazana testbench test /tmp/TestUpgradePackageAdvisoryRunsRealVerificationcomplete2007651029/001/inventory
+    upgradepackage_manual_test.go:60: guidance lacks "advisory":
+        Package migrated to github.com/gorazana/core@v0.8.0. Build, vet and tests passed.
+    upgradepackage_manual_test.go:60: guidance lacks "version.go:2:8":
+        Package migrated to github.com/gorazana/core@v0.8.0. Build, vet and tests passed.
+    upgradepackage_manual_test.go:60: guidance lacks "v0.8.0-step5-capability-api-version":
+        Package migrated to github.com/gorazana/core@v0.8.0. Build, vet and tests passed.
+    upgradepackage_manual_test.go:60: guidance lacks "./module/manifest.Capability.Version: changed from string to APIVersion":
+        Package migrated to github.com/gorazana/core@v0.8.0. Build, vet and tests passed.
+    upgradepackage_manual_test.go:60: guidance lacks "Use manifest.APIVersion{Major: 1, Minor: 0} for typed literals; decode JSON input into manifest.APIVersion. The JSON major.minor string is unchanged.":
+        Package migrated to github.com/gorazana/core@v0.8.0. Build, vet and tests passed.
+    upgradepackage_manual_test.go:60: guidance lacks "docs/guide/upgrade-v0.8.0.md#capability-api-version":
+        Package migrated to github.com/gorazana/core@v0.8.0. Build, vet and tests passed.
+=== RUN   TestUpgradePackageAdvisoryRunsRealVerification/build
+Wrote 27 files to /tmp/TestUpgradePackageAdvisoryRunsRealVerificationbuild3031657300/001/inventory (github.com/gorazana/inventory).
+Next: git init, then use the core testbench:
+  gorazana testbench init --version v0.7.0
+  gorazana testbench add /tmp/TestUpgradePackageAdvisoryRunsRealVerificationbuild3031657300/001/inventory
+  gorazana testbench test /tmp/TestUpgradePackageAdvisoryRunsRealVerificationbuild3031657300/001/inventory
+    upgradepackage_manual_test.go:60: guidance lacks "advisory":
+    upgradepackage_manual_test.go:60: guidance lacks "version.go:2:8":
+    upgradepackage_manual_test.go:60: guidance lacks "v0.8.0-step5-capability-api-version":
+    upgradepackage_manual_test.go:60: guidance lacks "./module/manifest.Capability.Version: changed from string to APIVersion":
+    upgradepackage_manual_test.go:60: guidance lacks "Use manifest.APIVersion{Major: 1, Minor: 0} for typed literals; decode JSON input into manifest.APIVersion. The JSON major.minor string is unchanged.":
+    upgradepackage_manual_test.go:60: guidance lacks "docs/guide/upgrade-v0.8.0.md#capability-api-version":
+    upgradepackage_manual_test.go:80: fixed caller could not finish retry: <nil>
+        Package migrated to github.com/gorazana/core@v0.8.0. Build, vet and tests passed.
+=== RUN   TestUpgradePackageAdvisoryRunsRealVerification/vet
+Wrote 27 files to /tmp/TestUpgradePackageAdvisoryRunsRealVerificationvet1303881094/001/inventory (github.com/gorazana/inventory).
+Next: git init, then use the core testbench:
+  gorazana testbench init --version v0.7.0
+  gorazana testbench add /tmp/TestUpgradePackageAdvisoryRunsRealVerificationvet1303881094/001/inventory
+  gorazana testbench test /tmp/TestUpgradePackageAdvisoryRunsRealVerificationvet1303881094/001/inventory
+    upgradepackage_manual_test.go:60: guidance lacks "advisory":
+    upgradepackage_manual_test.go:60: guidance lacks "version.go:2:8":
+    upgradepackage_manual_test.go:60: guidance lacks "v0.8.0-step5-capability-api-version":
+    upgradepackage_manual_test.go:60: guidance lacks "./module/manifest.Capability.Version: changed from string to APIVersion":
+    upgradepackage_manual_test.go:60: guidance lacks "Use manifest.APIVersion{Major: 1, Minor: 0} for typed literals; decode JSON input into manifest.APIVersion. The JSON major.minor string is unchanged.":
+    upgradepackage_manual_test.go:60: guidance lacks "docs/guide/upgrade-v0.8.0.md#capability-api-version":
+=== RUN   TestUpgradePackageAdvisoryRunsRealVerification/test
+Wrote 27 files to /tmp/TestUpgradePackageAdvisoryRunsRealVerificationtest1514519008/001/inventory (github.com/gorazana/inventory).
+Next: git init, then use the core testbench:
+  gorazana testbench init --version v0.7.0
+  gorazana testbench add /tmp/TestUpgradePackageAdvisoryRunsRealVerificationtest1514519008/001/inventory
+  gorazana testbench test /tmp/TestUpgradePackageAdvisoryRunsRealVerificationtest1514519008/001/inventory
+    upgradepackage_manual_test.go:60: guidance lacks "advisory":
+    upgradepackage_manual_test.go:60: guidance lacks "version.go:2:8":
+    upgradepackage_manual_test.go:60: guidance lacks "v0.8.0-step5-capability-api-version":
+    upgradepackage_manual_test.go:60: guidance lacks "./module/manifest.Capability.Version: changed from string to APIVersion":
+    upgradepackage_manual_test.go:60: guidance lacks "Use manifest.APIVersion{Major: 1, Minor: 0} for typed literals; decode JSON input into manifest.APIVersion. The JSON major.minor string is unchanged.":
+    upgradepackage_manual_test.go:60: guidance lacks "docs/guide/upgrade-v0.8.0.md#capability-api-version":
+--- FAIL: TestUpgradePackageAdvisoryRunsRealVerification (0.82s)
+    --- FAIL: TestUpgradePackageAdvisoryRunsRealVerification/complete (0.26s)
+    --- FAIL: TestUpgradePackageAdvisoryRunsRealVerification/build (0.22s)
+    --- FAIL: TestUpgradePackageAdvisoryRunsRealVerification/vet (0.09s)
+    --- FAIL: TestUpgradePackageAdvisoryRunsRealVerification/test (0.24s)
+FAIL
+FAIL	github.com/gorazana/core/cmd/gorazana	0.845s
+FAIL
