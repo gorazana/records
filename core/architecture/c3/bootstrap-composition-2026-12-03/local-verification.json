@@ -1,0 +1,63 @@
+{
+  "source_association": "The local producer and published source trees are identical. Log files do not themselves embed a Git SHA or command; attribution is the lane execution record, independently checked against these tree identities.",
+  "toolchain": {
+    "go": "go1.26.11",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=2"
+  },
+  "runs": {
+    "normal": {
+      "original_log": "bootstrap-composition-green.jsonl",
+      "sha256": "f8dc3d560cba4f8182905dff64273bb2b204d00b016b4a2fd53faff83c1df1f9",
+      "bytes": 175246,
+      "command": "go test -count=1 -json ./internal/apppackages",
+      "named_results": {
+        "pass": 186
+      },
+      "packages": [
+        {
+          "package": "github.com/gorazana/core/internal/apppackages",
+          "action": "pass"
+        }
+      ]
+    },
+    "race": {
+      "original_log": "bootstrap-composition-race.jsonl",
+      "sha256": "ba6e1b02c23c205a1c8cf36c0ee115ea151cdd271249e25268dd30a6056fe1ed",
+      "bytes": 175346,
+      "command": "go test -race -count=1 -json ./internal/apppackages",
+      "named_results": {
+        "pass": 186
+      },
+      "packages": [
+        {
+          "package": "github.com/gorazana/core/internal/apppackages",
+          "action": "pass"
+        }
+      ]
+    },
+    "architecture": {
+      "original_log": "bootstrap-composition-architecture.jsonl",
+      "sha256": "c7c8e284caa17a3567e021e40ad2fffac8787adc76ea5bbe6936f411c7501412",
+      "bytes": 535928,
+      "command": "GORAZANA_ARCHTEST_BASE=734efc0ad702ec888ada9b145aad24c3017b4205 go test -count=1 -json ./testing/archtest/...",
+      "named_results": {
+        "pass": 583
+      },
+      "packages": [
+        {
+          "package": "github.com/gorazana/core/testing/archtest",
+          "action": "pass"
+        }
+      ]
+    }
+  },
+  "other_observed_checks": [
+    "go vet ./internal/apppackages: exit 0",
+    "Pinned Staticcheck ./internal/apppackages: exit 0",
+    "git diff --check: exit 0",
+    "Independent read-only review: PASS; no formal GitHub approval inferred"
+  ]
+}

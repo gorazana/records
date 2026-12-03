@@ -1,0 +1,8 @@
+--- FAIL: TestCompositionPreservesExplicitCoreInputsAcrossPackageChanges (0.00s)
+    composition_test.go:47: application package activations = []apppackages.Activation(nil), bootstrap/modules.go descriptor 2 must be an imported package's Module() call
+--- FAIL: TestCompositionRejectsUnapprovedCoreConstructorInputs (0.00s)
+    --- FAIL: TestCompositionRejectsUnapprovedCoreConstructorInputs/missing_inputs (0.00s)
+        composition_test.go:92: accepted missing inputs
+FAIL
+FAIL	github.com/gorazana/core/internal/apppackages	0.015s
+FAIL
