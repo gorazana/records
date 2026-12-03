@@ -9,6 +9,7 @@ for Gorazana. Production source and current architecture decisions remain in
 | Record | Entry point |
 | --- | --- |
 | Core v0.7.2, 3 December 2026 — PASS | [Exact-main 17-job gate, 18 tag proofs, immutable origin and test counts](core/releases/v0.7.2-2026-12-03/README.md) |
+| Core v0.7.2 public consumer artifact, 3 December 2026 — PASS | [Verified artifact digest, add-Defender output and browser sign-in proof](core/releases/v0.7.2-2026-12-03/public-consumer-artifact/README.md) |
 
 ## Architecture verification
 
