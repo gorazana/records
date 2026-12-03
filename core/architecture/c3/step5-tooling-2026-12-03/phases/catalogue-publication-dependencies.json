@@ -1,0 +1,55 @@
+[
+  {
+    "base": "7922861cffc022d8518366f9271ab31044ebb11f",
+    "other": "57f7e441fa8e2f69daa0eb223f73d5a1c337ec78",
+    "base_tree": "e87539df1baca50058a889bed3679c816c289809",
+    "source": "d19f9ce9e92590b713f20225ea9763670a367ac7",
+    "tree": "e1ca174676465095e10c7a1d2594e522c6415836",
+    "files": 245,
+    "merged_content_blobs": 1,
+    "parts": [
+      "/workspace/scratch/f71682a25aad/c3-work/publish-catalogue-dep-maps/part0.json",
+      "/workspace/scratch/f71682a25aad/c3-work/publish-catalogue-dep-maps/part1.json"
+    ],
+    "name": "maps"
+  },
+  {
+    "base": "d19f9ce9e92590b713f20225ea9763670a367ac7",
+    "other": "6d1bdde8fd5f2c2473c4dba0c791267f43de271c",
+    "base_tree": "e1ca174676465095e10c7a1d2594e522c6415836",
+    "source": "4dc9236cf2ec4c9b0be4a09c02dffca772ef6c8b",
+    "tree": "5296c3bb93eb6bd58926ff2d21c0c9b2e9c501cb",
+    "files": 10,
+    "merged_content_blobs": 0,
+    "parts": [
+      "/workspace/scratch/f71682a25aad/c3-work/publish-catalogue-dep-typed/part0.json"
+    ],
+    "name": "typed"
+  },
+  {
+    "base": "4dc9236cf2ec4c9b0be4a09c02dffca772ef6c8b",
+    "other": "1c284f8424f8649b450792e5cbd65537a9ea511d",
+    "base_tree": "5296c3bb93eb6bd58926ff2d21c0c9b2e9c501cb",
+    "source": "66a7b7c08ad32bcbaaad71101e9b2d161910ecae",
+    "tree": "3a204149d7a51b6442ed4f13f2be454c660d3ac8",
+    "files": 15,
+    "merged_content_blobs": 0,
+    "parts": [
+      "/workspace/scratch/f71682a25aad/c3-work/publish-catalogue-dep-checker/part0.json"
+    ],
+    "name": "checker"
+  },
+  {
+    "base": "66a7b7c08ad32bcbaaad71101e9b2d161910ecae",
+    "other": "a538887185960488eb9cd91a319ed74fa617f709",
+    "base_tree": "3a204149d7a51b6442ed4f13f2be454c660d3ac8",
+    "source": "b74396817034ec26268ede16bdef1f1f91254ee6",
+    "tree": "51b3cf939e09e1f811ac298e75ac98defe62b06a",
+    "files": 1,
+    "merged_content_blobs": 0,
+    "parts": [
+      "/workspace/scratch/f71682a25aad/c3-work/publish-catalogue-dep-format/part0.json"
+    ],
+    "name": "format"
+  }
+]

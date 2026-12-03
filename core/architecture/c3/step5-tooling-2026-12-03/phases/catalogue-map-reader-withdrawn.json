@@ -1,0 +1,182 @@
+{
+  "concern": "canonical preboot package-source reader and two entry-point callers",
+  "status": "local-only frozen proposal; blocked by the existing A-6 helper-home ruling and not architecture acceptance",
+  "commit": "84bf3dd79dcd204064afb93b08d12502dc41f310",
+  "tree": "d7b72ccda68c824e52c2412fd7034f0454aa01c7",
+  "parents": [
+    "be9ade33d3be000633c5545bd30052f817e5715d"
+  ],
+  "worktree": "/workspace/scratch/f71682a25aad/core-bootstrap-sources",
+  "branch": "c3/bootstrap-sources",
+  "files": [
+    {
+      "path": "console/moduletools/catalogue/source_metadata.go",
+      "sha256": "910d75c216233d3c57ea215493e76f70f4327e637ee9c0bb9de9e3c2757c9ef9"
+    },
+    {
+      "path": "console/moduletools/catalogue/source_paths_test.go",
+      "sha256": "cb4b20c214471fdce4009013a8db983ac0faafc2099aa7f8401b6fa9d2c181dc"
+    },
+    {
+      "path": "stubs/main.go.stub",
+      "sha256": "318e69f4395003c367c3cdcbf9a2bd1a58224b280b7e51a9dca5ee84019e2008"
+    },
+    {
+      "path": "stubs/tools/modules/main.go.stub",
+      "sha256": "25cee3544e9b5d3e06c1eaae59df81d8e8a88d0ac651fe4df8396da27e523ccb"
+    }
+  ],
+  "api": "catalogue.ReadPackageSources(root string) (map[string]string, error)",
+  "scope": [
+    "Read only canonical bootstrap/package_paths.generated.go; reuse existing strict JSON and filesystem readers",
+    "Full byte comparison of generated source prevents comment/accessor disagreement",
+    "Return fresh explicit read-only source map resolved against supplied root; never grant publication authority",
+    "Main preboot passes bootstrap.PackageSources(); standalone passes nil without importing bootstrap",
+    "Catalogue owner supplies final Run signature and resolves nil or changed --root after its existing parser; combined caller compilation pending"
+  ],
+  "tools": {
+    "go": "go1.26.11 linux/amd64",
+    "node": "v22.23.5",
+    "staticcheck": "2026.2.2 (0.8.2)"
+  },
+  "verification": {
+    "red": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-sources-red.jsonl",
+      "sha256": "3213b9691999d4c80a5c89fe557df1789a3fbc03498ed267fc253fed86d52857",
+      "events": {},
+      "package_result": [
+        [
+          "fail",
+          0
+        ]
+      ]
+    },
+    "green": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-sources-green.jsonl",
+      "sha256": "fdaaa4153c7ad3e096f88bb77c7b9741f4179919b3afda4e1e1f3da1a626b762",
+      "events": {
+        "run": 69,
+        "output": 138,
+        "pass": 69
+      },
+      "package_result": [
+        [
+          "pass",
+          0.081
+        ]
+      ]
+    },
+    "race": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-sources-race.jsonl",
+      "sha256": "5f4aeb0243d6c2d601bb08612238a27ae36061bfa184b5c22e174a1df97dcf6a",
+      "events": {
+        "run": 69,
+        "output": 138,
+        "pass": 69
+      },
+      "package_result": [
+        [
+          "pass",
+          1.104
+        ]
+      ]
+    },
+    "vet": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-sources-vet.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit": 0
+    },
+    "staticcheck": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-sources-staticcheck.log",
+      "sha256": "89d8e846f40811a885693a83222e09d2d5cd9f828caaf1c5e8e0b61e8a0d7312",
+      "exit": 1
+    }
+  },
+  "isolated_source_inputs": [
+    {
+      "file": "source_metadata.go",
+      "preserved_copy": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-sources-files/source_metadata.go",
+      "sha256": "910d75c216233d3c57ea215493e76f70f4327e637ee9c0bb9de9e3c2757c9ef9",
+      "origin": "owned final source"
+    },
+    {
+      "file": "manifest.go",
+      "preserved_copy": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-sources-files/manifest.go",
+      "sha256": "180f2c740ca1051665bcded8f80e7d17853e30c0655fd48c11629ea3d8619765",
+      "origin": "byte-exact pending catalogue source helper; no compatibility stub"
+    },
+    {
+      "file": "hash.go",
+      "preserved_copy": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-sources-files/hash.go",
+      "sha256": "262072426c46720956c6bc69e6bca9570fa5f8827bf6f573840b0357798c9cb4",
+      "origin": "byte-exact pending catalogue source helper; no compatibility stub"
+    },
+    {
+      "file": "source_paths_test.go",
+      "preserved_copy": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-sources-files/source_paths_test.go",
+      "sha256": "cb4b20c214471fdce4009013a8db983ac0faafc2099aa7f8401b6fa9d2c181dc",
+      "origin": "owned final source"
+    }
+  ],
+  "isolated_command": "go test [-race] -count=1 -json ../../../_source_paths_test_inputs/unit/catalogue/source_metadata.go ../../../_source_paths_test_inputs/unit/catalogue/manifest.go ../../../_source_paths_test_inputs/unit/catalogue/hash.go ../../../_source_paths_test_inputs/unit/catalogue/source_paths_test.go",
+  "isolated_command_cwd": "/workspace/scratch/f71682a25aad/core-bootstrap-sources/console/moduletools/catalogue",
+  "meaningful_controls": [
+    "Real Node modules:sync output with grouped, flat and linked read-only sources",
+    "Unbuildable application and init panic source are not compiled/executed",
+    "Relocation selects destination root; returned maps and all source bytes remain independent",
+    "Missing/modified/oversized/noncanonical generated source",
+    "Duplicate/escaped duplicate/wrong-case/unknown/missing/nullable/trailing JSON controls",
+    "Canonical source with unsafe paths or reserved keys rejected",
+    "Missing/nonregular/symlink inventory, bootstrap parent, root and ancestor rejected"
+  ],
+  "limitations": [
+    "Architecture hold A-6: the new source_metadata.go import adds catalogue L4 -> internal/modulelayout(-2); approved helper-home route remains unresolved under Core #54 comment7373753051. This is distinct from incomplete cohort compilation and isolated Staticcheck U1000 reports.",
+    "This is an isolated exact-file acceptance closure, not full catalogue/package/generated-application/cohort acceptance",
+    "Initial Staticcheck reports only unused pre-existing readInventoryDirectory and namedList in copied subset; no ignore added and no Staticcheck PASS claim",
+    "Catalogue helper split and final ReadCoreManifest may resolve isolated compile/lint closure, but cannot resolve the distinct A-6 runtime-to-tooling edge; combined ancestry alone is not architecture approval.",
+    "No architecture, hosted, Windows or release acceptance claim",
+    "Frozen app.go/providers.go/middleware.go, baseline/policy and v0.7 rules remain unchanged"
+  ],
+  "review": {
+    "state": "blocked architecture finding; source frozen and unchanged",
+    "reviewer": "/root/checker_review",
+    "finding": "New internal/modulelayout import creates the held L4 -> internal(-2) A-6 edge.",
+    "root_confirmation": "Evidence-only correction requested; no source or policy edits authorized.",
+    "map_parent_review": "be9ade33 independent authored-diff PASS remains unaffected"
+  },
+  "architecture_hold": {
+    "rule": "A-6",
+    "source_commit": "84bf3dd79dcd204064afb93b08d12502dc41f310",
+    "path": "console/moduletools/catalogue/source_metadata.go",
+    "consumer_package": "github.com/gorazana/core/console/moduletools/catalogue",
+    "consumer_layer": "L4",
+    "imported_package": "github.com/gorazana/core/internal/modulelayout",
+    "imported_layer": -2,
+    "edge": "L4 runtime -> internal(-2) tooling",
+    "uses": [
+      "modulelayout.ValidateKey",
+      "modulelayout.ValidateGroup"
+    ],
+    "reason": "The newly added import crosses the existing runtime-to-tooling boundary. This is an architecture prohibition pending the approved helper home, not merely a missing compile dependency.",
+    "tracking": {
+      "repository": "gorazana/core",
+      "pull_request": 54,
+      "comment_id": "7373753051"
+    },
+    "independent_review": "/root/checker_review identified the edge in frozen 84bf3dd; root confirmed the existing hold.",
+    "resolution_state": "Await the approved helper-home route; no grammar duplication, naming alias, policy change or allow-list growth is authorized.",
+    "scope_of_existing_evidence": "69 normal and 69 race passing events plus focused vet remain valid isolated checks. They do not establish architecture acceptance.",
+    "writer_parent": "be9ade33d3be000633c5545bd30052f817e5715d",
+    "writer_impact": "None. The writer does not add this Go import and retains its independent authored-diff review PASS."
+  },
+  "evidence_correction": {
+    "kind": "evidence only",
+    "previous_receipt_sha256": "57b36cb9015939690d06b3b1d33e6bb24be967ea44c88c51236aa551ce9f5a4c",
+    "source_changed": false,
+    "tests_rerun": false,
+    "normal_race_vet_results_changed": false,
+    "isolated_staticcheck_limitation_changed": false,
+    "frozen_proposal_worktree": "/workspace/scratch/f71682a25aad/core-bootstrap-sources",
+    "frozen_proposal_commit": "84bf3dd79dcd204064afb93b08d12502dc41f310"
+  }
+}

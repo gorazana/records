@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "qualification": "Later exact-source receipts supplement, rather than alter, the original hosted-jobs.json snapshot. Conditional skips are not Windows/release acceptance. The catalogue receipt is partitioned without changing any run object.",
+  "receipts": [
+    {
+      "record": "hosted/ci-format-cohort-hosted.json",
+      "source": "378bf7066b3a01cf6743600428dbc2247510069a",
+      "event": "pull_request",
+      "pr": 96,
+      "result": "PASS",
+      "job_counts": {
+        "success": 10,
+        "skipped": 3
+      }
+    },
+    {
+      "record": "hosted/ci-format-main-push-hosted.json",
+      "source": "a538887185960488eb9cd91a319ed74fa617f709",
+      "event": "push",
+      "result": "PASS",
+      "job_counts": {
+        "success": 13,
+        "skipped": 4
+      }
+    },
+    {
+      "record": "hosted/catalogue-final-hosted.json",
+      "source": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "event": "pull_request",
+      "pr": 97,
+      "result": "FAIL",
+      "job_counts": {
+        "failure": 12,
+        "success": 1,
+        "skipped": 4
+      }
+    }
+  ]
+}

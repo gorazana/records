@@ -1,0 +1,24 @@
+{
+  "combined-normal": {
+    "exit": 0,
+    "passing_events": 167,
+    "passing_top_level": 37,
+    "passing_subtests": 130,
+    "failing_tests": [],
+    "skipped_tests": []
+  },
+  "combined-race": {
+    "exit": 0,
+    "passing_events": 167,
+    "passing_top_level": 37,
+    "passing_subtests": 130,
+    "failing_tests": [],
+    "skipped_tests": []
+  },
+  "combined-vet": {
+    "exit": 0
+  },
+  "combined-staticcheck": {
+    "exit": 0
+  }
+}

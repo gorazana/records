@@ -1,0 +1,394 @@
+[
+  {
+    "record": "phases/catalogue-resolver/source.json",
+    "original_scratch_path": "catalogue-core-source-20261203/source.json",
+    "bytes": 2543,
+    "sha256": "2cd79e83b6d6c14b88484fcd658762bc55a991d478b6929fda1d3b6b9c0e0496",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-resolver/results.json",
+    "original_scratch_path": "catalogue-core-source-20261203/results.json",
+    "bytes": 1135,
+    "sha256": "9546bec78866ee9ffc9762af899ba490f4cc1f4c3c61a51584c2868fb1ba28a4",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-resolver/commands.txt",
+    "original_scratch_path": "catalogue-core-source-20261203/commands.txt",
+    "bytes": 1518,
+    "sha256": "21f3a02ca53921aad41e7e93371c294c252e25263e88f93e30c4fce3b7e38f54",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-resolver/toolchain.txt",
+    "original_scratch_path": "catalogue-core-source-20261203/toolchain.txt",
+    "bytes": 42,
+    "sha256": "1570e53af6e2f4fe6deba4e91f8f0dd2f16cfb06da0c0842225842a69330f28b",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-resolver/independent-review.md",
+    "original_scratch_path": "catalogue-core-source-20261203/independent-review.md",
+    "bytes": 1197,
+    "sha256": "85ac988b1d38446cf6caf69a5a3ffa6ab63492bd5695333da1893edecbe8f9a0",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-simplification/source.json",
+    "original_scratch_path": "catalogue-core-source-simplification-20261203/source.json",
+    "bytes": 3682,
+    "sha256": "cbeaea7e25f331d61dada7f65802d8775fffb52c0bd3f1a578c4272277032da4",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-simplification/results.json",
+    "original_scratch_path": "catalogue-core-source-simplification-20261203/results.json",
+    "bytes": 441,
+    "sha256": "166c3bee6084cb11ac9615288d7b12ff699a25e59d9103954dffe661971abc36",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-simplification/commands.txt",
+    "original_scratch_path": "catalogue-core-source-simplification-20261203/commands.txt",
+    "bytes": 1504,
+    "sha256": "c884d5fbc397e983c0c19fc360591976b6804a8f7f45f3f712c12a7d9e1dbd19",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-simplification/toolchain.txt",
+    "original_scratch_path": "catalogue-core-source-simplification-20261203/toolchain.txt",
+    "bytes": 71,
+    "sha256": "4fb13d9cf31463d730bbb9e270581c768c50baed0c20e52a15cbd7c06c943a89",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-simplification/independent-review.md",
+    "original_scratch_path": "catalogue-core-source-simplification-20261203/independent-review.md",
+    "bytes": 1076,
+    "sha256": "332b45819050aeec3a45db412255471e204cac1bda4ccdfe0fb4df5bf0793a62",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-simplification/preservation.json",
+    "original_scratch_path": "catalogue-core-source-simplification-20261203/preservation.json",
+    "bytes": 3405,
+    "sha256": "889596f50b52e876c7219cce4056a1de7a9e575e85ab31f7ff43b4bc06306ed6",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-simplification/rules-preservation.json",
+    "original_scratch_path": "catalogue-core-source-simplification-20261203/rules-preservation.json",
+    "bytes": 318,
+    "sha256": "14c751de356bceb01d4abf87e0c219e2590703304b20391bcd9b650029711005",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/integration-architecture.exit",
+    "original_scratch_path": "catalogue-final-20261203/integration-architecture.exit",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/integration-architecture.jsonl",
+    "original_scratch_path": "catalogue-final-20261203/integration-architecture.jsonl",
+    "bytes": 213548,
+    "sha256": "dc3a10a13512aab40fc3ccd47f2b094aa9f6ead54d0809a37328281e910db495",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/integration-architecture.stderr",
+    "original_scratch_path": "catalogue-final-20261203/integration-architecture.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/integration-compile.exit",
+    "original_scratch_path": "catalogue-final-20261203/integration-compile.exit",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/integration-compile.stderr",
+    "original_scratch_path": "catalogue-final-20261203/integration-compile.stderr",
+    "bytes": 1907,
+    "sha256": "6ab97bd8e1e850c301426af5de0b3b501a2bf92e9c812aa1a23c7a4ee5d000fe",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/integration-compile.stdout",
+    "original_scratch_path": "catalogue-final-20261203/integration-compile.stdout",
+    "bytes": 204,
+    "sha256": "fc1515d59e2f3719f21b6d0dc08e8efd109f7af648988af788bc3149eb3d605f",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/integration-results.json",
+    "original_scratch_path": "catalogue-final-20261203/integration-results.json",
+    "bytes": 1678,
+    "sha256": "23aecc7e38f52195cfd712d2abc99b41dacf430c47a8af20afd3c4963d4f05bb",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-normal.exit",
+    "original_scratch_path": "catalogue-final-20261203/pure-normal.exit",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-normal.jsonl",
+    "original_scratch_path": "catalogue-final-20261203/pure-normal.jsonl",
+    "bytes": 148961,
+    "sha256": "c0ed964c48a3f5841d0279d10f9b60c9e0ad426e1ce3a704f71eee5dc5603a2f",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-normal.stderr",
+    "original_scratch_path": "catalogue-final-20261203/pure-normal.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-race.exit",
+    "original_scratch_path": "catalogue-final-20261203/pure-race.exit",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-race.jsonl",
+    "original_scratch_path": "catalogue-final-20261203/pure-race.jsonl",
+    "bytes": 148973,
+    "sha256": "869041110286f874120206ba79e3ead10838e080abd59e385310d5da68415f38",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-race.stderr",
+    "original_scratch_path": "catalogue-final-20261203/pure-race.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-results.json",
+    "original_scratch_path": "catalogue-final-20261203/pure-results.json",
+    "bytes": 4250,
+    "sha256": "a086e081c5071bc3fa7e88898f9458d7803f6553cc6d13b00737b9867cf06f12",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-staticcheck.exit",
+    "original_scratch_path": "catalogue-final-20261203/pure-staticcheck.exit",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-staticcheck.stderr",
+    "original_scratch_path": "catalogue-final-20261203/pure-staticcheck.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-staticcheck.stdout",
+    "original_scratch_path": "catalogue-final-20261203/pure-staticcheck.stdout",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-vet.exit",
+    "original_scratch_path": "catalogue-final-20261203/pure-vet.exit",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-vet.stderr",
+    "original_scratch_path": "catalogue-final-20261203/pure-vet.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/pure-vet.stdout",
+    "original_scratch_path": "catalogue-final-20261203/pure-vet.stdout",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-normal.exit",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-normal.exit",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-normal.jsonl",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-normal.jsonl",
+    "bytes": 414159,
+    "sha256": "bca0e9c98dc958ba2044b6fbdddc247b40f8ca4b5abf93b3c8ab6141316a5ba8",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-normal.stderr",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-normal.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-race.exit",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-race.exit",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-race.jsonl",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-race.jsonl",
+    "bytes": 414225,
+    "sha256": "20a468635a9bd4b790899dd8ea7c294c172cc9f004b4abcebe2f932671de8c55",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-race.stderr",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-race.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-results.json",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-results.json",
+    "bytes": 2850,
+    "sha256": "a3606e816bba808f499157c44dc8f4e9247eaadbeb93e29dcf6f0706f5c50956",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-staticcheck.exit",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-staticcheck.exit",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-staticcheck.stderr",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-staticcheck.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-staticcheck.stdout",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-staticcheck.stdout",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-vet.exit",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-vet.exit",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-vet.stderr",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-vet.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-final/upgrade-vet.stdout",
+    "original_scratch_path": "catalogue-final-20261203/upgrade-vet.stdout",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-publication-producer.json",
+    "original_scratch_path": "publish-catalogue-final/metadata.json",
+    "bytes": 914,
+    "sha256": "5a36349e616f78a73a9fbabfd41e8cc13ce229eea3eba7f8e8b037e7a62feb3b",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/catalogue-publication-dependencies.json",
+    "original_scratch_path": "catalogue-publication-dependencies.json",
+    "bytes": 1990,
+    "sha256": "361324cbfcdf16b848fd51cab68fe5b1d2d6d031f6afe68920cd1fd82b164a66",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "hosted/ci-format-cohort-hosted.json",
+    "original_scratch_path": "ci-format-cohort-hosted.json",
+    "bytes": 29352,
+    "sha256": "4bb751316bb9c30be98fef9ec01e97f2fe53a94c5afd51a6a15c616fe5f2af6d",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/member-review/catalogue-review-fields-red.jsonl",
+    "original_scratch_path": "logs/catalogue-review-fields-red.jsonl",
+    "bytes": 10839,
+    "sha256": "fa8dbd67cf925db4d591afd82553cb2724d49ec20392a1904d27b169f634a117",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/member-review/catalogue-review-member-interface-red.jsonl",
+    "original_scratch_path": "logs/catalogue-review-member-interface-red.jsonl",
+    "bytes": 4203,
+    "sha256": "045b3d8df8f9c9a868b1c0422df7df9121029324ce3896d93f7e2c6e6daf5954",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/member-review/catalogue-review-final-probes-green.jsonl",
+    "original_scratch_path": "logs/catalogue-review-final-probes-green.jsonl",
+    "bytes": 10130,
+    "sha256": "658169b1c7f3dd09abff04c4561a7ab122bdd877d17cb81f29554e1a72f853c6",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/member-review/catalogue-review-final-controls-green.jsonl",
+    "original_scratch_path": "logs/catalogue-review-final-controls-green.jsonl",
+    "bytes": 4298,
+    "sha256": "90366b0ba3f22ab005d9dbb8b16f48049614fa4882d8e15c4112cd1d695df8c7",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/bootstrap-maps-review/maps-86-review-existing.log",
+    "original_scratch_path": "logs/maps-86-review-existing.log",
+    "bytes": 16390,
+    "sha256": "89a3f6ce875f0b0ec69b9df79ec3c998eee4fa990440f0c6826844e1b61d8b19",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "phases/bootstrap-maps-review/maps-86-review-ancestor-green.log",
+    "original_scratch_path": "logs/maps-86-review-ancestor-green.log",
+    "bytes": 701,
+    "sha256": "1b0f3b4924411bc906b35658320dd803c21f4f5a03d9bfa436ae78ac7d6a8838",
+    "copy": "byte-for-byte; original phase qualifications retained"
+  },
+  {
+    "record": "hosted/ci-format-main-push-hosted.json",
+    "original_scratch_path": "ci-format-main-push-hosted.json",
+    "bytes": 44331,
+    "sha256": "49fa86d8a45445542e539179fe4fbf63779a9fdb10819128332344f91ed611b8",
+    "copy": "byte-for-byte; exact merged-main push event"
+  },
+  {
+    "record": "phases/typed-capability-consumer-prior.json",
+    "original_scratch_path": "upgrade-typed-api-evidence.json",
+    "bytes": 9640,
+    "sha256": "ff95598fcfe4211c1037c803560aa90e4f8f7bdb92016359ce3cb90d42668c3a",
+    "copy": "byte-for-byte; earlier consumer producer, not final guidance-tree verification"
+  }
+]

@@ -1,0 +1,19 @@
+package bootstrap
+
+import (
+	"github.com/goravel/framework/contracts/foundation"
+	"github.com/goravel/framework/contracts/foundation/configuration"
+
+	corehttp "github.com/gorazana/core/http"
+	"github.com/gorazana/core/http/pipeline"
+)
+
+// Middleware installs the registered application's HTTP pipeline.
+func Middleware(app foundation.Application, stack configuration.Middleware) {
+	if corehttp.QueryAuditRequested() {
+		stack.Append(corehttp.QueryAudit())
+	}
+	if err := pipeline.Install(app, stack); err != nil {
+		panic(err)
+	}
+}

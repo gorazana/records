@@ -1,0 +1,96 @@
+{
+  "concern": "Reject linked ancestors of bootstrap map output roots",
+  "status": "local frozen ordinary follow-up; independent re-review requested",
+  "source": "86fd883302a2e6c57e5ca948b59000c136d8d5a5",
+  "tree": "bc6e1f2f1db2d354c71ae148b1024eb287f87233",
+  "parent": "be9ade33d3be000633c5545bd30052f817e5715d",
+  "worktree": "/workspace/scratch/f71682a25aad/core-bootstrap-map-ancestors",
+  "branch": "c3/bootstrap-map-ancestors",
+  "files": [
+    {
+      "path": "stubs/scripts/module-discovery.test.mjs",
+      "sha256": "7c47f8c60c11bbba217d02825f55e73ea573784fc60ed047dd1d14a30b2b4e6e"
+    },
+    {
+      "path": "stubs/scripts/package-paths.mjs",
+      "sha256": "ca3fd5ea7dc58da2a7bc024f5aae47cd806d3689ff8fe1fb7b0caa8df577fae6"
+    }
+  ],
+  "finding": {
+    "reviewer": "/root/checker_review",
+    "source": "be9ade33d3be000633c5545bd30052f817e5715d",
+    "severity": "P2",
+    "description": "Lstat of only the final application root follows symlinks in its ancestors, allowing syncModules(linkedParent/app) to write into the linked target and emit an inventory the strict reader rejects.",
+    "unchanged_probe": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/maps-review-be9-ii72SM/ancestor_review.test.mjs",
+      "sha256": "02eb9dde5740a36d471efc58c0bf8ace9ae88e1bf9a0cc526892bf2ff697df31"
+    },
+    "original_red": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/logs/maps-be9-review-ancestor-red.log",
+      "sha256": "a5e319c8ea742a3e7e927dfc1a59b1c82596cf3196cdc54b3ad1bfa5d9b1cbf0",
+      "exit": 1
+    }
+  },
+  "correction": [
+    "Check the original lexical output path and each ancestor with lstat before any later mkdir or rename",
+    "Use dirname to walk to the filesystem root; no realpath normalization",
+    "Retain existing explicit linked module leaf reads as source-only entries, excluded from generated publication authority",
+    "Append the exact independent regression body; all prior Node test bytes remain unchanged"
+  ],
+  "verification": [
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-ancestor-red.tap",
+      "sha256": "007bec7a839307ce5122daf0bc86d10a58492355fa9b827bee09bffd13f6e219",
+      "command": "node --test --test-name-pattern='bootstrap map writer refuses a linked ancestor' stubs/scripts/module-discovery.test.mjs",
+      "exit": 1,
+      "counts": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "skipped": 0
+      }
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-ancestor-green.tap",
+      "sha256": "1af551980c70f172bfc8122cf0629052a7e4bc1bb834eb6064c1df668c7c9bb9",
+      "command": "node --test stubs/scripts/module-discovery.test.mjs",
+      "exit": 0,
+      "counts": {
+        "tests": 90,
+        "pass": 90,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-ancestor-probe-green.tap",
+      "sha256": "046d2218569d9a1f83ba583fbade403191412695300005a709970835784c47e9",
+      "command": "node --test /workspace/scratch/f71682a25aad/c3-work/bootstrap-ancestor-probe-green/ancestor_review.test.mjs",
+      "exit": 0,
+      "counts": {
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "skipped": 0
+      }
+    }
+  ],
+  "counts_note": "The 90-case full suite includes the new ancestor regression. The one-case unchanged archive probe is a repeat of that regression, not an additional distinct case.",
+  "runtime": "Node v22.23.5 from the exact c3-env.sh toolchain",
+  "unchanged": [
+    "All Go source and generated bootstrap stubs",
+    "Architecture policy, baseline and allow-list",
+    "The initial writer source commit and original independent RED log/probe"
+  ],
+  "remaining_boundaries": [
+    "ReadPackageSources sibling 84bf3dd retains its separate L4 -> internal(-2) A-6 helper-home hold",
+    "Source maps currently identify application resource roots; authoritative selected Core go.mod/providers/module.json selection is a separate open consumer integration gap",
+    "Linked module publication ownership and held whole-bootstrap work remain unresolved",
+    "No full package, architecture, hosted, Windows or release acceptance claim"
+  ],
+  "review": {
+    "requested_from": "/root/checker_review",
+    "result": "pending"
+  },
+  "git_status_clean": true
+}

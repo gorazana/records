@@ -1,0 +1,434 @@
+{
+  "schema": 1,
+  "repository": "gorazana/core",
+  "pull_request": 97,
+  "url": "https://github.com/gorazana/core/pull/97",
+  "state_at_capture": "open draft",
+  "commits": {
+    "published": {
+      "commit": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "tree": "0fcc9766631e328d3e8ddb23516fbdb31ad07038",
+      "parents": [
+        "835cdaa5bf07a7e83e331c236b4e009b4297341c"
+      ]
+    },
+    "tested_integration": {
+      "commit": "52c89c003cb4e89fccde439f914e6d243cb2f861",
+      "tree": "0fcc9766631e328d3e8ddb23516fbdb31ad07038",
+      "parents": [
+        "1a93c132fefe11ee93f55e0236cc02b66f3e7980",
+        "417e26fb1b2b5e4dff6d8bfc0344446f95ef3470"
+      ]
+    },
+    "publication_producer": {
+      "commit": "754fbe9922af6d76bb17c7ce484a776276e98b9c",
+      "tree": "0fcc9766631e328d3e8ddb23516fbdb31ad07038",
+      "parents": [
+        "b74396817034ec26268ede16bdef1f1f91254ee6"
+      ]
+    },
+    "published_prerequisite": {
+      "commit": "835cdaa5bf07a7e83e331c236b4e009b4297341c",
+      "tree": "51b3cf939e09e1f811ac298e75ac98defe62b06a",
+      "parents": [
+        "09ddc36c1ac679d1801008fcea800e869539bada",
+        "a538887185960488eb9cd91a319ed74fa617f709"
+      ]
+    },
+    "producer_prerequisite": {
+      "commit": "b74396817034ec26268ede16bdef1f1f91254ee6",
+      "tree": "51b3cf939e09e1f811ac298e75ac98defe62b06a",
+      "parents": [
+        "66a7b7c08ad32bcbaaad71101e9b2d161910ecae",
+        "a538887185960488eb9cd91a319ed74fa617f709"
+      ]
+    },
+    "member_interface_correction": {
+      "commit": "417e26fb1b2b5e4dff6d8bfc0344446f95ef3470",
+      "tree": "b381ebb981dcb44257c3aaba2a24183950fecdaa",
+      "parents": [
+        "f63a2db689f8be200579911682408e783a2510a1"
+      ]
+    }
+  },
+  "tree_identity_verified": true,
+  "prerequisite_tree_identity_verified": true,
+  "authored_changed_paths": 37,
+  "source_hashes": [
+    {
+      "status": "M",
+      "path": "CHANGELOG.md",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "e5a848b5c3199a0f22704d41b8869f4f5e0c91c7",
+      "sha256": "a3025e08f603079b1660af90f48e6a657cf7e65be0856269f1dd6d8e015cf32a",
+      "bytes": 19421
+    },
+    {
+      "status": "M",
+      "path": "console/module_catalogue.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "9ca53915cbbd628996891d46185c00b38de0709f",
+      "sha256": "ac9605ee5f0fac20cb0d4274e3e0194d432dc6fc3f8a579d5361dd2f023e60cb",
+      "bytes": 3550
+    },
+    {
+      "status": "M",
+      "path": "console/module_catalogue_test.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "f2d7cfdd9c00308225ef654d113380e3e9efa739",
+      "sha256": "0c6565c4cd2690029fe36747daf0e1049fa8319c4ffef568ef1b9f2c04856b14",
+      "bytes": 7772
+    },
+    {
+      "status": "M",
+      "path": "console/module_describe.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "8404334ac20d33c8539975cd758c5ae678c3a080",
+      "sha256": "66c28440186ef59eeea7e2a5e1880fbf2cecdc88e920031d5c0816b5218f84d3",
+      "bytes": 2401
+    },
+    {
+      "status": "M",
+      "path": "console/module_describe_test.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "b78819337a72bc8218668fd931d0dfa1418d9919",
+      "sha256": "bbcc2c4dacfade43441fd317f7438f11f876894fd05b52143c2c09c3e59b161d",
+      "bytes": 1487
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/README.md",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "f0f21b5edeede21f2bdd16ba56c83475fb68f26b",
+      "sha256": "40a86c6e09e70a27261e76a2094a8b58cdbb0197301899e615f1ab3ad8d10125",
+      "bytes": 52706
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/check_manifests.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "ae3a2e8cd9990e89777c6caaa2350ee38a16a5dd",
+      "sha256": "551bfaa7a8b6b9edfbed4a6de213d5c91c40a4ff5597ea26a54f9cef78a9ffcc",
+      "bytes": 6577
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/check_source.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "f66c1059b7ff2f6e00cd19a0fd4ad98c92b53f7b",
+      "sha256": "15e494a6f74427faae5debe0e84ea894a46fdcf632a1bd6a2464ccc2c15ec134",
+      "bytes": 11965
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/command.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "4b9196802ae020a199682adcf3cfd2841c07df9a",
+      "sha256": "47a3f4ac824aeaeb437335b8bb8473955b9db923ca8748dc8b3108f24e9045c0",
+      "bytes": 23689
+    },
+    {
+      "status": "D",
+      "path": "console/moduletools/catalogue/core-bindings.json",
+      "content_revision": "835cdaa5bf07a7e83e331c236b4e009b4297341c",
+      "mode": "100644",
+      "blob": "fad0519881d010a6cca418f831254c39b81b667a",
+      "sha256": "d9a1ab8fa6d0970ff3a85f18e2668333910354eb42e9d7cfa5d87d61a2b46a12",
+      "bytes": 902
+    },
+    {
+      "status": "A",
+      "path": "console/moduletools/catalogue/declarations_test.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "ea30b51220a04b5c055c1a51ea9293bbe98aa1a3",
+      "sha256": "21fd626715b820ec234e018e7a48d9352207e0ffa369a75ad2e2d788e992b5a4",
+      "bytes": 5482
+    },
+    {
+      "status": "A",
+      "path": "console/moduletools/catalogue/declared_checks_test.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "fc59e6c141eacc1c554daca781802c8a0a160bfb",
+      "sha256": "683f35f22519cdc9cf5722c234203234ebfd5f589b024d96bd862ab1f859deff",
+      "bytes": 10690
+    },
+    {
+      "status": "D",
+      "path": "console/moduletools/catalogue/export.go",
+      "content_revision": "835cdaa5bf07a7e83e331c236b4e009b4297341c",
+      "mode": "100644",
+      "blob": "a85ebf4131020a7e31ad1cf9ef3ba86c3792c945",
+      "sha256": "e7b09b4785751fa9c3bcc8a3b141da9bfa0f8f9aecf4ab5af4330e4585e2198b",
+      "bytes": 5817
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/hash.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "fcdd96ae6178a7ec99c25921dc95866fe8ff10a7",
+      "sha256": "b0ffd097fd7e2014c990d0d4fb2977fc42f8f36f3909c20f83a2c0643e816e7f",
+      "bytes": 4817
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/index.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "561010d178e36c41640497273a38a13d705bc80c",
+      "sha256": "3d92ac95d72a46974b49357d7a6766111f2e2377c8645a4e29034bc68d9280ef",
+      "bytes": 6271
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/inventory.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "fdc6c2762bc2d4390ad24d157dac2ba5007774c0",
+      "sha256": "3e557c38cb7402fb7be9981ad257ca8c0592e4b12bc48567ce4fcabae57167ea",
+      "bytes": 13141
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/live.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "af530d38347b325b3f382c7e6bbc58e00e9a55e3",
+      "sha256": "df61510907e0b55fd5d0ee74e4e48a0d2341d297c8de388ede88a3009354146c",
+      "bytes": 3635
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/live_test.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "85538d23611d1347463b39e518f33d52349bc677",
+      "sha256": "e4fe37e2ebdc62d14ef94c986a0276e7357907c9d37d3709c183c734f1245ac0",
+      "bytes": 3523
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/lock.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "d19b5df8ffd310a2168c89e8b2608b75d90bbe94",
+      "sha256": "ceea527174f70032a0d287b889e287ee2dc106c6a57a496a4c567f9f4ab9f002",
+      "bytes": 14351
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/manifest.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "c0c51dd64c1f6f68f0b566b1c51e0661b798b0ee",
+      "sha256": "2c56d1eff6ec8434f531b2b96cfd6e5dc5c6824509bce6d21e848d7aa867e1fb",
+      "bytes": 3866
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/modules_doc.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "962e5aaef4e4aaa561c516575116d3f343138d05",
+      "sha256": "738f264682c34c7d9b74140e43494548ec69e271fc37c073e35bd52229df6a56",
+      "bytes": 8675
+    },
+    {
+      "status": "D",
+      "path": "console/moduletools/catalogue/schema/module.schema.json",
+      "content_revision": "835cdaa5bf07a7e83e331c236b4e009b4297341c",
+      "mode": "100644",
+      "blob": "6214bd62167b9bb2d63718f5ef5da2ca7aced141",
+      "sha256": "4565873e5b506088e635c0d90eb65b837f94acacd2789830f66d6769c37e098b",
+      "bytes": 8889
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/selected_dependencies.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "977e84496134b0cd881bee24d45ab505694ed669",
+      "sha256": "51e4132703c9fd73d1e87fd53c6f26c80b6064533493cfda1aff94564a0f1a3c",
+      "bytes": 1234
+    },
+    {
+      "status": "A",
+      "path": "console/moduletools/catalogue/source_declarations_test.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "f67683f0b258236dc6c87e16ae20dd0f9642661d",
+      "sha256": "266a9fde631a0a2a4f15d00ff48669f91d1e753ffb76c5512aa0bfa20400d8e3",
+      "bytes": 7218
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/source_metadata.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "07c5f8654320f832605f5ea5fd4d683581774121",
+      "sha256": "fb3032e86e7cb8354ec6b43302e83eee2f8be13be4b024b1592277b6662fbdc1",
+      "bytes": 5279
+    },
+    {
+      "status": "A",
+      "path": "console/moduletools/catalogue/source_resolution_test.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "4178c97252a1aebf4dfe6a2f172d02f6c7bb121c",
+      "sha256": "926453015a094976c0dbc60414a1a7f31673c321874fa6371cbd3aefc2ada395",
+      "bytes": 16088
+    },
+    {
+      "status": "D",
+      "path": "console/moduletools/catalogue/target_sync.go",
+      "content_revision": "835cdaa5bf07a7e83e331c236b4e009b4297341c",
+      "mode": "100644",
+      "blob": "aad531574ce14cee1de0a30c00456615693cb6f8",
+      "sha256": "fe826ae3d0e1676f33a8abaa1c06be18ce6d011a658def877bef4caf68d9654b",
+      "bytes": 3237
+    },
+    {
+      "status": "M",
+      "path": "console/moduletools/catalogue/target_sync_test.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "ea9f101b6a4c2e069f4c217a0768c290e4dbffd2",
+      "sha256": "953e12b4be408fdf009231d7e69cc910e614acef0030a58f0c8a885c99ae108f",
+      "bytes": 5648
+    },
+    {
+      "status": "A",
+      "path": "console/moduletools/catalogue/testdata/schema2/README.md",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "b009d0a38ca3a70e00278f7a9884b934cccbc2e6",
+      "sha256": "bc4d7908dcf56b9c2c587ee48e46f093d79a2b12fd307f02e576e357116b14a6",
+      "bytes": 551
+    },
+    {
+      "status": "A",
+      "path": "console/moduletools/catalogue/testdata/schema2/core.json",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "4f05a317396c9129b46f66eb25c07b553c736ab9",
+      "sha256": "727429ade327e72317ab0457ebade78382d60c2547684a0ca32343cd9c5e30a1",
+      "bytes": 840
+    },
+    {
+      "status": "M",
+      "path": "docs/guide/upgrade-v0.8.0.md",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "a03829d8e65129bb770d3ecd962adebaa532b51d",
+      "sha256": "eee43249c79264e2d49c100855490a10e4fcc3fa15d5f870bd7066e270271c66",
+      "bytes": 18900
+    },
+    {
+      "status": "M",
+      "path": "internal/apppackages/package.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "c10f0935d02e56949cfeb11a078dd093b2125091",
+      "sha256": "7ec9c20a2b43583931f740d0536b7302fd129d323ec354678639a80553044abf",
+      "bytes": 3205
+    },
+    {
+      "status": "A",
+      "path": "internal/upgradepkg/catalogue_review_test.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "a134e7d619b8ea49210e8044ff1baf2f5a5aacfa",
+      "sha256": "a39b274685b3a8333e1b9b5efacb5985fed11fe903958d4a4000e723568b8d56",
+      "bytes": 1985
+    },
+    {
+      "status": "A",
+      "path": "internal/upgradepkg/member_interface_review_test.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "3594985c1bd2c82a12cf95721e983ddc14529ba5",
+      "sha256": "317a50644e2ee769ba10a70e7cd0c25329872637567cbdc0181854c70b754e04",
+      "bytes": 1255
+    },
+    {
+      "status": "A",
+      "path": "internal/upgradepkg/member_removal_test.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "8833b34556f77fc55ddef05697189b93d00f9f15",
+      "sha256": "57f8cca9d99e022fa1f6e8b18f4dd4ea80116183de775c48661f8b6ba0c843cb",
+      "bytes": 10502
+    },
+    {
+      "status": "M",
+      "path": "internal/upgradepkg/rewrite.go",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "e76ee2e5761eaa02d4817b3714907fe6b25f5dc0",
+      "sha256": "b424c7f0cdf490e9bf0e7088a688425213ac9a61a9731afe647bcaac40327d24",
+      "bytes": 12566
+    },
+    {
+      "status": "M",
+      "path": "internal/upgradepkg/rules/v0.8.0.json",
+      "content_revision": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "mode": "100644",
+      "blob": "e346dd1ba67ddb46d7681118bd885eb95e70ded0",
+      "sha256": "751f82259f69dd46228de9fdec7d8d146e92a5532ea9cb1deaad935ab09cf065",
+      "bytes": 73663
+    }
+  ],
+  "rules": {
+    "prior_v08_records": 96,
+    "prior_records_unchanged": true,
+    "added_records": 28,
+    "added_kinds": {
+      "remove": 22,
+      "manual": 6
+    },
+    "added_ids": [
+      "v0.8.0-schema2-catalogue-build-manifests",
+      "v0.8.0-schema2-catalogue-check-manifests",
+      "v0.8.0-schema2-catalogue-data",
+      "v0.8.0-schema2-catalogue-decode-descriptions",
+      "v0.8.0-schema2-catalogue-decode-manifest",
+      "v0.8.0-schema2-catalogue-dependencies",
+      "v0.8.0-schema2-catalogue-describe-live",
+      "v0.8.0-schema2-catalogue-env-var",
+      "v0.8.0-schema2-catalogue-inventory-entry-manifest",
+      "v0.8.0-schema2-catalogue-manifest",
+      "v0.8.0-schema2-catalogue-manifest-check-options-core-bindings",
+      "v0.8.0-schema2-catalogue-manifest-check-options-environment-keys",
+      "v0.8.0-schema2-catalogue-manifest-check-options-starter-version",
+      "v0.8.0-schema2-catalogue-provides",
+      "v0.8.0-schema2-catalogue-read-core-bindings",
+      "v0.8.0-schema2-catalogue-read-starter-version",
+      "v0.8.0-schema2-catalogue-registries",
+      "v0.8.0-schema2-catalogue-render-modules-doc",
+      "v0.8.0-schema2-catalogue-routes",
+      "v0.8.0-schema2-catalogue-schema-version",
+      "v0.8.0-schema2-catalogue-seeders",
+      "v0.8.0-schema2-catalogue-selected-dependencies",
+      "v0.8.0-schema2-catalogue-sync",
+      "v0.8.0-schema2-catalogue-sync-entity",
+      "v0.8.0-schema2-catalogue-target",
+      "v0.8.0-schema2-catalogue-target-file",
+      "v0.8.0-schema2-catalogue-validate-target",
+      "v0.8.0-schema2-catalogue-validate-target-destination"
+    ],
+    "v07_unchanged": true,
+    "v07_sha256": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80"
+  },
+  "qualification": "Read-only Git object and byte comparison. No source test was rerun during checkpoint preparation. The 37 authored paths are relative to the final authored commit parent, not the larger stacked PR diff."
+}

@@ -1,0 +1,307 @@
+{
+  "schema": 1,
+  "concern": "ADR-21 bounded provider integration upgrade",
+  "status": "local draft; not published or merged",
+  "observed_at": "2026-12-03T11:59:32.452187+00:00",
+  "worktree": "/workspace/scratch/f71682a25aad/core-integration-upgrade",
+  "branch": "c3/integration-upgrade",
+  "source": "0e6a2e939b223334e6cab94bceb243da87e3b855",
+  "tree": "43725178ba2a6cc25999e376c11f16bd24bba02f",
+  "parents": [
+    "4bb9c7bb88c36158b24bc631ea5dc58e3d26e891"
+  ],
+  "base": "734efc0ad702ec888ada9b145aad24c3017b4205",
+  "commits": [
+    "4bb9c7bb88c36158b24bc631ea5dc58e3d26e891",
+    "0e6a2e939b223334e6cab94bceb243da87e3b855"
+  ],
+  "toolchain": "go1.26.11 linux/amd64",
+  "environment_script": "/workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+  "main_reference": "30b23902d6eeb6f0afcb08ffcc2bb8824f2a2e6e",
+  "default_architecture_comparison_base": "30b23902d6eeb6f0afcb08ffcc2bb8824f2a2e6e",
+  "verification": [
+    {
+      "command": "go test -count=1 -json ./internal/upgradepkg ./cmd/gorazana",
+      "source": "0e6a2e939b223334e6cab94bceb243da87e3b855",
+      "exit_code": 0,
+      "test_events": {
+        "pass": 823,
+        "skip": 4
+      },
+      "packages": {
+        "github.com/gorazana/core/cmd/gorazana": {
+          "pass": 401,
+          "skip": 4
+        },
+        "github.com/gorazana/core/internal/upgradepkg": {
+          "pass": 422
+        }
+      },
+      "observations": [
+        "upgradepackage_integration_test.go:164: real Go commands: build=5 vet=3 test=3; three successful controlled runs, two blocked attempts"
+      ],
+      "skipped_tests": [
+        "TestNativeManagerRealBuild",
+        "TestNativeManagerRealBuildFailureCleansAdapter",
+        "TestNativeManagerRealDevCleansAdapterOnCancel",
+        "TestNativePackagingRealTaskCancellation"
+      ],
+      "log": {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/integration-upgrade-final-normal.jsonl",
+        "bytes": 795323,
+        "sha256": "979078086cc43cb6535720986d0c4f3ee561ba0f9df408dd272963f263609a79"
+      }
+    },
+    {
+      "command": "go test -race -count=1 -json ./internal/upgradepkg ./cmd/gorazana",
+      "source": "0e6a2e939b223334e6cab94bceb243da87e3b855",
+      "exit_code": 0,
+      "test_events": {
+        "pass": 823,
+        "skip": 4
+      },
+      "packages": {
+        "github.com/gorazana/core/cmd/gorazana": {
+          "pass": 401,
+          "skip": 4
+        },
+        "github.com/gorazana/core/internal/upgradepkg": {
+          "pass": 422
+        }
+      },
+      "observations": [
+        "upgradepackage_integration_test.go:164: real Go commands: build=5 vet=3 test=3; three successful controlled runs, two blocked attempts"
+      ],
+      "skipped_tests": [
+        "TestNativeManagerRealBuild",
+        "TestNativeManagerRealBuildFailureCleansAdapter",
+        "TestNativeManagerRealDevCleansAdapterOnCancel",
+        "TestNativePackagingRealTaskCancellation"
+      ],
+      "log": {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/integration-upgrade-final-race.jsonl",
+        "bytes": 795413,
+        "sha256": "4a177ec0a52bb0d83a4627e59099b40c0a17c35d1249f5d5adf7083eea6647a9"
+      }
+    },
+    {
+      "command": "GORAZANA_ARCHTEST_BASE=734efc0ad702ec888ada9b145aad24c3017b4205 go test -count=1 -json ./testing/archtest",
+      "source": "0e6a2e939b223334e6cab94bceb243da87e3b855",
+      "exit_code": 0,
+      "test_events": {
+        "pass": 583
+      },
+      "packages": {
+        "github.com/gorazana/core/testing/archtest": {
+          "pass": 583
+        }
+      },
+      "observations": [
+        "core_test.go:15: architecture: 2369 findings, 3124 baseline records, 0 new records (including advisory)",
+        "loader_integration_test.go:72: architecture: 0 findings, 0 baseline records, 0 new records (including advisory)"
+      ],
+      "skipped_tests": [],
+      "log": {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/integration-upgrade-final-arch-release.jsonl",
+        "bytes": 535922,
+        "sha256": "d0359ecdf084f483e4c7b3df58c72bb2b8131214f3bd2cdb1e02eac07fa884ba"
+      }
+    },
+    {
+      "command": "go test -count=1 -json ./testing/archtest",
+      "source": "0e6a2e939b223334e6cab94bceb243da87e3b855",
+      "exit_code": 0,
+      "test_events": {
+        "pass": 583
+      },
+      "packages": {
+        "github.com/gorazana/core/testing/archtest": {
+          "pass": 583
+        }
+      },
+      "observations": [
+        "core_test.go:15: architecture: 2369 findings, 3124 baseline records, 0 new records (including advisory)",
+        "loader_integration_test.go:72: architecture: 0 findings, 0 baseline records, 0 new records (including advisory)"
+      ],
+      "skipped_tests": [],
+      "log": {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/integration-upgrade-final-arch-main.jsonl",
+        "bytes": 535966,
+        "sha256": "e2bb52cec54a198a403ce9f9b12ebd55994e5d82825f83905fb4bd0c59b68204"
+      }
+    }
+  ],
+  "vet_staticcheck": {
+    "source": "0e6a2e939b223334e6cab94bceb243da87e3b855",
+    "commands": [
+      "go vet ./internal/upgradepkg ./cmd/gorazana",
+      "/workspace/scratch/f71682a25aad/c3-work/gopath/bin/staticcheck ./internal/upgradepkg ./cmd/gorazana"
+    ],
+    "exit_code": 0,
+    "log": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/integration-upgrade-final-vet-static.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "real_go_fixture": {
+    "source": "0e6a2e939b223334e6cab94bceb243da87e3b855",
+    "test": "TestUpgradePackageIntegrationRunsRealGoAndRetries",
+    "cases": [
+      "complete",
+      "build_retry",
+      "conflict_retry"
+    ],
+    "actual_commands_per_run": {
+      "build": 5,
+      "vet": 3,
+      "test": 3
+    },
+    "included_in_final_normal_and_race": true,
+    "scope": "Controlled synthetic target API and foundation modules in a local file GOPROXY; actual Go subprocesses. No external network and no complete B4 cohort proof."
+  },
+  "red_green": [
+    {
+      "case": "missing executable kind, absent release records, concrete/reference rename, blocking diagnostics",
+      "preimplementation_source_base": "734efc0ad702ec888ada9b145aad24c3017b4205",
+      "log": {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/integration-upgrade-red.jsonl",
+        "bytes": 40798,
+        "sha256": "c3979e11f12394c6d3e7a009159366a148e47d4c3daca2646e9c3a7ac92bfdeb"
+      }
+    },
+    {
+      "case": "dot-import and embedded-member target collisions",
+      "scope": "initial uncommitted implementation before the targeted collision correction",
+      "log": {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/integration-upgrade-boundary-red.log",
+        "bytes": 2829,
+        "sha256": "3399cacda2a4d793f8f7349d712e4fb0ceeacee0ff8ecfb24d05c2a80de89824"
+      }
+    },
+    {
+      "case": "generic result and provider parameter specializations",
+      "source_base": "4bb9c7bb88c36158b24bc631ea5dc58e3d26e891",
+      "red": {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/integration-upgrade-generic-red.log",
+        "bytes": 843,
+        "sha256": "55653e488a142fa3abd1cf596714a8feb882f6b4e12358ca864b0007b533fb53"
+      },
+      "green": {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/integration-upgrade-generic-green.log",
+        "bytes": 630,
+        "sha256": "d9e161a7af56f369b08dc146d386011468f25f835a968b801731b576118ab8f7"
+      }
+    },
+    {
+      "case": "independent embedded field/reference/collision and interface-member probes",
+      "red_source": "4bb9c7bb88c36158b24bc631ea5dc58e3d26e891",
+      "red": {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/logs/integration-review-red.log",
+        "bytes": 2365,
+        "sha256": "b6497791bc55163a651ba52386c694bf59ef18d7edbc0159ab5b7dc1e10fba10"
+      },
+      "green_source": "0e6a2e939b223334e6cab94bceb243da87e3b855",
+      "green": {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/logs/integration-review-green.jsonl",
+        "bytes": 4115,
+        "sha256": "b4cd3782d0b7bea424aa5082457432df68e5ae3c86fa86770c790b0a01fa64ed"
+      }
+    }
+  ],
+  "independent_review": {
+    "reviewer": "/root/checker_review",
+    "source": "0e6a2e939b223334e6cab94bceb243da87e3b855",
+    "result": "PASS; no remaining actionable finding",
+    "unchanged_original_probe_passes": 4,
+    "generic_parent_and_subtest_events": 3,
+    "probe_sha256": "ae2d1b4cc1e6164fd461690fd69aa6347f978e7e33a4e5844410d76b8b4e86da",
+    "broad_or_race_rerun_claim": false
+  },
+  "preservation": {
+    "published_v070_sha256": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80",
+    "old_v080_records": 96,
+    "new_v080_records": 100,
+    "old_records_unchanged": true,
+    "runtime_module_api_changed": false,
+    "manifest_authority_or_loader_changed": false,
+    "archtest_policy_allow_baseline_snapshot_changed": false
+  },
+  "size": {
+    "upgradepkg_production_files_including_doc": 9,
+    "largest_production_file_lines": 444
+  },
+  "changed_files": [
+    {
+      "path": "/workspace/scratch/f71682a25aad/core-integration-upgrade/CHANGELOG.md",
+      "bytes": 14796,
+      "sha256": "57e07edc12e1961cd65f1dc9656667a99e9f675679e662e0cb7ddfde90ea4d7e",
+      "repository_path": "CHANGELOG.md"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/core-integration-upgrade/cmd/gorazana/upgradepackage_integration_test.go",
+      "bytes": 7564,
+      "sha256": "f055987d0ceda2b7917459fe314c517170d68c2d95d155a33c49acb4669143e9",
+      "repository_path": "cmd/gorazana/upgradepackage_integration_test.go"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/core-integration-upgrade/docs/guide/upgrade-v0.8.0.md",
+      "bytes": 17068,
+      "sha256": "bf0786c001d631e2d39066c51653d10c5288817f74f0fbf48905801da9bc95c1",
+      "repository_path": "docs/guide/upgrade-v0.8.0.md"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/core-integration-upgrade/internal/upgradepkg/integration_boundaries_test.go",
+      "bytes": 6221,
+      "sha256": "d2d50681a775d0adfc071cd407a18ba67bb060fd093c3e34cd1f895844643e49",
+      "repository_path": "internal/upgradepkg/integration_boundaries_test.go"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/core-integration-upgrade/internal/upgradepkg/integration_review_test.go",
+      "bytes": 1905,
+      "sha256": "65db7854542deb2a35cf9f404f560b7d013edbaf7a14cffe1fbdbf25fcaf85ac",
+      "repository_path": "internal/upgradepkg/integration_review_test.go"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/core-integration-upgrade/internal/upgradepkg/integration_rules_test.go",
+      "bytes": 2851,
+      "sha256": "a69cac859149effe327cfa065aa0810279e6683b172c40112987996b8a4d6782",
+      "repository_path": "internal/upgradepkg/integration_rules_test.go"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/core-integration-upgrade/internal/upgradepkg/integration_test.go",
+      "bytes": 10771,
+      "sha256": "e401ecbf72ca94b1a0ed21fc2496a9bbae4b11f77ab252ca723d65da019c8026",
+      "repository_path": "internal/upgradepkg/integration_test.go"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/core-integration-upgrade/internal/upgradepkg/rewrite.go",
+      "bytes": 10093,
+      "sha256": "7e5d9f6f4d115652cef9eb62dc69a43071d3f4592c1b3f8ae1d3b8fe34ba2f08",
+      "repository_path": "internal/upgradepkg/rewrite.go"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/core-integration-upgrade/internal/upgradepkg/rewrite_integration.go",
+      "bytes": 14471,
+      "sha256": "82a78fda1983bbad76bc90467d2382ad7c95e1d0243338109b1c0b71f0591c61",
+      "repository_path": "internal/upgradepkg/rewrite_integration.go"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/core-integration-upgrade/internal/upgradepkg/rules.go",
+      "bytes": 12356,
+      "sha256": "4b56dc081e04157b53244b1cdb13d2c8538bb79fd3a7087763c308a834b59822",
+      "repository_path": "internal/upgradepkg/rules.go"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/core-integration-upgrade/internal/upgradepkg/rules/v0.8.0.json",
+      "bytes": 55992,
+      "sha256": "2baac0738f2a07f2a9391a07d34da7e1fff3563b7a17a189f9ebb0cd963cfab1",
+      "repository_path": "internal/upgradepkg/rules/v0.8.0.json"
+    }
+  ],
+  "limitations": [
+    "B4 actual Integration API additions and old API deletions must be combined with this draft before publication.",
+    "Four existing Native opt-in prerequisite skips remain; no Windows, release, hosted-CI or whole-repository acceptance claim.",
+    "Source-only analysis is deliberately bounded; ambiguity leaves integration renames unchanged and produces a located blocking diagnostic."
+  ]
+}

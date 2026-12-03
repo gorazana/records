@@ -1,0 +1,55 @@
+{
+  "api-red": {
+    "exit": 1,
+    "passing_events": 0,
+    "passing_top_level": 0,
+    "passing_subtests": 0,
+    "failing_tests": [],
+    "skipped_tests": []
+  },
+  "first-normal": {
+    "exit": 1,
+    "passing_events": 37,
+    "passing_top_level": 9,
+    "passing_subtests": 28,
+    "failing_tests": [
+      "TestSelectedCoreSourceResolvesVersionedReplacementWithRealGo"
+    ],
+    "skipped_tests": []
+  },
+  "second-normal": {
+    "exit": 0,
+    "passing_events": 41,
+    "passing_top_level": 13,
+    "passing_subtests": 28,
+    "failing_tests": [],
+    "skipped_tests": []
+  },
+  "third-normal": {
+    "exit": 0,
+    "passing_events": 45,
+    "passing_top_level": 13,
+    "passing_subtests": 32,
+    "failing_tests": [],
+    "skipped_tests": []
+  },
+  "final-normal": {
+    "exit": 0,
+    "passing_events": 45,
+    "passing_top_level": 13,
+    "passing_subtests": 32,
+    "failing_tests": [],
+    "skipped_tests": []
+  },
+  "final-race": {
+    "exit": 0,
+    "passing_events": 45,
+    "passing_top_level": 13,
+    "passing_subtests": 32,
+    "failing_tests": [],
+    "skipped_tests": []
+  },
+  "final-vet": {
+    "exit": 0
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "concern": "Direct typed APIVersion integration for historical manifest upgrader",
+  "worktree": "/workspace/scratch/f71682a25aad/core-upgrade-typed-api",
+  "branch": "c3/upgrade-typed-api",
+  "head": "9165c01c73da043bcd7bc31b8978a907e93d5bb3",
+  "tree": "23f6fd53e7c378afb1200677011393fcd02b1670",
+  "parents": [
+    "523725b6fd2338b4aebd2a96d23b48323ce7b247"
+  ],
+  "ancestry": {
+    "4c6a1943c5f7e40bd6eedf67560926b75d8a2f6f": true,
+    "25e406f0207dc1a2c398f2d2b4e26951eb0d3aa2": true,
+    "674d852bd5ca023bb3821f0b5c7f954ac5a970c5": true
+  },
+  "local_merge_parents": {
+    "523725b6fd2338b4aebd2a96d23b48323ce7b247": [
+      "77a5247d35237c8a3d693ba97b79385024c1c8cd",
+      "674d852bd5ca023bb3821f0b5c7f954ac5a970c5"
+    ],
+    "77a5247d35237c8a3d693ba97b79385024c1c8cd": [
+      "c3fe5da4d0e6c5cdcdb560cf29cd7bb43de01a56",
+      "25e406f0207dc1a2c398f2d2b4e26951eb0d3aa2"
+    ],
+    "c3fe5da4d0e6c5cdcdb560cf29cd7bb43de01a56": [
+      "44f4ac5f990d25cb2e7e3caffea99545c0b6d23b",
+      "4c6a1943c5f7e40bd6eedf67560926b75d8a2f6f"
+    ]
+  },
+  "toolchain": "go1.26.11 linux/amd64",
+  "scope": [
+    "cmd/gorazana/upgradepackage_manifest_test.go",
+    "internal/upgradepkg/manifest_acceptance_test.go",
+    "internal/upgradepkg/manifest_capabilities.go",
+    "internal/upgradepkg/manifest_capabilities_test.go",
+    "internal/upgradepkg/manifest_test.go"
+  ],
+  "file_sha256": {
+    "cmd/gorazana/upgradepackage_manifest_test.go": "b668a323c18fe06bb41d75ea3fd153c0c77482a93aafdeefc21a57f3237558e3",
+    "internal/upgradepkg/manifest_acceptance_test.go": "5697bdde998ac57c5cead589c70dd22da313a3da55216e389beb42879dc1aba8",
+    "internal/upgradepkg/manifest_capabilities.go": "42dca62ea4d19034586c5fe01bea5f5aa85d9b6b2da55d6d9142b89d85d20e68",
+    "internal/upgradepkg/manifest_capabilities_test.go": "aa7c737b7733e7e3cfa5e9b850ea51266f368a481ff3bb9fb57326d41a0df53a",
+    "internal/upgradepkg/manifest_test.go": "814c4404a51db8646bc3e520341299cf076218ea14123206095003563f213756"
+  },
+  "changes": [
+    "Own provided contracts construct manifest.APIVersion{Major:1}.",
+    "Installed provider requirements use the Major field from the strictly decoded APIVersion.",
+    "Tests compare typed values and retain the JSON major.minor string form."
+  ],
+  "red": {
+    "initial_compile": {
+      "exit": 1,
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-red.log",
+      "mismatches": 7
+    },
+    "focused_after_test_adaptation": {
+      "exit": 1,
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-focused-red.log",
+      "mismatches": 2
+    },
+    "cli_assertion": {
+      "exit": 1,
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-cli.log",
+      "mismatches": 1
+    }
+  },
+  "validation": {
+    "normal": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-normal.jsonl",
+      "sha256": "97c5d867b480f3142c9d18ae06beff5f21ff4f27c4ae0921ed990e03e36305b3",
+      "test_events": {
+        "github.com/gorazana/core/internal/upgradepkg": {
+          "pass": 377,
+          "top_level_pass": 62
+        },
+        "github.com/gorazana/core/module/manifest": {
+          "pass": 412,
+          "top_level_pass": 34
+        }
+      },
+      "packages": [
+        {
+          "Time": "2026-12-03T10:39:20.196644108Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/module/manifest",
+          "Elapsed": 0.142
+        },
+        {
+          "Time": "2026-12-03T10:39:20.324857612Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/internal/upgradepkg",
+          "Elapsed": 0.271
+        }
+      ],
+      "architecture_outcome": []
+    },
+    "race": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-race.jsonl",
+      "sha256": "a2598191037b15c747e266d6e9e7600d1aa43e011c5a9c49ed502cc7a7032ade",
+      "test_events": {
+        "github.com/gorazana/core/internal/upgradepkg": {
+          "pass": 377,
+          "top_level_pass": 62
+        },
+        "github.com/gorazana/core/module/manifest": {
+          "pass": 412,
+          "top_level_pass": 34
+        }
+      },
+      "packages": [
+        {
+          "Time": "2026-12-03T10:39:46.81083937Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/internal/upgradepkg",
+          "Elapsed": 1.517
+        },
+        {
+          "Time": "2026-12-03T10:39:47.116723124Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/module/manifest",
+          "Elapsed": 1.822
+        }
+      ],
+      "architecture_outcome": []
+    },
+    "cli-normal": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-cli-normal.jsonl",
+      "sha256": "14f5d0c8860376e407a4c1f141acaf8505337db5d4d6e646d0d05cd525fc434f",
+      "test_events": {
+        "github.com/gorazana/core/cmd/gorazana": {
+          "pass": 58,
+          "top_level_pass": 21
+        }
+      },
+      "packages": [
+        {
+          "Time": "2026-12-03T10:40:28.747527225Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Elapsed": 4.198
+        }
+      ],
+      "architecture_outcome": []
+    },
+    "cli-race": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-cli-race.jsonl",
+      "sha256": "a693fb1793fb5ddb8478b067f88b27289f53b0037b252d4d4ce863b5957d6aeb",
+      "test_events": {
+        "github.com/gorazana/core/cmd/gorazana": {
+          "pass": 58,
+          "top_level_pass": 21
+        }
+      },
+      "packages": [
+        {
+          "Time": "2026-12-03T10:41:46.842789698Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Elapsed": 5.164
+        }
+      ],
+      "architecture_outcome": []
+    },
+    "architecture": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-architecture.jsonl",
+      "sha256": "62b03887ac04166899509c8e42d6a493f1e67abc5bf7969b68f79da5f31eae4b",
+      "test_events": {
+        "github.com/gorazana/core/testing/archtest": {
+          "pass": 582,
+          "top_level_pass": 142,
+          "fail": 1,
+          "top_level_fail": 1
+        }
+      },
+      "packages": [
+        {
+          "Time": "2026-12-03T10:41:24.287378339Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/testing/archtest",
+          "Elapsed": 27.558
+        }
+      ],
+      "architecture_outcome": [
+        "core_test.go:15: G-2 testing/archtest/api:0 [674d852bd5ca023bb3821f0b5c7f954ac5a970c5] breaking release lacks a new release-bound upgrade rule and Breaking changelog entry: ./module/manifest.Capability.Version: changed from string to APIVersion",
+        "core_test.go:15: architecture: 2371 findings, 3124 baseline records, 1 new records (including advisory)"
+      ]
+    },
+    "architecture-main": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-architecture-main.jsonl",
+      "sha256": "4268b17ffe0b600524522b604d76425061f963fb476024b618547f88934cb874",
+      "test_events": {
+        "github.com/gorazana/core/testing/archtest": {
+          "pass": 583,
+          "top_level_pass": 143
+        }
+      },
+      "packages": [
+        {
+          "Time": "2026-12-03T10:42:25.970776354Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/testing/archtest",
+          "Elapsed": 19.628
+        }
+      ],
+      "architecture_outcome": [
+        "core_test.go:15: architecture: 2370 findings, 3124 baseline records, 0 new records (including advisory)"
+      ]
+    }
+  },
+  "static_checks": {
+    "vet": {
+      "exit": 0,
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-vet.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "staticcheck": {
+      "exit": 0,
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-staticcheck.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cli-vet": {
+      "exit": 0,
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-cli-vet.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cli-staticcheck": {
+      "exit": 0,
+      "path": "/workspace/scratch/f71682a25aad/c3-work/upgrade-typed-api-cli-staticcheck.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "architecture_comparisons": {
+    "default_main": {
+      "base": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "outcome": "PASS: 2370 findings, 3124 unchanged baseline records, zero new."
+    },
+    "accepted_release": {
+      "base": "674d852bd5ca023bb3821f0b5c7f954ac5a970c5",
+      "outcome": "FAIL: one G-2 finding because the exact Capability.Version change rule and Breaking entry already landed in the comparison base via #71; no policy/baseline/rule changes made."
+    }
+  },
+  "preserved_sha256": {
+    "internal/upgradepkg/rules/v0.7.0.json": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80",
+    "module/manifest/capabilities.json": "5c5c1cf059cf97cd8538c3eeb163f91901482ee6e7f46decf3b84b473afbbce1"
+  },
+  "independent_review": "Independent read-only security_preflight review PASS for the five-file diff; no actionable finding. Reviewer inspected actual #63 API and #69 authorities and did not duplicate test runs.",
+  "published": false,
+  "limitations": [
+    "No whole-repository test or hosted integration claim.",
+    "Explicit release-base architecture gate remains blocked by the documented G-2 cohort issue."
+  ]
+}

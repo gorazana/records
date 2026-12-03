@@ -1,0 +1,63 @@
+{
+  "commit": "2e2e3d11fda666212e163db090eb0d9c0a402f11",
+  "tree": "3da0dfc432388cff45fbfa475f52c1f52f4eeb4c",
+  "parent": "2822537a222ac2a25411aca2cb590f2bfa857085",
+  "parent_tree": "b55cb9b980aabe6ecd0658f27ad1a2fa5d6ebf74",
+  "branch": "c3/catalogue-core-source",
+  "required_main_read": "30b23902d6eeb6f0afcb08ffcc2bb8824f2a2e6e",
+  "files": [
+    {
+      "path": "console/moduletools/catalogue/README.md",
+      "blob": "b29bb8dc13b69f5bbf53395ae2aeb6fc5caa3bce",
+      "sha256": "036342900fc252a579ca347e9e0047e655f6b8875b50e5d48954b3a6b02ed41c"
+    },
+    {
+      "path": "console/moduletools/catalogue/command.go",
+      "blob": "49b090ae4d5ba33eeb2d149c07ce050ca6266b8a",
+      "sha256": "ee58c7eb4840a9849d2f15d3ed93b1121652d19c0d561101fb7a5217f9693bb9"
+    },
+    {
+      "path": "console/moduletools/catalogue/index.go",
+      "blob": "561010d178e36c41640497273a38a13d705bc80c",
+      "sha256": "3d92ac95d72a46974b49357d7a6766111f2e2377c8645a4e29034bc68d9280ef"
+    },
+    {
+      "path": "console/moduletools/catalogue/source_declarations_test.go",
+      "blob": "f67683f0b258236dc6c87e16ae20dd0f9642661d",
+      "sha256": "266a9fde631a0a2a4f15d00ff48669f91d1e753ffb76c5512aa0bfa20400d8e3"
+    },
+    {
+      "path": "console/moduletools/catalogue/source_metadata.go",
+      "blob": "22ec9b98cc8a4f488affbdecde754b88d328a3e4",
+      "sha256": "117fe60bfec3ff8f93aa1d4ddbc7d9b3b3c95d118eb7f66dd0c116f80117e8ab"
+    },
+    {
+      "path": "console/moduletools/catalogue/source_resolution_test.go",
+      "blob": "4178c97252a1aebf4dfe6a2f172d02f6c7bb121c",
+      "sha256": "926453015a094976c0dbc60414a1a7f31673c321874fa6371cbd3aefc2ada395"
+    },
+    {
+      "path": "docs/guide/upgrade-v0.8.0.md",
+      "blob": "ac78ee5ae3e088434c13fcf9caa3cfcbc09ee577",
+      "sha256": "bf05f3b824453ca3239c73219a1d45eff6646d960e317adfc5526df15ccd9bf0"
+    }
+  ],
+  "unchanged_metadata": {
+    "go.mod": {
+      "blob": "22fda80852e10a3564f1ec691e8afe3e8ac5e20c",
+      "sha256": "505afa412c7d1b876b716c954d50f10bfe2d324b3935d8dc57e5a951278dc149",
+      "same_as_parent": true
+    },
+    "go.sum": {
+      "blob": "dd3a898e3f2a02f9d4ddb5e3c46744ea258e7023",
+      "sha256": "7ebc64c7288ce5b197da620fa09f55b149c2b64280c7fef0040fef1a0bd77497",
+      "same_as_parent": true
+    },
+    "console/moduletools/catalogue/testdata/schema2/core.json": {
+      "blob": "4f05a317396c9129b46f66eb25c07b553c736ab9",
+      "sha256": "727429ade327e72317ab0457ebade78382d60c2547684a0ca32343cd9c5e30a1",
+      "same_as_parent": true
+    }
+  },
+  "clean": true
+}

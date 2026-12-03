@@ -1,0 +1,351 @@
+{
+  "concern": "Explicit generated bootstrap source/publication maps and transactional ownership",
+  "status": "historical be9 candidate; ancestor-link review finding superseded by frozen follow-up 86fd883, pending independent re-review",
+  "worktree": "/workspace/scratch/f71682a25aad/core-bootstrap-runtime",
+  "branch": "c3/bootstrap-runtime",
+  "source": "be9ade33d3be000633c5545bd30052f817e5715d",
+  "tree": "64eee877f2193f31697331ca7d605f279270a83a",
+  "parent": "bb77e507fa0f2e238d7c30a3f079ced73d4f5b6f",
+  "dependency_merge": {
+    "source": "bb77e507fa0f2e238d7c30a3f079ced73d4f5b6f",
+    "parents": [
+      "b874fffe1afa7587a26b7fe11b0857971200724b",
+      "68d6f8647d92ee31e7cc7acc008ecda651eb8869"
+    ],
+    "tree": "1534a736c75c697a42d53c6a61e154e78a406cea"
+  },
+  "exact_published_inputs": [
+    "68d6f8647d92ee31e7cc7acc008ecda651eb8869",
+    "b77278ae2f387e54b26c35c7ed224424393d2d21",
+    "f707e3a1c2d8c59fc9f8a5a530fb0e86d3a7b38a"
+  ],
+  "inputs_ancestry": "all exact published inputs are ancestors of the dependency merge; runtime/UI required no additional merge because Core descriptor already contained them",
+  "binding_main": "30b23902d6eeb6f0afcb08ffcc2bb8824f2a2e6e",
+  "toolchain": {
+    "go": "go1.26.11 linux/amd64",
+    "node": "v22.23.5",
+    "staticcheck": "2026.2.2 (0.8.2)",
+    "environment_script": "/workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  "changes": [
+    "Install one exact Core constructor call with separate PackageSources() and PublicationDirectories() inputs.",
+    "modules:sync emits deterministic application-relative static maps resolved at call time by the real Goravel path.Base; each accessor returns a fresh map.",
+    "Linked module leaves are authorized only for read-only sources, never automatically for publication; Go module cache/replacement paths are not consulted.",
+    "Custom or modified generated output is preserved with an error before any output write. Symlink/nonregular/hardlinked output, linked output parents and linked resource directories are rejected.",
+    "Generated path replacement is atomic and preserves an existing mode even under a restrictive umask.",
+    "Package manager, catalogue module operations and testbench rollback watch lists include the generated map file; local scaffold snapshot integration is owned independently by security_preflight."
+  ],
+  "files": [
+    {
+      "path": "console/moduletools/moduleops/session.go",
+      "sha256": "ea2b7814133751891588a37c7daf64f4e2a8cdbc5bec39fbf502167a7e31bc3c"
+    },
+    {
+      "path": "console/moduletools/moduleops/source.go",
+      "sha256": "0b80e39b0ec6f9aa98870c958c62e08341182ff317777fae023449d8d2ec25c3"
+    },
+    {
+      "path": "internal/apppackages/bootstrap_paths_test.go",
+      "sha256": "a335cfb722eef0622ed4c58294c84a37ffc2f86d43852eb2ba7aa97a9436aed2"
+    },
+    {
+      "path": "internal/apppackages/manager.go",
+      "sha256": "7a6d986405de3ee80ae7e5099c448f9cfb3621967f2e74f30dc5703628f11ab6"
+    },
+    {
+      "path": "internal/corepublication/bootstrap_paths_test.go",
+      "sha256": "5e53bef12175fac36cd3bed5e97e20a740a42cb2059b7f84a7206b4068cde014"
+    },
+    {
+      "path": "stubs/bootstrap/modules.go.stub",
+      "sha256": "bcbde73b12c5394d2508803b40eb84f6b83a87d1d3d4abe21cd56742f8e75134"
+    },
+    {
+      "path": "stubs/bootstrap/package_paths.generated.go.stub",
+      "sha256": "a3d9bdf102b8931a062f763a15c49a421ee6e0744f83d6ebf829c2c195bf0930"
+    },
+    {
+      "path": "stubs/scripts/module-discovery.mjs",
+      "sha256": "73c670589abaf6cdfee7ebb19cba9092980859b793ae49ee5a0f42919fb3ef28"
+    },
+    {
+      "path": "stubs/scripts/module-discovery.test.mjs",
+      "sha256": "e95665928139de3cf56556fab9aa52b3b44e3c42953dd56a9113ead6257b03ed"
+    },
+    {
+      "path": "stubs/scripts/package-paths.mjs",
+      "sha256": "b03165b3f55fd558f1e9e187a27aa0d60ae5e9c923ff6cfe3cc45186d66244ca"
+    },
+    {
+      "path": "testbench/packages.go",
+      "sha256": "5ef855b654db1c11c15f2e88f4996ccb03f5f9d5d845d12386c366d68c3bd600"
+    }
+  ],
+  "red": [
+    {
+      "command": "node --test --test-name-pattern='bootstrap map|linked source' stubs/scripts/module-discovery.test.mjs",
+      "scope": "before implementation; missing generated map and missing path guards",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-red.tap",
+      "exit": 1,
+      "passing_test_events": 0,
+      "failing_test_events": 12,
+      "skipped_test_events": 0
+    },
+    {
+      "command": "node --test --test-name-pattern='existing mode' stubs/scripts/module-discovery.test.mjs",
+      "scope": "first implementation lost 0640 to umask 0077; corrected with explicit chmod on the private temporary file",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-mode-red.tap",
+      "exit": 1,
+      "passing_test_events": 0,
+      "failing_test_events": 1,
+      "skipped_test_events": 0
+    }
+  ],
+  "green": [
+    {
+      "command": "node --test stubs/scripts/module-discovery.test.mjs",
+      "scope": "actual stubs/script implementation",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-green.tap",
+      "exit": 0,
+      "passing_test_events": 89,
+      "failing_test_events": 0,
+      "skipped_test_events": 0
+    },
+    {
+      "command": "go test -count=1 -json ./internal/corepublication",
+      "scope": "actual package; two parent tests, including actual generated accessors run by nested go test -race against pinned Goravel path implementation",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-real-go.jsonl",
+      "exit": 0,
+      "passing_test_events": 2,
+      "failing_test_events": 0,
+      "skipped_test_events": 0
+    },
+    {
+      "command": "go test -race -count=1 -json ./internal/corepublication",
+      "scope": "same actual package and actual nested generated accessor test",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-real-go-race.jsonl",
+      "exit": 0,
+      "passing_test_events": 2,
+      "failing_test_events": 0,
+      "skipped_test_events": 0
+    },
+    {
+      "command": "go test -count=1 -json files.go files_errors_other.go bench_files.go bootstrap_paths_test.go files_test.go files_unix_test.go",
+      "scope": "isolated exact file list in internal/apppackages; actual transaction/copy/hash implementation plus actual Node sync; not complete package/cohort proof",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-files-normal.jsonl",
+      "exit": 0,
+      "passing_test_events": 15,
+      "failing_test_events": 0,
+      "skipped_test_events": 0
+    },
+    {
+      "command": "go test -race -count=1 -json files.go files_errors_other.go bench_files.go bootstrap_paths_test.go files_test.go files_unix_test.go",
+      "scope": "same isolated exact file list",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-files-race.jsonl",
+      "exit": 0,
+      "passing_test_events": 15,
+      "failing_test_events": 0,
+      "skipped_test_events": 0
+    },
+    {
+      "command": "go vet ./internal/corepublication",
+      "scope": "actual package",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-vet.log",
+      "exit": 0
+    },
+    {
+      "command": "staticcheck ./internal/corepublication",
+      "scope": "actual package",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-staticcheck.log",
+      "exit": 0
+    },
+    {
+      "command": "go vet files.go files_errors_other.go bench_files.go bootstrap_paths_test.go files_test.go files_unix_test.go",
+      "scope": "isolated exact file list in internal/apppackages",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-files-vet.log",
+      "exit": 0
+    },
+    {
+      "command": "staticcheck files.go files_errors_other.go bench_files.go bootstrap_paths_test.go files_test.go files_unix_test.go",
+      "scope": "same isolated exact file list; all original copy/hash tests included so no artificial unused private helper finding",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-files-staticcheck.log",
+      "exit": 0
+    }
+  ],
+  "blocked_or_inapplicable": [
+    {
+      "command": "go test -run '^$' ./internal/apppackages ./installer ./console/moduletools/moduleops",
+      "scope": "before authored edits: published cohort still refers to deleted catalogue module APIs, including TargetMetadata, ModuleSnapshot, RetiredModule and table-name helpers",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-runtime-prerequisite.log",
+      "exit": 1
+    },
+    {
+      "command": "GORAZANA_ARCHTEST_BASE=b874fffe1afa7587a26b7fe11b0857971200724b go test -count=1 -run '^TestCore$' ./testing/archtest",
+      "scope": "whole-closure type loading is blocked by existing catalogue/provider/stand-in deleted APIs; no zero-growth architecture pass is claimed",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-runtime-architecture.log",
+      "exit": 1
+    },
+    {
+      "command": "node --test stubs/scripts/*.test.mjs",
+      "scope": "uninstalled template-tree broad probe: missing installed docs/workflow fixtures and Vite/ESLint dependencies; not a full Node acceptance pass",
+      "log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-node-all.tap",
+      "exit": 1,
+      "passing_test_events": 100,
+      "failing_test_events": 4,
+      "skipped_test_events": 0
+    }
+  ],
+  "unchanged_files": [
+    {
+      "path": "stubs/bootstrap/app.go.stub",
+      "sha256": "37908a6ac9a8a5946d2405bde5a9b9de8028834792fe871ca3b829d90006754c",
+      "same_as": "bb77e507fa0f2e238d7c30a3f079ced73d4f5b6f"
+    },
+    {
+      "path": "stubs/bootstrap/providers.go.stub",
+      "sha256": "dd78c3c0ec9ccd3e981a3a69de31bada288ceea59576a2b7adcf8ef9bcc7ad7e",
+      "same_as": "bb77e507fa0f2e238d7c30a3f079ced73d4f5b6f"
+    },
+    {
+      "path": "stubs/bootstrap/middleware.go.stub",
+      "sha256": "6e726bcd66fa5bd8fe0f29bf00734d4540e1e7f434c2d6445fee93b74ff0e6fd",
+      "same_as": "bb77e507fa0f2e238d7c30a3f079ced73d4f5b6f"
+    },
+    {
+      "path": "internal/upgradepkg/rules/v0.7.0.json",
+      "sha256": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80",
+      "same_as": "bb77e507fa0f2e238d7c30a3f079ced73d4f5b6f"
+    }
+  ],
+  "protected_paths": "testing/archtest and v0.7 rules unchanged against the dependency merge; no baseline, snapshot, policy or allow-list edits",
+  "remaining_link_publication_question": {
+    "facts": "testbench links a selected external checkout under modules/<group>/<key>; existing type generation can write through that leaf. Filesystem discovery alone does not establish an app-owned writable output root.",
+    "current_behavior": "PackageSources includes the application link path; PublicationDirectories omits it. RoutesGenerate reports a missing writable publication if that linked owner names routes.",
+    "needed": "Choose or establish the explicit app-owned writable publication destination/ownership record for linked packages. Do not derive it from the source root, a Go replacement or module cache."
+  },
+  "bootstrap_proposal": {
+    "directory": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-runtime-proposal",
+    "status": "review-only, not installed or committed, not claimed runnable",
+    "files": [
+      {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-runtime-proposal/app.go.stub",
+        "sha256": "7165ea86b7fb72d063ff777ecfc1361301494c79aa680971d4192a371f9f254c"
+      },
+      {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-runtime-proposal/middleware.go.stub",
+        "sha256": "aad4a9bf18431f66f53923a3dcca0141a65ec6a637a786793330b6036acd82a6"
+      },
+      {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-runtime-proposal/proposal.patch",
+        "sha256": "1169009fba94567d9d10fa2711b3f6a6e4ec94c4aebada4901e21f1b3d4b52d8"
+      },
+      {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-runtime-proposal/providers.go.stub",
+        "sha256": "b685087e64547730f4a788e7488de2705679eace06ad13b3cd175323c5405244"
+      },
+      {
+        "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-runtime-proposal/status.json",
+        "sha256": "b0518d9c0699989a21035ab3d5f3d9d3dc4da8b9b08107e08c92570b07187efa"
+      }
+    ]
+  },
+  "bootstrap_holds": [
+    "approved but unpublished ADR21 Registry.Providers",
+    "configurer write attribution (Core #54 comment7375776032)",
+    "sensitive-key finalization vs first-log sync.Once caching (same ruling thread)",
+    "retired/purged observation registration contract"
+  ],
+  "review": {
+    "source": "be9ade33d3be000633c5545bd30052f817e5715d",
+    "result": "Second independent review found a concrete P2 output-root ancestor symlink gap; initial authored-PASS is qualified by this finding.",
+    "earlier_review": {
+      "source": "be9ade33d3be000633c5545bd30052f817e5715d",
+      "reviewer": "/root/security_preflight",
+      "result": "PASS for authored map slice; no actionable defect",
+      "verification": "All 11 source and 14 log hashes matched; reported counts checked. Worktree not edited.",
+      "separate_downstream_finding": "Reviewer reproduced an existing B4 RoutesGenerate final-output symlink/hardlink overwrite in console/routes_generate.go:163, after the real map writer accepted a normal application-owned parent. Root informed; this is outside the authored map slice.",
+      "separate_finding_log": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-maps-review-20261203/routes-output-links.jsonl",
+      "qualifications_retained": [
+        "Linked publication ownership remains unresolved",
+        "Whole bootstrap/cohort compile and acceptance remain unclaimed"
+      ]
+    },
+    "finding_reviewer": "/root/checker_review",
+    "original_red": "/workspace/scratch/f71682a25aad/c3-work/logs/maps-be9-review-ancestor-red.log",
+    "original_red_sha256": "a5e319c8ea742a3e7e927dfc1a59b1c82596cf3196cdc54b3ad1bfa5d9b1cbf0",
+    "followup_source": "86fd883302a2e6c57e5ca948b59000c136d8d5a5",
+    "followup_tree": "bc6e1f2f1db2d354c71ae148b1024eb287f87233",
+    "followup_receipt": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-ancestor-evidence.json",
+    "followup_receipt_sha256": "63afe1141b3eaf27c015f2f07c1a1d5fd706ea8a74d595cf33e8dcc598fbfa5b",
+    "followup_review": "pending independent re-review",
+    "previous_receipt_sha256": "d7e912023614327b3cd3027dee49737b128bb5b2e0a011b3aebe81b0cb055fa3"
+  },
+  "excluded_claims": [
+    "complete affected Go packages",
+    "full generated app",
+    "full architecture pass",
+    "hosted CI",
+    "Windows acceptance",
+    "release acceptance",
+    "published or merged candidate"
+  ],
+  "logs": [
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-red.tap",
+      "sha256": "db25d662db5b5cde4b598b712a66da5c3fe9282f7eb7190121bd2f8133c25218"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-mode-red.tap",
+      "sha256": "579851d800da049bbfd7bf96aa0947b1a3fa9bf765908d0946e6d7b0c2cad198"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-green.tap",
+      "sha256": "e2b91e231917c8f59420456af2dd11ecd9e69da9b1ca706a4713725a497ebdb7"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-real-go.jsonl",
+      "sha256": "551d427871cc50107d75406580adb054151617e15b99e20e330baa93f3baba34"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-real-go-race.jsonl",
+      "sha256": "5c6d91d867792b436bb78ec90f2b9f161ae1416fa5d09e23b96c71d038b7af27"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-files-normal.jsonl",
+      "sha256": "3d57023b09455fb0c3c5e5fa1f3cdf84e018f2aec9d35222a5b4a87fec0fb8ef"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-files-race.jsonl",
+      "sha256": "2321afb553d9c3b899a6697f9a7574d20c8116ff40e60e05e2d0409dae5eefdc"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-vet.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-staticcheck.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-files-vet.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-files-staticcheck.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-runtime-prerequisite.log",
+      "sha256": "edc589fde68b151f3f94ea87aa3aaf3aac8d83bde0aaafb78b47be7b2cafcf19"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-runtime-architecture.log",
+      "sha256": "b2cea90ce1d696df768cd4425ed813d82e6a1d866742ec6eac92c947f688c7a1"
+    },
+    {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/bootstrap-paths-node-all.tap",
+      "sha256": "9668c5a091658125249a6d0fd94407c050fb03b49431f0de4354b2cc85f53ca0"
+    }
+  ],
+  "git_status_clean": true
+}

@@ -1,0 +1,148 @@
+{
+  "source": "52c89c003cb4e89fccde439f914e6d243cb2f861",
+  "tree": "0fcc9766631e328d3e8ddb23516fbdb31ad07038",
+  "results": [
+    {
+      "name": "normal",
+      "command": [
+        "go",
+        "test",
+        "-count=1",
+        "-json",
+        "hash.go",
+        "source_metadata.go",
+        "check_manifests.go",
+        "live.go",
+        "child.go",
+        "child_unix.go",
+        "hash_test.go",
+        "source_declarations_test.go",
+        "declared_checks_test.go",
+        "live_test.go",
+        "declarations_test.go",
+        "target_sync_test.go",
+        "source_resolution_test.go"
+      ],
+      "cwd": "console/moduletools/catalogue",
+      "exit": 0,
+      "expected": 0,
+      "events": {
+        "pass": 167
+      },
+      "retained_completed_command_without_rerun": true,
+      "stdout": {
+        "file": "pure-normal.jsonl",
+        "sha256": "c0ed964c48a3f5841d0279d10f9b60c9e0ad426e1ce3a704f71eee5dc5603a2f"
+      },
+      "stderr": {
+        "file": "pure-normal.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "race",
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "-count=1",
+        "-json",
+        "hash.go",
+        "source_metadata.go",
+        "check_manifests.go",
+        "live.go",
+        "child.go",
+        "child_unix.go",
+        "hash_test.go",
+        "source_declarations_test.go",
+        "declared_checks_test.go",
+        "live_test.go",
+        "declarations_test.go",
+        "target_sync_test.go",
+        "source_resolution_test.go"
+      ],
+      "cwd": "console/moduletools/catalogue",
+      "exit": 0,
+      "expected": 0,
+      "events": {
+        "pass": 167
+      },
+      "retained_completed_command_without_rerun": true,
+      "stdout": {
+        "file": "pure-race.jsonl",
+        "sha256": "869041110286f874120206ba79e3ead10838e080abd59e385310d5da68415f38"
+      },
+      "stderr": {
+        "file": "pure-race.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "vet",
+      "command": [
+        "go",
+        "vet",
+        "hash.go",
+        "source_metadata.go",
+        "check_manifests.go",
+        "live.go",
+        "child.go",
+        "child_unix.go",
+        "hash_test.go",
+        "source_declarations_test.go",
+        "declared_checks_test.go",
+        "live_test.go",
+        "declarations_test.go",
+        "target_sync_test.go",
+        "source_resolution_test.go"
+      ],
+      "cwd": "console/moduletools/catalogue",
+      "exit": 0,
+      "expected": 0,
+      "events": {},
+      "retained_completed_command_without_rerun": true,
+      "stdout": {
+        "file": "pure-vet.stdout",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "pure-vet.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "staticcheck",
+      "command": [
+        "/workspace/scratch/f71682a25aad/c3-work/gopath/bin/staticcheck",
+        "hash.go",
+        "source_metadata.go",
+        "check_manifests.go",
+        "live.go",
+        "child.go",
+        "child_unix.go",
+        "hash_test.go",
+        "source_declarations_test.go",
+        "declared_checks_test.go",
+        "live_test.go",
+        "declarations_test.go",
+        "target_sync_test.go",
+        "source_resolution_test.go"
+      ],
+      "cwd": "console/moduletools/catalogue",
+      "exit": 0,
+      "expected": 0,
+      "events": {},
+      "retained_completed_command_without_rerun": false,
+      "stdout": {
+        "file": "pure-staticcheck.stdout",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "pure-staticcheck.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "architecture_comparison_base": null,
+  "qualification": "Selected actual file closure or named package only. Outer race does not instrument nested Go tool/application commands. Integration attempts expected to expose remaining cohort compile/load holds."
+}

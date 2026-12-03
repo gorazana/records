@@ -1,0 +1,42 @@
+{
+  "base": "30b23902d6eeb6f0afcb08ffcc2bb8824f2a2e6e",
+  "unchanged_main_file_selection_count": 143,
+  "checks": [
+    {
+      "name": "main",
+      "exit": 0,
+      "expected": 0,
+      "output": ""
+    },
+    {
+      "name": "step5_removed_catalogue",
+      "exit": 0,
+      "expected": 0,
+      "output": ""
+    },
+    {
+      "name": "unformatted_space_and_deleted_glob",
+      "exit": 1,
+      "expected": 1,
+      "output": "internal/apppackages/file with spaces.go\n"
+    },
+    {
+      "name": "same_source_after_formatting",
+      "exit": 0,
+      "expected": 0,
+      "output": ""
+    },
+    {
+      "name": "gofmt_parse_error",
+      "exit": 2,
+      "expected": 2,
+      "output": "internal/apppackages/file with spaces.go:2:14: expected ')', found '{'\n"
+    },
+    {
+      "name": "empty_selection_fails_closed",
+      "exit": 1,
+      "expected": 1,
+      "output": "No tracked Go files selected for formatting\n"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+  "cwd": "/workspace/scratch/f71682a25aad/core-routes-publication/console",
+  "go": "go1.26.11 linux/amd64",
+  "files": [
+    "routes_generate.go",
+    "routes_generate_test.go",
+    "routes_publication_test.go"
+  ],
+  "red_and_normal": "go test -count=1 -json routes_generate.go routes_generate_test.go routes_publication_test.go",
+  "race": "go test -race -count=1 -json routes_generate.go routes_generate_test.go routes_publication_test.go",
+  "vet": "go vet routes_generate.go routes_generate_test.go routes_publication_test.go",
+  "notes": [
+    "No nested Go subprocess in these tests; the race receipt instruments the actual selected route writer and tests.",
+    "Initial RED source and pre-review fixed-mode assertions remain under their separate historical source directories.",
+    "Final focused receipts use the observed-mode assertions.",
+    "The original external sentinel probe is unchanged in the independently checksummed maps-review bundle."
+  ]
+}

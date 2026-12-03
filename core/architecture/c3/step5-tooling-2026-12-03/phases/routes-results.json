@@ -1,0 +1,84 @@
+[
+  {
+    "receipt": "links-red",
+    "exit": 1,
+    "pass": 21,
+    "fail": 7,
+    "skip": 0,
+    "top_level_pass": 10,
+    "top_level_fail": 3,
+    "top_level_skip": 0,
+    "scope": "exact file-list package, not full console",
+    "historical": false
+  },
+  {
+    "receipt": "pre-review-focused-normal",
+    "exit": 0,
+    "pass": 30,
+    "fail": 0,
+    "skip": 0,
+    "top_level_pass": 15,
+    "top_level_fail": 0,
+    "top_level_skip": 0,
+    "scope": "exact file-list package, not full console",
+    "historical": true
+  },
+  {
+    "receipt": "pre-review-focused-race",
+    "exit": 0,
+    "pass": 30,
+    "fail": 0,
+    "skip": 0,
+    "top_level_pass": 15,
+    "top_level_fail": 0,
+    "top_level_skip": 0,
+    "scope": "exact file-list package, not full console",
+    "historical": true
+  },
+  {
+    "receipt": "focused-normal",
+    "exit": 0,
+    "pass": 30,
+    "fail": 0,
+    "skip": 0,
+    "top_level_pass": 15,
+    "top_level_fail": 0,
+    "top_level_skip": 0,
+    "scope": "exact file-list package, not full console",
+    "historical": false
+  },
+  {
+    "receipt": "focused-race",
+    "exit": 0,
+    "pass": 30,
+    "fail": 0,
+    "skip": 0,
+    "top_level_pass": 15,
+    "top_level_fail": 0,
+    "top_level_skip": 0,
+    "scope": "exact file-list package, not full console",
+    "historical": false
+  },
+  {
+    "receipt": "pre-review-focused-vet",
+    "exit": 0,
+    "scope": "same exact file list",
+    "historical": true
+  },
+  {
+    "receipt": "focused-vet",
+    "exit": 0,
+    "scope": "same exact file list",
+    "historical": false
+  },
+  {
+    "receipt": "toolchain-review",
+    "reviewer": "/root/toolchain",
+    "exit": 0,
+    "pass": 30,
+    "fail": 0,
+    "skip": 0,
+    "scope": "independent normal execution of the same actual file list; no broader or race rerun",
+    "historical": false
+  }
+]

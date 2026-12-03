@@ -1,0 +1,1108 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "status": "PARTIAL_CHECKPOINT_COMPLETE_INTEGRATION_FAIL_PENDING",
+  "repository": "gorazana/core",
+  "records_base": "f8b122a03008672bcefa75c16e7a65634037d1d7",
+  "toolchain": {
+    "go": "1.26.11",
+    "goravel": "v1.18.0",
+    "wails": "v3.0.0",
+    "node": "22.23.5",
+    "staticcheck": "2026.2.2"
+  },
+  "source_tests_rerun_while_recording": false,
+  "published_sources": [
+    {
+      "pr": 80,
+      "url": "https://github.com/gorazana/core/pull/80",
+      "title": "feat(scaffold): prepare strict schema-2 packages and typed contributions",
+      "source": "10e1ff849bfafc3a34d4a9bc13310c174aa0a93f",
+      "tree": "3043b08b34fc5b90c8aa9fee093135decdcbe9c1",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merge": null,
+      "base_branch": "b4/module-registry",
+      "base_sha_at_capture": "6b5a275f1c4080325b3dd8e70a1ef420073e9b87",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 82,
+      "url": "https://github.com/gorazana/core/pull/82",
+      "title": "feat(diagnostics): inspect module stores without boot",
+      "source": "de5dad22f15905dd003d58ce008b57f5176d8778",
+      "tree": "5e391d3a2f70ca7f9392061190277ca0a803e514",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merge": null,
+      "base_branch": "release/v0.8",
+      "base_sha_at_capture": "44f4ac5f990d25cb2e7e3caffea99545c0b6d23b",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 84,
+      "url": "https://github.com/gorazana/core/pull/84",
+      "title": "fix(upgrade): consume typed capability versions directly",
+      "source": "6d1bdde8fd5f2c2473c4dba0c791267f43de271c",
+      "tree": "13337e008d592b24f089cd13c26cd6d603c5c0e0",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merge": null,
+      "base_branch": "b4/manifest-targets",
+      "base_sha_at_capture": "25e406f0207dc1a2c398f2d2b4e26951eb0d3aa2",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 85,
+      "url": "https://github.com/gorazana/core/pull/85",
+      "title": "refactor(testbench): prepare final standin module consumers",
+      "source": "3241ea72b4f0b24df37b40757d54cd2186e990cb",
+      "tree": "54969ef28cb86e374aa792a17650d649eca09d79",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merge": null,
+      "base_branch": "b4/module-registry",
+      "base_sha_at_capture": "6b5a275f1c4080325b3dd8e70a1ef420073e9b87",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 86,
+      "url": "https://github.com/gorazana/core/pull/86",
+      "title": "test(browser): use application-bound installed-module checks",
+      "source": "b4ee7621da8c61e3febed1ccf9b698adfd04d536",
+      "tree": "dd4d6299245be798080a955918f20ed2b1bc162a",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merge": null,
+      "base_branch": "b4/integration-fixtures",
+      "base_sha_at_capture": "6eabf6df18cd9a76bd449ee5ffbf3c0c4feeea02",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 87,
+      "url": "https://github.com/gorazana/core/pull/87",
+      "title": "refactor(tooling): consume strict schema-2 package targets",
+      "source": "7922861cffc022d8518366f9271ab31044ebb11f",
+      "tree": "e87539df1baca50058a889bed3679c816c289809",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merge": null,
+      "base_branch": "b4/manifest-targets",
+      "base_sha_at_capture": "25e406f0207dc1a2c398f2d2b4e26951eb0d3aa2",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 91,
+      "url": "https://github.com/gorazana/core/pull/91",
+      "title": "feat(upgrade): prepare ADR-21 integration migration",
+      "source": "ba07823b3a3663f7bebabc10a721603fb5b7ba47",
+      "tree": "bf071f9effcdc49e16e282bf25a32d30580cde62",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merge": null,
+      "base_branch": "release/v0.8",
+      "base_sha_at_capture": "1c284f8424f8649b450792e5cbd65537a9ea511d",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 92,
+      "url": "https://github.com/gorazana/core/pull/92",
+      "title": "feat(ui): prepare app-bound host and schema-2 kit inputs",
+      "source": "7479e84654f75afa13cefc7b3974fefa026e4c2c",
+      "tree": "a54f885d95b138ca8793e21d9294066023d96bd6",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merge": null,
+      "base_branch": "a4/step5-ui-fixture",
+      "base_sha_at_capture": "09a875d45593da6a8ce924ee69656057e11574ce",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 93,
+      "url": "https://github.com/gorazana/core/pull/93",
+      "title": "feat(bootstrap): generate explicit source and publication maps",
+      "source": "57f7e441fa8e2f69daa0eb223f73d5a1c337ec78",
+      "tree": "bc6e1f2f1db2d354c71ae148b1024eb287f87233",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merge": null,
+      "base_branch": "b4/core-composition",
+      "base_sha_at_capture": "68d6f8647d92ee31e7cc7acc008ecda651eb8869",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 94,
+      "url": "https://github.com/gorazana/core/pull/94",
+      "title": "fix(routes): preserve external files during route publication",
+      "source": "6dc0b787d2dae212de6c531bc526e59b5ad93d1c",
+      "tree": "2ca5623cf0ff04f5942a5cd5f1fdf7f0cec4026b",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "merge": null,
+      "base_branch": "b4/console-runtime",
+      "base_sha_at_capture": "3902699680c5a1993c9701094854f707448a135d",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 95,
+      "url": "https://github.com/gorazana/core/pull/95",
+      "title": "fix(ci): format tracked files after source deletions",
+      "source": "cc9c51ebfa652dfa28dbfa3a0e5676673a2df281",
+      "tree": "c9a372838f833add6e5427016400ce6e90b2e9c5",
+      "state": "closed",
+      "draft": false,
+      "merged": true,
+      "merge": "a538887185960488eb9cd91a319ed74fa617f709",
+      "base_branch": "main",
+      "base_sha_at_capture": "30b23902d6eeb6f0afcb08ffcc2bb8824f2a2e6e",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 96,
+      "url": "https://github.com/gorazana/core/pull/96",
+      "title": "ci: integrate accepted formatting gate into step 5",
+      "source": "378bf7066b3a01cf6743600428dbc2247510069a",
+      "tree": "9e0c5ce4443b2f02b90595bb14923c13f9213c84",
+      "state": "closed",
+      "draft": false,
+      "merged": true,
+      "merge": "7e24e48729375c979d4932ec865d3bbbdeee57f5",
+      "base_branch": "release/v0.8",
+      "base_sha_at_capture": "1c284f8424f8649b450792e5cbd65537a9ea511d",
+      "metadata_record": "current-prs.json"
+    },
+    {
+      "pr": 97,
+      "url": "https://github.com/gorazana/core/pull/97",
+      "title": "refactor(tooling): consume strict schema-2 catalogue declarations",
+      "source": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "tree": "0fcc9766631e328d3e8ddb23516fbdb31ad07038",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merge": null,
+      "base_branch": "c3/bootstrap-runtime",
+      "base_sha_at_capture": "57f7e441fa8e2f69daa0eb223f73d5a1c337ec78",
+      "metadata_record": "current-prs.json"
+    }
+  ],
+  "scoped_phase_proofs": [
+    {
+      "pr": 80,
+      "scope": "final render; standalone schema-2 writer; corecompat",
+      "producer": "bbb095d4ee10e42c70181a68503a7262b63c8df2",
+      "normal_passing_events": {
+        "render": 28,
+        "standalone_writer": 31,
+        "corecompat": 4
+      },
+      "race_passing_events": {
+        "render_outer": 28,
+        "standalone_writer": 31
+      },
+      "vet": "PASS",
+      "records": [
+        "phases/scaffold-source.json",
+        "phases/scaffold-results.json",
+        "phases/scaffold-commands.json",
+        "phases/scaffold-review.md"
+      ],
+      "limits": [
+        "Nested generated Go tests ran normally, not with inner race.",
+        "Full scaffold/CLI compilation blocked by retained catalogue consumers. Prepared complete Generate rollback and child assertions were not executed.",
+        "render.go -> internal/corecompat and internal/modulelayout remain an explicit helper-home/A-6 hold.",
+        "Data.DefaultGroup remains present after moving Data; no removal rule is warranted."
+      ]
+    },
+    {
+      "pr": 82,
+      "scope": "R2 doctor/default-store observer",
+      "normal_and_race_phase": "b446d353: 671 passing events per invocation, 162 top-level + 509 subtests, one live PostgreSQL skip",
+      "final_followup": "ce14ba8313ab0313bc97407f1c9090107852bac5: framework facade import only; unchanged SingleStore 90 events + one PG skip, vet PASS",
+      "architecture": "Against a6db537: 2344 findings, 3124 unchanged baseline, exactly 3 new C-6 engine-catalog reads. No A-1/G-1/G-2/G-4 new issue reported.",
+      "records": [
+        "current-prs.json"
+      ],
+      "limits": [
+        "671-event catalogue suite was not repeated after the final one-line import correction.",
+        "47 generated-child results per invocation are normal inner-Go executions.",
+        "Live PostgreSQL acceptance remains skipped without the opt-in endpoint.",
+        "No-owner scoped mapping and C-6 treatment remain held; unavailable observations are not missing-table evidence."
+      ]
+    },
+    {
+      "pr": 84,
+      "scope": "typed APIVersion historical upgrader",
+      "main_architecture": "583 passing events; 2370 findings, 3124 baseline, 0 new",
+      "explicit_release_base": "674d852bd5ca023bb3821f0b5c7f954ac5a970c5",
+      "explicit_release_base_result": "FAIL: 582 passing events plus failing TestCore, 2371 findings, one new G-2 issue",
+      "records": [
+        "phases/typed-capability-consumer-prior.json",
+        "phases/typed-capability-upgrader.json",
+        "current-prs.json"
+      ],
+      "limits": [
+        "Earlier consumer and final guidance checks have different source/tree identities; the 377/412/58 normal-and-race group is not final-guidance-tree verification.",
+        "Scopes and repeated phases overlap and are not additive.",
+        "Main and explicit release-base architecture results are retained in the final guidance receipt; the accepted release-base G-2 failure remains.",
+        "Same-cohort already-prepared migration guidance does not become a fresh rule by renaming or changing the comparison base."
+      ],
+      "earlier_consumer": {
+        "producer": "9165c01c73da043bcd7bc31b8978a907e93d5bb3",
+        "tree": "23f6fd53e7c378afb1200677011393fcd02b1670",
+        "normal_passing_events": {
+          "upgradepkg": 377,
+          "manifest": 412,
+          "selected_cli_real_go": 58
+        },
+        "outer_race_passing_events": {
+          "upgradepkg": 377,
+          "manifest": 412,
+          "selected_cli_real_go": 58
+        },
+        "vet": "PASS",
+        "staticcheck": "PASS",
+        "record": "phases/typed-capability-consumer-prior.json",
+        "qualification": "These checks belong to the earlier direct typed-consumer commit. They were not repeated as a group after the guidance changes."
+      },
+      "final_guidance": {
+        "producer": "48498c8f3ec6c3e2a2da3792a67db3c979a0461f",
+        "tree": "13337e008d592b24f089cd13c26cd6d603c5c0e0",
+        "published_source": "6d1bdde8fd5f2c2473c4dba0c791267f43de271c",
+        "normal_passing_events": {
+          "upgradepkg": 377,
+          "selected_cli_guidance": 5
+        },
+        "race_rerun": false,
+        "record": "phases/typed-capability-upgrader.json",
+        "qualification": "Normal upgrader and selected CLI guidance checks at the final guidance tree. No final-guidance race, full 412-event manifest or 58-event selected-CLI rerun is recorded. Earlier vet/Staticcheck results remain attributed to the earlier producer."
+      }
+    },
+    {
+      "pr": 85,
+      "scope": "stand-in declaration/extension/direct-port slice",
+      "prerequisite_only_passing_top_level": 141,
+      "prerequisite_only_passing_subtests": 488,
+      "records": [
+        "current-prs.json"
+      ],
+      "limits": [
+        "InstallRegistered restored to original module.Current reader pending Permission.Installation semantics.",
+        "Provisional exclusion filter and two new expectations were withdrawn; previous provisional source-test pass does not accept the final draft.",
+        "Original grant assertions retained. Final provider/migration tests prepared but not executed; full stand-in graph does not compile."
+      ]
+    },
+    {
+      "pr": 86,
+      "scope": "12 owning-application arguments in three browser fixture stubs",
+      "checks": [
+        "gofmt/parse",
+        "diff/source-byte comparison",
+        "assertions preserved"
+      ],
+      "records": [
+        "current-prs.json"
+      ],
+      "limits": [
+        "No browser, complete application or full test invocation is claimed."
+      ]
+    },
+    {
+      "pr": 87,
+      "scope": "strict actual Manifest source reader and file-target closure",
+      "producer": "b61807131339522d181f24a4c7b958352bc63c88",
+      "normal_passing_events": 113,
+      "outer_race_passing_events": 113,
+      "vet": "PASS",
+      "native_probe": "Actual Native 71b52ef source, 20 copied files/four modes/five binary or non-template copies plus ownership hashes. Probe predates mechanical helper consolidation; final bounded suite was rerun.",
+      "records": [
+        "current-prs.json"
+      ],
+      "limits": [
+        "Selected package and effective-source go.mod identity are independently checked. Copied bytes/hashes and old rejection/rollback controls retained.",
+        "Full package compilation remains blocked by grouping, static acquisition, observed Retire/Reactivate and legacy testbench readers."
+      ]
+    },
+    {
+      "pr": 91,
+      "scope": "ADR-21 integration upgrade planner and controlled real-Go stages",
+      "implementation": "0e6a2e939b223334e6cab94bceb243da87e3b855",
+      "normal_passing_events": 823,
+      "outer_race_passing_events": 823,
+      "skips_per_invocation": 4,
+      "breakdown": {
+        "upgradepkg": 422,
+        "cli": 401
+      },
+      "real_go_stages_per_invocation": {
+        "build": 5,
+        "vet": 3,
+        "test": 3
+      },
+      "later_refresh_architecture": "583 passing events, 2369 findings, 3124 baseline, 0 new against b874fffe",
+      "records": [
+        "phases/integration-upgrader.json",
+        "current-prs.json"
+      ],
+      "limits": [
+        "Four skips are existing Native prerequisites.",
+        "Normal/race was not rerun after the mechanical cohort refresh.",
+        "No complete application/cohort acceptance follows from controlled target fixtures."
+      ]
+    },
+    {
+      "pr": 92,
+      "scope": "UI consumer and isolated real compiler proof",
+      "producer": "b680cbe07ad24b3ab8cc4208e1579045350acf35",
+      "ui_source": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+      "ui_pseudo_version": "v0.1.1-0.20261203112914-e2122ccec4b2",
+      "focused_passing_events": 32,
+      "full_appui": {
+        "pass": 105,
+        "fail": 20
+      },
+      "compiler_proof": {
+        "passing_test_events": 5,
+        "wire_packages_compiled_without_tests": 4,
+        "core_source": "f707e3a1c2d8c59fc9f8a5a530fb0e86d3a7b38a"
+      },
+      "records": [
+        "phases/ui-inputs.json",
+        "phases/ui-real-compiler.json",
+        "current-prs.json"
+      ],
+      "limits": [
+        "Actual compiler proof uses nil Setup and does not invoke run()/Setup/application boot.",
+        "Four no-test wire packages are not four passing tests.",
+        "Missing configureFor causes the retained full-appui failures. No Node/Vite/TypeScript/browser/Windows or complete-host acceptance.",
+        "Full/versioned UI fixture integration is work still to execute, separate from design rulings."
+      ]
+    },
+    {
+      "pr": 93,
+      "scope": "runtime path-map writer and ancestor correction",
+      "initial_source": "be9ade33d3be000633c5545bd30052f817e5715d",
+      "initial_node_passes": 89,
+      "corrected_producer": "86fd883302a2e6c57e5ca948b59000c136d8d5a5",
+      "corrected_node_passes": 90,
+      "independent_corrected_node_passes": 90,
+      "earlier_go_proof": {
+        "accessor_normal": 2,
+        "accessor_race": 2,
+        "copy_transaction_normal": 15,
+        "copy_transaction_race": 15
+      },
+      "records": [
+        "phases/bootstrap-maps-initial.json",
+        "phases/bootstrap-map-ancestor-correction.json",
+        "phases/bootstrap-maps-review/README.md"
+      ],
+      "limits": [
+        "Initial authored PASS was qualified by an independently observed output-ancestor symlink gap; final correction and unchanged probe pass.",
+        "The one-case independent probe repeats the new 90th test, not distinct extra coverage.",
+        "Earlier Go tests/vet/Staticcheck belong to initial be9 source before the two-file Node correction.",
+        "Linked writable publication ownership and full bootstrap integration remain unresolved.",
+        "Runtime resource maps remain; their values are not selected Core Go-source authority."
+      ]
+    },
+    {
+      "pr": 94,
+      "scope": "actual route publication source-file closure",
+      "producer": "ac5d3b5fb25819df6b44ed972d8f6d81d686895d",
+      "baseline_red": {
+        "pass": 21,
+        "fail": 7
+      },
+      "normal_passing_events": 30,
+      "outer_race_passing_events": 30,
+      "independent_normal_passing_events": 30,
+      "vet": "PASS",
+      "records": [
+        "phases/routes-source.json",
+        "phases/routes-commands.json",
+        "phases/routes-results.json"
+      ],
+      "limits": [
+        "External symlink/hardlink sentinels and observed modes preserved; failure cleanup tested.",
+        "Per-file replacement is not a new all-output transaction.",
+        "Linux execution does not prove Windows modes/rename semantics or full console/architecture acceptance."
+      ]
+    }
+  ],
+  "final_catalogue": {
+    "publication": "catalogue-publication.json",
+    "pure_results": "phases/catalogue-final/pure-results.json",
+    "upgrader_results": "phases/catalogue-final/upgrade-results.json",
+    "integration_results": "phases/catalogue-final/integration-results.json",
+    "normal_and_outer_race_each": {
+      "catalogue_file_closure": 167,
+      "whole_upgradepkg": 430
+    },
+    "vet": "PASS",
+    "staticcheck": "PASS",
+    "integration_compile": "FAIL",
+    "architecture_load": "FAIL",
+    "architecture_base": "1c284f8424f8649b450792e5cbd65537a9ea511d",
+    "architecture_findings_count": null,
+    "qualification": "Architecture stopped at package loading; no findings count/G-2/zero-new result is inferable. Staticcheck was initially absent from PATH; the exact existing binary passed after retaining completed test/vet logs without rerunning them.",
+    "member_review": {
+      "source": "417e26fb1b2b5e4dff6d8bfc0344446f95ef3470",
+      "tree": "b381ebb981dcb44257c3aaba2a24183950fecdaa",
+      "reviewer": "/root/toolchain",
+      "result": "PASS",
+      "original_probe_events": 10,
+      "control_events": 4,
+      "normal_only": true,
+      "record": "phases/member-review/README.md"
+    }
+  },
+  "withdrawn": [
+    {
+      "feature": "unshipped catalogue canonical map reader and additional map arguments",
+      "status": "WITHDRAWN_IN_FINAL_97",
+      "followup_source": "d4db44dcb50997a62add7fb6ff541465e47847f8",
+      "withdrawn_new_only_tests": [
+        "TestReadPackageSourcesUsesRealGeneratedInventoryWithoutLoadingApplication",
+        "TestReadPackageSourcesRejectsModifiedCanonicalSource",
+        "TestReadPackageSourcesRejectsUntrustedInventory",
+        "TestReadPackageSourcesRejectsUnsafeDeclaredPaths",
+        "TestReadPackageSourcesRejectsUnsafeInventoryFiles",
+        "TestModuleCatalogueAdaptersPreserveIndependentSourceAuthority"
+      ],
+      "removed_new_only_rule_ids": [
+        "v0.8.0-schema2-catalogue-module-catalogue-commands",
+        "v0.8.0-schema2-catalogue-run"
+      ],
+      "preserved": [
+        "Original adapters and their assertions",
+        "Original inventory/identity/path/hash/lock tests",
+        "Private selected-Core resolver and strict ReadCoreManifest",
+        "Runtime #93 maps and provider resource authority"
+      ],
+      "records": [
+        "phases/catalogue-map-reader-withdrawn.json",
+        "phases/catalogue-simplification/preservation.json",
+        "phases/catalogue-simplification/rules-preservation.json",
+        "phases/catalogue-simplification/independent-review.md"
+      ]
+    },
+    {
+      "feature": "provisional stand-in exclusion of Installation permissions and two new expectation tests",
+      "status": "WITHDRAWN_PENDING_READER_RULING",
+      "qualification": "Original InstallRegistered implementation and grant assertions restored. Earlier provisional source-test passes do not accept the final draft.",
+      "record": "current-prs.json"
+    }
+  ],
+  "corrected_not_open_design_questions": [
+    {
+      "concern": "selected Core Go-source authority",
+      "result": "CORRECTED_AND_INDEPENDENTLY_REVIEWED",
+      "records": [
+        "phases/catalogue-resolver/independent-review.md",
+        "phases/catalogue-simplification/independent-review.md"
+      ]
+    },
+    {
+      "concern": "runtime map writer linked output ancestor",
+      "result": "CORRECTED_AND_INDEPENDENTLY_REVIEWED",
+      "record": "phases/bootstrap-maps-review/README.md"
+    },
+    {
+      "concern": "route output symlink/hardlink publication",
+      "result": "FIXED_BOUNDED_PROOF_PASS_APPLICATION_INTEGRATION_PENDING",
+      "pr": 94
+    },
+    {
+      "concern": "Type.Member and unresolved embedded-interface removal diagnostics",
+      "result": "FIXED_AND_INDEPENDENTLY_REVIEWED",
+      "pr": 97
+    }
+  ],
+  "review_only_proposal": {
+    "record": "review-only-bootstrap/status.json",
+    "status": "NOT_INSTALLED_NOT_COMMITTED_NOT_CLAIMED_RUNNABLE",
+    "qualification": "Historical API availability statements describe only that proposal source; current holds are separately recorded."
+  },
+  "hosted_runs": [
+    {
+      "pr": 80,
+      "source": "10e1ff849bfafc3a34d4a9bc13310c174aa0a93f",
+      "event": "pull_request",
+      "run": 47110953036,
+      "name": "CLI verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 3,
+        "skipped": 1
+      },
+      "record": "hosted/run-47110953036.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 80,
+      "source": "10e1ff849bfafc3a34d4a9bc13310c174aa0a93f",
+      "event": "pull_request",
+      "run": 47110953040,
+      "name": "core verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 9,
+        "success": 1,
+        "skipped": 3
+      },
+      "record": "hosted/run-47110953040.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 84,
+      "source": "6d1bdde8fd5f2c2473c4dba0c791267f43de271c",
+      "event": "pull_request",
+      "run": 47090351005,
+      "name": "core verification",
+      "result": "success",
+      "job_counts": {
+        "success": 10,
+        "skipped": 3
+      },
+      "record": "hosted/run-47090351005.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 84,
+      "source": "6d1bdde8fd5f2c2473c4dba0c791267f43de271c",
+      "event": "pull_request",
+      "run": 47090350828,
+      "name": "CLI verification",
+      "result": "success",
+      "job_counts": {
+        "success": 3,
+        "skipped": 1
+      },
+      "record": "hosted/run-47090350828.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 85,
+      "source": "3241ea72b4f0b24df37b40757d54cd2186e990cb",
+      "event": "pull_request",
+      "run": 47090516565,
+      "name": "core verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 10,
+        "skipped": 3
+      },
+      "record": "hosted/run-47090516565.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 86,
+      "source": "b4ee7621da8c61e3febed1ccf9b698adfd04d536",
+      "event": "pull_request",
+      "run": 47092419166,
+      "name": "core verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 10,
+        "skipped": 3
+      },
+      "record": "hosted/run-47092419166.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 87,
+      "source": "7922861cffc022d8518366f9271ab31044ebb11f",
+      "event": "pull_request",
+      "run": 47094779108,
+      "name": "core verification",
+      "result": "failure",
+      "job_counts": {
+        "success": 1,
+        "failure": 9,
+        "skipped": 3
+      },
+      "record": "hosted/run-47094779108.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 87,
+      "source": "7922861cffc022d8518366f9271ab31044ebb11f",
+      "event": "pull_request",
+      "run": 47094779115,
+      "name": "CLI verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 3,
+        "skipped": 1
+      },
+      "record": "hosted/run-47094779115.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 91,
+      "source": "ba07823b3a3663f7bebabc10a721603fb5b7ba47",
+      "event": "pull_request",
+      "run": 47105824414,
+      "name": "CLI verification",
+      "result": "success",
+      "job_counts": {
+        "success": 3,
+        "skipped": 1
+      },
+      "record": "hosted/run-47105824414.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 91,
+      "source": "ba07823b3a3663f7bebabc10a721603fb5b7ba47",
+      "event": "pull_request",
+      "run": 47105824318,
+      "name": "core verification",
+      "result": "success",
+      "job_counts": {
+        "success": 10,
+        "skipped": 3
+      },
+      "record": "hosted/run-47105824318.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 92,
+      "source": "7479e84654f75afa13cefc7b3974fefa026e4c2c",
+      "event": "pull_request",
+      "run": 47109564949,
+      "name": "CLI verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 2,
+        "success": 1,
+        "skipped": 1
+      },
+      "record": "hosted/run-47109564949.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 92,
+      "source": "7479e84654f75afa13cefc7b3974fefa026e4c2c",
+      "event": "pull_request",
+      "run": 47109564965,
+      "name": "core verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 1,
+        "success": 9,
+        "skipped": 3
+      },
+      "record": "hosted/run-47109564965.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 93,
+      "source": "57f7e441fa8e2f69daa0eb223f73d5a1c337ec78",
+      "event": "pull_request",
+      "run": 47115779091,
+      "name": "CLI verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 3,
+        "skipped": 1
+      },
+      "record": "hosted/run-47115779091.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 93,
+      "source": "57f7e441fa8e2f69daa0eb223f73d5a1c337ec78",
+      "event": "pull_request",
+      "run": 47115779146,
+      "name": "core verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 9,
+        "success": 1,
+        "skipped": 3
+      },
+      "record": "hosted/run-47115779146.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 94,
+      "source": "6dc0b787d2dae212de6c531bc526e59b5ad93d1c",
+      "event": "pull_request",
+      "run": 47115154435,
+      "name": "core verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 10,
+        "skipped": 3
+      },
+      "record": "hosted/run-47115154435.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 95,
+      "source": "cc9c51ebfa652dfa28dbfa3a0e5676673a2df281",
+      "event": "pull_request",
+      "run": 47118260460,
+      "name": "core verification",
+      "result": "success",
+      "job_counts": {
+        "success": 10,
+        "skipped": 3
+      },
+      "record": "hosted/run-47118260460.json",
+      "historical_snapshot": true
+    },
+    {
+      "pr": 96,
+      "source": "378bf7066b3a01cf6743600428dbc2247510069a",
+      "event": "pull_request",
+      "run": 47120747272,
+      "name": "core verification",
+      "result": "success",
+      "job_counts": {
+        "success": 10,
+        "skipped": 3
+      },
+      "record": "hosted/ci-format-cohort-hosted.json",
+      "go_summary": {
+        "pass": 5067,
+        "skip": 8,
+        "fail": 0
+      }
+    },
+    {
+      "pr": null,
+      "source": "a538887185960488eb9cd91a319ed74fa617f709",
+      "event": "push",
+      "run": 47120289645,
+      "name": "core verification",
+      "result": "success",
+      "job_counts": {
+        "success": 10,
+        "skipped": 3
+      },
+      "record": "hosted/ci-format-main-push-hosted.json"
+    },
+    {
+      "pr": null,
+      "source": "a538887185960488eb9cd91a319ed74fa617f709",
+      "event": "push",
+      "run": 47120289670,
+      "name": "CLI verification",
+      "result": "success",
+      "job_counts": {
+        "success": 3,
+        "skipped": 1
+      },
+      "record": "hosted/ci-format-main-push-hosted.json"
+    },
+    {
+      "pr": 97,
+      "source": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "event": "pull_request",
+      "run": 47123868886,
+      "name": "core verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 9,
+        "success": 1,
+        "skipped": 3
+      },
+      "record": "hosted/catalogue-final-hosted.json"
+    },
+    {
+      "pr": 97,
+      "source": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "event": "pull_request",
+      "run": 47123868891,
+      "name": "CLI verification",
+      "result": "failure",
+      "job_counts": {
+        "failure": 3,
+        "skipped": 1
+      },
+      "record": "hosted/catalogue-final-hosted.json"
+    }
+  ],
+  "no_runs_returned": [
+    {
+      "pr": 82,
+      "sha": "de5dad22f15905dd003d58ce008b57f5176d8778",
+      "query_result": {
+        "workflow_runs": []
+      }
+    }
+  ],
+  "hosted_qualification": "Job counts are per exact source and event, not cumulative acceptance. Skipped conditional jobs are not successful Windows/release proof. Original failed snapshots remain unchanged after the formatter correction.",
+  "open_items": [
+    {
+      "id": "range_authority",
+      "category": "OWNER_DECISION",
+      "description": "One callable capability and package/Core range implementation; existing private/runtime/internal predicates differ in caret/prerelease behavior. Present catalogue ranges remain manifest.range_unchecked.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/97"
+      ]
+    },
+    {
+      "id": "helper_home",
+      "category": "OWNER_DECISION",
+      "description": "Approved key/group/range helper ownership under L4/A-6; scaffold render imports internal/corecompat and internal/modulelayout. The withdrawn reader removes only its own new edge.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/54#issuecomment-7373753051"
+      ]
+    },
+    {
+      "id": "first_install_group",
+      "category": "OWNER_DECISION",
+      "description": "Approved placement after DefaultGroup removal.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/54#issuecomment-7372121817"
+      ]
+    },
+    {
+      "id": "static_acquisition_and_vocabulary",
+      "category": "OWNER_DECISION",
+      "description": "Replacement for Area/Icons and requires.modules-driven selection/acquisition without copied engines or guessed providers.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/54#issuecomment-7373408083",
+        "https://github.com/gorazana/core/pull/54#issuecomment-7373594898"
+      ]
+    },
+    {
+      "id": "observed_lifecycle",
+      "category": "OWNER_DECISION",
+      "description": "Actual fact shape/capture phase for locks, registration, Retire/Reactivate, purge and TenantModulePurges; declarations do not manufacture observations.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/54#issuecomment-7373408083"
+      ]
+    },
+    {
+      "id": "permission_installation_reader",
+      "category": "OWNER_DECISION",
+      "description": "Installation-only versus additional installation availability must be settled before changing InstallRegistered/related readers.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/81",
+        "https://github.com/gorazana/core/pull/85"
+      ]
+    },
+    {
+      "id": "configurer_and_sensitive_log",
+      "category": "OWNER_DECISION",
+      "description": "Configurer write attribution and sensitive-key finalization versus first-log sync.Once caching.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/54#issuecomment-7375776032"
+      ]
+    },
+    {
+      "id": "r2_engine_catalog",
+      "category": "OWNER_DECISION",
+      "description": "C-6 treatment of the three actual SQLite/Postgres engine-catalog reads; no disguised SQL or policy growth.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/54#issuecomment-7374477815"
+      ]
+    },
+    {
+      "id": "r2_zero_owner_scoped",
+      "category": "OWNER_DECISION",
+      "description": "No-owner scoped physical store and migration-history mapping; return typed unavailable rather than false absence.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/54#issuecomment-7373753051"
+      ]
+    },
+    {
+      "id": "live_postgres",
+      "category": "UNEXECUTED_INFRASTRUCTURE_ACCEPTANCE",
+      "description": "Established opt-in endpoint absent; retained real PostgreSQL test skips. This is not a new design ruling.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/82"
+      ]
+    },
+    {
+      "id": "linked_publication",
+      "category": "OWNER_DECISION",
+      "description": "Explicit application-owned writable destination/record for linked outputs; source path/permissions/replacements/cache do not grant write ownership.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/93"
+      ]
+    },
+    {
+      "id": "same_cohort_g2",
+      "category": "OWNER_DECISION",
+      "description": "Prepared rule and actual API deletion sequencing within one unreleased cohort; preserve actual comparison base and existing rule IDs.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/63#issuecomment-7375828620",
+        "https://github.com/gorazana/core/pull/84",
+        "https://github.com/gorazana/core/pull/91"
+      ]
+    },
+    {
+      "id": "application_and_ui_integration",
+      "category": "UNEXECUTED_OR_FAILING_INTEGRATION",
+      "description": "Coherent actual bootstrap/provider plus Defender/Tenancy/Native/UI graph; full generation, CLI, browser and companion acceptance. Update the older compiled UI target only with actual source authority.",
+      "authority": [
+        "https://github.com/gorazana/core/pull/97",
+        "https://github.com/gorazana/core/pull/92"
+      ]
+    }
+  ],
+  "existing_accepted_records": [
+    {
+      "records_pr": 20,
+      "merge": "a48b56ca098363384690b4e004f69ca4d95aa8a4",
+      "source": "75b3afa878dbc58026c40cf6df13c54c0fcc3c1c",
+      "record": "../../../releases/v0.7.2-2026-12-03/public-consumer-artifact/README.md",
+      "qualification": "Released Core v0.7.2 Linux anonymous add-Defender/browser consumer proof; not step-5 or Tenancy acceptance."
+    },
+    {
+      "records_pr": 21,
+      "merge": "f8b122a03008672bcefa75c16e7a65634037d1d7",
+      "source": "6699456a954c724c9149098f328811ac0bae5d02",
+      "record": "../schema2-checker-2026-12-03/README.md",
+      "core_source": "a2802c844eb3af080a46518abc841b55f63dcf10",
+      "core_merge": "1c284f8424f8649b450792e5cbd65537a9ea511d",
+      "qualification": "Accepted checker prerequisite, not complete application acceptance."
+    },
+    {
+      "record": "../bootstrap-composition-2026-12-03/README.md",
+      "core_pr": 89,
+      "core_source": "cc919fe846a4f218dd8f2498795328851d1f50b3",
+      "core_merge": "b874fffe1afa7587a26b7fe11b0857971200724b",
+      "qualification": "Separate accepted Core composition prerequisite."
+    }
+  ],
+  "excluded_claims": [
+    "new release",
+    "complete step-5 application acceptance",
+    "complete generated-scaffold acceptance",
+    "Windows acceptance inferred from skipped jobs",
+    "live PostgreSQL acceptance",
+    "arbitrary owner-policy resolution",
+    "baseline or allow-list growth"
+  ],
+  "record_preparation_validation": {
+    "source_tests_rerun": false,
+    "checks": [
+      {
+        "check": "phase-provenance.json",
+        "records_verified": 21
+      },
+      {
+        "check": "supplemental-provenance.json",
+        "records_verified": 56
+      },
+      {
+        "check": "hosted-jobs.json",
+        "structured_original_reconstructed": true
+      },
+      {
+        "check": "hosted/catalogue-final-hosted.json",
+        "structured_original_reconstructed": true
+      },
+      {
+        "check": "published_sources",
+        "git_trees_verified": 13
+      },
+      {
+        "check": "hosted_run_job_counts",
+        "runs_verified": 21
+      },
+      {
+        "check": "relative_markdown_links",
+        "entry_files_checked": 4,
+        "missing": 0
+      }
+    ],
+    "final_receipt_events_recounted": [
+      {
+        "scope": "pure",
+        "command": "normal",
+        "exit": 0,
+        "events": {
+          "pass": 167
+        }
+      },
+      {
+        "scope": "pure",
+        "command": "race",
+        "exit": 0,
+        "events": {
+          "pass": 167
+        }
+      },
+      {
+        "scope": "pure",
+        "command": "vet",
+        "exit": 0,
+        "events": {}
+      },
+      {
+        "scope": "pure",
+        "command": "staticcheck",
+        "exit": 0,
+        "events": {}
+      },
+      {
+        "scope": "upgrade",
+        "command": "normal",
+        "exit": 0,
+        "events": {
+          "pass": 430
+        }
+      },
+      {
+        "scope": "upgrade",
+        "command": "race",
+        "exit": 0,
+        "events": {
+          "pass": 430
+        }
+      },
+      {
+        "scope": "upgrade",
+        "command": "vet",
+        "exit": 0,
+        "events": {}
+      },
+      {
+        "scope": "upgrade",
+        "command": "staticcheck",
+        "exit": 0,
+        "events": {}
+      },
+      {
+        "scope": "integration",
+        "command": "compile",
+        "exit": 1,
+        "events": {}
+      },
+      {
+        "scope": "integration",
+        "command": "architecture",
+        "exit": 1,
+        "events": {
+          "fail": 1
+        }
+      }
+    ],
+    "qualification": "Read-only parsing, Git object identity checks and recorded-byte verification only. This validates the record, not an application or a held design.",
+    "typed_capability_receipt_correction": {
+      "earlier_producer": "9165c01c73da043bcd7bc31b8978a907e93d5bb3",
+      "final_guidance_producer": "48498c8f3ec6c3e2a2da3792a67db3c979a0461f",
+      "same_final_tree_as_published": true,
+      "prior_receipt_sha256": "ff95598fcfe4211c1037c803560aa90e4f8f7bdb92016359ce3cb90d42668c3a",
+      "final_phase_preserved_verbatim": true,
+      "source_tests_rerun": false
+    }
+  }
+}

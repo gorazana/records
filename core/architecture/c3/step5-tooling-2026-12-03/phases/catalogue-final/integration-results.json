@@ -1,0 +1,58 @@
+{
+  "source": "52c89c003cb4e89fccde439f914e6d243cb2f861",
+  "tree": "0fcc9766631e328d3e8ddb23516fbdb31ad07038",
+  "results": [
+    {
+      "name": "compile",
+      "command": [
+        "go",
+        "test",
+        "-run",
+        "^$",
+        "./console/moduletools/catalogue",
+        "./internal/apppackages",
+        "./cmd/gorazana"
+      ],
+      "cwd": ".",
+      "exit": 1,
+      "expected": 1,
+      "events": {},
+      "stdout": {
+        "file": "integration-compile.stdout",
+        "sha256": "fc1515d59e2f3719f21b6d0dc08e8efd109f7af648988af788bc3149eb3d605f"
+      },
+      "stderr": {
+        "file": "integration-compile.stderr",
+        "sha256": "6ab97bd8e1e850c301426af5de0b3b501a2bf92e9c812aa1a23c7a4ee5d000fe"
+      }
+    },
+    {
+      "name": "architecture",
+      "command": [
+        "go",
+        "test",
+        "-count=1",
+        "-json",
+        "./testing/archtest",
+        "-run",
+        "^TestCore$"
+      ],
+      "cwd": ".",
+      "exit": 1,
+      "expected": 1,
+      "events": {
+        "fail": 1
+      },
+      "stdout": {
+        "file": "integration-architecture.jsonl",
+        "sha256": "dc3a10a13512aab40fc3ccd47f2b094aa9f6ead54d0809a37328281e910db495"
+      },
+      "stderr": {
+        "file": "integration-architecture.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "qualification": "Selected actual file closure or named package only. Outer race does not instrument nested Go tool/application commands. Integration attempts expected to expose remaining cohort compile/load holds.",
+  "architecture_comparison_base": "1c284f8424f8649b450792e5cbd65537a9ea511d"
+}
