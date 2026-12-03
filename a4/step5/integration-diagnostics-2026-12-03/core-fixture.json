@@ -1,0 +1,1283 @@
+{
+  "schema_version": 1,
+  "evidence_scope": "a4-step5-integration-diagnostics",
+  "status": "FAIL",
+  "observed_at_utc": "2026-12-03T11:36:10.584980+00:00",
+  "repository": "gorazana/core",
+  "pull_request": {
+    "number": 88,
+    "url": "https://github.com/gorazana/core/pull/88",
+    "base_branch": "release/v0.8"
+  },
+  "source": {
+    "sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+    "tree": "7e37dd9a0ae02a402ba419eb6d5820e5f039c026",
+    "parents": [
+      "734efc0ad702ec888ada9b145aad24c3017b4205"
+    ],
+    "url": "https://github.com/gorazana/core/tree/09a875d45593da6a8ce924ee69656057e11574ce"
+  },
+  "pr_checkout": {
+    "commit": "6c56e22072c75e6ef71136df6172ba799f84e5d2",
+    "parents": [
+      "734efc0ad702ec888ada9b145aad24c3017b4205",
+      "09a875d45593da6a8ce924ee69656057e11574ce"
+    ],
+    "tree": "7e37dd9a0ae02a402ba419eb6d5820e5f039c026",
+    "treeMatchesSource": true,
+    "sourceArchive": {
+      "archivePaxCommit": "6c56e22072c75e6ef71136df6172ba799f84e5d2",
+      "observedTree": "7e37dd9a0ae02a402ba419eb6d5820e5f039c026",
+      "matchesPublishedSourceTree": true,
+      "entryTypes": {
+        "0": 1892,
+        "5": 335
+      }
+    }
+  },
+  "input_provenance": {
+    "audit_json": {
+      "bytes": 89154,
+      "sha256": "d465dd86ce19aa9b5eb1296280d708f96df124d442ea25a2865a335dcc7c44d4"
+    },
+    "audit_markdown": {
+      "bytes": 10576,
+      "sha256": "b7b6aa0c42ce6c6b41c1e11f17d227076cfdb92f3e5be76cdaa3bb02aee3d835"
+    },
+    "normalization": "Compact extraction from the final source audit. Raw logs, scratch locators and signed download URLs are omitted; hashes refer to original input bytes."
+  },
+  "runs": [
+    {
+      "id": 47095683275,
+      "name": "core verification",
+      "event": "pull_request",
+      "head_branch": "a4/step5-ui-fixture",
+      "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 1,
+      "path": ".github/workflows/ci.yml",
+      "created_at": "2026-12-03T11:24:50Z",
+      "updated_at": "2026-12-03T11:29:42Z",
+      "html_url": "https://github.com/gorazana/core/actions/runs/47095683275",
+      "job_counts": {
+        "success": 9,
+        "failure": 1,
+        "skipped": 3
+      },
+      "jobs": [
+        {
+          "id": 144215893497,
+          "name": "staticcheck",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:24:53Z",
+          "completed_at": "2026-12-03T11:26:24Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215893497",
+          "verification_steps": [
+            {
+              "name": "Configure private Go module access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Run staticcheck",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 144215893970,
+          "name": "govulncheck",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:24:53Z",
+          "completed_at": "2026-12-03T11:27:04Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215893970",
+          "verification_steps": [
+            {
+              "name": "Configure private Go module access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Verify vulnerability exception enforcement",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run govulncheck with exact expiring exceptions",
+              "conclusion": "success"
+            },
+            {
+              "name": "Preserve the complete vulnerability report",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 144215894000,
+          "name": "architecture",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:24:54Z",
+          "completed_at": "2026-12-03T11:26:11Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215894000",
+          "verification_steps": [
+            {
+              "name": "Select architecture comparison base",
+              "conclusion": "success"
+            },
+            {
+              "name": "Configure private Go module access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Run architecture",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 144215894016,
+          "name": "go",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T11:24:53Z",
+          "completed_at": "2026-12-03T11:29:37Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215894016",
+          "verification_steps": [
+            {
+              "name": "Verify architecture base selection",
+              "conclusion": "success"
+            },
+            {
+              "name": "Select architecture comparison base",
+              "conclusion": "success"
+            },
+            {
+              "name": "Configure private Go module access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Check Go formatting",
+              "conclusion": "success"
+            },
+            {
+              "name": "Test the complete Go suite",
+              "conclusion": "failure"
+            },
+            {
+              "name": "Vet the complete Go suite",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Archive the verified source and Go results",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 144215894144,
+          "name": "Linux packages (fakeauth-tenancy)",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:24:53Z",
+          "completed_at": "2026-12-03T11:27:39Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215894144",
+          "verification_steps": [
+            {
+              "name": "Configure private package access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install type generator",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check out Defender v0.4.0",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Check out Tenancy v0.4.0",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify independent package composition",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify exact profile pins with published companions",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Verify real app package lifecycle",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Preserve package verification logs",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Post Check out Tenancy v0.4.0",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 144215894189,
+          "name": "ui_contract",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:24:53Z",
+          "completed_at": "2026-12-03T11:25:41Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215894189",
+          "verification_steps": [
+            {
+              "name": "Install pinned contract verification tools",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify concrete UI contracts and response adoption",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 144215894221,
+          "name": "Linux packages (profiles)",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:24:53Z",
+          "completed_at": "2026-12-03T11:27:02Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215894221",
+          "verification_steps": [
+            {
+              "name": "Configure private package access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install type generator",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check out Defender v0.4.0",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Check out Tenancy v0.4.0",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Verify independent package composition",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Verify exact profile pins with published companions",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify real app package lifecycle",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Preserve package verification logs",
+              "conclusion": "skipped"
+            }
+          ]
+        },
+        {
+          "id": 144215894227,
+          "name": "Linux packages (generated)",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:24:54Z",
+          "completed_at": "2026-12-03T11:29:41Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215894227",
+          "verification_steps": [
+            {
+              "name": "Configure private package access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install type generator",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check out Defender v0.4.0",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check out Tenancy v0.4.0",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify independent package composition",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify exact profile pins with published companions",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Verify real app package lifecycle",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Preserve package verification logs",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Post Check out Tenancy v0.4.0",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Check out Defender v0.4.0",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 144215894378,
+          "name": "Linux packages (defender-signin)",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:24:54Z",
+          "completed_at": "2026-12-03T11:27:23Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215894378",
+          "verification_steps": [
+            {
+              "name": "Configure private package access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install type generator",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check out Defender v0.4.0",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check out Tenancy v0.4.0",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Verify independent package composition",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify exact profile pins with published companions",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Verify real app package lifecycle",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Preserve package verification logs",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Post Check out Defender v0.4.0",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 144215894485,
+          "name": "Linux packages (lifecycle)",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:24:53Z",
+          "completed_at": "2026-12-03T11:28:59Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215894485",
+          "verification_steps": [
+            {
+              "name": "Configure private package access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install type generator",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check out Defender v0.4.0",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Check out Tenancy v0.4.0",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Verify independent package composition",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Verify exact profile pins with published companions",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Verify real app package lifecycle",
+              "conclusion": "success"
+            },
+            {
+              "name": "Preserve package verification logs",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 144215895550,
+          "name": "windows",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-03T11:24:51Z",
+          "completed_at": "2026-12-03T11:24:51Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215895550",
+          "verification_steps": []
+        },
+        {
+          "id": 144215955774,
+          "name": "cli_acceptance",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-03T11:24:58Z",
+          "completed_at": "2026-12-03T11:24:51Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144215955774",
+          "verification_steps": []
+        },
+        {
+          "id": 144218625193,
+          "name": "tag_minor_release",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-03T11:29:42Z",
+          "completed_at": "2026-12-03T11:29:41Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683275/job/144218625193",
+          "verification_steps": []
+        }
+      ]
+    },
+    {
+      "id": 47095683261,
+      "name": "CLI verification",
+      "event": "pull_request",
+      "head_branch": "a4/step5-ui-fixture",
+      "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 1,
+      "path": ".github/workflows/cli.yml",
+      "created_at": "2026-12-03T11:24:50Z",
+      "updated_at": "2026-12-03T11:28:13Z",
+      "html_url": "https://github.com/gorazana/core/actions/runs/47095683261",
+      "job_counts": {
+        "success": 1,
+        "failure": 2,
+        "skipped": 1
+      },
+      "jobs": [
+        {
+          "id": 144215893672,
+          "name": "native",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:24:53Z",
+          "completed_at": "2026-12-03T11:28:13Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683261/job/144215893672",
+          "verification_steps": [
+            {
+              "name": "Configure private module access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install native build prerequisites",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify native package-manager routing with real Wails",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify Native packaging and real task cancellation",
+              "conclusion": "success"
+            },
+            {
+              "name": "Build installed Native target",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 144215894274,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T11:24:53Z",
+          "completed_at": "2026-12-03T11:26:21Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683261/job/144215894274",
+          "verification_steps": [
+            {
+              "name": "Configure private module access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install pinned pnpm",
+              "conclusion": "success"
+            },
+            {
+              "name": "Convert the template lockfile for pnpm",
+              "conclusion": "success"
+            },
+            {
+              "name": "Cache pnpm dependencies",
+              "conclusion": "success"
+            },
+            {
+              "name": "Remove the temporary cache lockfile before embedding templates",
+              "conclusion": "success"
+            },
+            {
+              "name": "CLI unit and execution tests",
+              "conclusion": "failure"
+            },
+            {
+              "name": "Enable Windows Developer Mode for local package links",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Build a generated application with the selected manager",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install the pinned React kit in existing and new applications",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Reuse the published pnpm dependency tree",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Bash help transcript",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "PowerShell help transcript",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Post Cache pnpm dependencies",
+              "conclusion": "skipped"
+            }
+          ]
+        },
+        {
+          "id": 144215894279,
+          "name": "cli (ubuntu-24.04, npm)",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T11:24:53Z",
+          "completed_at": "2026-12-03T11:26:06Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683261/job/144215894279",
+          "verification_steps": [
+            {
+              "name": "Configure private module access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install pinned pnpm",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Convert the template lockfile for pnpm",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Cache pnpm dependencies",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Remove the temporary cache lockfile before embedding templates",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "CLI unit and execution tests",
+              "conclusion": "failure"
+            },
+            {
+              "name": "Enable Windows Developer Mode for local package links",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Build a generated application with the selected manager",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install the pinned React kit in existing and new applications",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Reuse the published pnpm dependency tree",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Bash help transcript",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "PowerShell help transcript",
+              "conclusion": "skipped"
+            }
+          ]
+        },
+        {
+          "id": 144215896740,
+          "name": "Windows Native task cancellation",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-03T11:24:51Z",
+          "completed_at": "2026-12-03T11:24:51Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095683261/job/144215896740",
+          "verification_steps": []
+        }
+      ]
+    },
+    {
+      "id": 47095456808,
+      "name": "CLI verification",
+      "event": "push",
+      "head_branch": "a4/step5-ui-fixture",
+      "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 1,
+      "path": ".github/workflows/cli.yml",
+      "created_at": "2026-12-03T11:23:27Z",
+      "updated_at": "2026-12-03T11:31:20Z",
+      "html_url": "https://github.com/gorazana/core/actions/runs/47095456808",
+      "job_counts": {
+        "success": 1,
+        "failure": 2,
+        "skipped": 1
+      },
+      "jobs": [
+        {
+          "id": 144215103165,
+          "name": "native",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:23:30Z",
+          "completed_at": "2026-12-03T11:31:20Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095456808/job/144215103165",
+          "verification_steps": [
+            {
+              "name": "Configure private module access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install native build prerequisites",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify native package-manager routing with real Wails",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify Native packaging and real task cancellation",
+              "conclusion": "success"
+            },
+            {
+              "name": "Build installed Native target",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 144215103488,
+          "name": "cli (ubuntu-24.04, npm)",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T11:23:30Z",
+          "completed_at": "2026-12-03T11:25:43Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095456808/job/144215103488",
+          "verification_steps": [
+            {
+              "name": "Configure private module access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install pinned pnpm",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Convert the template lockfile for pnpm",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Cache pnpm dependencies",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Remove the temporary cache lockfile before embedding templates",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "CLI unit and execution tests",
+              "conclusion": "failure"
+            },
+            {
+              "name": "Enable Windows Developer Mode for local package links",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Build a generated application with the selected manager",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install the pinned React kit in existing and new applications",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Reuse the published pnpm dependency tree",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Bash help transcript",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "PowerShell help transcript",
+              "conclusion": "skipped"
+            }
+          ]
+        },
+        {
+          "id": 144215103560,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T11:23:31Z",
+          "completed_at": "2026-12-03T11:26:03Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095456808/job/144215103560",
+          "verification_steps": [
+            {
+              "name": "Configure private module access",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install pinned pnpm",
+              "conclusion": "success"
+            },
+            {
+              "name": "Convert the template lockfile for pnpm",
+              "conclusion": "success"
+            },
+            {
+              "name": "Cache pnpm dependencies",
+              "conclusion": "success"
+            },
+            {
+              "name": "Remove the temporary cache lockfile before embedding templates",
+              "conclusion": "success"
+            },
+            {
+              "name": "CLI unit and execution tests",
+              "conclusion": "failure"
+            },
+            {
+              "name": "Enable Windows Developer Mode for local package links",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Build a generated application with the selected manager",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Install the pinned React kit in existing and new applications",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Reuse the published pnpm dependency tree",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Bash help transcript",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "PowerShell help transcript",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Post Cache pnpm dependencies",
+              "conclusion": "skipped"
+            }
+          ]
+        },
+        {
+          "id": 144215105667,
+          "name": "Windows Native task cancellation",
+          "head_sha": "09a875d45593da6a8ce924ee69656057e11574ce",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-03T11:23:28Z",
+          "completed_at": "2026-12-03T11:23:28Z",
+          "html_url": "https://github.com/gorazana/core/actions/runs/47095456808/job/144215105667",
+          "verification_steps": []
+        }
+      ]
+    }
+  ],
+  "go_suite": {
+    "runId": 47095683275,
+    "jobId": 144215894016,
+    "toolchain": "go1.26.11 linux/amd64",
+    "workflowCommand": "python3 .github/scripts/verify-go.py --race",
+    "executedCommand": "go test -json -count=1 -race ./...",
+    "jsonEventCount": 20643,
+    "namedCounts": {
+      "pass": 4883,
+      "fail": 4,
+      "skip": 8
+    },
+    "topLevelCounts": {
+      "pass": 1659,
+      "fail": 2,
+      "skip": 8
+    },
+    "subtestCounts": {
+      "pass": 3224,
+      "fail": 2,
+      "skip": 0
+    },
+    "packageCounts": {
+      "pass": 74,
+      "fail": 1,
+      "skip": 30
+    },
+    "duplicateTerminalIdentities": 0,
+    "countsMatchWorkflowSummary": true,
+    "namedCountDefinition": "Terminal pass/fail/skip events with Test; parent tests and subtests each count as named events. Four failures are two top-level tests plus two subtests, not four independent leaf failures.",
+    "appuiNamedCounts": {
+      "pass": 101,
+      "fail": 4,
+      "skip": 0
+    },
+    "failedPackages": [
+      "github.com/gorazana/core/internal/appui"
+    ],
+    "packageSkipsAreNoTestFiles": true,
+    "vet": "SKIPPED after complete-suite failure; no vet pass claimed",
+    "checkout_commit": "6c56e22072c75e6ef71136df6172ba799f84e5d2",
+    "failures": [
+      {
+        "Time": "2026-12-03T11:28:26.321429511Z",
+        "Action": "fail",
+        "Package": "github.com/gorazana/core/internal/appui",
+        "Test": "TestGeneratedHostRunsRealBootstrapWithoutStorage",
+        "Elapsed": 6.22,
+        "failure_boundary": "Compilation of the copied Step-5 fixture against the historical pre-cohort Core base fails: module.New has the old signature/return type; module.For is absent; authz.RegisterPermissions has the old signature; uihttp.Of is absent."
+      },
+      {
+        "Time": "2026-12-03T11:28:26.972153669Z",
+        "Action": "fail",
+        "Package": "github.com/gorazana/core/internal/appui",
+        "Test": "TestGeneratedHostContractsCompileAndDecodeRealApplication/current",
+        "Elapsed": 0.65,
+        "failure_boundary": "Compilation of the copied Step-5 fixture against the historical pre-cohort Core base fails: module.New has the old signature/return type; module.For is absent; authz.RegisterPermissions has the old signature; uihttp.Of is absent."
+      },
+      {
+        "Time": "2026-12-03T11:28:29.655068999Z",
+        "Action": "fail",
+        "Package": "github.com/gorazana/core/internal/appui",
+        "Test": "TestGeneratedHostContractsCompileAndDecodeRealApplication/v0.7.0",
+        "Elapsed": 2.68,
+        "failure_boundary": "Hosted v0.7.0 test runs and fails during package resolution: Core@latest found v0.7.2 but lacks contracts/security. It does not reach the exact selected-release identity assertion."
+      },
+      {
+        "Time": "2026-12-03T11:28:29.655127457Z",
+        "Action": "fail",
+        "Package": "github.com/gorazana/core/internal/appui",
+        "Test": "TestGeneratedHostContractsCompileAndDecodeRealApplication",
+        "Elapsed": 3.33,
+        "failure_boundary": "Parent terminal failure for the current and v0.7.0 subtests; not an additional independent leaf failure."
+      }
+    ],
+    "skips": [
+      {
+        "Time": "2026-12-03T11:26:48.691659971Z",
+        "Action": "skip",
+        "Package": "github.com/gorazana/core/cmd/gorazana",
+        "Test": "TestNativeManagerRealBuild",
+        "Elapsed": 0,
+        "reason": "native_manager_test.go:148: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+      },
+      {
+        "Time": "2026-12-03T11:26:48.718037243Z",
+        "Action": "skip",
+        "Package": "github.com/gorazana/core/cmd/gorazana",
+        "Test": "TestNativeManagerRealBuildFailureCleansAdapter",
+        "Elapsed": 0,
+        "reason": "native_manager_test.go:317: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+      },
+      {
+        "Time": "2026-12-03T11:26:48.71816156Z",
+        "Action": "skip",
+        "Package": "github.com/gorazana/core/cmd/gorazana",
+        "Test": "TestNativeManagerRealDevCleansAdapterOnCancel",
+        "Elapsed": 0,
+        "reason": "native_manager_test.go:333: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+      },
+      {
+        "Time": "2026-12-03T11:26:48.718298177Z",
+        "Action": "skip",
+        "Package": "github.com/gorazana/core/cmd/gorazana",
+        "Test": "TestNativePackagingRealTaskCancellation",
+        "Elapsed": 0,
+        "reason": "native_packaging_cancel_test.go:24: real task cancellation requires the pinned Wails v3.0.0 CLI"
+      },
+      {
+        "Time": "2026-12-03T11:27:16.534174404Z",
+        "Action": "skip",
+        "Package": "github.com/gorazana/core/console/moduletools/scaffold",
+        "Test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature",
+        "Elapsed": 0,
+        "reason": "generator_test.go:171: set GORAZANA_SCAFFOLD_TEST_APP to an app with Defender and Tenancy"
+      },
+      {
+        "Time": "2026-12-03T11:27:24.646975024Z",
+        "Action": "skip",
+        "Package": "github.com/gorazana/core/console/moduletools/setup",
+        "Test": "TestInspectPostgresSchemaPrivilegesAndSSLMode",
+        "Elapsed": 0,
+        "reason": "database_test.go:270: STARTER_INIT_TEST_PG_ADMIN is not set"
+      },
+      {
+        "Time": "2026-12-03T11:27:24.65604625Z",
+        "Action": "skip",
+        "Package": "github.com/gorazana/core/console/moduletools/setup",
+        "Test": "TestWizardEndToEnd",
+        "Elapsed": 0,
+        "reason": "e2e_test.go:25: STARTER_INIT_E2E_ROOT is not set"
+      },
+      {
+        "Time": "2026-12-03T11:27:52.053033749Z",
+        "Action": "skip",
+        "Package": "github.com/gorazana/core/database",
+        "Test": "TestDetachAccountForeignKeysPostgresSchemaIsolation",
+        "Elapsed": 0,
+        "reason": "account_foreign_keys_postgres_test.go:18: set GORAZANA_TEST_POSTGRES_DSN for the PostgreSQL migration gate"
+      }
+    ],
+    "evidence_digests": {
+      "namedResultsFile": {
+        "evidence_name": "named-test-results.json",
+        "bytes": 336778,
+        "sha256": "ee0699694e4387e1cad850568f1a41334d9ca09642da20879f11f609af7cc548"
+      },
+      "jsonl": {
+        "evidence_name": "go-tests.jsonl",
+        "bytes": 4547674,
+        "sha256": "8e483039f772e393e96491d01554b3b0d130aa1c4a5b9ccefd78b5cd8f9b5852"
+      },
+      "log": {
+        "evidence_name": "144215894016.log",
+        "bytes": 57636,
+        "sha256": "fc9d38ecbe90677b266c3064fda6a0dc9775a471d7723b211104d962045159e5"
+      }
+    }
+  },
+  "cli_failures": [
+    {
+      "runId": 47095683261,
+      "jobId": 144215894274,
+      "checkoutCommit": "6c56e22072c75e6ef71136df6172ba799f84e5d2",
+      "goVersion": "go1.26.11",
+      "nodeVersions": [
+        "v22.23.5"
+      ],
+      "command": "go test -count=1 ./cmd/gorazana/... ./console/supervise ./internal/clioutput ./internal/packagemanager ./internal/appinit ./internal/apppackages ./internal/appupgrade ./internal/appui",
+      "namedFailureCount": 4,
+      "namedFailures": [
+        "TestGeneratedHostRunsRealBootstrapWithoutStorage",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication/current",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication/v0.7.0"
+      ],
+      "packageCounts": {
+        "pass": 7,
+        "fail": 1,
+        "noTestFiles": 1
+      },
+      "passedPackages": [
+        "github.com/gorazana/core/cmd/gorazana",
+        "github.com/gorazana/core/console/supervise",
+        "github.com/gorazana/core/internal/clioutput",
+        "github.com/gorazana/core/internal/packagemanager",
+        "github.com/gorazana/core/internal/appinit",
+        "github.com/gorazana/core/internal/apppackages",
+        "github.com/gorazana/core/internal/appupgrade"
+      ],
+      "failedPackages": [
+        "github.com/gorazana/core/internal/appui"
+      ],
+      "noTestFilesPackages": [
+        "github.com/gorazana/core/cmd/gorazana/internal/cliterm"
+      ],
+      "namedPassAndSkipCounts": "Not exposed by these non-verbose, non-JSON CLI logs; not inferred",
+      "failureSignatures": {
+        "oldModuleNew": true,
+        "missingModuleFor": true,
+        "oldRegisterPermissions": true,
+        "missingUihttpOf": true,
+        "oldReleaseMissingSecurityPackage": true
+      },
+      "log_digest": {
+        "source": "GitHub job log",
+        "bytes": 37164,
+        "sha256": "143232c63e0dbf71298153cf494f0903b8fa32d9dc1d2f0c9f9c0cb520bebd4e"
+      }
+    },
+    {
+      "runId": 47095683261,
+      "jobId": 144215894279,
+      "checkoutCommit": "6c56e22072c75e6ef71136df6172ba799f84e5d2",
+      "goVersion": "go1.26.11",
+      "nodeVersions": [
+        "v22.23.5"
+      ],
+      "command": "go test -count=1 ./cmd/gorazana/... ./console/supervise ./internal/clioutput ./internal/packagemanager ./internal/appinit ./internal/apppackages ./internal/appupgrade ./internal/appui",
+      "namedFailureCount": 4,
+      "namedFailures": [
+        "TestGeneratedHostRunsRealBootstrapWithoutStorage",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication/current",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication/v0.7.0"
+      ],
+      "packageCounts": {
+        "pass": 7,
+        "fail": 1,
+        "noTestFiles": 1
+      },
+      "passedPackages": [
+        "github.com/gorazana/core/cmd/gorazana",
+        "github.com/gorazana/core/console/supervise",
+        "github.com/gorazana/core/internal/clioutput",
+        "github.com/gorazana/core/internal/packagemanager",
+        "github.com/gorazana/core/internal/appinit",
+        "github.com/gorazana/core/internal/apppackages",
+        "github.com/gorazana/core/internal/appupgrade"
+      ],
+      "failedPackages": [
+        "github.com/gorazana/core/internal/appui"
+      ],
+      "noTestFilesPackages": [
+        "github.com/gorazana/core/cmd/gorazana/internal/cliterm"
+      ],
+      "namedPassAndSkipCounts": "Not exposed by these non-verbose, non-JSON CLI logs; not inferred",
+      "failureSignatures": {
+        "oldModuleNew": true,
+        "missingModuleFor": true,
+        "oldRegisterPermissions": true,
+        "missingUihttpOf": true,
+        "oldReleaseMissingSecurityPackage": true
+      },
+      "log_digest": {
+        "source": "GitHub job log",
+        "bytes": 31022,
+        "sha256": "5e49379c6faf032f4ae128a0599e7bdb152c89da88e8b3ba317388ad354eed4a"
+      }
+    },
+    {
+      "runId": 47095456808,
+      "jobId": 144215103488,
+      "checkoutCommit": "09a875d45593da6a8ce924ee69656057e11574ce",
+      "goVersion": "go1.26.11",
+      "nodeVersions": [
+        "v22.23.5"
+      ],
+      "command": "go test -count=1 ./cmd/gorazana/... ./console/supervise ./internal/clioutput ./internal/packagemanager ./internal/appinit ./internal/apppackages ./internal/appupgrade ./internal/appui",
+      "namedFailureCount": 4,
+      "namedFailures": [
+        "TestGeneratedHostRunsRealBootstrapWithoutStorage",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication/current",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication/v0.7.0"
+      ],
+      "packageCounts": {
+        "pass": 7,
+        "fail": 1,
+        "noTestFiles": 1
+      },
+      "passedPackages": [
+        "github.com/gorazana/core/cmd/gorazana",
+        "github.com/gorazana/core/console/supervise",
+        "github.com/gorazana/core/internal/clioutput",
+        "github.com/gorazana/core/internal/packagemanager",
+        "github.com/gorazana/core/internal/appinit",
+        "github.com/gorazana/core/internal/apppackages",
+        "github.com/gorazana/core/internal/appupgrade"
+      ],
+      "failedPackages": [
+        "github.com/gorazana/core/internal/appui"
+      ],
+      "noTestFilesPackages": [
+        "github.com/gorazana/core/cmd/gorazana/internal/cliterm"
+      ],
+      "namedPassAndSkipCounts": "Not exposed by these non-verbose, non-JSON CLI logs; not inferred",
+      "failureSignatures": {
+        "oldModuleNew": true,
+        "missingModuleFor": true,
+        "oldRegisterPermissions": true,
+        "missingUihttpOf": true,
+        "oldReleaseMissingSecurityPackage": true
+      },
+      "log_digest": {
+        "source": "GitHub job log",
+        "bytes": 38878,
+        "sha256": "c62238e33af5fc4fd2be8c8584910f7be00d071ec59f4be94ace69fa0089065e"
+      }
+    },
+    {
+      "runId": 47095456808,
+      "jobId": 144215103560,
+      "checkoutCommit": "09a875d45593da6a8ce924ee69656057e11574ce",
+      "goVersion": "go1.26.11",
+      "nodeVersions": [
+        "v22.23.5"
+      ],
+      "command": "go test -count=1 ./cmd/gorazana/... ./console/supervise ./internal/clioutput ./internal/packagemanager ./internal/appinit ./internal/apppackages ./internal/appupgrade ./internal/appui",
+      "namedFailureCount": 4,
+      "namedFailures": [
+        "TestGeneratedHostRunsRealBootstrapWithoutStorage",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication/current",
+        "TestGeneratedHostContractsCompileAndDecodeRealApplication/v0.7.0"
+      ],
+      "packageCounts": {
+        "pass": 7,
+        "fail": 1,
+        "noTestFiles": 1
+      },
+      "passedPackages": [
+        "github.com/gorazana/core/cmd/gorazana",
+        "github.com/gorazana/core/console/supervise",
+        "github.com/gorazana/core/internal/clioutput",
+        "github.com/gorazana/core/internal/packagemanager",
+        "github.com/gorazana/core/internal/appinit",
+        "github.com/gorazana/core/internal/apppackages",
+        "github.com/gorazana/core/internal/appupgrade"
+      ],
+      "failedPackages": [
+        "github.com/gorazana/core/internal/appui"
+      ],
+      "noTestFilesPackages": [
+        "github.com/gorazana/core/cmd/gorazana/internal/cliterm"
+      ],
+      "namedPassAndSkipCounts": "Not exposed by these non-verbose, non-JSON CLI logs; not inferred",
+      "failureSignatures": {
+        "oldModuleNew": true,
+        "missingModuleFor": true,
+        "oldRegisterPermissions": true,
+        "missingUihttpOf": true,
+        "oldReleaseMissingSecurityPackage": true
+      },
+      "log_digest": {
+        "source": "GitHub job log",
+        "bytes": 45080,
+        "sha256": "f3c0a189b740f9b1f0c330570ccd04e49250cdb61a08f8a7ef82b09cc79eb623"
+      }
+    }
+  ],
+  "verified_artifact": {
+    "id": 15714030892,
+    "name": "core-source-and-go-results",
+    "run_id": 47095683275,
+    "zipBytes": 3431322,
+    "zipSha256": "e88de0576f20123e7b491ef57b85234da41a9c1d7f62df6fe75e9581bb8896e0",
+    "matchesApiSizeAndDigest": true,
+    "members": [
+      {
+        "name": "candidate-source.tar.gz",
+        "bytes": 3103826,
+        "sha256": "01d266d56ee586bda0e3c49acea13af4f8ab93af357fe782de5a73f655ec05b5"
+      },
+      {
+        "name": "go-tests.jsonl",
+        "bytes": 4547674,
+        "sha256": "8e483039f772e393e96491d01554b3b0d130aa1c4a5b9ccefd78b5cd8f9b5852"
+      }
+    ],
+    "verification": "Downloaded ZIP size and SHA-256 match API metadata. Both archive members were independently hashed. The source tar archive reconstructs the recorded synthetic-merge Git tree."
+  },
+  "metadata_only_artifacts": [
+    {
+      "id": 15711808846,
+      "name": "native-linux",
+      "bytes": 24795453,
+      "api_digest": "sha256:dbc6b6f267199b800aedf00023cc6b5394900001373aeabdec5081505aaf393e",
+      "expired_at_observation": false,
+      "created_at": "2026-12-03T11:28:08Z",
+      "api_url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15711808846",
+      "byte_verified": false,
+      "run_id": 47095683261,
+      "verification_details": "API metadata only; archive bytes were not independently checked."
+    },
+    {
+      "id": 15713496406,
+      "name": "native-linux",
+      "bytes": 24796681,
+      "api_digest": "sha256:4c28b9954ae7a4810f714b9b199f3a01e92de4d3779a5b15f9488aa753ec2d00",
+      "expired_at_observation": false,
+      "created_at": "2026-12-03T11:31:01Z",
+      "api_url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15713496406",
+      "byte_verified": false,
+      "run_id": 47095456808,
+      "verification_details": "API metadata only; archive bytes were not independently checked."
+    }
+  ],
+  "workflow_job_skip_conditions": {
+    "core/windows": "github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/')",
+    "core/cli_acceptance": "github.event_name == 'workflow_dispatch'",
+    "core/tag_minor_release": "Manual release opt-in on main with all required verification jobs successful; not eligible for this pull_request and Go failed",
+    "cli/Windows Native task cancellation": "github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref_type == 'tag')"
+  },
+  "failure_boundary": {
+    "bootstrapAndCurrent": "Compilation of the copied Step-5 fixture against the historical pre-cohort Core base fails: module.New has the old signature/return type; module.For is absent; authz.RegisterPermissions has the old signature; uihttp.Of is absent.",
+    "oldRelease": "Hosted v0.7.0 test runs and fails during package resolution: Core@latest found v0.7.2 but lacks contracts/security. It does not reach the exact selected-release identity assertion.",
+    "downstreamCli": "All four npm/pnpm jobs fail in CLI unit/execution tests before generated-app build, React installation, dependency reuse, and help transcript steps. Those steps are skipped, not accepted.",
+    "limits": "Source-fixture concern remains red until coordinated Core composition/dependencies/generated-host work lands. No browser/public composition acceptance claimed."
+  },
+  "job_counts": {
+    "success": 11,
+    "failure": 5,
+    "skipped": 5
+  },
+  "all_jobs_completed": true,
+  "limits": [
+    "The complete-suite named event counts include parent tests and subtests. Four failed named events comprise three leaf paths and one parent event.",
+    "Thirty package terminal skips mean no test files; they are separate from eight named prerequisite skips and five skipped workflow jobs.",
+    "CLI non-verbose/non-JSON logs expose package counts and named failures, not named pass/skip totals. Those totals are not inferred.",
+    "The two native job successes do not upgrade named prerequisite skips in the separate Go suite.",
+    "Core PR checkout is a synthetic merge with the same tree as source; this does not claim source was merged into the target branch.",
+    "No complete Step-5 generated-host, browser, public composition or release acceptance pass is claimed."
+  ]
+}
