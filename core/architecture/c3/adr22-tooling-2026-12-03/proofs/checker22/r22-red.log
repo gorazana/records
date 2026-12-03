@@ -1,0 +1,26 @@
+--- FAIL: TestPortEngineCatalogueSelectExemption (0.00s)
+    --- FAIL: TestPortEngineCatalogueSelectExemption/sqlite (0.00s)
+        rules_catalogues_test.go:50: unexpected C-6: {Rule:C-6 Path:database/catalogue.go Symbol:query Detail:SQL references table not migrated by core: sqlite_schema Line:2 Warning:false}
+    --- FAIL: TestPortEngineCatalogueSelectExemption/postgres (0.00s)
+        rules_catalogues_test.go:50: unexpected C-6: {Rule:C-6 Path:database/catalogue.go Symbol:query Detail:SQL references table not migrated by core: pg_catalog.pg_class Line:2 Warning:false}
+    --- FAIL: TestPortEngineCatalogueSelectExemption/information_schema (0.00s)
+        rules_catalogues_test.go:50: unexpected C-6: {Rule:C-6 Path:database/catalogue.go Symbol:query Detail:SQL references table not migrated by core: information_schema.tables Line:2 Warning:false}
+    --- FAIL: TestPortEngineCatalogueSelectExemption/whitespace_and_terminator (0.00s)
+        rules_catalogues_test.go:50: unexpected C-6: {Rule:C-6 Path:database/catalogue.go Symbol:query Detail:SQL references table not migrated by core: sqlite_schema Line:2 Warning:false}
+    --- FAIL: TestPortEngineCatalogueSelectExemption/quoted_identifiers (0.00s)
+        rules_catalogues_test.go:50: unexpected C-6: {Rule:C-6 Path:database/catalogue.go Symbol:query Detail:SQL references table not migrated by core: pg_catalog Line:2 Warning:false}
+    --- FAIL: TestPortEngineCatalogueSelectExemption/quoted_sqlite_identifier (0.00s)
+        rules_catalogues_test.go:50: unexpected C-6: {Rule:C-6 Path:database/catalogue.go Symbol:query Detail:SQL references table not migrated by core: sqlite_schema Line:2 Warning:false}
+    --- FAIL: TestPortEngineCatalogueSelectExemption/quoted_keyword_and_semicolon (0.00s)
+        rules_catalogues_test.go:50: unexpected C-6: {Rule:C-6 Path:database/catalogue.go Symbol:query Detail:SQL references table not migrated by core: sqlite_schema Line:2 Warning:false}
+    --- FAIL: TestPortEngineCatalogueSelectExemption/comments_are_not_statements (0.00s)
+        rules_catalogues_test.go:50: unexpected C-6: {Rule:C-6 Path:database/catalogue.go Symbol:query Detail:SQL references table not migrated by core: sqlite_schema Line:2 Warning:false}
+    --- FAIL: TestPortEngineCatalogueSelectExemption/keyword_suffix (0.00s)
+        rules_catalogues_test.go:50: unexpected C-6: {Rule:C-6 Path:database/catalogue.go Symbol:query Detail:SQL references table not migrated by core: information_schema.tables Line:2 Warning:false}
+    --- FAIL: TestPortEngineCatalogueSelectExemption/write_truncate (0.00s)
+        rules_catalogues_test.go:50: missing C-6; findings: []
+    --- FAIL: TestPortEngineCatalogueSelectExemption/write_truncate_without_table (0.00s)
+        rules_catalogues_test.go:50: missing C-6; findings: []
+FAIL
+FAIL	github.com/gorazana/core/testing/archtest	0.007s
+FAIL

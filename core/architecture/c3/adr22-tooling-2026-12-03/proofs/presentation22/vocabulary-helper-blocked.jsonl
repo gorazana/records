@@ -1,0 +1,9 @@
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"# github.com/gorazana/core/console/moduletools/catalogue\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/vocabulary.go:353:23: undefined: manifest.CheckKey\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-fail"}
+{"Time":"2026-12-03T17:51:04.576787212Z","Action":"start","Package":"github.com/gorazana/core/console/moduletools/catalogue"}
+{"Time":"2026-12-03T17:51:04.576819812Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Output":"FAIL\tgithub.com/gorazana/core/console/moduletools/catalogue [build failed]\n"}
+{"Time":"2026-12-03T17:51:04.576825731Z","Action":"fail","Package":"github.com/gorazana/core/console/moduletools/catalogue","Elapsed":0,"FailedBuild":"github.com/gorazana/core/console/moduletools/catalogue"}
+{"Time":"2026-12-03T17:51:04.57687736Z","Action":"start","Package":"github.com/gorazana/core/console/moduletools/setup"}
+{"Time":"2026-12-03T17:51:04.576880214Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/setup","Output":"FAIL\tgithub.com/gorazana/core/console/moduletools/setup [build failed]\n"}
+{"Time":"2026-12-03T17:51:04.576882488Z","Action":"fail","Package":"github.com/gorazana/core/console/moduletools/setup","Elapsed":0,"FailedBuild":"github.com/gorazana/core/console/moduletools/catalogue"}

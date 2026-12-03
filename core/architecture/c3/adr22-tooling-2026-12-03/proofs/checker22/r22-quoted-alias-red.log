@@ -1,0 +1,8 @@
+--- FAIL: TestPortEngineCatalogueSelectExemption (0.00s)
+    --- FAIL: TestPortEngineCatalogueSelectExemption/quoted_terminator_alias (0.00s)
+        rules_catalogues_test.go:65: missing C-6; findings: []
+    --- FAIL: TestPortEngineCatalogueSelectExemption/quoted_parenthesis_alias (0.00s)
+        rules_catalogues_test.go:65: missing C-6; findings: []
+FAIL
+FAIL	github.com/gorazana/core/testing/archtest	0.007s
+FAIL

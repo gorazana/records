@@ -1,0 +1,1368 @@
+From 3929f38ca194a1da60b3f8a09cbccc32e53d5299 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Thu, 3 Dec 2026 18:10:05 +0000
+Subject: [PATCH] Replace generated application bootstrap with the ADR-22
+ registry lifecycle
+
+---
+ internal/apppackages/composition.go           |  36 ++-
+ internal/apppackages/composition_test.go      |  14 +-
+ internal/appui/host.go                        | 289 ++++++++++++------
+ internal/appui/host_configuration_test.go     | 139 +++++----
+ internal/appui/host_review_test.go            |  61 +---
+ internal/appui/host_test.go                   |   8 +-
+ internal/appui/install.go                     |  61 +++-
+ internal/appui/install_test.go                |  10 +
+ .../corepublication/bootstrap_paths_test.go   |   4 +-
+ stubs/app/facades/facades.go.stub             |   8 -
+ stubs/bootstrap/app.go.stub                   | 138 +++++----
+ stubs/bootstrap/middleware.go.stub            |  31 +-
+ stubs/bootstrap/modules.go.stub               |   5 +-
+ stubs/bootstrap/providers.go.stub             |  22 +-
+ stubs/bootstrap/retired.go.stub               |  20 +-
+ stubs/config/logging.go.stub                  |  24 +-
+ stubs/config/logging_test.go.stub             |   2 +-
+ 17 files changed, 507 insertions(+), 365 deletions(-)
+
+diff --git a/internal/apppackages/composition.go b/internal/apppackages/composition.go
+index e49eadd..d4d55e8 100644
+--- a/internal/apppackages/composition.go
++++ b/internal/apppackages/composition.go
+@@ -156,7 +156,7 @@ func parseComposition(source []byte, packageNames map[string]string) (compositio
+ 		seen[importPath] = true
+ 		if importPath == compositionCoreProvidersPath {
+ 			if !compositionCoreInputs(call, file, aliases) {
+-				return out, fmt.Errorf("bootstrap/modules.go Core descriptor must call Module(PackageSources(), PublicationDirectories())")
++				return out, fmt.Errorf("bootstrap/modules.go Core descriptor must call Module(Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: Retained()})")
+ 			}
+ 			continue // Core is composed explicitly, not managed as an installed package.
+ 		}
+@@ -170,11 +170,37 @@ func parseComposition(source []byte, packageNames map[string]string) (compositio
+ }
+ 
+ func compositionCoreInputs(call *ast.CallExpr, file *ast.File, imports map[string]string) bool {
+-	if len(call.Args) != 2 {
++	if len(call.Args) != 1 {
+ 		return false
+ 	}
+-	for i, name := range []string{"PackageSources", "PublicationDirectories"} {
+-		accessor, ok := call.Args[i].(*ast.CallExpr)
++	inputs, ok := call.Args[0].(*ast.CompositeLit)
++	if !ok || len(inputs.Elts) != 3 {
++		return false
++	}
++	typ, ok := inputs.Type.(*ast.SelectorExpr)
++	if !ok || typ.Sel.Name != "Inputs" {
++		return false
++	}
++	qualifier, ok := typ.X.(*ast.Ident)
++	if !ok || imports[qualifier.Name] != compositionCoreProvidersPath {
++		return false
++	}
++	expected := map[string]string{"Sources": "PackageSources", "Publications": "PublicationDirectories", "Retained": "Retained"}
++	for _, item := range inputs.Elts {
++		field, ok := item.(*ast.KeyValueExpr)
++		if !ok {
++			return false
++		}
++		key, ok := field.Key.(*ast.Ident)
++		if !ok {
++			return false
++		}
++		name := expected[key.Name]
++		if name == "" {
++			return false
++		}
++		delete(expected, key.Name)
++		accessor, ok := field.Value.(*ast.CallExpr)
+ 		if !ok || len(accessor.Args) != 0 || accessor.Ellipsis.IsValid() {
+ 			return false
+ 		}
+@@ -186,7 +212,7 @@ func compositionCoreInputs(call *ast.CallExpr, file *ast.File, imports map[strin
+ 			return false
+ 		}
+ 	}
+-	return true
++	return len(expected) == 0
+ }
+ 
+ // ReadComposition reads installed-package descriptors from an explicit Modules
+diff --git a/internal/apppackages/composition_test.go b/internal/apppackages/composition_test.go
+index 471e849..8cbb955 100644
+--- a/internal/apppackages/composition_test.go
++++ b/internal/apppackages/composition_test.go
+@@ -33,7 +33,7 @@ import (
+ func Modules() []contracts.Module {
+     return []contracts.Module{
+         alpha.Module(), // keep first application package
+-        kernel.Module(PackageSources(), PublicationDirectories()), // keep explicit Core inputs
++        kernel.Module(kernel.Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: Retained()}), // keep explicit Core inputs
+         beta.Module(),
+     }
+ }
+@@ -55,7 +55,7 @@ func TestCompositionPreservesExplicitCoreInputsAcrossPackageChanges(t *testing.T
+ 		if err != nil {
+ 			t.Fatal(err)
+ 		}
+-		if !strings.Contains(string(updated), "kernel.Module(PackageSources(), PublicationDirectories()), // keep explicit Core inputs") {
++		if !strings.Contains(string(updated), "kernel.Module(kernel.Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: Retained()}), // keep explicit Core inputs") {
+ 			t.Fatalf("package removal changed the Core constructor or its inputs: %s", updated)
+ 		}
+ 	}
+@@ -76,6 +76,12 @@ func TestCompositionPreservesExplicitCoreInputsAcrossPackageChanges(t *testing.T
+ 
+ func TestCompositionRejectsUnapprovedCoreConstructorInputs(t *testing.T) {
+ 	for name, call := range map[string]string{
++		"missing retained":             "kernel.Module(kernel.Inputs{Sources: PackageSources(), Publications: PublicationDirectories()})",
++		"wrong input type":             "kernel.Module(other.Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: Retained()})",
++		"duplicate input field":        "kernel.Module(kernel.Inputs{Sources: PackageSources(), Sources: PackageSources(), Retained: Retained()})",
++		"nil retained":                 "kernel.Module(kernel.Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: nil})",
++		"wrong retained":               "kernel.Module(kernel.Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: other.Retained()})",
++		"positional input":             "kernel.Module(kernel.Inputs{PackageSources(), PublicationDirectories(), Retained()})",
+ 		"missing inputs":               "kernel.Module()",
+ 		"source reused as publication": "kernel.Module(PackageSources(), PackageSources())",
+ 		"reversed inputs":              "kernel.Module(PublicationDirectories(), PackageSources())",
+@@ -84,10 +90,10 @@ func TestCompositionRejectsUnapprovedCoreConstructorInputs(t *testing.T) {
+ 		"argument to accessor":         "kernel.Module(PackageSources(1), PublicationDirectories())",
+ 		"qualified accessor":           "kernel.Module(other.PackageSources(), PublicationDirectories())",
+ 		"ellipsis":                     "kernel.Module(PackageSources(), PublicationDirectories()...)",
+-		"duplicate Core":               "kernel.Module(PackageSources(), PublicationDirectories()), kernel.Module(PackageSources(), PublicationDirectories())",
++		"duplicate Core":               "kernel.Module(kernel.Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: Retained()}), kernel.Module(kernel.Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: Retained()})",
+ 	} {
+ 		t.Run(name, func(t *testing.T) {
+-			source := strings.Replace(compositionWithCore, "kernel.Module(PackageSources(), PublicationDirectories())", call, 1)
++			source := strings.Replace(compositionWithCore, "kernel.Module(kernel.Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: Retained()})", call, 1)
+ 			if _, err := ReadComposition([]byte(source)); err == nil {
+ 				t.Fatalf("accepted %s", name)
+ 			}
+diff --git a/internal/appui/host.go b/internal/appui/host.go
+index 32f04bf..3942fb0 100644
+--- a/internal/appui/host.go
++++ b/internal/appui/host.go
+@@ -1,6 +1,7 @@
+ package appui
+ 
+ import (
++	"bytes"
+ 	"embed"
+ 	"fmt"
+ 	"go/ast"
+@@ -62,7 +63,7 @@ createInertiaApp({`, 1)
+ 	if err != nil {
+ 		return nil, err
+ 	}
+-	bootstrap, err = addHostConfiguration(bootstrap)
++	bootstrap, err = validateHostConfiguration(bootstrap)
+ 	if err != nil {
+ 		return nil, err
+ 	}
+@@ -116,97 +117,229 @@ func splitHostBootstrap(source string) (string, string, error) {
+ 	return source[:end], source[end:], nil
+ }
+ 
+-func addHostConfiguration(source []byte) ([]byte, error) {
+-	set := token.NewFileSet()
+-	file, err := parser.ParseFile(set, "bootstrap/app.go", source, parser.ParseComments)
++// validateHostConfiguration validates the kit's fixed startup slot. The generated
++// bootstrap already owns the call; installation never injects a second hook.
++func validateHostConfiguration(source []byte) ([]byte, error) {
++	file, err := parser.ParseFile(token.NewFileSet(), "bootstrap/app.go", source, parser.ParseComments)
+ 	if err != nil {
+ 		return nil, fmt.Errorf("read application bootstrap: %w", err)
+ 	}
+-	var hook *ast.FuncDecl
++	imports := map[string]string{}
++	for _, item := range file.Imports {
++		imported, err := strconv.Unquote(item.Path.Value)
++		if err != nil {
++			return nil, err
++		}
++		name := path.Base(imported)
++		if item.Name != nil {
++			name = item.Name.Name
++		}
++		if name == "configureUI" {
++			return nil, fmt.Errorf("application bootstrap shadows configureUI with an import")
++		}
++		imports[name] = imported
++	}
++	var setup *ast.FuncDecl
+ 	for _, declaration := range file.Decls {
+-		function, ok := declaration.(*ast.FuncDecl)
+-		if !ok || function.Name.Name != "configureFor" {
++		fn, ok := declaration.(*ast.FuncDecl)
++		if !ok || fn.Recv != nil || fn.Name.Name != "SetupFor" {
+ 			continue
+ 		}
+-		if hook != nil {
+-			return nil, fmt.Errorf("application bootstrap has multiple configureFor hooks")
++		if setup != nil {
++			return nil, fmt.Errorf("application bootstrap declares SetupFor more than once")
+ 		}
+-		hook = function
++		setup = fn
+ 	}
+-	if hook == nil || !hostApplicationHook(file, hook) {
+-		return nil, fmt.Errorf("application bootstrap needs configureFor(app foundation.Application) error after module.Bind for the React kit")
++	invalid := func() ([]byte, error) {
++		return nil, fmt.Errorf("application bootstrap requires one checked configureUI(app) call inside WithProviders after module.Bind and before registry.Providers; preserve custom startup and integrate it explicitly")
+ 	}
+-	tail, ok := hook.Body.List[len(hook.Body.List)-1].(*ast.ReturnStmt)
+-	if !ok || len(tail.Results) != 1 || !hostIdentifier(tail.Results[0], "nil") {
+-		return nil, fmt.Errorf("application configureFor needs one final successful return for React configuration")
++	if setup == nil || setup.Body == nil {
++		return invalid()
+ 	}
+-	allowedReturns := map[*ast.ReturnStmt]bool{tail: true}
+-	ast.Inspect(hook.Body, func(node ast.Node) bool {
+-		if _, closure := node.(*ast.FuncLit); closure {
+-			return false
++	var callback *ast.FuncLit
++	count := 0
++	ast.Inspect(setup.Body, func(node ast.Node) bool {
++		call, ok := node.(*ast.CallExpr)
++		if !ok {
++			return true
+ 		}
+-		if guard, ok := node.(*ast.IfStmt); ok {
+-			if _, ret := hostCheckedError(guard); ret != nil {
+-				allowedReturns[ret] = true
+-			}
++		member, ok := ast.Unparen(call.Fun).(*ast.SelectorExpr)
++		if !ok || member.Sel.Name != "WithProviders" {
++			return true
++		}
++		count++
++		if len(call.Args) == 1 && !call.Ellipsis.IsValid() && hostBuilderSetup(member.X, imports) {
++			callback, _ = ast.Unparen(call.Args[0]).(*ast.FuncLit)
+ 		}
+ 		return true
+ 	})
+-	valid, calls, configured := true, 0, 0
+-	for _, statement := range hook.Body.List {
+-		guard, ok := statement.(*ast.IfStmt)
+-		if !ok {
+-			continue
+-		}
+-		call, ret := hostCheckedError(guard)
+-		if ret != nil && hostIdentifier(call.Fun, "configureUI") && len(call.Args) == 1 && hostIdentifier(call.Args[0], "app") && !call.Ellipsis.IsValid() {
+-			configured++
+-		}
++	if count != 1 || callback == nil || callback.Body == nil || callback.Type.Params.NumFields() != 0 || callback.Type.Results.NumFields() != 1 {
++		return invalid()
++	}
++	result := callback.Type.Results.List[0]
++	array, ok := result.Type.(*ast.ArrayType)
++	if !ok || array.Len != nil || len(result.Names) != 0 || !hostImportedSelector(array.Elt, imports, "github.com/goravel/framework/contracts/foundation", "ServiceProvider") {
++		return invalid()
++	}
++	body := callback.Body.List
++	if len(body) < 4 {
++		return invalid()
+ 	}
+-	ast.Inspect(hook.Body, func(node ast.Node) bool {
+-		if call, ok := node.(*ast.CallExpr); ok && hostIdentifier(call.Fun, "configureUI") {
+-			calls++
++	declared, ok := body[0].(*ast.AssignStmt)
++	if !ok || declared.Tok != token.DEFINE || len(declared.Lhs) != 1 || len(declared.Rhs) != 1 || !hostIdentifier(declared.Lhs[0], "app") {
++		return invalid()
++	}
++	app := ast.Unparen(declared.Lhs[0]).(*ast.Ident)
++	application, ok := ast.Unparen(declared.Rhs[0]).(*ast.CallExpr)
++	if !ok || len(application.Args) != 0 || application.Ellipsis.IsValid() {
++		return invalid()
++	}
++	facades, ok := ast.Unparen(application.Fun).(*ast.SelectorExpr)
++	if !ok || facades.Sel.Name != "App" {
++		return invalid()
++	}
++	facadeName, ok := facades.X.(*ast.Ident)
++	if !ok || !strings.HasSuffix(imports[facadeName.Name], "/app/facades") {
++		return invalid()
++	}
++	bound, configured, provided := -1, -1, -1
++	calls, bindings, providers, valid := 0, 0, 0, true
++	for i, statement := range body {
++		if expression, ok := statement.(*ast.ExprStmt); ok {
++			if call, ok := ast.Unparen(expression.X).(*ast.CallExpr); ok && hostImportedSelector(call.Fun, imports, "github.com/gorazana/core/module", "Bind") && len(call.Args) == 2 && hostIdentifier(call.Args[0], "app") && hostIdentifier(call.Args[1], "registry") && !call.Ellipsis.IsValid() {
++				bound = i
++			}
+ 		}
+-		switch n := node.(type) {
+-		case *ast.AssignStmt:
+-			for _, lhs := range n.Lhs {
+-				valid = valid && !hostIdentifier(lhs, "app") && !hostIdentifier(lhs, "configureUI")
++		if guard, ok := statement.(*ast.IfStmt); ok {
++			if call := hostCheckedFailure(guard); call != nil && hostIdentifier(call.Fun, "configureUI") && len(call.Args) == 1 && hostIdentifier(call.Args[0], "app") && !call.Ellipsis.IsValid() {
++				configured = i
+ 			}
+-		case *ast.ValueSpec:
+-			for _, name := range n.Names {
+-				valid = valid && name.Name != "app" && name.Name != "configureUI"
++		}
++		ast.Inspect(statement, func(node ast.Node) bool {
++			if call, ok := node.(*ast.CallExpr); ok {
++				if hostIdentifier(call.Fun, "configureUI") {
++					calls++
++				}
++				if hostImportedSelector(call.Fun, imports, "github.com/gorazana/core/module", "Bind") {
++					bindings++
++				}
++				if member, ok := ast.Unparen(call.Fun).(*ast.SelectorExpr); ok && member.Sel.Name == "Providers" {
++					providers++
++					provided = i
++				}
+ 			}
+-		case *ast.TypeSpec:
+-			valid = valid && n.Name.Name != "app" && n.Name.Name != "configureUI"
+-		case *ast.RangeStmt:
+-			for _, name := range []ast.Expr{n.Key, n.Value} {
+-				valid = valid && !hostIdentifier(name, "app") && !hostIdentifier(name, "configureUI")
++			switch n := node.(type) {
++			case *ast.Ident:
++				if n.Name == "app" && n.Obj != app.Obj {
++					valid = false
++				}
++				if n.Name == "configureUI" && n.Obj != nil && n.Obj.Kind != ast.Fun {
++					valid = false
++				}
++			case *ast.AssignStmt:
++				if n != declared {
++					for _, lhs := range n.Lhs {
++						if hostIdentifier(lhs, "app") || hostIdentifier(lhs, "configureUI") {
++							valid = false
++						}
++					}
++				}
++			case *ast.RangeStmt:
++				if hostIdentifier(n.Key, "app") || hostIdentifier(n.Value, "app") {
++					valid = false
++				}
++			case *ast.UnaryExpr:
++				if n.Op == token.AND && hostIdentifier(n.X, "app") {
++					valid = false
++				}
++			case *ast.ReturnStmt:
++				if i != len(body)-1 || node != statement {
++					valid = false
++				}
+ 			}
+-		case *ast.UnaryExpr:
+-			valid = valid && !(n.Op == token.AND && hostIdentifier(n.X, "app"))
++			return true
++		})
++	}
++	if !valid || calls != 1 || bindings != 1 || providers != 1 || bound < 1 || configured <= bound || provided <= configured {
++		return invalid()
++	}
++	if _, ok := body[len(body)-1].(*ast.ReturnStmt); !ok {
++		return invalid()
++	}
++	return bytes.Clone(source), nil
++}
++
++func hostImportedSelector(expression ast.Expr, imports map[string]string, packagePath, member string) bool {
++	if expression == nil {
++		return false
++	}
++	selector, ok := ast.Unparen(expression).(*ast.SelectorExpr)
++	if !ok || selector.Sel.Name != member {
++		return false
++	}
++	name, ok := selector.X.(*ast.Ident)
++	return ok && name.Obj == nil && imports[name.Name] == packagePath
++}
++
++func hostBuilderSetup(expression ast.Expr, imports map[string]string) bool {
++	for {
++		call, ok := ast.Unparen(expression).(*ast.CallExpr)
++		if !ok {
++			return false
+ 		}
+-		return true
+-	})
+-	ast.Inspect(hook.Body, func(node ast.Node) bool {
+-		switch n := node.(type) {
+-		case *ast.FuncLit:
+-			return false // Closure returns do not return from configureFor.
+-		case *ast.ReturnStmt:
+-			valid = valid && allowedReturns[n]
++		if hostImportedSelector(call.Fun, imports, "github.com/goravel/framework/foundation", "Setup") {
++			return len(call.Args) == 0 && !call.Ellipsis.IsValid()
+ 		}
+-		return true
+-	})
+-	if !valid || calls != configured || configured > 1 {
+-		return nil, fmt.Errorf("application configureFor has custom control flow or UI configuration; preserve it and integrate configureUI(app) explicitly")
++		selector, ok := ast.Unparen(call.Fun).(*ast.SelectorExpr)
++		if !ok {
++			return false
++		}
++		expression = selector.X
++	}
++}
++
++func hostCheckedFailure(guard *ast.IfStmt) *ast.CallExpr {
++	assignment, ok := guard.Init.(*ast.AssignStmt)
++	if !ok || assignment.Tok != token.DEFINE || len(assignment.Lhs) != 1 || len(assignment.Rhs) != 1 || guard.Else != nil || len(guard.Body.List) != 1 {
++		return nil
++	}
++	name, ok := assignment.Lhs[0].(*ast.Ident)
++	if !ok || name.Name == "_" {
++		return nil
++	}
++	call, callOK := assignment.Rhs[0].(*ast.CallExpr)
++	condition, conditionOK := guard.Cond.(*ast.BinaryExpr)
++	expression, expressionOK := guard.Body.List[0].(*ast.ExprStmt)
++	if !callOK || !conditionOK || condition.Op != token.NEQ || !hostIdentifier(condition.X, name.Name) || !hostIdentifier(condition.Y, "nil") || !expressionOK {
++		return nil
++	}
++	failure, ok := expression.X.(*ast.CallExpr)
++	if !ok || !hostIdentifier(failure.Fun, "fail") || len(failure.Args) != 1 || !hostIdentifier(failure.Args[0], name.Name) || failure.Ellipsis.IsValid() {
++		return nil
++	}
++	return call
++}
++
++func validateKitConfiguration(source []byte) error {
++	file, err := parser.ParseFile(token.NewFileSet(), "bootstrap/ui.go", source, parser.AllErrors)
++	if err != nil {
++		return fmt.Errorf("read UI configuration: %w", err)
+ 	}
+-	if configured == 1 {
+-		return append([]byte(nil), source...), nil
++	var hook *ast.FuncDecl
++	for _, declaration := range file.Decls {
++		function, ok := declaration.(*ast.FuncDecl)
++		if !ok || function.Name.Name != "configureUI" {
++			continue
++		}
++		if hook != nil {
++			return fmt.Errorf("UI kit declares configureUI more than once")
++		}
++		hook = function
+ 	}
+-	offset := set.Position(tail.Pos()).Offset
+-	patched := append([]byte(nil), source[:offset]...)
+-	patched = append(patched, []byte("if err := configureUI(app); err != nil {\n\t\treturn err\n\t}\n\t")...)
+-	patched = append(patched, source[offset:]...)
+-	return format.Source(patched)
++	if hook == nil || !hostApplicationHook(file, hook) {
++		return fmt.Errorf("UI kit must supply configureUI(app foundation.Application) error")
++	}
++	return nil
+ }
+ 
+ func hostApplicationHook(file *ast.File, hook *ast.FuncDecl) bool {
+@@ -246,24 +379,6 @@ func hostApplicationHook(file *ast.File, hook *ast.FuncDecl) bool {
+ 	return matched
+ }
+ 
+-func hostCheckedError(guard *ast.IfStmt) (*ast.CallExpr, *ast.ReturnStmt) {
+-	assignment, ok := guard.Init.(*ast.AssignStmt)
+-	if !ok || assignment.Tok != token.DEFINE || len(assignment.Lhs) != 1 || len(assignment.Rhs) != 1 || guard.Else != nil || len(guard.Body.List) != 1 {
+-		return nil, nil
+-	}
+-	name, ok := assignment.Lhs[0].(*ast.Ident)
+-	if !ok || name.Name == "_" {
+-		return nil, nil
+-	}
+-	call, callOK := assignment.Rhs[0].(*ast.CallExpr)
+-	condition, conditionOK := guard.Cond.(*ast.BinaryExpr)
+-	ret, returnOK := guard.Body.List[0].(*ast.ReturnStmt)
+-	if !callOK || !conditionOK || condition.Op != token.NEQ || !hostIdentifier(condition.X, name.Name) || !hostIdentifier(condition.Y, "nil") || !returnOK || len(ret.Results) != 1 || !hostIdentifier(ret.Results[0], name.Name) {
+-		return nil, nil
+-	}
+-	return call, ret
+-}
+-
+ func hostIdentifier(expr ast.Expr, name string) bool {
+ 	identifier, ok := ast.Unparen(expr).(*ast.Ident)
+ 	return ok && identifier.Name == name
+diff --git a/internal/appui/host_configuration_test.go b/internal/appui/host_configuration_test.go
+index d2da0f6..832a9bb 100644
+--- a/internal/appui/host_configuration_test.go
++++ b/internal/appui/host_configuration_test.go
+@@ -2,87 +2,110 @@ package appui
+ 
+ import (
+ 	"bytes"
+-	"go/ast"
+-	"go/parser"
+-	"go/token"
+ 	"strings"
+ 	"testing"
+ )
+ 
++const hostProviderBody = `app := facades.App()
++ module.Bind(app, registry)
++ if err := configureUI(app); err != nil { fail(err) }
++ providers := registry.Providers(facades.Config())
++ if err := registry.Err(); err != nil { fail(err) }
++ return append(frameworkProviders(), providers...)`
++
++func hostProviderFixture(body string) []byte {
++	return []byte(`package bootstrap
++ import (
++  foundation "github.com/goravel/framework/contracts/foundation"
++ framework "github.com/goravel/framework/foundation"
++  "github.com/gorazana/core/module"
++  "example.test/app/app/facades"
++ )
++ func SetupFor() foundation.ApplicationBuilder {
++  registry := module.NewRegistry(Modules()...)
++  return framework.Setup().WithProviders(func() []foundation.ServiceProvider {
++   ` + body + `
++  })
++ }
++ `)
++}
++
+ func TestHostConfigurationUsesBoundApplication(t *testing.T) {
+ 	for _, alias := range []string{"foundation", "contractsfoundation"} {
+ 		t.Run(alias, func(t *testing.T) {
+-			source := []byte("package bootstrap\nimport " + alias + " \"github.com/goravel/framework/contracts/foundation\"\nfunc configureFor(app " + alias + ".Application) error {\n customSetup(app)\n return nil\n}\n")
++			source := bytes.ReplaceAll(hostProviderFixture(hostProviderBody), []byte("foundation."), []byte(alias+"."))
++			source = bytes.ReplaceAll(source, []byte("foundation \""), []byte(alias+" \""))
+ 			before := bytes.Clone(source)
+-			got, err := addHostConfiguration(source)
+-			if err != nil {
+-				t.Fatal(err)
+-			}
+-			if !bytes.Equal(source, before) || !bytes.Contains(got, []byte("customSetup(app)")) {
+-				t.Fatal("configuration edit mutated its input or lost application setup")
+-			}
+-			file, err := parser.ParseFile(token.NewFileSet(), "app.go", got, parser.AllErrors)
++			got, err := validateHostConfiguration(source)
+ 			if err != nil {
+ 				t.Fatal(err)
+ 			}
+-			calls := 0
+-			ast.Inspect(file, func(node ast.Node) bool {
+-				call, ok := node.(*ast.CallExpr)
+-				if !ok {
+-					return true
+-				}
+-				name, ok := call.Fun.(*ast.Ident)
+-				if !ok || name.Name != "configureUI" {
+-					return true
+-				}
+-				calls++
+-				if len(call.Args) != 1 {
+-					t.Fatal("UI configuration lost its owning application")
+-				}
+-				app, ok := call.Args[0].(*ast.Ident)
+-				if !ok || app.Name != "app" {
+-					t.Fatal("UI configuration selected another application")
+-				}
+-				return true
+-			})
+-			if calls != 1 || strings.Index(string(got), "configureUI(app)") < strings.Index(string(got), "customSetup(app)") {
+-				t.Fatal("configuration must run exactly once after the existing hook setup")
++			if !bytes.Equal(before, source) || !bytes.Equal(got, source) {
++				t.Fatal("validation must preserve the complete generated bootstrap byte for byte")
+ 			}
+-			again, err := addHostConfiguration(got)
++			again, err := validateHostConfiguration(got)
+ 			if err != nil || !bytes.Equal(got, again) {
+-				t.Fatalf("application-bound configuration is not idempotent: %v", err)
++				t.Fatalf("bootstrap validation is not stable: %v", err)
+ 			}
+ 		})
+ 	}
+ }
+ 
+ func TestHostConfigurationRejectsUnprovedApplicationHooks(t *testing.T) {
++	cases := map[string][]byte{
++		"old hook":           []byte("package bootstrap\nfunc configureFor(){}"),
++		"missing UI":         hostProviderFixture(strings.Replace(hostProviderBody, "if err := configureUI(app); err != nil { fail(err) }", "", 1)),
++		"UI before Bind":     hostProviderFixture(strings.Replace(hostProviderBody, "module.Bind(app, registry)\n if err := configureUI(app); err != nil { fail(err) }", "if err := configureUI(app); err != nil { fail(err) }; module.Bind(app,registry)", 1)),
++		"wrong app":          hostProviderFixture(strings.Replace(hostProviderBody, "configureUI(app)", "configureUI(other)", 1)),
++		"old UI call":        hostProviderFixture(strings.Replace(hostProviderBody, "configureUI(app)", "configureUI()", 1)),
++		"duplicate UI":       hostProviderFixture(hostProviderBody + "\nconfigureUI(app)"),
++		"ignored UI error":   hostProviderFixture(strings.Replace(hostProviderBody, "if err := configureUI(app); err != nil { fail(err) }", "configureUI(app)", 1)),
++		"nested UI":          hostProviderFixture(strings.Replace(hostProviderBody, "if err := configureUI(app); err != nil { fail(err) }", "if ready { if err := configureUI(app); err != nil { fail(err) } }", 1)),
++		"reassigned app":     hostProviderFixture(strings.Replace(hostProviderBody, "module.Bind(app, registry)", "module.Bind(app,registry); app = other", 1)),
++		"escaped app":        hostProviderFixture(strings.Replace(hostProviderBody, "module.Bind(app, registry)", "module.Bind(app,registry); change(&app)", 1)),
++		"wrong Bind app":     hostProviderFixture(strings.Replace(hostProviderBody, "module.Bind(app, registry)", "module.Bind(other,registry)", 1)),
++		"nested Bind":        hostProviderFixture(strings.Replace(hostProviderBody, "module.Bind(app, registry)", "if ready { module.Bind(app,registry) }", 1)),
++		"early return":       hostProviderFixture("if ready { return nil }; " + hostProviderBody),
++		"provider before UI": hostProviderFixture(strings.Replace(hostProviderBody, "module.Bind(app, registry)", "module.Bind(app,registry); registry.Providers(facades.Config())", 1)),
++	}
++	cases["foreign module"] = bytes.Replace(hostProviderFixture(hostProviderBody), []byte("github.com/gorazana/core/module"), []byte("example.test/module"), 1)
++	cases["foreign foundation"] = bytes.Replace(hostProviderFixture(hostProviderBody), []byte("github.com/goravel/framework/contracts/foundation"), []byte("example.test/foundation"), 1)
++	cases["UI import alias"] = bytes.Replace(hostProviderFixture(hostProviderBody), []byte("import ("), []byte("import (\n configureUI \"example.test/other\""), 1)
++	cases["second WithProviders"] = bytes.Replace(hostProviderFixture(hostProviderBody), []byte("})"), []byte("}).WithProviders(func() []foundation.ServiceProvider { return nil })"), 1)
++	for name, source := range cases {
++		t.Run(name, func(t *testing.T) {
++			before := bytes.Clone(source)
++			if got, err := validateHostConfiguration(source); err == nil || len(got) != 0 {
++				t.Fatalf("unproved bootstrap accepted:\n%s", got)
++			}
++			if !bytes.Equal(before, source) {
++				t.Fatal("rejected bootstrap changed input")
++			}
++		})
++	}
++}
++
++func TestKitConfigurationRequiresFinalApplicationSignature(t *testing.T) {
+ 	const imported = "package bootstrap\nimport foundation \"github.com/goravel/framework/contracts/foundation\"\n"
++	for _, body := range []string{
++		"func configureUI(app foundation.Application) error { return nil }",
++		"func configureUI(app foundation.Application) (err error) { return nil }",
++	} {
++		if err := validateKitConfiguration([]byte(imported + body)); err != nil {
++			t.Fatal(err)
++		}
++	}
+ 	for name, source := range map[string]string{
+-		"old global hook":   imported + "func configureFor(){ uihttp.Reset() }",
+-		"foreign type":      "package bootstrap\nimport foundation \"example.test/foundation\"\nfunc configureFor(app foundation.Application) error { return nil }",
+-		"pointer type":      imported + "func configureFor(app *foundation.Application) error { return nil }",
+-		"different input":   imported + "func configureFor(other foundation.Application) error { return nil }",
+-		"two inputs":        imported + "func configureFor(app, other foundation.Application) error { return nil }",
+-		"early success":     imported + "func configureFor(app foundation.Application) error { if ready { return nil }; return nil }",
+-		"no success return": imported + "func configureFor(app foundation.Application) error { return setup(app) }",
+-		"wrong app":         imported + "func configureFor(app foundation.Application) error { if err := configureUI(other); err != nil { return err }; return nil }",
+-		"old UI call":       imported + "func configureFor(app foundation.Application) error { if err := configureUI(); err != nil { return err }; return nil }",
+-		"duplicate UI":      imported + "func configureFor(app foundation.Application) error { if err := configureUI(app); err != nil { return err }; if err := configureUI(app); err != nil { return err }; return nil }",
+-		"nested UI":         imported + "func configureFor(app foundation.Application) error { if ready { if err := configureUI(app); err != nil { return err } }; return nil }",
+-		"reassigned app":    imported + "func configureFor(app foundation.Application) error { app = other; return nil }",
+-		"escaped app":       imported + "func configureFor(app foundation.Application) error { changeApplication(&app); return nil }",
+-		"import alias":      "package bootstrap\nimport foundation \"github.com/goravel/framework/contracts/foundation\"\nimport configureUI \"example.test/custom\"\nfunc configureFor(app foundation.Application) error { return nil }",
+-		"method hook":       imported + "type other struct{}; func (other) configureFor(app foundation.Application) error { return nil }",
++		"old global":      imported + "func configureUI() error { return nil }",
++		"pointer":         imported + "func configureUI(app *foundation.Application) error { return nil }",
++		"wrong result":    imported + "func configureUI(app foundation.Application) {}",
++		"extra parameter": imported + "func configureUI(app, other foundation.Application) error { return nil }",
++		"method":          imported + "type other struct{}; func (other) configureUI(app foundation.Application) error { return nil }",
++		"foreign type":    strings.Replace(imported, "github.com/goravel/framework/contracts/foundation", "example.test/foundation", 1) + "func configureUI(app foundation.Application) error { return nil }",
+ 	} {
+ 		t.Run(name, func(t *testing.T) {
+-			input := []byte(source)
+-			before := bytes.Clone(input)
+-			if got, err := addHostConfiguration(input); err == nil || len(got) != 0 {
+-				t.Fatal("unproved application hook was accepted")
+-			}
+-			if !bytes.Equal(input, before) {
+-				t.Fatal("rejected configuration edit changed input bytes")
++			if err := validateKitConfiguration([]byte(source)); err == nil {
++				t.Fatal("accepted incompatible kit configuration")
+ 			}
+ 		})
+ 	}
+diff --git a/internal/appui/host_review_test.go b/internal/appui/host_review_test.go
+index c1a31ea..8b2855d 100644
+--- a/internal/appui/host_review_test.go
++++ b/internal/appui/host_review_test.go
+@@ -2,73 +2,38 @@ package appui
+ 
+ import (
+ 	"bytes"
+-	"go/ast"
+-	"go/parser"
+-	"go/token"
++	"strings"
+ 	"testing"
+ )
+ 
+-const reviewHookImport = "package bootstrap\nimport foundation \"github.com/goravel/framework/contracts/foundation\"\n"
+-
+ func TestHostReviewParenthesizedUIIsNotDuplicated(t *testing.T) {
+-	source := []byte(reviewHookImport + "func configureFor(app foundation.Application) error { if err := (configureUI)(app); err != nil { return err }; return nil }")
+-	before := bytes.Clone(source)
+-	got, err := addHostConfiguration(source)
+-	if !bytes.Equal(source, before) {
+-		t.Fatal("input changed")
+-	}
+-	if err != nil {
+-		return // Conservatively preserve an unrecognized custom hook.
+-	}
+-	file, err := parser.ParseFile(token.NewFileSet(), "app.go", got, 0)
++	source := hostProviderFixture(strings.Replace(hostProviderBody, "configureUI(app)", "(configureUI)(app)", 1))
++	got, err := validateHostConfiguration(source)
+ 	if err != nil {
+ 		t.Fatal(err)
+ 	}
+-	calls := 0
+-	ast.Inspect(file, func(node ast.Node) bool {
+-		if call, ok := node.(*ast.CallExpr); ok {
+-			if name, ok := ast.Unparen(call.Fun).(*ast.Ident); ok && name.Name == "configureUI" {
+-				calls++
+-			}
+-		}
+-		return true
+-	})
+-	if calls != 1 {
+-		t.Fatalf("valid existing UI configuration became %d calls:\n%s", calls, got)
++	if !bytes.Equal(source, got) || bytes.Count(got, []byte("configureUI")) != 1 {
++		t.Fatal("validation changed or duplicated UI call")
+ 	}
+ }
+ 
+ func TestHostReviewRejectsConfigureUIShadow(t *testing.T) {
+-	for name, hook := range map[string]string{
+-		"named result": "func configureFor(app foundation.Application) (configureUI error) { return nil }",
+-		"local type":   "func configureFor(app foundation.Application) error { type configureUI func(foundation.Application) error; return nil }",
+-	} {
++	for name, statement := range map[string]string{"variable": "configureUI := other", "type": "type configureUI func(any) error", "captured": "func(){ configureUI := other; configureUI(app) }()"} {
+ 		t.Run(name, func(t *testing.T) {
+-			source := []byte(reviewHookImport + hook)
+-			before := bytes.Clone(source)
+-			if got, err := addHostConfiguration(source); err == nil {
+-				t.Fatalf("inserted call resolves to a local declaration, not the UI helper:\n%s", got)
+-			}
+-			if !bytes.Equal(source, before) {
+-				t.Fatal("input changed")
++			source := hostProviderFixture(strings.Replace(hostProviderBody, "module.Bind(app, registry)", "module.Bind(app, registry); "+statement, 1))
++			if _, err := validateHostConfiguration(source); err == nil {
++				t.Fatal("accepted shadowed UI configuration")
+ 			}
+ 		})
+ 	}
+ }
+ 
+ func TestHostReviewRejectsOtherAppWrites(t *testing.T) {
+-	for name, hook := range map[string]string{
+-		"captured assignment": "func configureFor(app foundation.Application) error { func(){ app = other }(); return nil }",
+-		"range assignment":    "func configureFor(app foundation.Application) error { for _, app = range applications {} ; return nil }",
+-	} {
++	for name, statement := range map[string]string{"captured assignment": "func(){app=other}()", "range assignment": "for _, app = range applications {}", "local shadow": "if ready { app := other; use(app) }"} {
+ 		t.Run(name, func(t *testing.T) {
+-			source := []byte(reviewHookImport + hook)
+-			before := bytes.Clone(source)
+-			if got, err := addHostConfiguration(source); err == nil {
+-				t.Fatalf("injected call can receive a different application:\n%s", got)
+-			}
+-			if !bytes.Equal(source, before) {
+-				t.Fatal("input changed")
++			source := hostProviderFixture(strings.Replace(hostProviderBody, "module.Bind(app, registry)", "module.Bind(app, registry); "+statement, 1))
++			if _, err := validateHostConfiguration(source); err == nil {
++				t.Fatal("accepted unproved app identity")
+ 			}
+ 		})
+ 	}
+diff --git a/internal/appui/host_test.go b/internal/appui/host_test.go
+index 1c4c038..ad15268 100644
+--- a/internal/appui/host_test.go
++++ b/internal/appui/host_test.go
+@@ -77,7 +77,7 @@ func TestRenderHostPreservesBootstrapAndProducesCodegen(t *testing.T) {
+ 		t.Fatal("kit configuration must run once in the application hook and return its error")
+ 	}
+ 	bind := strings.Index(bootstrap, "module.Bind(app, registry)")
+-	configure := strings.Index(bootstrap, "configureFor(app)")
++	configure := strings.Index(bootstrap, "configureUI(app)")
+ 	if bind < 0 || configure < bind {
+ 		t.Fatal("application configuration must run after the owning registry is bound")
+ 	}
+@@ -164,7 +164,11 @@ func TestGeneratedHostRunsRealBootstrapWithoutStorage(t *testing.T) {
+ 		t.Fatal(err)
+ 	}
+ 	modules := bytes.Replace(published["bootstrap/modules.go"], []byte(`"github.com/gorazana/core/module"`), []byte("\"github.com/gorazana/core/module\"\nfixture \"github.com/gorazana/ui-react/fixtures/described-module\""), 1)
+-	modules = bytes.Replace(modules, []byte("return []module.Module{}"), []byte("return []module.Module{fixture.Module()}"), 1)
++	const coreDescriptor = "providers.Module(providers.Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: Retained()}),"
++	if !bytes.Contains(modules, []byte(coreDescriptor)) {
++		t.Fatal("generated composition lacks the explicit Core descriptor")
++	}
++	modules = bytes.Replace(modules, []byte(coreDescriptor), []byte(coreDescriptor+"\nfixture.Module(),"), 1)
+ 	writeHostTestFile(t, root, "bootstrap/modules.go", modules)
+ 	mod, err := os.ReadFile(filepath.Join(coreRoot, "go.mod"))
+ 	if err != nil {
+diff --git a/internal/appui/install.go b/internal/appui/install.go
+index 6f5a4f4..a7908b9 100644
+--- a/internal/appui/install.go
++++ b/internal/appui/install.go
+@@ -16,10 +16,11 @@ import (
+ 
+ 	"github.com/gorazana/core/console/moduletools/catalogue"
+ 	"github.com/gorazana/core/internal/clioutput"
+-	"github.com/gorazana/core/internal/corecompat"
+ 	"github.com/gorazana/core/internal/corepublication"
+ 	"github.com/gorazana/core/internal/goenv"
+ 	"github.com/gorazana/core/internal/packagemanager"
++	coremodule "github.com/gorazana/core/module"
++	modulemanifest "github.com/gorazana/core/module/manifest"
+ 	"golang.org/x/mod/modfile"
+ 	"golang.org/x/mod/semver"
+ )
+@@ -145,7 +146,7 @@ func Use(ctx context.Context, options Options) (Result, error) {
+ 	if err != nil {
+ 		return result, err
+ 	}
+-	if module.Module == nil || module.Module.Mod.Path == corecompat.ModulePath {
++	if module.Module == nil || module.Module.Mod.Path == modulemanifest.CorePackage {
+ 		return result, fmt.Errorf("run gorazana ui use in a generated application, not the Core source repository")
+ 	}
+ 	if err = checkPins(module); err != nil {
+@@ -155,14 +156,21 @@ func Use(ctx context.Context, options Options) (Result, error) {
+ 	if err = json.Unmarshal(expectedBase, &base); err != nil {
+ 		return result, err
+ 	}
+-	appVersion, err := corecompat.AppVersion(stage)
++	// Resolve the original application's copied module selection before staged
++	// relative replacements are relocated. Compatibility comes from the source
++	// descriptor, including a local replacement, never a tag or lock guess.
++	selectedCore, err := goenv.LookupModule(ctx, root, modulemanifest.CorePackage, options.Run)
+ 	if err != nil {
+ 		return result, err
+ 	}
+-	if err = corecompat.Check(ReactPackage, base.Core, appVersion); err != nil {
++	coreDeclaration, err := catalogue.ReadCoreManifest(selectedCore.Dir)
++	if err != nil {
++		return result, err
++	}
++	if err = checkUIRange(ReactPackage, base.Core, coreDeclaration.Version); err != nil {
+ 		return result, err
+ 	}
+-	coreVersion, err := installationCoreVersion(module, appVersion)
++	coreVersion, err := installationCoreVersion(module, "v"+strings.TrimPrefix(coreDeclaration.Version, "v"))
+ 	if err != nil {
+ 		return result, err
+ 	}
+@@ -307,6 +315,13 @@ func Use(ctx context.Context, options Options) (Result, error) {
+ 		}
+ 		managed[item.Destination] = true
+ 	}
++	uiSource, _, err := readSource(stage, "bootstrap/ui.go")
++	if err != nil {
++		return result, err
++	}
++	if err := validateKitConfiguration(uiSource); err != nil {
++		return result, err
++	}
+ 	for _, asset := range manifest.Assets {
+ 		data, _, err := readSource(packageRoot, asset.Source)
+ 		if err != nil {
+@@ -326,7 +341,7 @@ func Use(ctx context.Context, options Options) (Result, error) {
+ 	managed[manifest.ClientManifestDestination] = true
+ 	// Explicit roots retain the user's Core and Goravel pins while resolving the
+ 	// kit's Go module to the same immutable commit used by the package manager.
+-	getArgs := []string{"get", ReactModule + "@" + selection.Commit, "github.com/goravel/framework@v1.18.0", corecompat.ModulePath + "@" + coreVersion}
++	getArgs := []string{"get", ReactModule + "@" + selection.Commit, "github.com/goravel/framework@v1.18.0", modulemanifest.CorePackage + "@" + coreVersion}
+ 	if wails := requiredVersion(module, "github.com/wailsapp/wails/v3"); wails != "" {
+ 		getArgs = append(getArgs, "github.com/wailsapp/wails/v3@"+wails)
+ 	}
+@@ -362,7 +377,7 @@ func Use(ctx context.Context, options Options) (Result, error) {
+ 		//lint:ignore ST1005 React is the kit name; preserve the established diagnostic.
+ 		return result, fmt.Errorf("React preparation changed the application's module path or replacement configuration")
+ 	}
+-	if requiredVersion(finalModule, corecompat.ModulePath) != coreVersion {
++	if requiredVersion(finalModule, modulemanifest.CorePackage) != coreVersion {
+ 		//lint:ignore ST1005 React is the kit name; preserve the established diagnostic.
+ 		return result, fmt.Errorf("React preparation changed the application's pinned Core version")
+ 	}
+@@ -441,14 +456,14 @@ func replacementIdentity(f *modfile.File) map[string]string {
+ 	return result
+ }
+ 
+-func installationCoreVersion(f *modfile.File, publicationVersion string) (string, error) {
+-	version := requiredVersion(f, corecompat.ModulePath)
++func installationCoreVersion(f *modfile.File, sourceVersion string) (string, error) {
++	version := requiredVersion(f, modulemanifest.CorePackage)
+ 	if version != "v0.0.0" {
+ 		return version, nil
+ 	}
+ 	var local *modfile.Replace
+ 	for _, r := range f.Replace {
+-		if r.Old.Path != corecompat.ModulePath {
++		if r.Old.Path != modulemanifest.CorePackage {
+ 			continue
+ 		}
+ 		if r.Old.Version == version {
+@@ -461,15 +476,14 @@ func installationCoreVersion(f *modfile.File, publicationVersion string) (string
+ 	}
+ 	if local == nil || local.New.Version != "" {
+ 		//lint:ignore ST1005 Core is the product name; preserve the established diagnostic.
+-		return "", fmt.Errorf("Core v0.0.0 is only supported with a recorded local publication and local replacement")
++		return "", fmt.Errorf("Core v0.0.0 is only supported with a validated local source and local replacement")
+ 	}
+ 	if local.Old.Version != "" {
+ 		return "", fmt.Errorf("local Core placeholder replacement is scoped to v0.0.0; use an unversioned local Core replacement before installing the UI kit so its selected source remains unchanged")
+ 	}
+-	// The installer intentionally records local checkouts at v0.0.0. A2's Go
+-	// module has a real minimum Core version, so normalize that placeholder to
+-	// the already recorded publication while retaining the same local source.
+-	return publicationVersion, nil
++	// The kit has a real minimum Core version. Normalize a local placeholder
++	// to the selected source descriptor while retaining the same replacement.
++	return sourceVersion, nil
+ }
+ func checkPins(f *modfile.File) error {
+ 	if f.Go == nil || f.Go.Version != "1.26.11" {
+@@ -629,7 +643,7 @@ func verifyPeers(root string, manifest Manifest) error {
+ 		if err = json.Unmarshal(raw, &pkg); err != nil {
+ 			return err
+ 		}
+-		if err = corecompat.Check(name, requirement, pkg.Version); err != nil {
++		if err = checkUIRange(name, requirement, pkg.Version); err != nil {
+ 			//lint:ignore ST1005 React is the kit name; preserve the established diagnostic.
+ 			return fmt.Errorf("React peer %s requires %s, installed %s; update its application dependency range before retrying", name, requirement, pkg.Version)
+ 		}
+@@ -817,3 +831,18 @@ func publicationChanges(stage string, before map[string]string, managed map[stri
+ 	}
+ 	return files, nil
+ }
++
++func checkUIRange(name, expression, version string) error {
++	requirement, err := coremodule.ParseRange(expression)
++	if err != nil {
++		return err
++	}
++	selected, err := coremodule.ParseVersion(version)
++	if err != nil {
++		return err
++	}
++	if !requirement.Allows(selected) {
++		return fmt.Errorf("%s requires %s; selected version is %s", name, expression, version)
++	}
++	return nil
++}
+diff --git a/internal/appui/install_test.go b/internal/appui/install_test.go
+index e9defbb..1549c1c 100644
+--- a/internal/appui/install_test.go
++++ b/internal/appui/install_test.go
+@@ -95,6 +95,16 @@ func fixtureRunner(t *testing.T, manager string, calls *[]string, fail string) f
+ 				return err
+ 			}
+ 			return os.WriteFile(filepath.Join(cmd.Dir, "go.mod"), raw, 0644)
++		case label == "go list -m -json -mod=readonly github.com/gorazana/core":
++			source, err := filepath.Abs(filepath.Join("..", ".."))
++			if err != nil {
++				return err
++			}
++			raw, err := json.Marshal(map[string]string{"Path": "github.com/gorazana/core", "Version": "v0.8.0", "Dir": source})
++			if err != nil {
++				return err
++			}
++			return output(string(raw))
+ 		case strings.HasPrefix(label, "go list -m -json "):
+ 			return output(`{"Path":"` + ReactModule + `","Version":"` + fixtureGoVersion + `","Origin":{"VCS":"git","URL":"` + ReactRepository + `","Hash":"` + ReactCommit + `"}}`)
+ 		case name == manager && len(argv) > 0 && (argv[0] == "ci" || argv[0] == "install"):
+diff --git a/internal/corepublication/bootstrap_paths_test.go b/internal/corepublication/bootstrap_paths_test.go
+index a1bf169..9da4c75 100644
+--- a/internal/corepublication/bootstrap_paths_test.go
++++ b/internal/corepublication/bootstrap_paths_test.go
+@@ -27,8 +27,8 @@ func TestBootstrapPackagePathsPublication(t *testing.T) {
+ 		t.Fatalf("published paths must be formatted Go: %v", err)
+ 	}
+ 	modules := string(files["bootstrap/modules.go"])
+-	if strings.Count(modules, "providers.Module(PackageSources(), PublicationDirectories())") != 1 {
+-		t.Fatalf("Core descriptor does not receive the two explicit inventories:\n%s", modules)
++	if strings.Count(modules, "providers.Module(providers.Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: Retained()})") != 1 {
++		t.Fatalf("Core descriptor does not receive the explicit source/publication inventories and retained facts:\n%s", modules)
+ 	}
+ 	root := t.TempDir()
+ 	bootstrapPathsPut(t, root, "go.mod", "module example.test/product\n")
+diff --git a/stubs/app/facades/facades.go.stub b/stubs/app/facades/facades.go.stub
+index e2d3b32..fc4596f 100644
+--- a/stubs/app/facades/facades.go.stub
++++ b/stubs/app/facades/facades.go.stub
+@@ -55,10 +55,6 @@ func Config() config.Config {
+ 	return corefacades.Config()
+ }
+ 
+-func ConfigFor(owner string) config.Config {
+-	return corefacades.ConfigFor(owner)
+-}
+-
+ func Crypt() crypt.Crypt {
+ 	return corefacades.Crypt()
+ }
+@@ -75,10 +71,6 @@ func Gate(ctx ...http.Context) access.Gate {
+ 	return corefacades.Gate(ctx...)
+ }
+ 
+-func GuardConfigWrites(policy func(owner, key string) (claim string, err error)) {
+-	corefacades.GuardConfigWrites(policy)
+-}
+-
+ func Hash() hash.Hash {
+ 	return corefacades.Hash()
+ }
+diff --git a/stubs/bootstrap/app.go.stub b/stubs/bootstrap/app.go.stub
+index a9ac1ae..c7716f7 100644
+--- a/stubs/bootstrap/app.go.stub
++++ b/stubs/bootstrap/app.go.stub
+@@ -12,10 +12,10 @@ import (
+ 	"github.com/gorazana/core/console"
+ 	"github.com/gorazana/core/console/moduletools/setup"
+ 	coredatabase "github.com/gorazana/core/database"
+-	"starter/app/facades"
+ 	"github.com/gorazana/core/module"
+ 	"github.com/gorazana/core/target"
+ 	"github.com/gorazana/core/uihttp"
++	"starter/app/facades"
+ 	"starter/config"
+ )
+ 
+@@ -30,42 +30,61 @@ func Setup() contractsfoundation.ApplicationBuilder {
+ // runners are created. Its zero options preserve ordinary web startup. Client
+ // targets open a remote application and must not create a local backend.
+ func SetupFor(options target.Options) contractsfoundation.ApplicationBuilder {
+-	if err := options.Validate(); err != nil {
+-		panic(err)
++	registry := module.NewRegistry(Modules()...)
++	if err := options.Validate(registry); err != nil {
++		fail(err)
+ 	}
+-	if options.Mode == target.Client {
+-		panic("client target must not create the local application")
++	if err := requireEmbedded(registry, options); err != nil {
++		fail(err)
+ 	}
+ 	builder := foundation.Setup().
+-		WithRouting(module.RegisterRoutes).
+-		WithCallback(func() {
+-			module.Finalize()
+-			if err := uihttp.Finalize(); err != nil {
+-				panic(err)
++		WithPaths(func(paths contractsconfiguration.Paths) {
++			paths.App("core").Facades("app/facades").Database("core/database").
++				Migrations("core/database/migrations").Routes("core/routes").Resources("core/resources")
++			if err := options.ApplyPaths(registry, paths); err != nil {
++				fail(err)
+ 			}
+-			refuseProductionCommand()
+ 		}).
++		WithConfig(func() {
++			// Module code runs later. Nothing here may log with a non-empty context:
++			// registry.Providers must publish the sensitive key exclusions first.
++			config.Boot()
++			if err := options.ApplyConfiguration(facades.App()); err != nil {
++				fail(err)
++			}
++			prepareSQLite()
++		}).
++		WithProviders(func() []contractsfoundation.ServiceProvider {
++			app := facades.App()
++			module.Bind(app, registry)
++			if err := configureUI(app); err != nil {
++				fail(err)
++			}
++			providers := registry.Providers(facades.Config())
++			// Stop before any provider Register. Providers has collected selection,
++			// sensitive-key and owner-bound Configure problems into this one error.
++			if err := registry.Err(); err != nil {
++				fail(err)
++			}
++			return append(frameworkProviders(), providers...)
++		}).
++		WithRouting(routing).
+ 		WithMiddleware(Middleware).
+-		WithPaths(func(paths contractsconfiguration.Paths) {
+-			paths.
+-				App("core").
+-				Facades("app/facades").
+-				Database("core/database").
+-				Migrations("core/database/migrations").
+-				Routes("core/routes").
+-				Resources("core/resources")
+-			if err := options.ApplyPaths(paths); err != nil {
+-				panic(err)
++		WithCallback(func() {
++			if err := registry.Finalize(); err != nil {
++				fail(err)
+ 			}
++			if err := uihttp.Finalize(facades.App()); err != nil {
++				fail(err)
++			}
++			refuseProductionCommand()
+ 		}).
+-		WithProviders(Providers).
+-		WithConfig(func() { configureFor(options) }).
+ 		WithCommandsFilter(CommandsFilter)
+ 	if !options.IsWeb() {
+ 		builder.WithRunners(func() []contractsfoundation.Runner {
+ 			runners, err := target.JobRunners(facades.App())
+ 			if err != nil {
+-				panic(err)
++				fail(err)
+ 			}
+ 			return runners
+ 		})
+@@ -73,43 +92,41 @@ func SetupFor(options target.Options) contractsfoundation.ApplicationBuilder {
+ 	return builder
+ }
+ 
+-// configure resets the startup registry with "core" and the module owners,
+-// loads configuration and runs each module's pre-provider framework setup.
+-func configure() {
+-	configureFor(target.Options{})
+-}
+-
+-func configureFor(options target.Options) {
+-	modules := Modules()
+-	c, err := module.Collect(modules, nil)
+-	if err != nil {
+-		panic(err)
+-	}
+-	module.Reset(c.Owners...)
+-	uihttp.Reset()
+-	module.Current().SetDescriptors(modules)
+-	module.Current().SetModules(module.DescribeModules(modules))
+-	if err := module.Current().CollectUIDescriptions(modules); err != nil {
+-		panic(err)
+-	}
+-	// Retained tables of removed modules stay known to the tenant store.
+-	module.Current().RetiredTables(RetiredModules()...)
+-	module.Current().PurgedTables(PurgedTables()...)
+-	if err := module.Current().Validate(); err != nil {
+-		panic(err)
++// requireEmbedded reads the validated manifest mode before foundation.Setup can
++// create a backend. A client entry point opens its remote application itself.
++func requireEmbedded(registry *module.Registry, options target.Options) (err error) {
++	if options.IsWeb() {
++		return nil
+ 	}
+-	facades.GuardConfigWrites(module.Current().ConfigWriteClaim)
+-	config.Boot()
+-	config.ConfigureLogContext(c.LogContextExclusions)
+-	if err := options.ApplyConfiguration(facades.Config()); err != nil {
+-		panic(err)
++	defer func() {
++		if recover() != nil {
++			err = fmt.Errorf("target %s mode %q cannot be read", options.Name, options.Mode)
++		}
++	}()
++	descriptor, exists := registry.Module(options.Name)
++	if !exists {
++		return fmt.Errorf("target %s is not installed", options.Name)
+ 	}
+-	prepareSQLite()
+-	for _, m := range modules {
+-		if configurer, ok := m.(module.Configurer); ok {
+-			configurer.Configure()
++	metadata := descriptor.Manifest()
++	if metadata.Target != nil {
++		for _, mode := range metadata.Target.Modes {
++			if mode.Name != options.Mode {
++				continue
++			}
++			for _, capability := range mode.Capabilities {
++				if capability == string(target.Embedded) {
++					return nil
++				}
++			}
+ 		}
+ 	}
++	return fmt.Errorf("target %s mode %q must not create the local application without app.embedded", options.Name, options.Mode)
++}
++
++// fail prints joined boot problems without dropping any cause.
++func fail(err error) {
++	fmt.Fprintln(os.Stderr, err)
++	os.Exit(1)
+ }
+ 
+ // prepareSQLite gives the configured SQLite database its directory before the
+@@ -133,12 +150,7 @@ func prepareSQLite() {
+ // key:generate, …) are not registered. Goravel runs it once at Build, after
+ // WithConfig, so configuration is loaded.
+ func CommandsFilter() []string {
+-	modules := Modules()
+-	names := make([]string, 0, len(modules))
+-	for _, m := range modules {
+-		names = append(names, m.Name())
+-	}
+-	filter := console.CommandsFilter(facades.Config().GetString("app.env"), names)
++	filter := console.CommandsFilter(facades.Config().GetString("app.env"), ModuleKeys())
+ 	return console.FreshCheckoutFilter(filter, setup.FreshCheckout(path.Base()))
+ }
+ 
+diff --git a/stubs/bootstrap/middleware.go.stub b/stubs/bootstrap/middleware.go.stub
+index 3376079..e2828d9 100644
+--- a/stubs/bootstrap/middleware.go.stub
++++ b/stubs/bootstrap/middleware.go.stub
+@@ -2,33 +2,32 @@ package bootstrap
+ 
+ import (
+ 	"github.com/goravel/framework/contracts/foundation/configuration"
+-
+ 	corehttp "github.com/gorazana/core/http"
+ 	"github.com/gorazana/core/http/pipeline"
+ 	"github.com/gorazana/core/module"
++	"starter/app/facades"
+ )
+ 
+-// Middleware installs the application-wide HTTP pipeline (core/http/pipeline)
+-// with the contributions of the registered modules.
++// Middleware reads contributions from the owning application's bound registry.
+ func Middleware(stack configuration.Middleware) {
+-	// Development-only statement counter, first so it sees every statement
+-	// (DB_QUERY_AUDIT; never installed in production).
+ 	if corehttp.QueryAuditRequested() {
+ 		stack.Append(corehttp.QueryAudit())
+ 	}
+-	pipeline.Install(stack, mustCollect())
++	if err := pipeline.Install(facades.App(), stack); err != nil {
++		fail(err)
++	}
+ }
+ 
+-// mustCollect gathers the module contributions once per call; a duplicate
+-// body limit, static prefix, signed prefix or probe path stops the boot.
+-func mustCollect() module.Contributions {
+-	coreStatic := make([]string, 0, len(corehttp.CoreStaticAssets))
+-	for prefix := range corehttp.CoreStaticAssets {
+-		coreStatic = append(coreStatic, prefix)
+-	}
+-	c, err := module.Collect(Modules(), coreStatic)
++func routing() {
++	app := facades.App()
++	registry, err := module.Of(app)
+ 	if err != nil {
+-		panic(err)
++		fail(err)
++	}
++	if err := registry.Err(); err != nil {
++		fail(err)
++	}
++	for _, register := range pipeline.Routes.All(registry) {
++		register(app.MakeRoute())
+ 	}
+-	return c
+ }
+diff --git a/stubs/bootstrap/modules.go.stub b/stubs/bootstrap/modules.go.stub
+index f7056e9..f3eec4b 100644
+--- a/stubs/bootstrap/modules.go.stub
++++ b/stubs/bootstrap/modules.go.stub
+@@ -10,6 +10,9 @@ import (
+ // inventories. Add installed package descriptors after Core.
+ func Modules() []module.Module {
+ 	return []module.Module{
+-		providers.Module(PackageSources(), PublicationDirectories()),
++		providers.Module(providers.Inputs{Sources: PackageSources(), Publications: PublicationDirectories(), Retained: Retained()}),
+ 	}
+ }
++
++// ModuleKeys mirrors Modules without constructing a second set of values.
++func ModuleKeys() []string { return []string{"core"} }
+diff --git a/stubs/bootstrap/providers.go.stub b/stubs/bootstrap/providers.go.stub
+index be0de81..8d72bfd 100644
+--- a/stubs/bootstrap/providers.go.stub
++++ b/stubs/bootstrap/providers.go.stub
+@@ -3,7 +3,6 @@ package bootstrap
+ import (
+ 	"github.com/goravel/framework/auth"
+ 	"github.com/goravel/framework/cache"
+-	"github.com/goravel/framework/contracts/binding"
+ 	"github.com/goravel/framework/contracts/foundation"
+ 	"github.com/goravel/framework/crypt"
+ 	"github.com/goravel/framework/database"
+@@ -27,12 +26,9 @@ import (
+ 	"github.com/goravel/s3"
+ 	"github.com/goravel/sqlite"
+ 	httpserver "github.com/gorazana/core/http/server"
+-	"github.com/gorazana/core/module"
+-	coreproviders "github.com/gorazana/core/providers"
+-	workspaceproviders "github.com/gorazana/core/workspace/providers"
+ )
+ 
+-func Providers() []foundation.ServiceProvider {
++func frameworkProviders() []foundation.ServiceProvider {
+ 	providers := []foundation.ServiceProvider{
+ 		&log.ServiceProvider{},
+ 		&cache.ServiceProvider{},
+@@ -61,19 +57,5 @@ func Providers() []foundation.ServiceProvider {
+ 		&sqlite.ServiceProvider{},
+ 	}
+ 
+-	// Core workspace bindings precede the modules that register launcher apps.
+-	providers = append(providers, &coreproviders.CoreProvider{}, &workspaceproviders.WorkspaceProvider{})
+-	providers = append(providers, &goravelinertia.ServiceProvider{})
+-	modules := Modules()
+-	for _, descriptor := range modules {
+-		providers = append(providers, descriptor.Providers()...)
+-	}
+-	providers = module.EnabledProviders(providers)
+-	if err := module.ValidateProviders(providers, binding.Config, binding.Artisan, binding.Process); err != nil {
+-		panic(err)
+-	}
+-	if err := module.ValidateRuntimeRequirements(modules, providers, binding.Config, binding.Artisan, binding.Process); err != nil {
+-		panic(err)
+-	}
+-	return providers
++	return append(providers, &goravelinertia.ServiceProvider{})
+ }
+diff --git a/stubs/bootstrap/retired.go.stub b/stubs/bootstrap/retired.go.stub
+index 4ae07bf..f3626b4 100644
+--- a/stubs/bootstrap/retired.go.stub
++++ b/stubs/bootstrap/retired.go.stub
+@@ -1,19 +1,9 @@
+-// Code generated from the "retired" entry of modules.lock.json. DO NOT EDIT.
+-// Regenerate it whenever that entry changes (module:remove and module:purge do).
++// Code generated from the "retired" and "purged" entries of modules.lock.json. DO NOT EDIT.
+ 
+ package bootstrap
+ 
+-import "github.com/gorazana/core/module"
++import "github.com/gorazana/core/database"
+ 
+-// RetiredModules lists removed modules whose tables are still retained. The
+-// tenant store accepts and carries those tables until module:purge drops
+-// them; nothing here creates or migrates a table.
+-func RetiredModules() []module.RetiredModule {
+-	return nil
+-}
+-
+-// PurgedTables lists tenant tables module:purge removed. A backup taken
+-// before the purge still lists them; restore accepts it and skips them.
+-func PurgedTables() []string {
+-	return nil
+-}
++// Retained describes data kept from removed modules and older installed versions.
++// Core contributes these records; construction opens no connection or table.
++func Retained() []database.Retained { return nil }
+diff --git a/stubs/config/logging.go.stub b/stubs/config/logging.go.stub
+index 8538f52..ef5d82d 100755
+--- a/stubs/config/logging.go.stub
++++ b/stubs/config/logging.go.stub
+@@ -31,7 +31,11 @@ func init() {
+ 		// enrolment secrets, flashed old input, tenant records, locale
+ 		// override maps and permission memos.
+ 		"context": map[string]any{
+-			"exclude": logContextExclusions(nil),
++			"exclude": []string{
++				"github.com/gorazana/core/http.formKey",
++				"github.com/gorazana/core/authz/permissionset.contextKey",
++				"github.com/gorazana/core/database.failuresKey",
++			},
+ 		},
+ 
+ 		"channels": map[string]any{
+@@ -57,21 +61,3 @@ func init() {
+ 		},
+ 	})
+ }
+-
+-// ConfigureLogContext runs before providers create their log handlers. Rebuild
+-// the list on every application refresh so removed modules leave no stale keys.
+-func ConfigureLogContext(moduleKeys []string) {
+-	facades.Config().Add("logging.context.exclude", logContextExclusions(moduleKeys))
+-}
+-
+-func logContextExclusions(moduleKeys []string) []any {
+-	keys := []any{
+-		"github.com/gorazana/core/http.formKey",
+-		"github.com/gorazana/core/authz/permissionset.contextKey",
+-		"github.com/gorazana/core/database.failuresKey",
+-	}
+-	for _, key := range moduleKeys {
+-		keys = append(keys, key)
+-	}
+-	return keys
+-}
+diff --git a/stubs/config/logging_test.go.stub b/stubs/config/logging_test.go.stub
+index 7754448..aef31b1 100644
+--- a/stubs/config/logging_test.go.stub
++++ b/stubs/config/logging_test.go.stub
+@@ -15,7 +15,7 @@ var contextKey = regexp.MustCompile(`"github\.com/gorazana/core/([a-z0-9_/]+)\.(
+ // path. The built-in keys belong to the core dependency, independently of
+ // the application's module name. Resolve the selected core version (or local
+ // replacement) and check its source without importing config, whose init
+-// needs the booted application. Modules supply their own keys via descriptors.
++// needs the booted application. Selected providers declare their private key types before any provider can log.
+ func TestLoggingContextExclusionsNameExistingKeys(t *testing.T) {
+ 	source, err := os.ReadFile("logging.go")
+ 	if err != nil {

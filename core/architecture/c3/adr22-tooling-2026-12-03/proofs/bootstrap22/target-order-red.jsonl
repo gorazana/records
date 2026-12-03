@@ -1,0 +1,9 @@
+{"Time":"2026-12-03T17:58:36.838637103Z","Action":"start","Package":"github.com/gorazana/core/target"}
+{"Time":"2026-12-03T17:58:36.851421028Z","Action":"run","Package":"github.com/gorazana/core/target","Test":"TestADR22ConfigBeforeBind"}
+{"Time":"2026-12-03T17:58:36.851456933Z","Action":"output","Package":"github.com/gorazana/core/target","Test":"TestADR22ConfigBeforeBind","Output":"=== RUN   TestADR22ConfigBeforeBind\n"}
+{"Time":"2026-12-03T17:58:36.851987381Z","Action":"output","Package":"github.com/gorazana/core/target","Test":"TestADR22ConfigBeforeBind","Output":"    adr22_order_test.go:13: R21 configuration before Bind: target configuration requires an application module registry: core.modules.unavailable: core.modules.unavailable\n"}
+{"Time":"2026-12-03T17:58:36.852119651Z","Action":"output","Package":"github.com/gorazana/core/target","Test":"TestADR22ConfigBeforeBind","Output":"--- FAIL: TestADR22ConfigBeforeBind (0.00s)\n"}
+{"Time":"2026-12-03T17:58:36.852225128Z","Action":"fail","Package":"github.com/gorazana/core/target","Test":"TestADR22ConfigBeforeBind","Elapsed":0}
+{"Time":"2026-12-03T17:58:36.85222983Z","Action":"output","Package":"github.com/gorazana/core/target","Output":"FAIL\n"}
+{"Time":"2026-12-03T17:58:36.853012808Z","Action":"output","Package":"github.com/gorazana/core/target","Output":"FAIL\tgithub.com/gorazana/core/target\t0.014s\n"}
+{"Time":"2026-12-03T17:58:36.853025747Z","Action":"fail","Package":"github.com/gorazana/core/target","Elapsed":0.014}

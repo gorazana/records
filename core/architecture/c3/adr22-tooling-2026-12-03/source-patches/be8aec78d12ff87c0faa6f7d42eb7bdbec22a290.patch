@@ -1,0 +1,748 @@
+From be8aec78d12ff87c0faa6f7d42eb7bdbec22a290 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Thu, 3 Dec 2026 17:42:39 +0000
+Subject: [PATCH] feat(tooling): publish first package installs flat (ADR-22
+ R15)
+
+---
+ CHANGELOG.md                                  |  4 +
+ cmd/gorazana/dispatch_test.go                 |  2 +-
+ cmd/gorazana/newpackage.go                    | 13 +--
+ cmd/gorazana/newpackage_manifest_test.go      |  4 +-
+ cmd/gorazana/newpackage_test.go               | 14 ++-
+ cmd/gorazana/operations.go                    |  6 +-
+ cmd/gorazana/packages.go                      | 16 +++-
+ cmd/gorazana/packages_test.go                 | 13 +--
+ cmd/gorazana/upgradepackage_test.go           |  2 +-
+ console/moduletools/catalogue/index.go        |  3 -
+ console/moduletools/scaffold/render.go        | 24 ++---
+ .../scaffold/render_runtime_test.go           |  6 +-
+ .../scaffold/render_schema2_test.go           |  2 +-
+ .../scaffold/standalone/README.md.tmpl        |  4 +-
+ docs/guide/upgrade-v0.8.0.md                  | 17 ++++
+ internal/apppackages/manager.go               | 23 ++++-
+ internal/apppackages/package.go               |  3 -
+ internal/apppackages/placement_test.go        | 88 +++++++++++++++++++
+ internal/packageownership/ownership.go        | 12 +--
+ internal/packageownership/ownership_test.go   | 35 +++++++-
+ internal/upgradepkg/manifest.go               |  3 +
+ internal/upgradepkg/manifest_test.go          |  3 +
+ internal/upgradepkg/rules/v0.8.0.json         | 30 +++++++
+ 23 files changed, 272 insertions(+), 55 deletions(-)
+ create mode 100644 internal/apppackages/placement_test.go
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 293dbfa..88126d5 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -11,6 +11,10 @@ coordinated step 5 release.
+ 
+ ### Breaking
+ 
++- `./console/moduletools/scaffold.Data.DefaultGroup: removed`. See [package placement](docs/guide/upgrade-v0.8.0.md#package-placement).
++- `./console/moduletools/scaffold.RenderPackage: changed from func(string, string, string) (map[string][]byte, error) to func(string, string) (map[string][]byte, error)`. See [package placement](docs/guide/upgrade-v0.8.0.md#package-placement).
++- `./console/moduletools/scaffold.RenderPackageStorage: changed from func(string, string, string, string) (map[string][]byte, error) to func(string, string, string) (map[string][]byte, error)`. See [package placement](docs/guide/upgrade-v0.8.0.md#package-placement).
++
+ - `./console/moduletools/catalogue.BuildManifests: removed`. See the [catalogue schema-2 migration](docs/guide/upgrade-v0.8.0.md#catalogue-schema-two).
+ - `./console/moduletools/catalogue.CheckManifests: changed from func([]Manifest, ManifestCheckOptions) []Diagnostic to func([]github.com/gorazana/core/module/manifest.Manifest, ManifestCheckOptions) []Diagnostic`. See the [catalogue schema-2 migration](docs/guide/upgrade-v0.8.0.md#catalogue-schema-two).
+ - `./console/moduletools/catalogue.Data: removed`. See the [catalogue schema-2 migration](docs/guide/upgrade-v0.8.0.md#catalogue-schema-two).
+diff --git a/cmd/gorazana/dispatch_test.go b/cmd/gorazana/dispatch_test.go
+index 4c4600f..8ea259a 100644
+--- a/cmd/gorazana/dispatch_test.go
++++ b/cmd/gorazana/dispatch_test.go
+@@ -8,7 +8,7 @@ import (
+ 
+ func TestCLIForwardsPackageArguments(t *testing.T) {
+ 	target := filepath.Join(t.TempDir(), "invoices")
+-	output, err := executeCLI(t, "", false, "--no-ansi", "-n", "new-package", "invoices", "--group", "finance", "--storage", "plain", "--dir", target)
++	output, err := executeCLI(t, "", false, "--no-ansi", "-n", "new-package", "invoices", "--storage", "plain", "--dir", target)
+ 	if err != nil {
+ 		t.Fatalf("dispatch: %v\n%s", err, output)
+ 	}
+diff --git a/cmd/gorazana/newpackage.go b/cmd/gorazana/newpackage.go
+index a050c6e..5594199 100644
+--- a/cmd/gorazana/newpackage.go
++++ b/cmd/gorazana/newpackage.go
+@@ -18,8 +18,7 @@ import (
+ // make:module creates inside an application, as its own Go module with a
+ // manifest, README and CI that runs it on the test bench.
+ func newPackage(args []string) error {
+-	fs := flag.NewFlagSet("new-package", flag.ExitOnError)
+-	group := fs.String("group", "", "module group (identity, platform, records, ...)")
++	fs := flag.NewFlagSet("new-package", flag.ContinueOnError)
+ 	storage := fs.String("storage", "plain", "storage mode: plain or tenant")
+ 	org := fs.String("org", "gorazana", "GitHub owner of the package repository")
+ 	dir := fs.String("dir", "", "target directory (default ./<key>)")
+@@ -27,12 +26,14 @@ func newPackage(args []string) error {
+ 	if len(args) > 0 && len(args[0]) > 0 && args[0][0] != '-' {
+ 		key, args = args[0], args[1:]
+ 	}
+-	_ = fs.Parse(args)
++	if err := fs.Parse(args); err != nil {
++		return err
++	}
+ 	if key == "" && fs.NArg() == 1 {
+ 		key = fs.Arg(0)
+ 	}
+-	if key == "" || *group == "" {
+-		return fmt.Errorf("usage: gorazana new-package <key> --group <group> [--storage plain|tenant] [--org gorazana] [--dir ./<key>]")
++	if key == "" {
++		return fmt.Errorf("usage: gorazana new-package <key> [--storage plain|tenant] [--org gorazana] [--dir ./<key>]")
+ 	}
+ 	target := *dir
+ 	if target == "" {
+@@ -42,7 +43,7 @@ func newPackage(args []string) error {
+ 		return fmt.Errorf("%s already exists", target)
+ 	}
+ 	importPath := "github.com/" + *org + "/" + key
+-	files, err := scaffold.RenderPackageStorage(key, *group, importPath, *storage)
++	files, err := scaffold.RenderPackageStorage(key, importPath, *storage)
+ 	if err != nil {
+ 		return err
+ 	}
+diff --git a/cmd/gorazana/newpackage_manifest_test.go b/cmd/gorazana/newpackage_manifest_test.go
+index 37790ed..96801b3 100644
+--- a/cmd/gorazana/newpackage_manifest_test.go
++++ b/cmd/gorazana/newpackage_manifest_test.go
+@@ -12,7 +12,7 @@ import (
+ 
+ func TestStandalonePackageManifestDescribesItsDependenciesAndData(t *testing.T) {
+ 	dir := filepath.Join(t.TempDir(), "inventory")
+-	if err := newPackage([]string{"inventory", "--group", "records", "--storage", "tenant", "--org", "example", "--dir", dir}); err != nil {
++	if err := newPackage([]string{"inventory", "--storage", "tenant", "--org", "example", "--dir", dir}); err != nil {
+ 		t.Fatal(err)
+ 	}
+ 	raw, err := os.ReadFile(filepath.Join(dir, "module.json"))
+@@ -49,7 +49,7 @@ func TestStandalonePackageManifestDescribesItsDependenciesAndData(t *testing.T)
+ 
+ func TestGeneratedPackageAcceptsEitherPublishedSecurityProvider(t *testing.T) {
+ 	dir := filepath.Join(t.TempDir(), "inventory")
+-	if err := newPackage([]string{"inventory", "--group", "records", "--storage", "tenant", "--dir", dir}); err != nil {
++	if err := newPackage([]string{"inventory", "--storage", "tenant", "--dir", dir}); err != nil {
+ 		t.Fatal(err)
+ 	}
+ 	read := func(path string) catalogue.Manifest {
+diff --git a/cmd/gorazana/newpackage_test.go b/cmd/gorazana/newpackage_test.go
+index 14803f8..59ed548 100644
+--- a/cmd/gorazana/newpackage_test.go
++++ b/cmd/gorazana/newpackage_test.go
+@@ -13,7 +13,7 @@ import (
+ 
+ func TestNewPackageRunsOnCoreTestbench(t *testing.T) {
+ 	target := filepath.Join(t.TempDir(), "inventory")
+-	if err := newPackage([]string{"inventory", "--group", "records", "--org", "example", "--dir", target}); err != nil {
++	if err := newPackage([]string{"inventory", "--org", "example", "--dir", target}); err != nil {
+ 		t.Fatal(err)
+ 	}
+ 	raw, err := os.ReadFile(filepath.Join(target, "go.mod"))
+@@ -112,10 +112,20 @@ func TestNewPackageRunsOnCoreTestbench(t *testing.T) {
+ 	}
+ }
+ 
++func TestNewPackageRejectsRemovedGroupBeforeCreatingFiles(t *testing.T) {
++	target := filepath.Join(t.TempDir(), "inventory")
++	if err := newPackage([]string{"inventory", "--group", "records", "--dir", target}); err == nil || !strings.Contains(err.Error(), "group") {
++		t.Fatalf("removed group flag was accepted: %v", err)
++	}
++	if _, err := os.Lstat(target); !os.IsNotExist(err) {
++		t.Fatalf("invalid command created package files: %v", err)
++	}
++}
++
+ func TestPackageCoreVersionKeepsDependencyWorkflowAndREADMEAligned(t *testing.T) {
+ 	for _, version := range []string{"v0.4.0", "v0.2.1-0.20261130010203-abcdef012345"} {
+ 		t.Run(version, func(t *testing.T) {
+-			files, err := scaffold.RenderPackage("inventory", "records", "github.com/example/inventory")
++			files, err := scaffold.RenderPackage("inventory", "github.com/example/inventory")
+ 			if err != nil {
+ 				t.Fatal(err)
+ 			}
+diff --git a/cmd/gorazana/operations.go b/cmd/gorazana/operations.go
+index 0c6ec77..fbd34c6 100644
+--- a/cmd/gorazana/operations.go
++++ b/cmd/gorazana/operations.go
+@@ -59,14 +59,16 @@ func (c *console) operations(root *cobra.Command) {
+ 		}
+ 		cmd := command(root, "app", op+" <package>...", desc, "package   Package key or module reference", []string{op + " defender", op + " tenancy --dir ./store"}, cobra.MinimumNArgs(1), step(label, func(args []string) error { return packageCommand(op, args) }))
+ 		cmd.Flags().String("dir", ".", "Application directory")
++		if op == "add" {
++			cmd.Flags().String("group", "", "Group for each newly installed package (default: flat)")
++		}
+ 	}
+ 	up := command(root, "app", "upgrade", "Upgrade the application's core dependency and published files", "", []string{"upgrade --to v0.6.0 --dry-run", "upgrade --to v0.6.0"}, cobra.NoArgs, step("Upgrading application", upgradeApp))
+ 	up.Flags().String("to", "", "Target core version")
+ 	up.Flags().String("dir", ".", "Application directory")
+ 	up.Flags().Bool("dry-run", false, "Show the upgrade plan")
+-	pkg := command(root, "packages", "new-package <key>", "Scaffold a standalone module package", "key   New package key", []string{"new-package notes --group records", "new-package invoices --group records --storage tenant"}, cobra.ExactArgs(1), step("Creating package", newPackage))
++	pkg := command(root, "packages", "new-package <key>", "Scaffold a standalone module package", "key   New package key", []string{"new-package notes", "new-package invoices --storage tenant"}, cobra.ExactArgs(1), step("Creating package", newPackage))
+ 	f = pkg.Flags()
+-	f.String("group", "", "Module group (required)")
+ 	f.String("storage", "plain", "Storage mode (plain or tenant)")
+ 	f.String("org", "gorazana", "GitHub organization")
+ 	f.String("dir", "", "Destination directory (defaults to the package key)")
+diff --git a/cmd/gorazana/packages.go b/cmd/gorazana/packages.go
+index 14e5188..52490d4 100644
+--- a/cmd/gorazana/packages.go
++++ b/cmd/gorazana/packages.go
+@@ -10,7 +10,7 @@ import (
+ 	"github.com/gorazana/core/internal/privateaccess"
+ )
+ 
+-const packageUsage = "gorazana add <package>... [--dir .]\n  gorazana remove <key|package>... [--dir .]"
++const packageUsage = "gorazana add <package>... [--group <group>] [--dir .]\n  gorazana remove <key|package>... [--dir .]"
+ 
+ func packageCommand(command string, args []string) error {
+ 	options, packages, err := parsePackageArguments(args)
+@@ -29,6 +29,9 @@ func packageCommand(command string, args []string) error {
+ 		}
+ 		return apppackages.Add(options, packages)
+ 	case "remove":
++		if options.Group != "" {
++			return fmt.Errorf("--group is only available for gorazana add")
++		}
+ 		return apppackages.Remove(options, packages)
+ 	default:
+ 		return fmt.Errorf("unknown package command %q", command)
+@@ -55,6 +58,17 @@ func parsePackageArguments(args []string) (apppackages.Options, []string, error)
+ 			if options.Dir == "" {
+ 				return options, nil, fmt.Errorf("--dir requires an application directory")
+ 			}
++		case arg == "--group":
++			index++
++			if index == len(args) || args[index] == "" || strings.HasPrefix(args[index], "-") {
++				return options, nil, fmt.Errorf("--group requires a group name")
++			}
++			options.Group = args[index]
++		case strings.HasPrefix(arg, "--group="):
++			options.Group = strings.TrimPrefix(arg, "--group=")
++			if options.Group == "" {
++				return options, nil, fmt.Errorf("--group requires a group name")
++			}
+ 		case strings.HasPrefix(arg, "-"):
+ 			return options, nil, fmt.Errorf("unknown package option %s; usage: %s", arg, packageUsage)
+ 		default:
+diff --git a/cmd/gorazana/packages_test.go b/cmd/gorazana/packages_test.go
+index d6c27ea..c7eb04f 100644
+--- a/cmd/gorazana/packages_test.go
++++ b/cmd/gorazana/packages_test.go
+@@ -9,18 +9,21 @@ func TestPackageCommandArguments(t *testing.T) {
+ 	for _, test := range []struct {
+ 		args     []string
+ 		dir      string
++		group    string
+ 		packages []string
+ 	}{
+-		{[]string{"gorazana/tenancy"}, ".", []string{"gorazana/tenancy"}},
+-		{[]string{"--dir", "app", "github.com/acme/inventory@v1.2.3"}, "app", []string{"github.com/acme/inventory@v1.2.3"}},
+-		{[]string{"inventory", "--dir=app", "orders"}, "app", []string{"inventory", "orders"}},
++		{[]string{"gorazana/tenancy"}, ".", "", []string{"gorazana/tenancy"}},
++		{[]string{"--dir", "app", "github.com/acme/inventory@v1.2.3"}, "app", "", []string{"github.com/acme/inventory@v1.2.3"}},
++		{[]string{"inventory", "--dir=app", "orders"}, "app", "", []string{"inventory", "orders"}},
++		{[]string{"inventory", "--group", "records", "orders"}, ".", "records", []string{"inventory", "orders"}},
++		{[]string{"--group=records", "inventory", "--dir=app"}, "app", "records", []string{"inventory"}},
+ 	} {
+ 		options, packages, err := parsePackageArguments(test.args)
+-		if err != nil || options.Dir != test.dir || !reflect.DeepEqual(packages, test.packages) {
++		if err != nil || options.Dir != test.dir || options.Group != test.group || !reflect.DeepEqual(packages, test.packages) {
+ 			t.Errorf("%v = %q, %v, %v", test.args, options.Dir, packages, err)
+ 		}
+ 	}
+-	for _, args := range [][]string{nil, {"--dir"}, {"--dir="}, {"--unknown", "inventory"}} {
++	for _, args := range [][]string{nil, {"--dir"}, {"--dir="}, {"--group"}, {"--group="}, {"--group", "--dir", "app"}, {"--unknown", "inventory"}} {
+ 		if _, _, err := parsePackageArguments(args); err == nil {
+ 			t.Errorf("accepted %v", args)
+ 		}
+diff --git a/cmd/gorazana/upgradepackage_test.go b/cmd/gorazana/upgradepackage_test.go
+index e3d1190..b15057f 100644
+--- a/cmd/gorazana/upgradepackage_test.go
++++ b/cmd/gorazana/upgradepackage_test.go
+@@ -29,7 +29,7 @@ func TestGeneratedPackageMigratesToSimulatedMajor(t *testing.T) {
+ 		t.Fatal(err)
+ 	}
+ 	dir := filepath.Join(t.TempDir(), "inventory")
+-	if err := newPackage([]string{"inventory", "--group", "records", "--dir", dir}); err != nil {
++	if err := newPackage([]string{"inventory", "--dir", dir}); err != nil {
+ 		t.Fatal(err)
+ 	}
+ 	// Both core APIs resolve locally. The v2 fixture forwards its API to the
+diff --git a/console/moduletools/catalogue/index.go b/console/moduletools/catalogue/index.go
+index 561010d..9e0c3a4 100644
+--- a/console/moduletools/catalogue/index.go
++++ b/console/moduletools/catalogue/index.go
+@@ -119,9 +119,6 @@ func BuildIndex(root string) (Index, error) {
+ 			return Index{}, fmt.Errorf("%s has no valid module.json", entry.Path)
+ 		}
+ 		m := entry.Manifest
+-		if entry.Group != m.DefaultGroup {
+-			return Index{}, fmt.Errorf("%s: a catalogue module lives in its default group %q", entry.Path, m.DefaultGroup)
+-		}
+ 		index.Modules = append(index.Modules, IndexEntry{
+ 			Key: m.Key, Group: entry.Group, Path: entry.Path, Area: m.Area, Version: m.Version, Title: m.Title, Summary: m.Summary,
+ 			Requires: nonNil(m.Requires.Modules), Enhances: nonNil(m.Enhances.Modules),
+diff --git a/console/moduletools/scaffold/render.go b/console/moduletools/scaffold/render.go
+index 91e4871..e7c8730 100644
+--- a/console/moduletools/scaffold/render.go
++++ b/console/moduletools/scaffold/render.go
+@@ -25,11 +25,10 @@ var templates embed.FS
+ 
+ // Data is the template input. Package is the generated module's Go import
+ // path: ModulePath/modules/<Name>, or ModulePath/modules/<Group>/<Name> when
+-// Group is set. DefaultGroup is an installation label and does not move flat
+-// modules into a directory or become manifest metadata.
++// Group is set. Standalone packages have no installation placement.
+ type Data struct {
+-	Name, Title, ModulePath, CorePath, Group, Package, DefaultGroup string
+-	Plain                                                           bool
++	Name, Title, ModulePath, CorePath, Group, Package string
++	Plain                                             bool
+ }
+ 
+ // CorePath is the import path of the Gorazana core every module builds on.
+@@ -100,16 +99,16 @@ func Render(name, group, modulePath string) (map[string][]byte, error) {
+ // RenderPackage renders a module as a standalone package whose own import
+ // path is importPath (for example github.com/gorazana/defender): the
+ // package repository root is the module root.
+-func RenderPackage(name, group, importPath string) (map[string][]byte, error) {
+-	return RenderPackageStorage(name, group, importPath, "tenant")
++func RenderPackage(name, importPath string) (map[string][]byte, error) {
++	return RenderPackageStorage(name, importPath, "tenant")
+ }
+ 
+ // RenderPackageStorage selects the standalone package storage contract.
+-func RenderPackageStorage(name, group, importPath, storage string) (map[string][]byte, error) {
++func RenderPackageStorage(name, importPath, storage string) (map[string][]byte, error) {
+ 	if storage != "plain" && storage != "tenant" {
+ 		return nil, fmt.Errorf("unknown storage mode %q: use plain or tenant", storage)
+ 	}
+-	return render(name, group, importPath, importPath, storage == "plain", true)
++	return render(name, "", importPath, importPath, storage == "plain", true)
+ }
+ 
+ func render(name, group, modulePath, pkg string, plain, standalone bool) (map[string][]byte, error) {
+@@ -134,14 +133,7 @@ func render(name, group, modulePath, pkg string, plain, standalone bool) (map[st
+ 			title += strings.ToUpper(part[:1]) + part[1:]
+ 		}
+ 	}
+-	defaultGroup := group
+-	if defaultGroup == "" {
+-		defaultGroup = "custom"
+-		if name == defaultGroup {
+-			defaultGroup = "extensions"
+-		}
+-	}
+-	data := Data{Name: name, Title: title, ModulePath: modulePath, CorePath: CorePath, Group: group, Package: pkg, DefaultGroup: defaultGroup, Plain: plain}
++	data := Data{Name: name, Title: title, ModulePath: modulePath, CorePath: CorePath, Group: group, Package: pkg, Plain: plain}
+ 	out := map[string][]byte{}
+ 	// Render shared/tenant templates first, then replace only the plain variants.
+ 	renderDir := func(root string) error {
+diff --git a/console/moduletools/scaffold/render_runtime_test.go b/console/moduletools/scaffold/render_runtime_test.go
+index 99e691e..f9b15c7 100644
+--- a/console/moduletools/scaffold/render_runtime_test.go
++++ b/console/moduletools/scaffold/render_runtime_test.go
+@@ -15,7 +15,7 @@ import (
+ func TestRenderedMigrationsPreserveExecutableSchema(t *testing.T) {
+ 	for _, storage := range []string{"plain", "tenant"} {
+ 		t.Run(storage, func(t *testing.T) {
+-			files, err := RenderPackageStorage("inventory", "records", "example.test/inventory", storage)
++			files, err := RenderPackageStorage("inventory", "example.test/inventory", storage)
+ 			if err != nil {
+ 				t.Fatal(err)
+ 			}
+@@ -34,7 +34,7 @@ func TestRenderedMigrationsPreserveExecutableSchema(t *testing.T) {
+ }
+ 
+ func TestRenderedPlainPackageCompilesAndRegistersTypedContributions(t *testing.T) {
+-	files, err := RenderPackageStorage("inventory", "records", "example.test/inventory", "plain")
++	files, err := RenderPackageStorage("inventory", "example.test/inventory", "plain")
+ 	if err != nil {
+ 		t.Fatal(err)
+ 	}
+@@ -77,7 +77,7 @@ func TestRenderedPlainPackageCompilesAndRegistersTypedContributions(t *testing.T
+ }
+ 
+ func TestRenderedTenantPermissionCommandKeepsExplicitGrantAndRelease(t *testing.T) {
+-	files, err := RenderPackageStorage("inventory", "records", "example.test/inventory", "tenant")
++	files, err := RenderPackageStorage("inventory", "example.test/inventory", "tenant")
+ 	if err != nil {
+ 		t.Fatal(err)
+ 	}
+diff --git a/console/moduletools/scaffold/render_schema2_test.go b/console/moduletools/scaffold/render_schema2_test.go
+index a14679a..fa0b41e 100644
+--- a/console/moduletools/scaffold/render_schema2_test.go
++++ b/console/moduletools/scaffold/render_schema2_test.go
+@@ -33,7 +33,7 @@ func TestRenderStagesDeclaredSchema2ManifestWithItsDescriptor(t *testing.T) {
+ 		t.Run(test.wantPackage+"/"+test.storage, func(t *testing.T) {
+ 			render := func() (map[string][]byte, error) {
+ 				if test.standalone {
+-					return RenderPackageStorage(test.name, test.group, test.root, test.storage)
++					return RenderPackageStorage(test.name, test.root, test.storage)
+ 				}
+ 				return Render(test.name, test.group, test.root)
+ 			}
+diff --git a/console/moduletools/scaffold/standalone/README.md.tmpl b/console/moduletools/scaffold/standalone/README.md.tmpl
+index 05ee4af..b8d5f55 100644
+--- a/console/moduletools/scaffold/standalone/README.md.tmpl
++++ b/console/moduletools/scaffold/standalone/README.md.tmpl
+@@ -1,6 +1,6 @@
+ # {{.Title}}
+ 
+-A standalone Gorazana package in the **{{.DefaultGroup}}** group, with **{{if .Plain}}plain{{else}}tenant{{end}} storage**. It uses Go 1.26.11 and the core version in `go.mod`; core uses Goravel v1.18.0.
++A standalone Gorazana package with **{{if .Plain}}plain{{else}}tenant{{end}} storage**. It uses Go 1.26.11 and the core version in `go.mod`; core uses Goravel v1.18.0.
+ 
+ ## Test this package alone
+ 
+@@ -58,6 +58,8 @@ git push origin v0.1.0
+ gorazana add {{.Package}}@v0.1.0
+ ```
+ 
++The first installation is published at `modules/{{.Name}}`. Use `gorazana add {{.Package}}@v0.1.0 --group records` to choose a group on first install; move an installed package with `module:move`.
++
+ `module.go` embeds the exact `module.json` bytes through `module.New`; placement and runtime observations are not manifest fields.
+ 
+ Keep `module.json`'s `core` range aligned with the APIs you test. `gorazana add` and `testbench add` refuse incompatible versions. For a future new core major, run `gorazana upgrade-package --to v2`, then fix any reported API/build/vet/test failures before publishing.
+diff --git a/docs/guide/upgrade-v0.8.0.md b/docs/guide/upgrade-v0.8.0.md
+index e08e836..e4edefd 100644
+--- a/docs/guide/upgrade-v0.8.0.md
++++ b/docs/guide/upgrade-v0.8.0.md
+@@ -11,6 +11,23 @@ typed capability-version change, and provider integrations. The runtime, bootstr
+ belong to the same coordinated step 5 release and must be completed before
+ that release is published.
+ 
++## Package placement
++
++The manifest no longer contains `defaultGroup`. A first installation is published
++at `modules/<key>` unless the operator explicitly supplies `gorazana add <package>
++--group <group>`. One group flag applies to every newly installed package named in
++that command. An installed package keeps its recorded group; use `module:move
++<key> --group <group>` to move it.
++
++`gorazana new-package` takes no group flag. Call `scaffold.RenderPackage(name,
++importPath)` or `scaffold.RenderPackageStorage(name, importPath, storage)` without
++the old group argument, and remove `scaffold.Data.DefaultGroup` references.
++Application module rendering still takes an explicit placement group.
++
++Historical schema-1 conversion drops `defaultGroup` and reports this placement
++change for manual review. It does not move an application directory or rewrite
++an existing installation's recorded group.
++
+ ## Applying the manual migrations
+ 
+ Use the CLI from the coordinated release on a clean package branch:
+diff --git a/internal/apppackages/manager.go b/internal/apppackages/manager.go
+index 2d17ad8..a969a65 100644
+--- a/internal/apppackages/manager.go
++++ b/internal/apppackages/manager.go
+@@ -32,6 +32,7 @@ import (
+ // production uses exec.Cmd.Run and inherits the caller's Go authentication.
+ type Options struct {
+ 	Dir    string
++	Group  string // First-install placement; empty publishes at modules/<key>.
+ 	Run    func(*exec.Cmd) error
+ 	Output io.Writer
+ }
+@@ -47,13 +48,18 @@ type manager struct {
+ 	goBaselineSet      bool
+ }
+ 
+-// Add acquires packages, resolves hard module dependencies, publishes writable
++// Add acquires exactly the requested packages, validates their capabilities, publishes writable
+ // source, verifies the app, then runs migrations. Failed verification restores
+ // managed source. A failed migration leaves the verified installation in place.
+ func Add(options Options, inputs []string) error {
+ 	if len(inputs) == 0 {
+ 		return fmt.Errorf("add requires at least one package")
+ 	}
++	if options.Group != "" {
++		if err := manifest.CheckGroup(options.Group); err != nil {
++			return err
++		}
++	}
+ 	specs := []packageSpec{}
+ 	requested := map[string]string{}
+ 	for _, input := range inputs {
+@@ -75,6 +81,16 @@ func Add(options Options, inputs []string) error {
+ 		return err
+ 	}
+ 	return m.change(func(w *workspace, tx *transaction) (bool, error) {
++		if options.Group != "" {
++			for key, pkg := range w.packages {
++				if _, explicit := requested[pkg.ModulePath]; explicit {
++					return false, fmt.Errorf("%s is already installed; change its group with module:move %s --group %s", key, key, options.Group)
++				}
++			}
++			if _, installed := w.lock.Modules[options.Group]; installed {
++				return false, fmt.Errorf("group %s conflicts with an installed module key", options.Group)
++			}
++		}
+ 		if err := m.prepareGoEnvironment(); err != nil {
+ 			return false, err
+ 		}
+@@ -89,6 +105,9 @@ func Add(options Options, inputs []string) error {
+ 		if err != nil {
+ 			return false, err
+ 		}
++		if _, clash := packages[options.Group]; options.Group != "" && clash {
++			return false, fmt.Errorf("group %s conflicts with a selected module key", options.Group)
++		}
+ 		ordered, err := orderedPackages(packages)
+ 		if err != nil {
+ 			return false, err
+@@ -111,7 +130,7 @@ func Add(options Options, inputs []string) error {
+ 		}
+ 		for _, pkg := range ordered {
+ 			key := pkg.Manifest.Key
+-			group := pkg.Manifest.DefaultGroup
++			group := options.Group
+ 			old, installed := w.state.Packages[key]
+ 			if installed {
+ 				group = old.Group
+diff --git a/internal/apppackages/package.go b/internal/apppackages/package.go
+index c10f093..6e0e2e0 100644
+--- a/internal/apppackages/package.go
++++ b/internal/apppackages/package.go
+@@ -66,9 +66,6 @@ func preflightPackages(root string, core goModule, packages map[string]Package)
+ 			return fmt.Errorf("module %s UI preflight: %w", key, err)
+ 		}
+ 		manifests = append(manifests, pkg.Manifest)
+-		if _, clash := packages[pkg.Manifest.DefaultGroup]; clash {
+-			return fmt.Errorf("module %s group %s conflicts with an installed module key", key, pkg.Manifest.DefaultGroup)
+-		}
+ 	}
+ 	diagnostics := catalogue.CheckManifests(manifests, options)
+ 	if len(diagnostics) != 0 {
+diff --git a/internal/apppackages/placement_test.go b/internal/apppackages/placement_test.go
+new file mode 100644
+index 0000000..9e333c7
+--- /dev/null
++++ b/internal/apppackages/placement_test.go
+@@ -0,0 +1,88 @@
++package apppackages
++
++import (
++	"bytes"
++	"os"
++	"path/filepath"
++	"reflect"
++	"strings"
++	"testing"
++
++	"github.com/gorazana/core/internal/packageownership"
++)
++
++func TestFirstInstallPlacementAndExplicitGroup(t *testing.T) {
++	for _, group := range []string{"", "records"} {
++		t.Run("group="+group, func(t *testing.T) {
++			f := newPackageFixture(t)
++			first := f.source("example.test/alpha", "alpha", "")
++			second := f.source("example.test/beta", "beta", "")
++			before := map[string][]byte{}
++			for _, modulePath := range []string{first, second} {
++				raw, err := os.ReadFile(filepath.Join(f.available[modulePath].Dir, "module.json"))
++				if err != nil {
++					t.Fatal(err)
++				}
++				before[modulePath] = raw
++			}
++			options := f.options()
++			options.Group = group
++			if err := Add(options, []string{first, second}); err != nil {
++				t.Fatal(err)
++			}
++			state, err := packageownership.Read(f.app)
++			if err != nil {
++				t.Fatal(err)
++			}
++			lock := f.lock()
++			for _, key := range []string{"alpha", "beta"} {
++				record := state.Packages[key]
++				if record.Group != group || lock.Modules[key].Group != group {
++					t.Fatalf("%s placement disagrees: %#v, %#v", key, record, lock.Modules[key])
++				}
++				published, err := os.ReadFile(filepath.Join(f.app, "modules", group, key, "module.json"))
++				if err != nil || !bytes.Equal(published, before[record.ModulePath]) {
++					t.Fatalf("%s publication changed source manifest bytes: %v", key, err)
++				}
++			}
++			// Repeated add with no flag preserves the recorded placement.
++			if err := Add(f.options(), []string{first}); err != nil {
++				t.Fatal(err)
++			}
++			if got := f.lock().Modules["alpha"].Group; got != group {
++				t.Fatalf("repeated add moved group to %q", got)
++			}
++			beforeTree, err := hashTree(f.app)
++			if err != nil {
++				t.Fatal(err)
++			}
++			options.Group = "another"
++			f.calls = nil
++			if err := Add(options, []string{first}); err == nil || !strings.Contains(err.Error(), "module:move alpha") {
++				t.Fatalf("installed group flag was not refused with move advice: %v", err)
++			}
++			afterTree, err := hashTree(f.app)
++			if err != nil || !reflect.DeepEqual(beforeTree, afterTree) || len(f.calls) != 0 {
++				t.Fatalf("refused move changed source or ran tools: %v, %v", err, f.calls)
++			}
++		})
++	}
++}
++
++func TestFirstInstallRejectsGroupKeyCollisionWithoutPublication(t *testing.T) {
++	f := newPackageFixture(t)
++	modulePath := f.source("example.test/alpha", "alpha", "")
++	before, err := hashTree(f.app)
++	if err != nil {
++		t.Fatal(err)
++	}
++	options := f.options()
++	options.Group = "alpha"
++	if err := Add(options, []string{modulePath}); err == nil || !strings.Contains(err.Error(), "module key") {
++		t.Fatalf("group/key collision was accepted: %v", err)
++	}
++	after, err := hashTree(f.app)
++	if err != nil || !reflect.DeepEqual(before, after) {
++		t.Fatalf("group/key refusal changed application source: %v", err)
++	}
++}
+diff --git a/internal/packageownership/ownership.go b/internal/packageownership/ownership.go
+index d088c5b..837bcd3 100644
+--- a/internal/packageownership/ownership.go
++++ b/internal/packageownership/ownership.go
+@@ -58,11 +58,13 @@ func Read(root string) (State, error) {
+ 		if err := modulelayout.ValidateKey(key); err != nil {
+ 			return state, err
+ 		}
+-		if err := modulelayout.ValidateGroup(record.Group); err != nil {
+-			return state, err
+-		}
+-		if record.Group == key {
+-			return state, fmt.Errorf("%s group equals its key", key)
++		if record.Group != "" {
++			if err := modulelayout.ValidateGroup(record.Group); err != nil {
++				return state, err
++			}
++			if _, installed := state.Packages[record.Group]; installed {
++				return state, fmt.Errorf("%s group %s conflicts with an installed module key", key, record.Group)
++			}
+ 		}
+ 		if err := gomodule.CheckPath(record.ModulePath); err != nil {
+ 			return state, err
+diff --git a/internal/packageownership/ownership_test.go b/internal/packageownership/ownership_test.go
+index 03df3ec..0eb28c0 100644
+--- a/internal/packageownership/ownership_test.go
++++ b/internal/packageownership/ownership_test.go
+@@ -136,7 +136,6 @@ func TestReadRejectsInvalidOwnershipValues(t *testing.T) {
+ 		name   string
+ 		change func(*packageownership.Record)
+ 	}{
+-		{"empty group", func(r *packageownership.Record) { r.Group = "" }},
+ 		{"invalid group", func(r *packageownership.Record) { r.Group = "MyTeam" }},
+ 		{"reserved group", func(r *packageownership.Record) { r.Group = "core" }},
+ 		{"key equals group", func(r *packageownership.Record) { r.Group = "alpha" }},
+@@ -241,3 +240,37 @@ func TestValidHash(t *testing.T) {
+ 		}
+ 	}
+ }
++
++func TestReadFlatPlacementPreservesSourceAndPublicationOwnership(t *testing.T) {
++	root := t.TempDir()
++	want := validState()
++	record := want.Packages["alpha"]
++	record.Group = ""
++	want.Packages["alpha"] = record
++	raw := encodeState(t, want)
++	writeMetadata(t, root, raw)
++	got, err := packageownership.Read(root)
++	if err != nil || !reflect.DeepEqual(got, want) {
++		t.Fatalf("flat ownership was not preserved: %#v, %v", got, err)
++	}
++	after, err := os.ReadFile(filepath.Join(root, packageownership.Path))
++	if err != nil || !bytes.Equal(after, raw) {
++		t.Fatalf("reading flat ownership changed metadata: %v", err)
++	}
++}
++
++func TestReadRejectsGroupThatIsAnotherInstalledKey(t *testing.T) {
++	root := t.TempDir()
++	state := validState()
++	alpha := state.Packages["alpha"]
++	alpha.Group = "beta"
++	state.Packages["alpha"] = alpha
++	state.Packages["beta"] = packageownership.Record{
++		ModulePath: "example.com/beta", Version: "v1.0.0", Name: "Beta", Group: "",
++		Files: map[string]string{}, SourceFiles: map[string]string{},
++	}
++	writeMetadata(t, root, encodeState(t, state))
++	if _, err := packageownership.Read(root); err == nil || !strings.Contains(err.Error(), "installed module key") {
++		t.Fatalf("a group that is another installed key was accepted: %v", err)
++	}
++}
+diff --git a/internal/upgradepkg/manifest.go b/internal/upgradepkg/manifest.go
+index 31ffae5..91c50dd 100644
+--- a/internal/upgradepkg/manifest.go
++++ b/internal/upgradepkg/manifest.go
+@@ -93,6 +93,9 @@ func PlanManifest(source Source, opts ManifestOptions) (ManifestPlan, error) {
+ 			plan.Notes = append(plan.Notes, "Removed derived metadata "+name+"; capabilities declare dependencies.")
+ 		}
+ 	}
++	if root.at("defaultGroup") != nil {
++		plan.Notes = append(plan.Notes, "Removed placement metadata defaultGroup. First installs are flat; choose a group explicitly with gorazana add --group. Move an already installed module with module:move --group.")
++	}
+ 	if len(plan.Diagnostics) != 0 {
+ 		return plan, nil
+ 	}
+diff --git a/internal/upgradepkg/manifest_test.go b/internal/upgradepkg/manifest_test.go
+index a2b34e6..6a752ec 100644
+--- a/internal/upgradepkg/manifest_test.go
++++ b/internal/upgradepkg/manifest_test.go
+@@ -104,6 +104,9 @@ func TestPlanManifestConvertsHistoricalMetadata(t *testing.T) {
+ 	if len(plan.Notes) == 0 || !strings.Contains(strings.Join(plan.Notes, " "), "enhances") {
+ 		t.Fatalf("missing derived-metadata notes: %#v", plan.Notes)
+ 	}
++	if notes := strings.Join(plan.Notes, " "); !strings.Contains(notes, "defaultGroup") || !strings.Contains(notes, "gorazana add") || !strings.Contains(notes, "--group") || !strings.Contains(notes, "module:move") {
++		t.Fatalf("removed placement has no manual installation guidance: %#v", plan.Notes)
++	}
+ }
+ 
+ func TestPlanManifestPreservesEnvironmentScalarLexemes(t *testing.T) {
+diff --git a/internal/upgradepkg/rules/v0.8.0.json b/internal/upgradepkg/rules/v0.8.0.json
+index 67bdf32..7eaecb5 100644
+--- a/internal/upgradepkg/rules/v0.8.0.json
++++ b/internal/upgradepkg/rules/v0.8.0.json
+@@ -1280,6 +1280,36 @@
+       "replacement": "Manually migrate provider selection and validation to Registry.Providers(cfg), after NewRegistry and Bind; report the registry errors through Finalize.",
+       "guide": "docs/guide/upgrade-v0.8.0.md#integrations",
+       "step": 5
++    },
++    {
++      "id": "v0.8.0-step5-placement-data-default-group",
++      "kind": "remove",
++      "package": "github.com/gorazana/core/console/moduletools/scaffold",
++      "symbol": "Data.DefaultGroup",
++      "change": "./console/moduletools/scaffold.Data.DefaultGroup: removed",
++      "replacement": "Standalone packages have no placement group. Remove the old group argument or Data.DefaultGroup reference. First installs are flat; choose gorazana add --group explicitly, or use module:move for an installed module.",
++      "guide": "docs/guide/upgrade-v0.8.0.md#package-placement",
++      "step": 5
++    },
++    {
++      "id": "v0.8.0-step5-placement-render-package",
++      "kind": "manual",
++      "package": "github.com/gorazana/core/console/moduletools/scaffold",
++      "symbol": "RenderPackage",
++      "change": "./console/moduletools/scaffold.RenderPackage: changed from func(string, string, string) (map[string][]byte, error) to func(string, string) (map[string][]byte, error)",
++      "replacement": "Standalone packages have no placement group. Remove the old group argument or Data.DefaultGroup reference. First installs are flat; choose gorazana add --group explicitly, or use module:move for an installed module.",
++      "guide": "docs/guide/upgrade-v0.8.0.md#package-placement",
++      "step": 5
++    },
++    {
++      "id": "v0.8.0-step5-placement-render-package-storage",
++      "kind": "manual",
++      "package": "github.com/gorazana/core/console/moduletools/scaffold",
++      "symbol": "RenderPackageStorage",
++      "change": "./console/moduletools/scaffold.RenderPackageStorage: changed from func(string, string, string, string) (map[string][]byte, error) to func(string, string, string) (map[string][]byte, error)",
++      "replacement": "Standalone packages have no placement group. Remove the old group argument or Data.DefaultGroup reference. First installs are flat; choose gorazana add --group explicitly, or use module:move for an installed module.",
++      "guide": "docs/guide/upgrade-v0.8.0.md#package-placement",
++      "step": 5
+     }
+   ]
+ }

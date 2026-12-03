@@ -1,0 +1,11 @@
+{
+  "go.mod": "505afa412c7d1b876b716c954d50f10bfe2d324b3935d8dc57e5a951278dc149",
+  "go.sum": "7ebc64c7288ce5b197da620fa09f55b149c2b64280c7fef0040fef1a0bd77497",
+  "module/manifest/schema.go": "0f8aa4c3afe20454d920a306078462be9f52b5315cafa99db0adb158e0b0acc5",
+  "module/manifest/validate.go": "106c43cb1b7cae7164c5290babdaeb8fbc52499a986922126bf714d62a904d7a",
+  "module/manifest/manifest.go": "b356f99a7a98462163d0fe91c4f2aa40ca8fcdee7dc7643eba48cd226ab823c0",
+  "module/manifest/target.go": "f5271df3296ae6bf546719ffa52608131878b648d66d6572ada8b7ad3babd06f",
+  "module/manifest/doc.go": "c06ecb921f31d7882f9ed0534af51a3242cb55a9b6fa0acf23442105ef48e2c9",
+  "module/manifest/api_version.go": "2b5d17737d09af3928971f3575ba537c7c8980b1d5f2bf3e5ec0a87b158d84c3",
+  "module/manifest/decode.go": "c7c7efe2c9a867745e24b2f5d206d5fdbd3f67f70f655f9f8340ed01cd2c5329"
+}

@@ -1,0 +1,13 @@
+{
+  "dependency_head": "ed4c8934ecdec721e6be2184b4850897034c2562",
+  "files": {
+    "module/manifest/names.go": "db86c1e5252a323767cd036cf9ebdffc2632022689279c100f62edf269b8dd55",
+    "module/manifest/schema.go": "8e15b0b76ae96f6facdf74f7febe487d20583255b98a3d489423fbef7e59207c",
+    "module/manifest/validate.go": "77e685afe9e5d0b7a0f58794586c584b342f7c865c2d8bb71a1cd7525442f88e",
+    "module/manifest/manifest.go": "902e7bc3a240fd1a6d857b5296466acedcbfc417c01dafcf9f1422a8792cd400",
+    "module/manifest/target.go": "f5271df3296ae6bf546719ffa52608131878b648d66d6572ada8b7ad3babd06f",
+    "module/manifest/doc.go": "c06ecb921f31d7882f9ed0534af51a3242cb55a9b6fa0acf23442105ef48e2c9",
+    "module/manifest/api_version.go": "2b5d17737d09af3928971f3575ba537c7c8980b1d5f2bf3e5ec0a87b158d84c3",
+    "module/manifest/decode.go": "c7c7efe2c9a867745e24b2f5d206d5fdbd3f67f70f655f9f8340ed01cd2c5329"
+  }
+}

@@ -1,0 +1,25 @@
+# github.com/gorazana/core/console/moduletools/catalogue
+console/moduletools/catalogue/retired.go:25:41: undefined: module.RetiredModule
+console/moduletools/catalogue/index.go:124:32: m.Requires.Modules undefined (type []manifest.Requirement has no field or method Modules)
+console/moduletools/catalogue/index.go:124:61: m.Enhances undefined (type *manifest.Manifest has no field or method Enhances)
+console/moduletools/catalogue/inventory.go:141:42: undefined: module.ExamplesGroup
+console/moduletools/catalogue/inventory.go:212:19: undefined: module.ValidateKey
+console/moduletools/catalogue/inventory.go:216:20: undefined: module.ValidateGroup
+console/moduletools/catalogue/inventory_activation.go:163:20: undefined: module.ValidateKey
+console/moduletools/catalogue/inventory_activation.go:169:21: undefined: module.ValidateGroup
+console/moduletools/catalogue/lock.go:275:13: undefined: module.Base
+console/moduletools/catalogue/lock.go:320:13: undefined: module.Base
+console/moduletools/catalogue/lock.go:320:13: too many errors
+# github.com/gorazana/core/console/moduletools/purge
+console/moduletools/purge/purge.go:97:20: undefined: module.PurgeHandler
+console/moduletools/purge/purge.go:150:38: undefined: module.PurgeHandler
+console/moduletools/purge/purge.go:151:19: undefined: module.PurgeHandler
+console/moduletools/purge/purge.go:170:19: undefined: module.ValidateKey
+console/moduletools/purge/purge.go:174:14: undefined: module.Kernel
+console/moduletools/purge/purge.go:176:14: undefined: module.Base
+console/moduletools/purge/purge.go:386:38: undefined: module.PurgeHandler
+# github.com/gorazana/core/workspace/providers
+workspace/providers/help.go:25:30: undefined: module.Help
+workspace/providers/provider.go:40:9: undefined: module.TenantMigrations
+workspace/providers/provider.go:40:41: undefined: module.WorkspaceMigrations
+workspace/providers/provider.go:40:69: undefined: module.CoreTenantMigrations

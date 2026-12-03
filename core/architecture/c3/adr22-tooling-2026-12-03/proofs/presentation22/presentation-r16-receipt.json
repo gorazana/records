@@ -1,0 +1,331 @@
+{
+  "commit": "a81b1df9f1126967210967283a037557549eb2eb",
+  "tree": "478ed53b7335dad3e5cba358b2f7a97efb4cc175",
+  "parents": [
+    "ed4c8934ecdec721e6be2184b4850897034c2562"
+  ],
+  "branch": "c3/adr22-catalogue-presentation",
+  "worktree": "/workspace/scratch/f71682a25aad/core-catalogue22",
+  "status": "",
+  "subject": "fix(catalogue): apply ADR-22 presentation and vocabulary scope",
+  "base": "4e85d3f5fa4d027fe94067b26d95d21ca0d753d3",
+  "ordinary_merges": [
+    {
+      "commit": "d6c296d3d652877e2b58873a79bec307e599251a",
+      "tree": "dc521fc99ccd7a2a5c06a94df53dc3dbcf13dde9",
+      "parents": [
+        "4e85d3f5fa4d027fe94067b26d95d21ca0d753d3",
+        "ccd73ab8d93d46197008b8d6a509911c66e27012"
+      ],
+      "purpose": "current architecture decisions, including R13 Core identity amendment"
+    },
+    {
+      "commit": "ed4c8934ecdec721e6be2184b4850897034c2562",
+      "tree": "b0fb21697e9e0547e7b335ac1d2cba780877515a",
+      "parents": [
+        "d6c296d3d652877e2b58873a79bec307e599251a",
+        "249b39836ef09bb02db6c2457e78857265a9114f"
+      ],
+      "purpose": "actual B4 authoritative naming implementation and inherited range implementation"
+    }
+  ],
+  "toolchain": {
+    "go": "go1.26.11 linux/amd64",
+    "goravel": "v1.18.0",
+    "staticcheck": "2026.2.2 (0.8.2)",
+    "environment": "/workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  "changed_file_count": 16,
+  "insertions": 381,
+  "deletions": 365,
+  "changed_files": {
+    "console/moduletools/catalogue/check_source.go": {
+      "sha256": "3190a7c4e7c480d9c288dcf565c3c92fe09f3139ed933119ee27af8b167dd015",
+      "git_blob": "80f457b4281aa3ad68582b06b9fefbe66ebeb430"
+    },
+    "console/moduletools/catalogue/check_source_test.go": {
+      "sha256": "89b8e3d727b1a4bb5bf1586adff2ebabf9afcc1c9fba5e81861d555afe5d8273",
+      "git_blob": "c58c53cefec6b872557bf4b19b2e8ab9273bca09"
+    },
+    "console/moduletools/catalogue/command.go": {
+      "sha256": "30d1ef8aec7ab2bd3c9a9bff9580499264f1f9c137747c75bbc418065f1af71f",
+      "git_blob": "f3984a49ceb190b6ea50184102f40a70043316bb"
+    },
+    "console/moduletools/catalogue/index.go": {
+      "sha256": "b4601e69ba3352c9bb8440b264ac96ec01f757121cf39d5f2d6b3ba575001a4b",
+      "git_blob": "2bb8482b46d32c0dacc4d0c3388d5af094caf352"
+    },
+    "console/moduletools/catalogue/presentation_test.go": {
+      "sha256": "21156d672711c57fb61dea2838aff51d8705f39793a7ee4719c81ed5ec0faf24",
+      "git_blob": "3447c628f216635bf20e61b7c02065822df221ff"
+    },
+    "console/moduletools/catalogue/profile.go": {
+      "sha256": "1a57a822a78db52cea691737fda6d16560dc2c18a76bd8c3d503e3b75779365a",
+      "git_blob": "fc4b42c73c1a64c7d633f50cb163e27ca3bed8e4"
+    },
+    "console/moduletools/catalogue/profile_test.go": {
+      "sha256": "83c177d568e614406d1a8da6abb321245949cefa58c3b1d742633dd4dab7f520",
+      "git_blob": "fd7c1d624856cad609dbf598db0bd2052fdd3e10"
+    },
+    "console/moduletools/catalogue/vocabulary-policy.json": {
+      "sha256": "0359c820e0d57c86f04fed43747626db48381df545c595b253d269f6a22f88e0",
+      "git_blob": "70bb479eba82940deaba50f1ea8c9fb0c6ffe47d"
+    },
+    "console/moduletools/catalogue/vocabulary.go": {
+      "sha256": "671aa31994aa1f8019d66202e193c0596f11db14e6c00867c170d5b5b3b9be8d",
+      "git_blob": "ec10ef105b3f6883d6760e1f93ffc1956c99a61d"
+    },
+    "console/moduletools/catalogue/vocabulary_test.go": {
+      "sha256": "7c7af21d66e2e87ae145d13aa56b4841b65643afcd1287294fe55dd41e58a7b3",
+      "git_blob": "e3331550a173a45c30a635790fa2b11db9692b0e"
+    },
+    "console/moduletools/setup/modules.go": {
+      "sha256": "1dc98d88c74614bfc78e2f3c6a8e87515740cfa8920b8f9acb85de63463d864a",
+      "git_blob": "b6eae53c9dbbbd934a98ef849113a7463b4db5e4"
+    },
+    "console/moduletools/setup/modules_test.go": {
+      "sha256": "6ff624500b86f846f30921d53dde0fcd002afd494a5b2b834d4224117f0c253f",
+      "git_blob": "ed4fa5b86d2011aec31d1eb34b235657905a1303"
+    },
+    "console/moduletools/setup/presentation_test.go": {
+      "sha256": "b5ac5bb441e0ff6ea0479261a5da96ca0f7768bc3126bf332bff6a402ee6166a",
+      "git_blob": "071dd6ffac8bd35226c402fc917318580d6723f3"
+    },
+    "console/moduletools/setup/system_modules.go": {
+      "sha256": "1ec615998b4d444385ec3bb75ae7e08cbd5dcb22d6d0c779033aa44b8bc0f37e",
+      "git_blob": "31c8949b72dfeb4b7a49470a977ac2fdd2700d39"
+    },
+    "console/moduletools/setup/wizard_modules.go": {
+      "sha256": "fa8b717c88f1efb4cb1bf774035b5895869c8abf26660c31d24496f55a6f4212",
+      "git_blob": "a00ed58086ea7a38251286ea1faec93c7f26a695"
+    },
+    "console/starter_init_test.go": {
+      "sha256": "b47cdcb2963095ab813b5a7d46efbc07ec4c9cd8bc259454a828c70dd1c94428",
+      "git_blob": "0684ff12b9e0d1e1e1a92b826353e5f5bab513e7"
+    }
+  },
+  "scope": {
+    "ruling": "ADR22 R16",
+    "retained_policy_entries": 44,
+    "deleted_other_module_industry_exceptions": 22,
+    "retained_policy_values_and_order_unchanged": true,
+    "index_default_group_removal": "same 3-line deletion already in root R15, preserved for ordinary integration",
+    "public_functions_changed": []
+  },
+  "public_fields": [
+    {
+      "package": "github.com/gorazana/core/console/moduletools/catalogue",
+      "type": "IndexEntry",
+      "removed": "Area string",
+      "added": "Kind string",
+      "wire_removed": "area",
+      "wire_added": "kind"
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/catalogue",
+      "type": "ProfileModule",
+      "removed": "Area string",
+      "wire_removed": "area,omitempty"
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/catalogue",
+      "type": "Suggestion",
+      "removed": "Area string",
+      "wire_removed": "area,omitempty"
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/setup",
+      "type": "ModuleOffer",
+      "removed": "Area string"
+    }
+  ],
+  "list_wire_changes": {
+    "added": [
+      "title",
+      "summary",
+      "kind",
+      "version"
+    ],
+    "removed": [
+      "area",
+      "requires"
+    ],
+    "preserved": [
+      "installedVersion",
+      "availableVersion",
+      "group",
+      "state",
+      "origin",
+      "baseline",
+      "changedFiles",
+      "missingFiles",
+      "mark",
+      "reason"
+    ]
+  },
+  "verification": {
+    "metadata-red": {
+      "exit": 1,
+      "test_event_counts": {
+        "run": 3,
+        "output": 13,
+        "fail": 3
+      },
+      "top_level_passes": 0,
+      "failed_tests": [
+        "TestModuleListingShowsCurrentManifestMetadataAndProvenance",
+        "TestModuleListWriterKeepsProfileEvidenceAndWriterErrors",
+        "TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks"
+      ],
+      "stdout": "metadata-red.jsonl",
+      "stderr": "metadata-red.stderr"
+    },
+    "metadata-green": {
+      "exit": 0,
+      "test_event_counts": {
+        "run": 3,
+        "output": 6,
+        "pass": 3
+      },
+      "top_level_passes": 3,
+      "failed_tests": [],
+      "stdout": "metadata-green.jsonl",
+      "stderr": "metadata-green.stderr"
+    },
+    "metadata-race": {
+      "exit": 0,
+      "test_event_counts": {
+        "run": 3,
+        "output": 6,
+        "pass": 3
+      },
+      "top_level_passes": 3,
+      "failed_tests": [],
+      "stdout": "metadata-race.jsonl",
+      "stderr": "metadata-race.stderr"
+    },
+    "vocabulary-red": {
+      "exit": 1,
+      "test_event_counts": {
+        "run": 21,
+        "output": 188,
+        "pass": 18,
+        "fail": 3
+      },
+      "top_level_passes": 12,
+      "failed_tests": [
+        "TestVocabularyChecksConfiguredAndDeveloperWordsInValuesOnly",
+        "TestVocabularyIndustryRulesApplyOnlyToCoreCataloguesAndHelp",
+        "TestVocabularyReportsObsoleteOtherModuleIndustryException"
+      ],
+      "stdout": "vocabulary-red.jsonl",
+      "stderr": "vocabulary-red.stderr"
+    },
+    "green": {
+      "exit": 0,
+      "test_event_counts": {
+        "run": 21,
+        "output": 42,
+        "pass": 21
+      },
+      "top_level_passes": 15,
+      "failed_tests": [],
+      "stdout": "green.jsonl",
+      "stderr": "green.stderr"
+    },
+    "race": {
+      "exit": 0,
+      "test_event_counts": {
+        "run": 21,
+        "output": 42,
+        "pass": 21
+      },
+      "top_level_passes": 15,
+      "failed_tests": [],
+      "stdout": "race.jsonl",
+      "stderr": "race.stderr"
+    },
+    "full-packages": {
+      "exit": 1,
+      "test_event_counts": {},
+      "top_level_passes": 0,
+      "failed_tests": [],
+      "stdout": "full-packages.jsonl",
+      "stderr": "full-packages.stderr"
+    },
+    "vet": {
+      "exit": 0,
+      "output": "vet.log"
+    },
+    "staticcheck": {
+      "exit": 1,
+      "output": "staticcheck.log",
+      "unsuppressed_findings": [
+        "console/moduletools/catalogue/command.go:12:2: field command is unused (U1000)",
+        "console/moduletools/catalogue/command.go:12:11: field key is unused (U1000)",
+        "console/moduletools/catalogue/command.go:12:16: field root is unused (U1000)",
+        "console/moduletools/catalogue/command.go:12:29: field profile is unused (U1000)",
+        "console/moduletools/catalogue/command.go:13:2: field variant is unused (U1000)",
+        "console/moduletools/catalogue/command.go:14:2: field help is unused (U1000)",
+        "console/moduletools/catalogue/command.go:15:2: field json is unused (U1000)",
+        "console/moduletools/catalogue/command.go:15:30: field all is unused (U1000)",
+        "console/moduletools/catalogue/command.go:16:2: field stage is unused (U1000)",
+        "console/moduletools/setup/modules.go:45:2: field locked is unused (U1000)"
+      ]
+    },
+    "diff_check": {
+      "exit": 0,
+      "command": "git diff --cached --check (before commit)"
+    },
+    "selected_source_matches_commit": true,
+    "unchanged_red_green_regressions": {
+      "console/moduletools/catalogue/presentation_test.go": "21156d672711c57fb61dea2838aff51d8705f39793a7ee4719c81ed5ec0faf24",
+      "console/moduletools/setup/presentation_test.go": "b5ac5bb441e0ff6ea0479261a5da96ca0f7768bc3126bf332bff6a402ee6166a",
+      "console/moduletools/catalogue/vocabulary_test.go": "e63a75f6719dbe87edc461552132443ef939e7825881a080ea8bd2f5b9b5bd61"
+    }
+  },
+  "limits": [
+    "Focused source is an AST-selected closure of actual unchanged production declarations and tests. The real module/manifest implementation is copied exactly; no fake module/manifest types, naming implementation, runtime shim, weakened baseline, or allowlist is used.",
+    "Metadata RED used an intermediate mechanical API/refactor stage before metadata population and label implementation; it is not claimed as an executable untouched branch baseline. The untouched branch/package compile failure is separately retained.",
+    "Vocabulary RED used the preserved mechanical removal of the deleted manifest vocabulary classification before the Core-only rule guard; RED and GREEN use identical tests and identical actual B4 manifest dependencies.",
+    "The full catalogue/setup packages still fail compilation in separately owned retirement, acquisition, layout/activation, lock and lifecycle consumers. Full-package and full-repository success is not claimed.",
+    "Unmodified legacy catalogue source-options, command/manifest/export fixtures and profile base-module validation are outside this focused closure; root will reconcile them with R14/R17/R18/lifecycle changes. The modified profile list test and starter-init integration fixture therefore await composed-package execution.",
+    "Staticcheck was run with its default unsuppressed checks. It reports 10 U1000 fields whose callers are outside the extracted closure: 9 commandOptions fields and Selection.locked. Full Staticcheck success is not claimed.",
+    "No remote publication, merge to main, tag, force push, architecture document edit, checker/baseline/snapshot/allowlist change, or external database probe was performed."
+  ],
+  "review": "Self-reviewed bounded production/test/policy diff; root explicitly confirmed field semantics and ownership. No separate independent full diff review is claimed.",
+  "commands": {
+    "metadata-red": {
+      "cwd": "/workspace/scratch/f71682a25aad/c3-work/presentation22/metadata-red-source",
+      "command": "source c3-env.sh; go test -mod=readonly -json -count=1 ./console/moduletools/catalogue ./console/moduletools/setup"
+    },
+    "metadata-green": {
+      "cwd": "/workspace/scratch/f71682a25aad/c3-work/presentation22/metadata-green-source",
+      "command": "source c3-env.sh; go test -mod=readonly -json -count=1 ./console/moduletools/catalogue ./console/moduletools/setup"
+    },
+    "vocabulary-red": {
+      "cwd": "/workspace/scratch/f71682a25aad/c3-work/presentation22/vocabulary-red-source",
+      "command": "source c3-env.sh; go test -mod=readonly -json -count=1 ./console/moduletools/catalogue ./console/moduletools/setup"
+    },
+    "green": {
+      "cwd": "/workspace/scratch/f71682a25aad/c3-work/presentation22/green-source",
+      "command": "source c3-env.sh; go test -mod=readonly -json -count=1 ./console/moduletools/catalogue ./console/moduletools/setup"
+    },
+    "race": {
+      "cwd": "/workspace/scratch/f71682a25aad/c3-work/presentation22/green-source",
+      "command": "source c3-env.sh; go test -mod=readonly -race -json -count=1 ./console/moduletools/catalogue ./console/moduletools/setup"
+    },
+    "vet": {
+      "cwd": "/workspace/scratch/f71682a25aad/c3-work/presentation22/green-source",
+      "command": "source c3-env.sh; go vet -mod=readonly ./console/moduletools/catalogue ./console/moduletools/setup"
+    },
+    "staticcheck": {
+      "cwd": "/workspace/scratch/f71682a25aad/c3-work/presentation22/green-source",
+      "command": "source c3-env.sh; staticcheck ./console/moduletools/catalogue ./console/moduletools/setup"
+    },
+    "full-packages": {
+      "cwd": "/workspace/scratch/f71682a25aad/core-catalogue22",
+      "command": "source c3-env.sh; go test -mod=readonly -json -count=1 ./console/moduletools/catalogue ./console/moduletools/setup"
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "console/moduletools/catalogue/check_manifests.go": {
+    "declarations": [
+      "Diagnostic",
+      "ManifestCheckOptions",
+      "compareInventoryDiagnostics",
+      "sortDiagnostics"
+    ],
+    "selected_sha256": "9bf1e588accb3876ba8824c0e4839438e59d0f715af0b9f14d1795d5c833334e",
+    "source_sha256": "551bfaa7a8b6b9edfbed4a6de213d5c91c40a4ff5597ea26a54f9cef78a9ffcc"
+  },
+  "console/moduletools/catalogue/check_source.go": {
+    "declarations": [
+      "sourceCheckOptions",
+      "readSourceEnvironment",
+      "CheckSourceFiles",
+      "sourcePlaceholder",
+      "readSourceCatalogue",
+      "checkSourceCatalogues",
+      "sourcePlaceholderSet",
+      "checkSourceImports",
+      "SourceCheckOptions"
+    ],
+    "selected_sha256": "7dd82fcf285ffb7f2c5cd46962d85e8ad7a619252e532b75e46c557c424f0472",
+    "source_sha256": "3190a7c4e7c480d9c288dcf565c3c92fe09f3139ed933119ee27af8b167dd015"
+  },
+  "console/moduletools/catalogue/check_source_test.go": {
+    "declarations": [
+      "TestSourceChecksReportEvidenceWithoutCompilingModuleBodies",
+      "TestSourceCandidateImportsCannotReachOtherCatalogueModules",
+      "TestSourceChecksRequireDeclaredLicencesAndRefuseSymlinks",
+      "TestSourceOptionsRejectNullPackageMetadata"
+    ],
+    "selected_sha256": "5a5fbd7a30969c761fdbaf183ea36bc498b3aaee5c8203abbc9ae1f42e0db7d2",
+    "source_sha256": "89b8e3d727b1a4bb5bf1586adff2ebabf9afcc1c9fba5e81861d555afe5d8273"
+  },
+  "console/moduletools/catalogue/command.go": {
+    "declarations": [
+      "commandOptions",
+      "moduleListing",
+      "listResult",
+      "listModules",
+      "writeModuleList",
+      "writeDiagnostics"
+    ],
+    "selected_sha256": "2eaccacf0c6b102228ca3572f68224b560a5c915f2d0f9665d9eaba93a92f1f8",
+    "source_sha256": "30d1ef8aec7ab2bd3c9a9bff9580499264f1f9c137747c75bbc418065f1af71f"
+  },
+  "console/moduletools/catalogue/command_test.go": {
+    "declarations": [
+      "commandFiles"
+    ],
+    "selected_sha256": "4e0d2e4ae77f5787352850ce2ceab2af49eb64c8d47b5499edb7143ee2756b1e",
+    "source_sha256": "183542cc191d6c9a6c4350bc84ebddfff426eb01b33d54e067555570d2738bc6"
+  },
+  "console/moduletools/catalogue/hash.go": {
+    "declarations": [
+      "HashFiles",
+      "plainDirectories",
+      "inventorySymlinkError",
+      "(*inventorySymlinkError).Error",
+      "inventoryRoot",
+      "inventoryPathInfo",
+      "readInventoryFile",
+      "portableRelativePath",
+      "generatedTypeScript"
+    ],
+    "selected_sha256": "b0ffd097fd7e2014c990d0d4fb2977fc42f8f36f3909c20f83a2c0643e816e7f",
+    "source_sha256": "b0ffd097fd7e2014c990d0d4fb2977fc42f8f36f3909c20f83a2c0643e816e7f"
+  },
+  "console/moduletools/catalogue/inventory.go": {
+    "declarations": [
+      "InventoryEntry",
+      "Activation",
+      "Inventory",
+      "inventoryIODiagnostic"
+    ],
+    "selected_sha256": "46abce5f570795ddfb7f3df9b2d64af800ed0c293496b346731c87fbb7087fcd",
+    "source_sha256": "3e557c38cb7402fb7be9981ad257ca8c0592e4b12bc48567ce4fcabae57167ea"
+  },
+  "console/moduletools/catalogue/inventory_test.go": {
+    "declarations": [
+      "writeInventoryFile"
+    ],
+    "selected_sha256": "7d5e39c479161bb3cfd8c3189fdbdafaf0ac59e3b711cd4a598cf4e32a85fe96",
+    "source_sha256": "0d988a944f58f4fa963b50a9afd5f7520fe6209712f4c652f5c2c24f1d3f7d5d"
+  },
+  "console/moduletools/catalogue/lock.go": {
+    "declarations": [
+      "Lock",
+      "LockPublication",
+      "LockProfile",
+      "PurgedModule",
+      "LockSource",
+      "LockedModule",
+      "ScopedNames",
+      "RetiredModule"
+    ],
+    "selected_sha256": "514ebea0aa8804c2589aea25782386eae4c672821ac2dbd62b87722c2cb6c7cf",
+    "source_sha256": "ceea527174f70032a0d287b889e287ee2dc106c6a57a496a4c567f9f4ab9f002"
+  },
+  "console/moduletools/catalogue/manifest.go": {
+    "declarations": [
+      "validateJSONValue",
+      "jsonField"
+    ],
+    "selected_sha256": "534eaae6781ad6d8f6079752a34b14054f334c535a8f9f61057dd2147fcd83ca",
+    "source_sha256": "2c56d1eff6ec8434f531b2b96cfd6e5dc5c6824509bce6d21e848d7aa867e1fb"
+  },
+  "console/moduletools/catalogue/presentation_test.go": {
+    "declarations": [
+      "presentationFixture",
+      "TestModuleListingShowsCurrentManifestMetadataAndProvenance",
+      "TestModuleListWriterKeepsProfileEvidenceAndWriterErrors",
+      "presentationFailedWriter",
+      "(presentationFailedWriter).Write"
+    ],
+    "selected_sha256": "21156d672711c57fb61dea2838aff51d8705f39793a7ee4719c81ed5ec0faf24",
+    "source_sha256": "21156d672711c57fb61dea2838aff51d8705f39793a7ee4719c81ed5ec0faf24"
+  },
+  "console/moduletools/catalogue/profile.go": {
+    "declarations": [
+      "ProfilesDirectory",
+      "ProfileSchemaVersion",
+      "MarkRequired",
+      "MarkRecommended",
+      "MarkOptional",
+      "EveryVariant",
+      "Profile",
+      "ProfileVariant",
+      "TenantLabel",
+      "ProfileModule",
+      "LabelValue",
+      "ProfilePack",
+      "Suggestion",
+      "(Profile).Suggestions"
+    ],
+    "selected_sha256": "339c69cf222e05af06c0cafd47ad049e06983af723982c851e7d29b1d77326ef",
+    "source_sha256": "1a57a822a78db52cea691737fda6d16560dc2c18a76bd8c3d503e3b75779365a"
+  },
+  "console/moduletools/catalogue/vocabulary.go": {
+    "declarations": [
+      "vocabularyRule",
+      "vocabularyException",
+      "CheckVocabulary",
+      "checkVocabulary",
+      "helpArticleFile",
+      "helpArticleFiles",
+      "markdownFence",
+      "markdownInlineCode",
+      "markdownLinkTarget",
+      "markdownAutolink",
+      "helpArticleProse",
+      "normalizeVocabulary",
+      "containsVocabularyWord",
+      "sourceProductDefaults",
+      "readVocabularyExceptions",
+      "labelRule"
+    ],
+    "selected_sha256": "dc7233132d393a167292ae425c84c4975bfe7b17acf54436c5a19d637ece4503",
+    "source_sha256": "671aa31994aa1f8019d66202e193c0596f11db14e6c00867c170d5b5b3b9be8d"
+  },
+  "console/moduletools/catalogue/vocabulary_test.go": {
+    "declarations": [
+      "TestVocabularyChecksConfiguredAndDeveloperWordsInValuesOnly",
+      "TestVocabularyExceptionIsExactReviewedAndInvalidatedByTextChanges",
+      "TestVocabularyIndustryRulesApplyOnlyToCoreCataloguesAndHelp",
+      "TestVocabularyReportsObsoleteOtherModuleIndustryException",
+      "writeVocabularyLanguage",
+      "TestVocabularyChecksHelpArticleProseButNotLinksOrCode",
+      "TestRepositoryHelpArticlesUseEverydayVocabulary",
+      "TestVocabularySourceOnlyIgnoresDeploymentLabels",
+      "TestVocabularyLabelExceptionMayGoUnusedUnderAnotherLabel"
+    ],
+    "selected_sha256": "e63a75f6719dbe87edc461552132443ef939e7825881a080ea8bd2f5b9b5bd61",
+    "source_sha256": "7c7af21d66e2e87ae145d13aa56b4841b65643afcd1287294fe55dd41e58a7b3"
+  },
+  "console/moduletools/setup/modules.go": {
+    "declarations": [
+      "ModuleOffer",
+      "ModuleCatalogue",
+      "(ModuleCatalogue).profile",
+      "Selection",
+      "(*Selection).Mark"
+    ],
+    "selected_sha256": "6c4856c2ca2142ba02cc2a0e1187bad59e416301b6b6730de4c7c53159189b3b",
+    "source_sha256": "1dc98d88c74614bfc78e2f3c6a8e87515740cfa8920b8f9acb85de63463d864a"
+  },
+  "console/moduletools/setup/presentation_test.go": {
+    "declarations": [
+      "TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks"
+    ],
+    "selected_sha256": "b5ac5bb441e0ff6ea0479261a5da96ca0f7768bc3126bf332bff6a402ee6166a",
+    "source_sha256": "b5ac5bb441e0ff6ea0479261a5da96ca0f7768bc3126bf332bff6a402ee6166a"
+  },
+  "console/moduletools/setup/wizard.go": {
+    "declarations": [
+      "Option"
+    ],
+    "selected_sha256": "cbffe4790b71e6c315e2e3a8427f8615bbc077f950e7958bf0c03ede1bc56b2f",
+    "source_sha256": "7634cb8dde3963f859606cd5bc0b282f1e8020a0faed40c51bec9b409cd1b616"
+  },
+  "console/moduletools/setup/wizard_modules.go": {
+    "declarations": [
+      "moduleChoices"
+    ],
+    "selected_sha256": "e90044b324ae7ec7ae1fb421e0e9717111b518dbf14d59a279ae291a5f6bf177",
+    "source_sha256": "fa8b717c88f1efb4cb1bf774035b5895869c8abf26660c31d24496f55a6f4212"
+  },
+  "internal/corepublication/publication.go": {
+    "declarations": [
+      "Baseline"
+    ],
+    "selected_sha256": "d001f57075c1312a6c86225f6b0d0d70ad00656b9a59ff2563ce6e62079424a0",
+    "source_sha256": "ba75ac6c842880fad1a003f57a2507f692938652e39dad10fc39ee72c7eb990c"
+  }
+}

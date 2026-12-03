@@ -1,0 +1,676 @@
+{"Time":"2026-12-03T18:21:50.36187741Z","Action":"start","Package":"github.com/gorazana/core/module"}
+{"Time":"2026-12-03T18:21:50.373397172Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest"}
+{"Time":"2026-12-03T18:21:50.373435339Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest","Output":"=== RUN   TestRangeGrammarMatchesManifest\n"}
+{"Time":"2026-12-03T18:21:50.373467197Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^1"}
+{"Time":"2026-12-03T18:21:50.373470121Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^1","Output":"=== RUN   TestRangeGrammarMatchesManifest/^1\n"}
+{"Time":"2026-12-03T18:21:50.373479245Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^1","Output":"--- PASS: TestRangeGrammarMatchesManifest/^1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.373484703Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.373488148Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/~1.2"}
+{"Time":"2026-12-03T18:21:50.37348972Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/~1.2","Output":"=== RUN   TestRangeGrammarMatchesManifest/~1.2\n"}
+{"Time":"2026-12-03T18:21:50.373492785Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/~1.2","Output":"--- PASS: TestRangeGrammarMatchesManifest/~1.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.373494718Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/~1.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.37349639Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e=1.2_\u003c2"}
+{"Time":"2026-12-03T18:21:50.373497712Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e=1.2_\u003c2","Output":"=== RUN   TestRangeGrammarMatchesManifest/\u003e=1.2_\u003c2\n"}
+{"Time":"2026-12-03T18:21:50.373500446Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e=1.2_\u003c2","Output":"--- PASS: TestRangeGrammarMatchesManifest/\u003e=1.2_\u003c2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.37350282Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e=1.2_\u003c2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.373507196Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^0.7_||_^0.8"}
+{"Time":"2026-12-03T18:21:50.373508589Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^0.7_||_^0.8","Output":"=== RUN   TestRangeGrammarMatchesManifest/^0.7_||_^0.8\n"}
+{"Time":"2026-12-03T18:21:50.373510551Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^0.7_||_^0.8","Output":"--- PASS: TestRangeGrammarMatchesManifest/^0.7_||_^0.8 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.373512114Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^0.7_||_^0.8","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.373513486Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc.1+build"}
+{"Time":"2026-12-03T18:21:50.373514678Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc.1+build","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3-rc.1+build\n"}
+{"Time":"2026-12-03T18:21:50.373586695Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc.1+build","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3-rc.1+build (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.373598032Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc.1+build","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.373600045Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/=v1.2.3"}
+{"Time":"2026-12-03T18:21:50.373614376Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/=v1.2.3","Output":"=== RUN   TestRangeGrammarMatchesManifest/=v1.2.3\n"}
+{"Time":"2026-12-03T18:21:50.373617341Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/=v1.2.3","Output":"--- PASS: TestRangeGrammarMatchesManifest/=v1.2.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.373619053Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/=v1.2.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.373620476Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e1_\u003c=2"}
+{"Time":"2026-12-03T18:21:50.373632944Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e1_\u003c=2","Output":"=== RUN   TestRangeGrammarMatchesManifest/\u003e1_\u003c=2\n"}
+{"Time":"2026-12-03T18:21:50.373659734Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e1_\u003c=2","Output":"--- PASS: TestRangeGrammarMatchesManifest/\u003e1_\u003c=2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.373661727Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e1_\u003c=2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.373689699Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_\u003e=1__\u003c2__||__=3_"}
+{"Time":"2026-12-03T18:21:50.373691331Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_\u003e=1__\u003c2__||__=3_","Output":"=== RUN   TestRangeGrammarMatchesManifest/_\u003e=1__\u003c2__||__=3_\n"}
+{"Time":"2026-12-03T18:21:50.373711732Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_\u003e=1__\u003c2__||__=3_","Output":"--- PASS: TestRangeGrammarMatchesManifest/_\u003e=1__\u003c2__||__=3_ (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.373715898Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_\u003e=1__\u003c2__||__=3_","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.373720084Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1||2"}
+{"Time":"2026-12-03T18:21:50.373732623Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1||2","Output":"=== RUN   TestRangeGrammarMatchesManifest/1||2\n"}
+{"Time":"2026-12-03T18:21:50.373758091Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1||2","Output":"--- PASS: TestRangeGrammarMatchesManifest/1||2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.373760174Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1||2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.374885664Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/=1.2.3+001"}
+{"Time":"2026-12-03T18:21:50.374897152Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/=1.2.3+001","Output":"=== RUN   TestRangeGrammarMatchesManifest/=1.2.3+001\n"}
+{"Time":"2026-12-03T18:21:50.374900727Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/=1.2.3+001","Output":"--- PASS: TestRangeGrammarMatchesManifest/=1.2.3+001 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.37490276Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/=1.2.3+001","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.374909159Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-alpha-1.0.x+build-1.02"}
+{"Time":"2026-12-03T18:21:50.374911984Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-alpha-1.0.x+build-1.02","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3-alpha-1.0.x+build-1.02\n"}
+{"Time":"2026-12-03T18:21:50.374914618Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-alpha-1.0.x+build-1.02","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3-alpha-1.0.x+build-1.02 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.37491635Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-alpha-1.0.x+build-1.02","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.374917973Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-0"}
+{"Time":"2026-12-03T18:21:50.374919255Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-0","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3-0\n"}
+{"Time":"2026-12-03T18:21:50.37493634Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-0","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3-0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.374939074Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.374941027Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3--"}
+{"Time":"2026-12-03T18:21:50.374942529Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3--","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3--\n"}
+{"Time":"2026-12-03T18:21:50.374944512Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3--","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3-- (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.374946125Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3--","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.374948388Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/99999999999999999999999999999999999999999999999999999999999999999999999999999999.2.3"}
+{"Time":"2026-12-03T18:21:50.37494985Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/99999999999999999999999999999999999999999999999999999999999999999999999999999999.2.3","Output":"=== RUN   TestRangeGrammarMatchesManifest/99999999999999999999999999999999999999999999999999999999999999999999999999999999.2.3\n"}
+{"Time":"2026-12-03T18:21:50.374952684Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/99999999999999999999999999999999999999999999999999999999999999999999999999999999.2.3","Output":"--- PASS: TestRangeGrammarMatchesManifest/99999999999999999999999999999999999999999999999999999999999999999999999999999999.2.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.374956019Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/99999999999999999999999999999999999999999999999999999999999999999999999999999999.2.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.374957882Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.99999999999999999999999999999999999999999999999999999999999999999999999999999999"}
+{"Time":"2026-12-03T18:21:50.374960787Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.99999999999999999999999999999999999999999999999999999999999999999999999999999999","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.99999999999999999999999999999999999999999999999999999999999999999999999999999999\n"}
+{"Time":"2026-12-03T18:21:50.374965984Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.99999999999999999999999999999999999999999999999999999999999999999999999999999999","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.99999999999999999999999999999999999999999999999999999999999999999999999999999999 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.374968047Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.99999999999999999999999999999999999999999999999999999999999999999999999999999999","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.37496997Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/#00"}
+{"Time":"2026-12-03T18:21:50.374971432Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/#00","Output":"=== RUN   TestRangeGrammarMatchesManifest/#00\n"}
+{"Time":"2026-12-03T18:21:50.374973636Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/#00","Output":"--- PASS: TestRangeGrammarMatchesManifest/#00 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.374975458Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/#00","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.374977161Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/____"}
+{"Time":"2026-12-03T18:21:50.374978383Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/____","Output":"=== RUN   TestRangeGrammarMatchesManifest/____\n"}
+{"Time":"2026-12-03T18:21:50.374981007Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/____","Output":"--- PASS: TestRangeGrammarMatchesManifest/____ (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.374982739Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/____","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.374985303Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/latest"}
+{"Time":"2026-12-03T18:21:50.374986865Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/latest","Output":"=== RUN   TestRangeGrammarMatchesManifest/latest\n"}
+{"Time":"2026-12-03T18:21:50.37498971Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/latest","Output":"--- PASS: TestRangeGrammarMatchesManifest/latest (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.374993155Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/latest","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.374994847Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/*"}
+{"Time":"2026-12-03T18:21:50.374996269Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/*","Output":"=== RUN   TestRangeGrammarMatchesManifest/*\n"}
+{"Time":"2026-12-03T18:21:50.374998122Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/*","Output":"--- PASS: TestRangeGrammarMatchesManifest/* (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.374999835Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/*","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.375002298Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^"}
+{"Time":"2026-12-03T18:21:50.375003771Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^","Output":"=== RUN   TestRangeGrammarMatchesManifest/^\n"}
+{"Time":"2026-12-03T18:21:50.375007176Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^","Output":"--- PASS: TestRangeGrammarMatchesManifest/^ (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.37501033Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.375012093Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_||"}
+{"Time":"2026-12-03T18:21:50.375013635Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_||","Output":"=== RUN   TestRangeGrammarMatchesManifest/1_||\n"}
+{"Time":"2026-12-03T18:21:50.375015518Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_||","Output":"--- PASS: TestRangeGrammarMatchesManifest/1_|| (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.375049649Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_||","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.375447453Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/||_1"}
+{"Time":"2026-12-03T18:21:50.375453682Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/||_1","Output":"=== RUN   TestRangeGrammarMatchesManifest/||_1\n"}
+{"Time":"2026-12-03T18:21:50.375728523Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/||_1","Output":"--- PASS: TestRangeGrammarMatchesManifest/||_1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.375754541Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/||_1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.375793199Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_|_2"}
+{"Time":"2026-12-03T18:21:50.375795613Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_|_2","Output":"=== RUN   TestRangeGrammarMatchesManifest/1_|_2\n"}
+{"Time":"2026-12-03T18:21:50.375923504Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_|_2","Output":"--- PASS: TestRangeGrammarMatchesManifest/1_|_2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.375944765Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_|_2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.375971045Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_||_||_2"}
+{"Time":"2026-12-03T18:21:50.375972917Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_||_||_2","Output":"=== RUN   TestRangeGrammarMatchesManifest/1_||_||_2\n"}
+{"Time":"2026-12-03T18:21:50.376030083Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_||_||_2","Output":"--- PASS: TestRangeGrammarMatchesManifest/1_||_||_2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376047158Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_||_||_2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376064334Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3.4"}
+{"Time":"2026-12-03T18:21:50.376066016Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3.4","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3.4\n"}
+{"Time":"2026-12-03T18:21:50.376113117Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3.4","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3.4 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376134509Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3.4","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376152565Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^01"}
+{"Time":"2026-12-03T18:21:50.376157453Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^01","Output":"=== RUN   TestRangeGrammarMatchesManifest/^01\n"}
+{"Time":"2026-12-03T18:21:50.376203321Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^01","Output":"--- PASS: TestRangeGrammarMatchesManifest/^01 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376220597Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^01","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376237853Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.02"}
+{"Time":"2026-12-03T18:21:50.376239656Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.02","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.02\n"}
+{"Time":"2026-12-03T18:21:50.37627634Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.02","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.02 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376296681Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.02","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376311753Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.03"}
+{"Time":"2026-12-03T18:21:50.376313586Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.03","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.03\n"}
+{"Time":"2026-12-03T18:21:50.376347827Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.03","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.03 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376361628Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.03","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376388998Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2-rc"}
+{"Time":"2026-12-03T18:21:50.376390871Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2-rc","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2-rc\n"}
+{"Time":"2026-12-03T18:21:50.376431642Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2-rc","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2-rc (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376446384Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2-rc","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376461757Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1-rc.1"}
+{"Time":"2026-12-03T18:21:50.37646345Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1-rc.1","Output":"=== RUN   TestRangeGrammarMatchesManifest/1-rc.1\n"}
+{"Time":"2026-12-03T18:21:50.376505743Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1-rc.1","Output":"--- PASS: TestRangeGrammarMatchesManifest/1-rc.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376520375Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1-rc.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376534436Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1+build"}
+{"Time":"2026-12-03T18:21:50.376554125Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1+build","Output":"=== RUN   TestRangeGrammarMatchesManifest/1+build\n"}
+{"Time":"2026-12-03T18:21:50.376600154Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1+build","Output":"--- PASS: TestRangeGrammarMatchesManifest/1+build (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376619102Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1+build","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376634455Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2+build"}
+{"Time":"2026-12-03T18:21:50.376636318Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2+build","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2+build\n"}
+{"Time":"2026-12-03T18:21:50.376680954Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2+build","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2+build (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376701845Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2+build","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376717349Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e=_1"}
+{"Time":"2026-12-03T18:21:50.376719051Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e=_1","Output":"=== RUN   TestRangeGrammarMatchesManifest/\u003e=_1\n"}
+{"Time":"2026-12-03T18:21:50.376753703Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e=_1","Output":"--- PASS: TestRangeGrammarMatchesManifest/\u003e=_1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376768715Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/\u003e=_1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376797759Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^_v1"}
+{"Time":"2026-12-03T18:21:50.376799681Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^_v1","Output":"=== RUN   TestRangeGrammarMatchesManifest/^_v1\n"}
+{"Time":"2026-12-03T18:21:50.376836376Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^_v1","Output":"--- PASS: TestRangeGrammarMatchesManifest/^_v1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376850127Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/^_v1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376864849Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1,2"}
+{"Time":"2026-12-03T18:21:50.376866321Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1,2","Output":"=== RUN   TestRangeGrammarMatchesManifest/1,2\n"}
+{"Time":"2026-12-03T18:21:50.376906491Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1,2","Output":"--- PASS: TestRangeGrammarMatchesManifest/1,2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376920782Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1,2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.376935164Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/!=1"}
+{"Time":"2026-12-03T18:21:50.376936786Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/!=1","Output":"=== RUN   TestRangeGrammarMatchesManifest/!=1\n"}
+{"Time":"2026-12-03T18:21:50.376969595Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/!=1","Output":"--- PASS: TestRangeGrammarMatchesManifest/!=1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.376983606Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/!=1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.377014152Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/==1"}
+{"Time":"2026-12-03T18:21:50.377019049Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/==1","Output":"=== RUN   TestRangeGrammarMatchesManifest/==1\n"}
+{"Time":"2026-12-03T18:21:50.377056925Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/==1","Output":"--- PASS: TestRangeGrammarMatchesManifest/==1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377071487Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/==1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.37708693Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/vv1"}
+{"Time":"2026-12-03T18:21:50.377089254Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/vv1","Output":"=== RUN   TestRangeGrammarMatchesManifest/vv1\n"}
+{"Time":"2026-12-03T18:21:50.377129394Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/vv1","Output":"--- PASS: TestRangeGrammarMatchesManifest/vv1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377137616Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/vv1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.377151457Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/V1"}
+{"Time":"2026-12-03T18:21:50.377152999Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/V1","Output":"=== RUN   TestRangeGrammarMatchesManifest/V1\n"}
+{"Time":"2026-12-03T18:21:50.377180149Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/V1","Output":"--- PASS: TestRangeGrammarMatchesManifest/V1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377194531Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/V1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.377212928Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/-1"}
+{"Time":"2026-12-03T18:21:50.377215272Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/-1","Output":"=== RUN   TestRangeGrammarMatchesManifest/-1\n"}
+{"Time":"2026-12-03T18:21:50.377250464Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/-1","Output":"--- PASS: TestRangeGrammarMatchesManifest/-1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377264395Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/-1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.37728127Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-01"}
+{"Time":"2026-12-03T18:21:50.377283083Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-01","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3-01\n"}
+{"Time":"2026-12-03T18:21:50.377329132Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-01","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3-01 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377344395Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-01","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.377362011Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-"}
+{"Time":"2026-12-03T18:21:50.377363683Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3-\n"}
+{"Time":"2026-12-03T18:21:50.377399907Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3- (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377422621Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.377440508Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+"}
+{"Time":"2026-12-03T18:21:50.377442391Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3+\n"}
+{"Time":"2026-12-03T18:21:50.377479857Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3+ (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377493768Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.3775152Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc..1"}
+{"Time":"2026-12-03T18:21:50.377516992Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc..1","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3-rc..1\n"}
+{"Time":"2026-12-03T18:21:50.377574738Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc..1","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3-rc..1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377590101Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc..1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.377614358Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+build..1"}
+{"Time":"2026-12-03T18:21:50.3776161Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+build..1","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3+build..1\n"}
+{"Time":"2026-12-03T18:21:50.377655379Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+build..1","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3+build..1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377669179Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+build..1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.377685263Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+one+two"}
+{"Time":"2026-12-03T18:21:50.377686776Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+one+two","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3+one+two\n"}
+{"Time":"2026-12-03T18:21:50.377734647Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+one+two","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3+one+two (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377749139Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+one+two","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.377764211Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc_1"}
+{"Time":"2026-12-03T18:21:50.377765693Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc_1","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3-rc_1\n"}
+{"Time":"2026-12-03T18:21:50.377801317Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc_1","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3-rc_1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377815067Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3-rc_1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.37783674Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+build_1"}
+{"Time":"2026-12-03T18:21:50.377838432Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+build_1","Output":"=== RUN   TestRangeGrammarMatchesManifest/1.2.3+build_1\n"}
+{"Time":"2026-12-03T18:21:50.377873875Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+build_1","Output":"--- PASS: TestRangeGrammarMatchesManifest/1.2.3+build_1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377887205Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1.2.3+build_1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.377907235Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_1"}
+{"Time":"2026-12-03T18:21:50.377909047Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_1","Output":"=== RUN   TestRangeGrammarMatchesManifest/_1\n"}
+{"Time":"2026-12-03T18:21:50.377943138Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_1","Output":"--- PASS: TestRangeGrammarMatchesManifest/_1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.377957139Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.377975427Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_\u003c2"}
+{"Time":"2026-12-03T18:21:50.377977189Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_\u003c2","Output":"=== RUN   TestRangeGrammarMatchesManifest/1_\u003c2\n"}
+{"Time":"2026-12-03T18:21:50.378018381Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_\u003c2","Output":"--- PASS: TestRangeGrammarMatchesManifest/1_\u003c2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.37803803Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_\u003c2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378054054Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_1#01"}
+{"Time":"2026-12-03T18:21:50.378055706Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_1#01","Output":"=== RUN   TestRangeGrammarMatchesManifest/_1#01\n"}
+{"Time":"2026-12-03T18:21:50.378092551Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_1#01","Output":"--- PASS: TestRangeGrammarMatchesManifest/_1#01 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.378113973Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/_1#01","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378130318Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_\u003c2#01"}
+{"Time":"2026-12-03T18:21:50.37813196Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_\u003c2#01","Output":"=== RUN   TestRangeGrammarMatchesManifest/1_\u003c2#01\n"}
+{"Time":"2026-12-03T18:21:50.378260702Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_\u003c2#01","Output":"--- PASS: TestRangeGrammarMatchesManifest/1_\u003c2#01 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.378877223Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1_\u003c2#01","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378898645Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1\\x00"}
+{"Time":"2026-12-03T18:21:50.378901489Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1\\x00","Output":"=== RUN   TestRangeGrammarMatchesManifest/1\\x00\n"}
+{"Time":"2026-12-03T18:21:50.378912035Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1\\x00","Output":"--- PASS: TestRangeGrammarMatchesManifest/1\\x00 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.378914418Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1\\x00","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378917343Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1�"}
+{"Time":"2026-12-03T18:21:50.378918845Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1�","Output":"=== RUN   TestRangeGrammarMatchesManifest/1�\n"}
+{"Time":"2026-12-03T18:21:50.378921198Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1�","Output":"--- PASS: TestRangeGrammarMatchesManifest/1� (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.378922831Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/1�","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378924573Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/１"}
+{"Time":"2026-12-03T18:21:50.378926005Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/１","Output":"=== RUN   TestRangeGrammarMatchesManifest/１\n"}
+{"Time":"2026-12-03T18:21:50.378928379Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/１","Output":"--- PASS: TestRangeGrammarMatchesManifest/１ (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.378929871Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest/１","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378931874Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest","Output":"--- PASS: TestRangeGrammarMatchesManifest (0.01s)\n"}
+{"Time":"2026-12-03T18:21:50.378933597Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeGrammarMatchesManifest","Elapsed":0.01}
+{"Time":"2026-12-03T18:21:50.378936842Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics"}
+{"Time":"2026-12-03T18:21:50.378938494Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics","Output":"=== RUN   TestRangePackageSemantics\n"}
+{"Time":"2026-12-03T18:21:50.378940617Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1/1.0.0"}
+{"Time":"2026-12-03T18:21:50.378941999Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1/1.0.0","Output":"=== RUN   TestRangePackageSemantics/1/1.0.0\n"}
+{"Time":"2026-12-03T18:21:50.378943902Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1/1.0.0","Output":"--- PASS: TestRangePackageSemantics/1/1.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.378945535Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1/1.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378949651Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1/1.0.1"}
+{"Time":"2026-12-03T18:21:50.378951103Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1/1.0.1","Output":"=== RUN   TestRangePackageSemantics/1/1.0.1\n"}
+{"Time":"2026-12-03T18:21:50.378953106Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1/1.0.1","Output":"--- PASS: TestRangePackageSemantics/1/1.0.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.378954708Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1/1.0.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378956321Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1.2/1.2.0"}
+{"Time":"2026-12-03T18:21:50.378960487Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1.2/1.2.0","Output":"=== RUN   TestRangePackageSemantics/1.2/1.2.0\n"}
+{"Time":"2026-12-03T18:21:50.37896265Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1.2/1.2.0","Output":"--- PASS: TestRangePackageSemantics/1.2/1.2.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.378964303Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1.2/1.2.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378965795Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1.2/1.2.1"}
+{"Time":"2026-12-03T18:21:50.378967207Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1.2/1.2.1","Output":"=== RUN   TestRangePackageSemantics/1.2/1.2.1\n"}
+{"Time":"2026-12-03T18:21:50.378968829Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1.2/1.2.1","Output":"--- PASS: TestRangePackageSemantics/1.2/1.2.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.378970312Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/1.2/1.2.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378971804Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=1.2.3/1.2.3"}
+{"Time":"2026-12-03T18:21:50.378973176Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=1.2.3/1.2.3","Output":"=== RUN   TestRangePackageSemantics/=1.2.3/1.2.3\n"}
+{"Time":"2026-12-03T18:21:50.378975229Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=1.2.3/1.2.3","Output":"--- PASS: TestRangePackageSemantics/=1.2.3/1.2.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.378976811Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=1.2.3/1.2.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378978223Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=1.2.3/1.2.4"}
+{"Time":"2026-12-03T18:21:50.378979565Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=1.2.3/1.2.4","Output":"=== RUN   TestRangePackageSemantics/=1.2.3/1.2.4\n"}
+{"Time":"2026-12-03T18:21:50.378981358Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=1.2.3/1.2.4","Output":"--- PASS: TestRangePackageSemantics/=1.2.3/1.2.4 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.37898292Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=1.2.3/1.2.4","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378987658Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.2.3"}
+{"Time":"2026-12-03T18:21:50.37898914Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.2.3","Output":"=== RUN   TestRangePackageSemantics/\u003e=1.2.3/1.2.3\n"}
+{"Time":"2026-12-03T18:21:50.378991774Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.2.3","Output":"--- PASS: TestRangePackageSemantics/\u003e=1.2.3/1.2.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.378993867Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.2.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.378995309Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.2.2"}
+{"Time":"2026-12-03T18:21:50.378996741Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.2.2","Output":"=== RUN   TestRangePackageSemantics/\u003e=1.2.3/1.2.2\n"}
+{"Time":"2026-12-03T18:21:50.378998604Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.2.2","Output":"--- PASS: TestRangePackageSemantics/\u003e=1.2.3/1.2.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379010492Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.2.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379012074Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3/1.2.3"}
+{"Time":"2026-12-03T18:21:50.379015249Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3/1.2.3","Output":"=== RUN   TestRangePackageSemantics/\u003e1.2.3/1.2.3\n"}
+{"Time":"2026-12-03T18:21:50.379017142Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3/1.2.3","Output":"--- PASS: TestRangePackageSemantics/\u003e1.2.3/1.2.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379018824Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3/1.2.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379020266Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3/1.2.4"}
+{"Time":"2026-12-03T18:21:50.379021598Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3/1.2.4","Output":"=== RUN   TestRangePackageSemantics/\u003e1.2.3/1.2.4\n"}
+{"Time":"2026-12-03T18:21:50.379023481Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3/1.2.4","Output":"--- PASS: TestRangePackageSemantics/\u003e1.2.3/1.2.4 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379025194Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3/1.2.4","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379026736Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c=1.2.3/1.2.3"}
+{"Time":"2026-12-03T18:21:50.379028118Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c=1.2.3/1.2.3","Output":"=== RUN   TestRangePackageSemantics/\u003c=1.2.3/1.2.3\n"}
+{"Time":"2026-12-03T18:21:50.379029941Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c=1.2.3/1.2.3","Output":"--- PASS: TestRangePackageSemantics/\u003c=1.2.3/1.2.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379031523Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c=1.2.3/1.2.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379032955Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c=1.2.3/1.2.4"}
+{"Time":"2026-12-03T18:21:50.379034307Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c=1.2.3/1.2.4","Output":"=== RUN   TestRangePackageSemantics/\u003c=1.2.3/1.2.4\n"}
+{"Time":"2026-12-03T18:21:50.37903614Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c=1.2.3/1.2.4","Output":"--- PASS: TestRangePackageSemantics/\u003c=1.2.3/1.2.4 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379037762Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c=1.2.3/1.2.4","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379039184Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c1.2.3/1.2.3"}
+{"Time":"2026-12-03T18:21:50.379040587Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c1.2.3/1.2.3","Output":"=== RUN   TestRangePackageSemantics/\u003c1.2.3/1.2.3\n"}
+{"Time":"2026-12-03T18:21:50.379042399Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c1.2.3/1.2.3","Output":"--- PASS: TestRangePackageSemantics/\u003c1.2.3/1.2.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379045534Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c1.2.3/1.2.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379046976Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c1.2.3/1.2.2"}
+{"Time":"2026-12-03T18:21:50.379048318Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c1.2.3/1.2.2","Output":"=== RUN   TestRangePackageSemantics/\u003c1.2.3/1.2.2\n"}
+{"Time":"2026-12-03T18:21:50.379050041Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c1.2.3/1.2.2","Output":"--- PASS: TestRangePackageSemantics/\u003c1.2.3/1.2.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379051553Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003c1.2.3/1.2.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379052945Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.2.2"}
+{"Time":"2026-12-03T18:21:50.379054287Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.2.2","Output":"=== RUN   TestRangePackageSemantics/^1.2.3/1.2.2\n"}
+{"Time":"2026-12-03T18:21:50.37905609Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.2.2","Output":"--- PASS: TestRangePackageSemantics/^1.2.3/1.2.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379057702Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.2.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379060937Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.2.3"}
+{"Time":"2026-12-03T18:21:50.379062659Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.2.3","Output":"=== RUN   TestRangePackageSemantics/^1.2.3/1.2.3\n"}
+{"Time":"2026-12-03T18:21:50.379064432Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.2.3","Output":"--- PASS: TestRangePackageSemantics/^1.2.3/1.2.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379065994Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.2.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379067557Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.9.9"}
+{"Time":"2026-12-03T18:21:50.379068889Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.9.9","Output":"=== RUN   TestRangePackageSemantics/^1.2.3/1.9.9\n"}
+{"Time":"2026-12-03T18:21:50.379070962Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.9.9","Output":"--- PASS: TestRangePackageSemantics/^1.2.3/1.9.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379072604Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/1.9.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379075028Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/2.0.0"}
+{"Time":"2026-12-03T18:21:50.3790766Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/2.0.0","Output":"=== RUN   TestRangePackageSemantics/^1.2.3/2.0.0\n"}
+{"Time":"2026-12-03T18:21:50.379078373Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/2.0.0","Output":"--- PASS: TestRangePackageSemantics/^1.2.3/2.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379079905Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3/2.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379082639Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.7.9"}
+{"Time":"2026-12-03T18:21:50.379084152Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.7.9","Output":"=== RUN   TestRangePackageSemantics/^0.8.0/0.7.9\n"}
+{"Time":"2026-12-03T18:21:50.379087426Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.7.9","Output":"--- PASS: TestRangePackageSemantics/^0.8.0/0.7.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379089219Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.7.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379090671Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.8.9"}
+{"Time":"2026-12-03T18:21:50.379092113Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.8.9","Output":"=== RUN   TestRangePackageSemantics/^0.8.0/0.8.9\n"}
+{"Time":"2026-12-03T18:21:50.379093836Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.8.9","Output":"--- PASS: TestRangePackageSemantics/^0.8.0/0.8.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379095448Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.8.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379098763Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.9.0"}
+{"Time":"2026-12-03T18:21:50.379100246Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.9.0","Output":"=== RUN   TestRangePackageSemantics/^0.8.0/0.9.0\n"}
+{"Time":"2026-12-03T18:21:50.379102108Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.9.0","Output":"--- PASS: TestRangePackageSemantics/^0.8.0/0.9.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379103861Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.8.0/0.9.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379105173Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.2"}
+{"Time":"2026-12-03T18:21:50.379106605Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.2","Output":"=== RUN   TestRangePackageSemantics/^0.0.3/0.0.2\n"}
+{"Time":"2026-12-03T18:21:50.379108328Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.2","Output":"--- PASS: TestRangePackageSemantics/^0.0.3/0.0.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.37910994Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379111412Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.3"}
+{"Time":"2026-12-03T18:21:50.379112824Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.3","Output":"=== RUN   TestRangePackageSemantics/^0.0.3/0.0.3\n"}
+{"Time":"2026-12-03T18:21:50.379116189Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.3","Output":"--- PASS: TestRangePackageSemantics/^0.0.3/0.0.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379118102Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379119464Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.4"}
+{"Time":"2026-12-03T18:21:50.379121047Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.4","Output":"=== RUN   TestRangePackageSemantics/^0.0.3/0.0.4\n"}
+{"Time":"2026-12-03T18:21:50.379122799Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.4","Output":"--- PASS: TestRangePackageSemantics/^0.0.3/0.0.4 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379126004Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.3/0.0.4","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379127626Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/0.0.0"}
+{"Time":"2026-12-03T18:21:50.379129399Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/0.0.0","Output":"=== RUN   TestRangePackageSemantics/^0/0.0.0\n"}
+{"Time":"2026-12-03T18:21:50.379131202Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/0.0.0","Output":"--- PASS: TestRangePackageSemantics/^0/0.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379134367Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/0.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379137211Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/0.9.9"}
+{"Time":"2026-12-03T18:21:50.379138793Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/0.9.9","Output":"=== RUN   TestRangePackageSemantics/^0/0.9.9\n"}
+{"Time":"2026-12-03T18:21:50.379140506Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/0.9.9","Output":"--- PASS: TestRangePackageSemantics/^0/0.9.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379142058Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/0.9.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.37914358Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/1.0.0"}
+{"Time":"2026-12-03T18:21:50.379145103Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/1.0.0","Output":"=== RUN   TestRangePackageSemantics/^0/1.0.0\n"}
+{"Time":"2026-12-03T18:21:50.379146875Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/1.0.0","Output":"--- PASS: TestRangePackageSemantics/^0/1.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379148438Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0/1.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.37915011Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0/0.0.9"}
+{"Time":"2026-12-03T18:21:50.379151462Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0/0.0.9","Output":"=== RUN   TestRangePackageSemantics/^0.0/0.0.9\n"}
+{"Time":"2026-12-03T18:21:50.379153205Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0/0.0.9","Output":"--- PASS: TestRangePackageSemantics/^0.0/0.0.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379154827Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0/0.0.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.37915689Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0/0.1.0"}
+{"Time":"2026-12-03T18:21:50.379158352Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0/0.1.0","Output":"=== RUN   TestRangePackageSemantics/^0.0/0.1.0\n"}
+{"Time":"2026-12-03T18:21:50.379160145Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0/0.1.0","Output":"--- PASS: TestRangePackageSemantics/^0.0/0.1.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379161667Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0/0.1.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379164261Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.0/0.0.0"}
+{"Time":"2026-12-03T18:21:50.379165693Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.0/0.0.0","Output":"=== RUN   TestRangePackageSemantics/^0.0.0/0.0.0\n"}
+{"Time":"2026-12-03T18:21:50.379168688Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.0/0.0.0","Output":"--- PASS: TestRangePackageSemantics/^0.0.0/0.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379170601Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.0/0.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379172904Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.0/0.0.1"}
+{"Time":"2026-12-03T18:21:50.379174266Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.0/0.0.1","Output":"=== RUN   TestRangePackageSemantics/^0.0.0/0.0.1\n"}
+{"Time":"2026-12-03T18:21:50.379179704Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.0/0.0.1","Output":"--- PASS: TestRangePackageSemantics/^0.0.0/0.0.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379181537Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^0.0.0/0.0.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379212032Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/1.0.0"}
+{"Time":"2026-12-03T18:21:50.379213945Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/1.0.0","Output":"=== RUN   TestRangePackageSemantics/~1/1.0.0\n"}
+{"Time":"2026-12-03T18:21:50.379215768Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/1.0.0","Output":"--- PASS: TestRangePackageSemantics/~1/1.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.37921734Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/1.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379218993Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/1.9.9"}
+{"Time":"2026-12-03T18:21:50.379220225Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/1.9.9","Output":"=== RUN   TestRangePackageSemantics/~1/1.9.9\n"}
+{"Time":"2026-12-03T18:21:50.379222909Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/1.9.9","Output":"--- PASS: TestRangePackageSemantics/~1/1.9.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379224691Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/1.9.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379226294Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/2.0.0"}
+{"Time":"2026-12-03T18:21:50.379227626Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/2.0.0","Output":"=== RUN   TestRangePackageSemantics/~1/2.0.0\n"}
+{"Time":"2026-12-03T18:21:50.37923037Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/2.0.0","Output":"--- PASS: TestRangePackageSemantics/~1/2.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379232183Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1/2.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379236409Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2/1.2.9"}
+{"Time":"2026-12-03T18:21:50.379238332Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2/1.2.9","Output":"=== RUN   TestRangePackageSemantics/~1.2/1.2.9\n"}
+{"Time":"2026-12-03T18:21:50.379241146Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2/1.2.9","Output":"--- PASS: TestRangePackageSemantics/~1.2/1.2.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379242929Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2/1.2.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.37925756Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2/1.3.0"}
+{"Time":"2026-12-03T18:21:50.379271982Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2/1.3.0","Output":"=== RUN   TestRangePackageSemantics/~1.2/1.3.0\n"}
+{"Time":"2026-12-03T18:21:50.379274896Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2/1.3.0","Output":"--- PASS: TestRangePackageSemantics/~1.2/1.3.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379276469Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2/1.3.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379284841Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2.3/1.2.2"}
+{"Time":"2026-12-03T18:21:50.379287265Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2.3/1.2.2","Output":"=== RUN   TestRangePackageSemantics/~1.2.3/1.2.2\n"}
+{"Time":"2026-12-03T18:21:50.379291591Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2.3/1.2.2","Output":"--- PASS: TestRangePackageSemantics/~1.2.3/1.2.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379294876Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2.3/1.2.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379388726Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2.3/1.2.9"}
+{"Time":"2026-12-03T18:21:50.379392121Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2.3/1.2.9","Output":"=== RUN   TestRangePackageSemantics/~1.2.3/1.2.9\n"}
+{"Time":"2026-12-03T18:21:50.379394925Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2.3/1.2.9","Output":"--- PASS: TestRangePackageSemantics/~1.2.3/1.2.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379396748Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/~1.2.3/1.2.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379398481Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2/1.2.0"}
+{"Time":"2026-12-03T18:21:50.379400243Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2/1.2.0","Output":"=== RUN   TestRangePackageSemantics/\u003e=1.2_\u003c2/1.2.0\n"}
+{"Time":"2026-12-03T18:21:50.379403408Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2/1.2.0","Output":"--- PASS: TestRangePackageSemantics/\u003e=1.2_\u003c2/1.2.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379405651Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2/1.2.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379408536Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2/2.0.0"}
+{"Time":"2026-12-03T18:21:50.379409988Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2/2.0.0","Output":"=== RUN   TestRangePackageSemantics/\u003e=1.2_\u003c2/2.0.0\n"}
+{"Time":"2026-12-03T18:21:50.379411831Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2/2.0.0","Output":"--- PASS: TestRangePackageSemantics/\u003e=1.2_\u003c2/2.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379413323Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2/2.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379414885Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/3.0.0"}
+{"Time":"2026-12-03T18:21:50.379419512Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/3.0.0","Output":"=== RUN   TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/3.0.0\n"}
+{"Time":"2026-12-03T18:21:50.379422637Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/3.0.0","Output":"--- PASS: TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/3.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.37942446Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/3.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379426032Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/2.5.0"}
+{"Time":"2026-12-03T18:21:50.379427624Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/2.5.0","Output":"=== RUN   TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/2.5.0\n"}
+{"Time":"2026-12-03T18:21:50.379429577Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/2.5.0","Output":"--- PASS: TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/2.5.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.37943124Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2_\u003c2_||_=3/2.5.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379433193Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/_\u003e=v1.2.0+build.02__\u003c2_||_=3_/1.8.0"}
+{"Time":"2026-12-03T18:21:50.379434595Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/_\u003e=v1.2.0+build.02__\u003c2_||_=3_/1.8.0","Output":"=== RUN   TestRangePackageSemantics/_\u003e=v1.2.0+build.02__\u003c2_||_=3_/1.8.0\n"}
+{"Time":"2026-12-03T18:21:50.379437449Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/_\u003e=v1.2.0+build.02__\u003c2_||_=3_/1.8.0","Output":"--- PASS: TestRangePackageSemantics/_\u003e=v1.2.0+build.02__\u003c2_||_=3_/1.8.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379439222Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/_\u003e=v1.2.0+build.02__\u003c2_||_=3_/1.8.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379440774Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.3.0-rc.1"}
+{"Time":"2026-12-03T18:21:50.379442056Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.3.0-rc.1","Output":"=== RUN   TestRangePackageSemantics/\u003e=1.2.3/1.3.0-rc.1\n"}
+{"Time":"2026-12-03T18:21:50.379446583Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.3.0-rc.1","Output":"--- PASS: TestRangePackageSemantics/\u003e=1.2.3/1.3.0-rc.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379449176Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3/1.3.0-rc.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379483127Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.3-rc.2"}
+{"Time":"2026-12-03T18:21:50.37948492Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.3-rc.2","Output":"=== RUN   TestRangePackageSemantics/^1.2.3-rc.1/1.2.3-rc.2\n"}
+{"Time":"2026-12-03T18:21:50.379487043Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.3-rc.2","Output":"--- PASS: TestRangePackageSemantics/^1.2.3-rc.1/1.2.3-rc.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379489647Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.3-rc.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379506172Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.4-rc.1"}
+{"Time":"2026-12-03T18:21:50.379508475Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.4-rc.1","Output":"=== RUN   TestRangePackageSemantics/^1.2.3-rc.1/1.2.4-rc.1\n"}
+{"Time":"2026-12-03T18:21:50.379523808Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.4-rc.1","Output":"--- PASS: TestRangePackageSemantics/^1.2.3-rc.1/1.2.4-rc.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379526452Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.4-rc.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379575505Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.3"}
+{"Time":"2026-12-03T18:21:50.379577979Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.3","Output":"=== RUN   TestRangePackageSemantics/^1.2.3-rc.1/1.2.3\n"}
+{"Time":"2026-12-03T18:21:50.379580082Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.3","Output":"--- PASS: TestRangePackageSemantics/^1.2.3-rc.1/1.2.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379589045Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.2.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379591649Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.3.0"}
+{"Time":"2026-12-03T18:21:50.379593191Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.3.0","Output":"=== RUN   TestRangePackageSemantics/^1.2.3-rc.1/1.3.0\n"}
+{"Time":"2026-12-03T18:21:50.379610127Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.3.0","Output":"--- PASS: TestRangePackageSemantics/^1.2.3-rc.1/1.3.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379613872Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/^1.2.3-rc.1/1.3.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.37963234Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3-alpha.2_\u003c1.2.3/1.2.3-alpha.10"}
+{"Time":"2026-12-03T18:21:50.379634243Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3-alpha.2_\u003c1.2.3/1.2.3-alpha.10","Output":"=== RUN   TestRangePackageSemantics/\u003e=1.2.3-alpha.2_\u003c1.2.3/1.2.3-alpha.10\n"}
+{"Time":"2026-12-03T18:21:50.379660462Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3-alpha.2_\u003c1.2.3/1.2.3-alpha.10","Output":"--- PASS: TestRangePackageSemantics/\u003e=1.2.3-alpha.2_\u003c1.2.3/1.2.3-alpha.10 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379662525Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3-alpha.2_\u003c1.2.3/1.2.3-alpha.10","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379666921Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3-alpha.10_\u003c1.2.3/1.2.3-alpha.2"}
+{"Time":"2026-12-03T18:21:50.379668544Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3-alpha.10_\u003c1.2.3/1.2.3-alpha.2","Output":"=== RUN   TestRangePackageSemantics/\u003e=1.2.3-alpha.10_\u003c1.2.3/1.2.3-alpha.2\n"}
+{"Time":"2026-12-03T18:21:50.379687342Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3-alpha.10_\u003c1.2.3/1.2.3-alpha.2","Output":"--- PASS: TestRangePackageSemantics/\u003e=1.2.3-alpha.10_\u003c1.2.3/1.2.3-alpha.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379690316Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1.2.3-alpha.10_\u003c1.2.3/1.2.3-alpha.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.37970617Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3-rc.2_\u003c1.2.3/1.2.3-rc.1"}
+{"Time":"2026-12-03T18:21:50.379707732Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3-rc.2_\u003c1.2.3/1.2.3-rc.1","Output":"=== RUN   TestRangePackageSemantics/\u003e1.2.3-rc.2_\u003c1.2.3/1.2.3-rc.1\n"}
+{"Time":"2026-12-03T18:21:50.379720992Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3-rc.2_\u003c1.2.3/1.2.3-rc.1","Output":"--- PASS: TestRangePackageSemantics/\u003e1.2.3-rc.2_\u003c1.2.3/1.2.3-rc.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379723977Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e1.2.3-rc.2_\u003c1.2.3/1.2.3-rc.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379749074Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/1.5.0-rc.1"}
+{"Time":"2026-12-03T18:21:50.379751167Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/1.5.0-rc.1","Output":"=== RUN   TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/1.5.0-rc.1\n"}
+{"Time":"2026-12-03T18:21:50.379754102Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/1.5.0-rc.1","Output":"--- PASS: TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/1.5.0-rc.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379768153Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/1.5.0-rc.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379781953Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/2.0.0-rc.1"}
+{"Time":"2026-12-03T18:21:50.379783566Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/2.0.0-rc.1","Output":"=== RUN   TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/2.0.0-rc.1\n"}
+{"Time":"2026-12-03T18:21:50.379798107Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/2.0.0-rc.1","Output":"--- PASS: TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/2.0.0-rc.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379800641Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/\u003e=1_||_=2.0.0-rc.1/2.0.0-rc.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379826119Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=v1.2.3-rc.1+build.02/1.2.3-rc.1"}
+{"Time":"2026-12-03T18:21:50.379829514Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=v1.2.3-rc.1+build.02/1.2.3-rc.1","Output":"=== RUN   TestRangePackageSemantics/=v1.2.3-rc.1+build.02/1.2.3-rc.1\n"}
+{"Time":"2026-12-03T18:21:50.379833991Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=v1.2.3-rc.1+build.02/1.2.3-rc.1","Output":"--- PASS: TestRangePackageSemantics/=v1.2.3-rc.1+build.02/1.2.3-rc.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379885738Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics/=v1.2.3-rc.1+build.02/1.2.3-rc.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379888312Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics","Output":"--- PASS: TestRangePackageSemantics (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379889874Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePackageSemantics","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379892488Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics"}
+{"Time":"2026-12-03T18:21:50.379896624Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics","Output":"=== RUN   TestRangeAPISemantics\n"}
+{"Time":"2026-12-03T18:21:50.379898467Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/1.0"}
+{"Time":"2026-12-03T18:21:50.379900019Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/1.0","Output":"=== RUN   TestRangeAPISemantics/^1/1.0\n"}
+{"Time":"2026-12-03T18:21:50.379902002Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/1.0","Output":"--- PASS: TestRangeAPISemantics/^1/1.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379903615Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/1.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379905998Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/1.9"}
+{"Time":"2026-12-03T18:21:50.37990736Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/1.9","Output":"=== RUN   TestRangeAPISemantics/^1/1.9\n"}
+{"Time":"2026-12-03T18:21:50.379909674Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/1.9","Output":"--- PASS: TestRangeAPISemantics/^1/1.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379911126Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/1.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379913229Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/2.0"}
+{"Time":"2026-12-03T18:21:50.379914601Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/2.0","Output":"=== RUN   TestRangeAPISemantics/^1/2.0\n"}
+{"Time":"2026-12-03T18:21:50.37993359Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/2.0","Output":"--- PASS: TestRangeAPISemantics/^1/2.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379935953Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1/2.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379953249Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=1.2_\u003c2/1.2"}
+{"Time":"2026-12-03T18:21:50.379954821Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=1.2_\u003c2/1.2","Output":"=== RUN   TestRangeAPISemantics/\u003e=1.2_\u003c2/1.2\n"}
+{"Time":"2026-12-03T18:21:50.379968011Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=1.2_\u003c2/1.2","Output":"--- PASS: TestRangeAPISemantics/\u003e=1.2_\u003c2/1.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379971636Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=1.2_\u003c2/1.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.379993609Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=1.2_\u003c2/1.1"}
+{"Time":"2026-12-03T18:21:50.379995272Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=1.2_\u003c2/1.1","Output":"=== RUN   TestRangeAPISemantics/\u003e=1.2_\u003c2/1.1\n"}
+{"Time":"2026-12-03T18:21:50.379998066Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=1.2_\u003c2/1.1","Output":"--- PASS: TestRangeAPISemantics/\u003e=1.2_\u003c2/1.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.379999818Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=1.2_\u003c2/1.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380041461Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1.2/1.2"}
+{"Time":"2026-12-03T18:21:50.380043113Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1.2/1.2","Output":"=== RUN   TestRangeAPISemantics/~1.2/1.2\n"}
+{"Time":"2026-12-03T18:21:50.380046869Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1.2/1.2","Output":"--- PASS: TestRangeAPISemantics/~1.2/1.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380048751Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1.2/1.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380051245Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1.2/1.3"}
+{"Time":"2026-12-03T18:21:50.380052517Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1.2/1.3","Output":"=== RUN   TestRangeAPISemantics/~1.2/1.3\n"}
+{"Time":"2026-12-03T18:21:50.380054891Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1.2/1.3","Output":"--- PASS: TestRangeAPISemantics/~1.2/1.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380056633Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1.2/1.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380058847Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/=1.2/1.2"}
+{"Time":"2026-12-03T18:21:50.380060399Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/=1.2/1.2","Output":"=== RUN   TestRangeAPISemantics/=1.2/1.2\n"}
+{"Time":"2026-12-03T18:21:50.380062812Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/=1.2/1.2","Output":"--- PASS: TestRangeAPISemantics/=1.2/1.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380064435Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/=1.2/1.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380083273Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e1.2/1.2"}
+{"Time":"2026-12-03T18:21:50.380084905Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e1.2/1.2","Output":"=== RUN   TestRangeAPISemantics/\u003e1.2/1.2\n"}
+{"Time":"2026-12-03T18:21:50.380086748Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e1.2/1.2","Output":"--- PASS: TestRangeAPISemantics/\u003e1.2/1.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.38008826Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e1.2/1.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380090514Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.3"}
+{"Time":"2026-12-03T18:21:50.380092176Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.3","Output":"=== RUN   TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.3\n"}
+{"Time":"2026-12-03T18:21:50.380094199Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.3","Output":"--- PASS: TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380096092Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380110594Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.2"}
+{"Time":"2026-12-03T18:21:50.380112086Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.2","Output":"=== RUN   TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.2\n"}
+{"Time":"2026-12-03T18:21:50.380125726Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.2","Output":"--- PASS: TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380129933Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1_||_\u003e=2.3_\u003c3/2.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380145045Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.1"}
+{"Time":"2026-12-03T18:21:50.380146357Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.1","Output":"=== RUN   TestRangeAPISemantics/^0.1/0.1\n"}
+{"Time":"2026-12-03T18:21:50.380159937Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.1","Output":"--- PASS: TestRangeAPISemantics/^0.1/0.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380171705Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380185676Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.9"}
+{"Time":"2026-12-03T18:21:50.380187088Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.9","Output":"=== RUN   TestRangeAPISemantics/^0.1/0.9\n"}
+{"Time":"2026-12-03T18:21:50.380200668Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.9","Output":"--- PASS: TestRangeAPISemantics/^0.1/0.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380204003Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380222651Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.0"}
+{"Time":"2026-12-03T18:21:50.380224073Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.0","Output":"=== RUN   TestRangeAPISemantics/^0.1/0.0\n"}
+{"Time":"2026-12-03T18:21:50.380236902Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.0","Output":"--- PASS: TestRangeAPISemantics/^0.1/0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380240718Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380257773Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/1.0"}
+{"Time":"2026-12-03T18:21:50.380259085Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/1.0","Output":"=== RUN   TestRangeAPISemantics/^0.1/1.0\n"}
+{"Time":"2026-12-03T18:21:50.380272125Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/1.0","Output":"--- PASS: TestRangeAPISemantics/^0.1/1.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.38027584Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.1/1.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380290923Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0/0.9"}
+{"Time":"2026-12-03T18:21:50.380292315Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0/0.9","Output":"=== RUN   TestRangeAPISemantics/^0.0/0.9\n"}
+{"Time":"2026-12-03T18:21:50.380305294Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0/0.9","Output":"--- PASS: TestRangeAPISemantics/^0.0/0.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.3803225Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0/0.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380324393Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.0/0.9"}
+{"Time":"2026-12-03T18:21:50.380325595Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.0/0.9","Output":"=== RUN   TestRangeAPISemantics/^0.0.0/0.9\n"}
+{"Time":"2026-12-03T18:21:50.380339195Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.0/0.9","Output":"--- PASS: TestRangeAPISemantics/^0.0.0/0.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380343181Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.0/0.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380360206Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1/1.9"}
+{"Time":"2026-12-03T18:21:50.380361618Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1/1.9","Output":"=== RUN   TestRangeAPISemantics/~1/1.9\n"}
+{"Time":"2026-12-03T18:21:50.380374217Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1/1.9","Output":"--- PASS: TestRangeAPISemantics/~1/1.9 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380376721Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1/1.9","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380393326Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1/2.0"}
+{"Time":"2026-12-03T18:21:50.380394878Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1/2.0","Output":"=== RUN   TestRangeAPISemantics/~1/2.0\n"}
+{"Time":"2026-12-03T18:21:50.380412725Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1/2.0","Output":"--- PASS: TestRangeAPISemantics/~1/2.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380414417Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/~1/2.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380433105Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1/1.0"}
+{"Time":"2026-12-03T18:21:50.38043612Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1/1.0","Output":"=== RUN   TestRangeAPISemantics/1/1.0\n"}
+{"Time":"2026-12-03T18:21:50.380494016Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1/1.0","Output":"--- PASS: TestRangeAPISemantics/1/1.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380495959Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1/1.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380497672Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1.2.0/1.2"}
+{"Time":"2026-12-03T18:21:50.380499214Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1.2.0/1.2","Output":"=== RUN   TestRangeAPISemantics/1.2.0/1.2\n"}
+{"Time":"2026-12-03T18:21:50.380501147Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1.2.0/1.2","Output":"--- PASS: TestRangeAPISemantics/1.2.0/1.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380502919Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1.2.0/1.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380504432Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1.2.1/1.2"}
+{"Time":"2026-12-03T18:21:50.380505774Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1.2.1/1.2","Output":"=== RUN   TestRangeAPISemantics/1.2.1/1.2\n"}
+{"Time":"2026-12-03T18:21:50.380507827Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1.2.1/1.2","Output":"--- PASS: TestRangeAPISemantics/1.2.1/1.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380509469Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/1.2.1/1.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380511001Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003c1.2.1/1.2"}
+{"Time":"2026-12-03T18:21:50.380512263Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003c1.2.1/1.2","Output":"=== RUN   TestRangeAPISemantics/\u003c1.2.1/1.2\n"}
+{"Time":"2026-12-03T18:21:50.380517711Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003c1.2.1/1.2","Output":"--- PASS: TestRangeAPISemantics/\u003c1.2.1/1.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380519434Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003c1.2.1/1.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380520906Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.1/1.2"}
+{"Time":"2026-12-03T18:21:50.380522248Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.1/1.2","Output":"=== RUN   TestRangeAPISemantics/^1.2.1/1.2\n"}
+{"Time":"2026-12-03T18:21:50.380524021Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.1/1.2","Output":"--- PASS: TestRangeAPISemantics/^1.2.1/1.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380525673Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.1/1.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380527736Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.1/1.3"}
+{"Time":"2026-12-03T18:21:50.380529088Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.1/1.3","Output":"=== RUN   TestRangeAPISemantics/^1.2.1/1.3\n"}
+{"Time":"2026-12-03T18:21:50.380562558Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.1/1.3","Output":"--- PASS: TestRangeAPISemantics/^1.2.1/1.3 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380564822Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.1/1.3","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380579083Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.3/0.0"}
+{"Time":"2026-12-03T18:21:50.380580445Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.3/0.0","Output":"=== RUN   TestRangeAPISemantics/^0.0.3/0.0\n"}
+{"Time":"2026-12-03T18:21:50.380593755Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.3/0.0","Output":"--- PASS: TestRangeAPISemantics/^0.0.3/0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.38059733Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.3/0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380615427Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.3/0.1"}
+{"Time":"2026-12-03T18:21:50.380616779Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.3/0.1","Output":"=== RUN   TestRangeAPISemantics/^0.0.3/0.1\n"}
+{"Time":"2026-12-03T18:21:50.380629949Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.3/0.1","Output":"--- PASS: TestRangeAPISemantics/^0.0.3/0.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380633534Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^0.0.3/0.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380653354Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.0-rc.1/1.2"}
+{"Time":"2026-12-03T18:21:50.380654946Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.0-rc.1/1.2","Output":"=== RUN   TestRangeAPISemantics/^1.2.0-rc.1/1.2\n"}
+{"Time":"2026-12-03T18:21:50.380658942Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.0-rc.1/1.2","Output":"--- PASS: TestRangeAPISemantics/^1.2.0-rc.1/1.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380660815Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/^1.2.0-rc.1/1.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380664791Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/=1.2.0-rc.1/1.2"}
+{"Time":"2026-12-03T18:21:50.380667976Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/=1.2.0-rc.1/1.2","Output":"=== RUN   TestRangeAPISemantics/=1.2.0-rc.1/1.2\n"}
+{"Time":"2026-12-03T18:21:50.380682477Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/=1.2.0-rc.1/1.2","Output":"--- PASS: TestRangeAPISemantics/=1.2.0-rc.1/1.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380685872Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/=1.2.0-rc.1/1.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380705482Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003c1/-1.0"}
+{"Time":"2026-12-03T18:21:50.380707034Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003c1/-1.0","Output":"=== RUN   TestRangeAPISemantics/\u003c1/-1.0\n"}
+{"Time":"2026-12-03T18:21:50.380719423Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003c1/-1.0","Output":"--- PASS: TestRangeAPISemantics/\u003c1/-1.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380722958Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003c1/-1.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380743028Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=0/1.-1"}
+{"Time":"2026-12-03T18:21:50.38074469Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=0/1.-1","Output":"=== RUN   TestRangeAPISemantics/\u003e=0/1.-1\n"}
+{"Time":"2026-12-03T18:21:50.380747224Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=0/1.-1","Output":"--- PASS: TestRangeAPISemantics/\u003e=0/1.-1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380748846Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics/\u003e=0/1.-1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380750759Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics","Output":"--- PASS: TestRangeAPISemantics (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380754585Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeAPISemantics","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380775216Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases"}
+{"Time":"2026-12-03T18:21:50.380776658Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases\n"}
+{"Time":"2026-12-03T18:21:50.380793603Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases//(devel)"}
+{"Time":"2026-12-03T18:21:50.380795226Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases//(devel)","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases//(devel)\n"}
+{"Time":"2026-12-03T18:21:50.380808385Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases//(devel)","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases//(devel) (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380810519Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases//(devel)","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380812191Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/v0.6.0"}
+{"Time":"2026-12-03T18:21:50.380813823Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/v0.6.0","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/^0.6/v0.6.0\n"}
+{"Time":"2026-12-03T18:21:50.380816578Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/v0.6.0","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/^0.6/v0.6.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380821455Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/v0.6.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380823167Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/0.7.0"}
+{"Time":"2026-12-03T18:21:50.380824499Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/0.7.0","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/^0.6/0.7.0\n"}
+{"Time":"2026-12-03T18:21:50.380827344Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/0.7.0","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/^0.6/0.7.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380828996Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/0.7.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380830588Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/0.6.1-rc.1"}
+{"Time":"2026-12-03T18:21:50.380831941Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/0.6.1-rc.1","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/^0.6/0.6.1-rc.1\n"}
+{"Time":"2026-12-03T18:21:50.380834354Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/0.6.1-rc.1","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/^0.6/0.6.1-rc.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380836107Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6/0.6.1-rc.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380837759Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.1-rc.2"}
+{"Time":"2026-12-03T18:21:50.380839121Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.1-rc.2","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.1-rc.2\n"}
+{"Time":"2026-12-03T18:21:50.380841745Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.1-rc.2","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.1-rc.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380843468Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.1-rc.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.38084512Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.2-rc.1"}
+{"Time":"2026-12-03T18:21:50.380846532Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.2-rc.1","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.2-rc.1\n"}
+{"Time":"2026-12-03T18:21:50.380853653Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.2-rc.1","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.2-rc.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380855656Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.6.1-rc.1/v0.6.2-rc.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380857178Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.0.1/v0.0.2"}
+{"Time":"2026-12-03T18:21:50.38085864Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.0.1/v0.0.2","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/^0.0.1/v0.0.2\n"}
+{"Time":"2026-12-03T18:21:50.380861955Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.0.1/v0.0.2","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/^0.0.1/v0.0.2 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380864629Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^0.0.1/v0.0.2","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380867153Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^2/2.9.1"}
+{"Time":"2026-12-03T18:21:50.380868545Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^2/2.9.1","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/^2/2.9.1\n"}
+{"Time":"2026-12-03T18:21:50.380871349Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^2/2.9.1","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/^2/2.9.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380873543Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^2/2.9.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380875305Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/~1.2/1.3.0"}
+{"Time":"2026-12-03T18:21:50.380876707Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/~1.2/1.3.0","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/~1.2/1.3.0\n"}
+{"Time":"2026-12-03T18:21:50.38087854Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/~1.2/1.3.0","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/~1.2/1.3.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380880253Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/~1.2/1.3.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380881895Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/\u003e=0.6.0_\u003c0.7.0_||_=2/v2.0.0"}
+{"Time":"2026-12-03T18:21:50.380883367Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/\u003e=0.6.0_\u003c0.7.0_||_=2/v2.0.0","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/\u003e=0.6.0_\u003c0.7.0_||_=2/v2.0.0\n"}
+{"Time":"2026-12-03T18:21:50.380885731Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/\u003e=0.6.0_\u003c0.7.0_||_=2/v2.0.0","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/\u003e=0.6.0_\u003c0.7.0_||_=2/v2.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380888275Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/\u003e=0.6.0_\u003c0.7.0_||_=2/v2.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380890077Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/1.2.3/1.2.3+build"}
+{"Time":"2026-12-03T18:21:50.380891519Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/1.2.3/1.2.3+build","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/1.2.3/1.2.3+build\n"}
+{"Time":"2026-12-03T18:21:50.380893322Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/1.2.3/1.2.3+build","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/1.2.3/1.2.3+build (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380894894Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/1.2.3/1.2.3+build","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380896417Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/~broken/v1"}
+{"Time":"2026-12-03T18:21:50.380899331Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/~broken/v1","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/~broken/v1\n"}
+{"Time":"2026-12-03T18:21:50.380901184Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/~broken/v1","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/~broken/v1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380902846Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/~broken/v1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380904359Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^1_||/v1"}
+{"Time":"2026-12-03T18:21:50.380905761Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^1_||/v1","Output":"=== RUN   TestRangePreservesCoreCompatibilityCases/^1_||/v1\n"}
+{"Time":"2026-12-03T18:21:50.380908365Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^1_||/v1","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases/^1_||/v1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380910217Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases/^1_||/v1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.38091208Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases","Output":"--- PASS: TestRangePreservesCoreCompatibilityCases (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380913883Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangePreservesCoreCompatibilityCases","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380916126Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeZeroValueAndInvalidVersionsFailClosed"}
+{"Time":"2026-12-03T18:21:50.380917919Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeZeroValueAndInvalidVersionsFailClosed","Output":"=== RUN   TestRangeZeroValueAndInvalidVersionsFailClosed\n"}
+{"Time":"2026-12-03T18:21:50.380921534Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeZeroValueAndInvalidVersionsFailClosed","Output":"--- PASS: TestRangeZeroValueAndInvalidVersionsFailClosed (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.380937047Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeZeroValueAndInvalidVersionsFailClosed","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.380949636Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow"}
+{"Time":"2026-12-03T18:21:50.380951158Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow","Output":"=== RUN   TestRangeBoundsDoNotOverflow\n"}
+{"Time":"2026-12-03T18:21:50.380976476Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0"}
+{"Time":"2026-12-03T18:21:50.380978019Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0","Output":"=== RUN   TestRangeBoundsDoNotOverflow/\u003c99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0\n"}
+{"Time":"2026-12-03T18:21:50.380997247Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0","Output":"--- PASS: TestRangeBoundsDoNotOverflow/\u003c99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.381001173Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.381021143Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003e=99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0"}
+{"Time":"2026-12-03T18:21:50.381022795Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003e=99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0","Output":"=== RUN   TestRangeBoundsDoNotOverflow/\u003e=99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0\n"}
+{"Time":"2026-12-03T18:21:50.381036356Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003e=99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0","Output":"--- PASS: TestRangeBoundsDoNotOverflow/\u003e=99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.3810394Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003e=99999999999999999999999999999999999999999999999999999999999999999999999999999999/9223372036854775807.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.381056996Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.9223372036854775807.0"}
+{"Time":"2026-12-03T18:21:50.381058739Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.9223372036854775807.0","Output":"=== RUN   TestRangeBoundsDoNotOverflow/\u003c1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.9223372036854775807.0\n"}
+{"Time":"2026-12-03T18:21:50.381072109Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.9223372036854775807.0","Output":"--- PASS: TestRangeBoundsDoNotOverflow/\u003c1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.9223372036854775807.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.381074893Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.9223372036854775807.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.381097096Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003e1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/2.0.0"}
+{"Time":"2026-12-03T18:21:50.381099179Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003e1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/2.0.0","Output":"=== RUN   TestRangeBoundsDoNotOverflow/\u003e1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/2.0.0\n"}
+{"Time":"2026-12-03T18:21:50.381102204Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003e1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/2.0.0","Output":"--- PASS: TestRangeBoundsDoNotOverflow/\u003e1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/2.0.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.381104217Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003e1.99999999999999999999999999999999999999999999999999999999999999999999999999999999/2.0.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.381348071Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c=1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.2.9223372036854775807"}
+{"Time":"2026-12-03T18:21:50.381350465Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c=1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.2.9223372036854775807","Output":"=== RUN   TestRangeBoundsDoNotOverflow/\u003c=1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.2.9223372036854775807\n"}
+{"Time":"2026-12-03T18:21:50.381512466Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c=1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.2.9223372036854775807","Output":"--- PASS: TestRangeBoundsDoNotOverflow/\u003c=1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.2.9223372036854775807 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.381515311Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c=1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.2.9223372036854775807","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.381676221Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/^1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0"}
+{"Time":"2026-12-03T18:21:50.381678604Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/^1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0","Output":"=== RUN   TestRangeBoundsDoNotOverflow/^1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0\n"}
+{"Time":"2026-12-03T18:21:50.381837652Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/^1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0","Output":"--- PASS: TestRangeBoundsDoNotOverflow/^1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.381840015Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/^1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.38190338Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/~1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0"}
+{"Time":"2026-12-03T18:21:50.381905163Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/~1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0","Output":"=== RUN   TestRangeBoundsDoNotOverflow/~1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0\n"}
+{"Time":"2026-12-03T18:21:50.381907867Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/~1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0","Output":"--- PASS: TestRangeBoundsDoNotOverflow/~1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.38190986Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/~1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999/1.3.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.381947976Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/^0.0.99999999999999999999999999999999999999999999999999999999999999999999999999999999/0.1.0"}
+{"Time":"2026-12-03T18:21:50.38195016Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/^0.0.99999999999999999999999999999999999999999999999999999999999999999999999999999999/0.1.0","Output":"=== RUN   TestRangeBoundsDoNotOverflow/^0.0.99999999999999999999999999999999999999999999999999999999999999999999999999999999/0.1.0\n"}
+{"Time":"2026-12-03T18:21:50.381952543Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/^0.0.99999999999999999999999999999999999999999999999999999999999999999999999999999999/0.1.0","Output":"--- PASS: TestRangeBoundsDoNotOverflow/^0.0.99999999999999999999999999999999999999999999999999999999999999999999999999999999/0.1.0 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.382056418Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/^0.0.99999999999999999999999999999999999999999999999999999999999999999999999999999999/0.1.0","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.382060645Z","Action":"run","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999-rc.1/1.2.9223372036854775807-rc.1"}
+{"Time":"2026-12-03T18:21:50.382062487Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999-rc.1/1.2.9223372036854775807-rc.1","Output":"=== RUN   TestRangeBoundsDoNotOverflow/\u003c1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999-rc.1/1.2.9223372036854775807-rc.1\n"}
+{"Time":"2026-12-03T18:21:50.382065061Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999-rc.1/1.2.9223372036854775807-rc.1","Output":"--- PASS: TestRangeBoundsDoNotOverflow/\u003c1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999-rc.1/1.2.9223372036854775807-rc.1 (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.382067845Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow/\u003c1.2.99999999999999999999999999999999999999999999999999999999999999999999999999999999-rc.1/1.2.9223372036854775807-rc.1","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.382069928Z","Action":"output","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow","Output":"--- PASS: TestRangeBoundsDoNotOverflow (0.00s)\n"}
+{"Time":"2026-12-03T18:21:50.382071701Z","Action":"pass","Package":"github.com/gorazana/core/module","Test":"TestRangeBoundsDoNotOverflow","Elapsed":0}
+{"Time":"2026-12-03T18:21:50.382337748Z","Action":"output","Package":"github.com/gorazana/core/module","Output":"PASS\n"}
+{"Time":"2026-12-03T18:21:50.383489222Z","Action":"output","Package":"github.com/gorazana/core/module","Output":"ok  \tgithub.com/gorazana/core/module\t0.021s\n"}
+{"Time":"2026-12-03T18:21:50.383506488Z","Action":"pass","Package":"github.com/gorazana/core/module","Elapsed":0.022}

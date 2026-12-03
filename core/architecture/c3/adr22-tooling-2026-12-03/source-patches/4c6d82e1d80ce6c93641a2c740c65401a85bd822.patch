@@ -1,0 +1,175 @@
+From 4c6d82e1d80ce6c93641a2c740c65401a85bd822 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Thu, 3 Dec 2026 18:32:50 +0000
+Subject: [PATCH] Read stand-in permissions from the owning application
+ registry
+
+---
+ testbench/standins/identity.go               | 19 ++++-
+ testbench/standins/identity_registry_test.go | 73 +++++++++++++++++++-
+ testbench/standins/module.go                 |  3 +
+ 3 files changed, 93 insertions(+), 2 deletions(-)
+
+diff --git a/testbench/standins/identity.go b/testbench/standins/identity.go
+index 04fa986..758d538 100644
+--- a/testbench/standins/identity.go
++++ b/testbench/standins/identity.go
+@@ -6,6 +6,7 @@ import (
+ 	"strings"
+ 	"sync"
+ 
++	"github.com/goravel/framework/contracts/foundation"
+ 	"github.com/gorazana/core/contracts"
+ 	"github.com/gorazana/core/contracts/security"
+ 	kernelscope "github.com/gorazana/core/kernel/scope"
+@@ -16,6 +17,7 @@ import (
+ // are granted; registering or installing additional definitions adds no grants.
+ type Identity struct {
+ 	mu          sync.RWMutex
++	app         foundation.Application
+ 	grants      map[string]bool
+ 	definitions map[string]string
+ }
+@@ -186,10 +188,25 @@ func (f *Identity) Install(ctx context.Context, defs []security.Permission, _ bo
+ 	return len(defs), nil
+ }
+ func (f *Identity) InstallRegistered(ctx context.Context, grant bool) (int, error) {
+-	defs, err := module.Current().TenantPermissionList()
++	if err := requireScope(ctx); err != nil {
++		return 0, err
++	}
++	f.mu.RLock()
++	app := f.app
++	f.mu.RUnlock()
++	registry, err := module.Of(app)
+ 	if err != nil {
+ 		return 0, err
+ 	}
++	if err := registry.Err(); err != nil {
++		return 0, err
++	}
++	var defs []security.Permission
++	for _, definition := range security.Declarations.All(registry) {
++		if definition.Available != security.InstallationOnly {
++			defs = append(defs, definition)
++		}
++	}
+ 	return f.Install(ctx, defs, grant)
+ }
+ func (f *Identity) Prunable(ctx context.Context, owner string) (contracts.PermissionPrune, error) {
+diff --git a/testbench/standins/identity_registry_test.go b/testbench/standins/identity_registry_test.go
+index d1221af..9e89e3d 100644
+--- a/testbench/standins/identity_registry_test.go
++++ b/testbench/standins/identity_registry_test.go
+@@ -3,13 +3,16 @@ package standins
+ import (
+ 	"errors"
+ 	"fmt"
++	"path/filepath"
+ 	"reflect"
+ 	"testing"
+ 
++	frameworkconfig "github.com/goravel/framework/config"
+ 	"github.com/goravel/framework/contracts/config"
+ 	"github.com/goravel/framework/contracts/database/schema"
+ 	"github.com/goravel/framework/contracts/foundation"
+ 	"github.com/gorazana/core/contracts/security"
++	"github.com/gorazana/core/kernel/errs"
+ 	kernelscope "github.com/gorazana/core/kernel/scope"
+ 	"github.com/gorazana/core/module"
+ )
+@@ -79,7 +82,7 @@ func TestIdentityDirectPermissionInstallationRetainsOwnersAndGrants(t *testing.T
+ 	if !reflect.DeepEqual(definitions, before) {
+ 		t.Fatal("installation changed caller declarations")
+ 	}
+-	if err := identity.SeedLandlordPermissions(ctx, "orders", []security.Permission{{Name: "orders.items.view", Installation: true}}); err != nil {
++	if err := identity.SeedLandlordPermissions(ctx, "orders", []security.Permission{{Name: "orders.items.view", Available: security.InstallationOnly}}); err != nil {
+ 		t.Fatal(err)
+ 	}
+ 	if pruned, err := identity.Prune(ctx, "invoices"); err != nil || pruned.Permissions != 2 {
+@@ -89,3 +92,71 @@ func TestIdentityDirectPermissionInstallationRetainsOwnersAndGrants(t *testing.T
+ 		t.Fatalf("prune crossed ownership: %#v, %v", names, err)
+ 	}
+ }
++
++func permissionIdentity(t *testing.T, owner string, definitions ...security.Permission) (*Identity, *module.Registry) {
++	t.Helper()
++	app := newStandinApplication()
++	app.cfg = frameworkconfig.NewApplication(filepath.Join(t.TempDir(), "missing.env"))
++	core := module.New([]byte(`{"schema":2,"key":"core","package":"github.com/gorazana/core","version":"0.8.0","core":"^0.8.0","title":"Isolated Core","summary":"Explicit metadata for isolated permissions"}`))
++	registry := module.NewRegistry(core, standinPermissionModule(owner))
++	module.Bind(app, registry)
++	registry.Providers(app.cfg)
++	security.Declarations.Add(module.For(app, owner), definitions...)
++	identity := NewIdentity([]string{owner + ".items.view"})
++	identity.app = app
++	return identity, registry
++}
++
++func TestIdentityRegisteredPermissionsUseOnlyTheOwningApplicationTenantCatalogue(t *testing.T) {
++	definitions := []security.Permission{
++		{Name: "invoices.items.view", Label: "Tenant view"},
++		{Name: "invoices.items.manage", Label: "Installation manage", Available: security.InstallationOnly},
++		{Name: "invoices.items.export", Label: "Shared export", Available: security.Everywhere},
++	}
++	identity, registry := permissionIdentity(t, "invoices", definitions...)
++	other, otherRegistry := permissionIdentity(t, "orders", security.Permission{Name: "orders.items.view", Label: "Other app"})
++	for _, current := range []*module.Registry{registry, otherRegistry} {
++		if err := current.Finalize(); err != nil {
++			t.Fatal(err)
++		}
++	}
++	ctx := kernelscope.WithTenant(t.Context(), kernelscope.TenantID(OrganisationID))
++	if count, err := identity.InstallRegistered(ctx, true); err != nil || count != 2 {
++		t.Fatalf("tenant installation = %d, %v", count, err)
++	}
++	if count, err := other.InstallRegistered(ctx, true); err != nil || count != 1 {
++		t.Fatalf("other app installation = %d, %v", count, err)
++	}
++	got, err := identity.LandlordPermissionNames(ctx)
++	if err != nil || !reflect.DeepEqual(got, map[string]bool{"invoices.items.view": true, "invoices.items.export": true}) {
++		t.Fatalf("registered definitions = %v, %v", got, err)
++	}
++	for name, want := range map[string]bool{"invoices.items.view": true, "invoices.items.export": false, "invoices.items.manage": false, "orders.items.view": false} {
++		if allowed, err := identity.Allows(ctx, UserID, name); err != nil || allowed != want {
++			t.Errorf("registration changed the explicit grant for %s: %t, %v", name, allowed, err)
++		}
++	}
++	if pruned, err := identity.Prune(ctx, "invoices"); err != nil || pruned.Permissions != 2 {
++		t.Fatalf("tenant catalogue ownership = %+v, %v", pruned, err)
++	}
++	if names, err := other.LandlordPermissionNames(ctx); err != nil || !reflect.DeepEqual(names, map[string]bool{"orders.items.view": true}) {
++		t.Fatalf("pruning crossed applications: %v, %v", names, err)
++	}
++}
++
++func TestIdentityRegisteredPermissionsFailClosed(t *testing.T) {
++	ctx := kernelscope.WithTenant(t.Context(), kernelscope.TenantID(OrganisationID))
++	if count, err := NewIdentity(nil).InstallRegistered(ctx, true); count != 0 || !errs.Is(err, "core.modules.unavailable") {
++		t.Fatalf("unbound identity = %d, %v", count, err)
++	}
++	identity, registry := permissionIdentity(t, "invoices", security.Permission{Name: "invoices.items.invalid", Label: "Invalid", Available: security.Availability(3)})
++	if err := registry.Finalize(); !errs.Is(err, "core.permissions.invalid_availability") {
++		t.Fatalf("invalid declaration did not fail boot: %v", err)
++	}
++	if count, err := identity.InstallRegistered(ctx, true); count != 0 || !errs.Is(err, "core.permissions.invalid_availability") {
++		t.Fatalf("invalid registry catalogue = %d, %v", count, err)
++	}
++	if names, err := identity.LandlordPermissionNames(ctx); err != nil || len(names) != 0 {
++		t.Fatalf("failed registry mutated definitions: %v, %v", names, err)
++	}
++}
+diff --git a/testbench/standins/module.go b/testbench/standins/module.go
+index 6d7f57d..cba3896 100644
+--- a/testbench/standins/module.go
++++ b/testbench/standins/module.go
+@@ -56,6 +56,9 @@ func (p *Provider) Register(app foundation.Application) {
+ 	if env := app.MakeConfig().GetString("app.env"); env != "local" && env != "testing" {
+ 		panic("testbench stand-ins refuse app.env=" + env + "; use a disposable local or testing bench")
+ 	}
++	p.identity.mu.Lock()
++	p.identity.app = app
++	p.identity.mu.Unlock()
+ 	tenant := Tenant{Connection: app.MakeConfig().GetString("database.default")}
+ 	for _, key := range p.config.Bindings {
+ 		var value any = p.identity

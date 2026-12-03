@@ -1,0 +1,1330 @@
+commit a81b1df9f1126967210967283a037557549eb2eb
+Author:     Codex <codex@openai.com>
+AuthorDate: Thu Dec 3 17:56:12 2026 +0000
+Commit:     Codex <codex@openai.com>
+CommitDate: Thu Dec 3 17:56:12 2026 +0000
+
+    fix(catalogue): apply ADR-22 presentation and vocabulary scope
+
+diff --git a/console/moduletools/catalogue/check_source.go b/console/moduletools/catalogue/check_source.go
+index f66c105..80f457b 100644
+--- a/console/moduletools/catalogue/check_source.go
++++ b/console/moduletools/catalogue/check_source.go
+@@ -80,7 +80,7 @@ func readSourceEnvironment(root string) (map[string]string, []Diagnostic) {
+ func CheckSourceFiles(root string, entries []InventoryEntry) ([]Diagnostic, []string) {
+ 	diagnostics := []Diagnostic{}
+ 	coverage := []string{
+-		"Source checks read English/French catalogue keys and placeholders, declared role SVGs/licence files and Go import declarations.",
++		"Source checks read English/French catalogue keys and placeholders, declared licence files and Go import declarations.",
+ 		"The generated glyph stylesheet and all static glyph references require the separate node scripts/glyphs.mjs --check gate.",
+ 	}
+ 	modulePath := ""
+@@ -93,22 +93,6 @@ func CheckSourceFiles(root string, entries []InventoryEntry) ([]Diagnostic, []st
+ 		if entry.Manifest == nil {
+ 			continue
+ 		}
+-		for _, icon := range entry.Manifest.Icons {
+-			if !roleName.MatchString(icon) {
+-				diagnostics = append(diagnostics, Diagnostic{Code: "source.icon", Module: entry.Key, Path: entry.Path + "/module.json", Message: "icon must be a role name using letters, digits, underscores or hyphens"})
+-				continue
+-			}
+-			// A module's own artwork comes first; shared roles stay in core.
+-			file := path.Join(entry.Path, "resources/brand/icons", icon+".svg")
+-			if _, err := inventoryPathInfo(root, file); errors.Is(err, fs.ErrNotExist) {
+-				file = "core/resources/brand/icons/" + icon + ".svg"
+-			}
+-			if raw, err := readInventoryFile(root, file); err != nil {
+-				diagnostics = append(diagnostics, inventoryIODiagnostic(root, "source.icon", entry.Key, file, err))
+-			} else if !bytes.Contains(raw, []byte("<svg")) {
+-				diagnostics = append(diagnostics, Diagnostic{Code: "source.icon", Module: entry.Key, Path: file, Message: "role artwork is not an SVG document"})
+-			}
+-		}
+ 		for _, licence := range entry.Manifest.Licences {
+ 			file := path.Join(entry.Path, licence)
+ 			if raw, err := readInventoryFile(root, file); err != nil {
+@@ -120,7 +104,7 @@ func CheckSourceFiles(root string, entries []InventoryEntry) ([]Diagnostic, []st
+ 		diagnostics = append(diagnostics, checkSourceCatalogues(root, entry.Key, entry.Path, true)...)
+ 		diagnostics = append(diagnostics, checkSourceImports(root, modulePath, entry)...)
+ 	}
+-	// Core is not a module, but its ordinary-user copy follows the same rules.
++	// Core's own catalogue copy follows the same source rules.
+ 	if _, err := readInventoryFile(root, "core/resources/lang/en.json"); !errors.Is(err, fs.ErrNotExist) {
+ 		diagnostics = append(diagnostics, checkSourceCatalogues(root, "core", "core", false)...)
+ 	} else if _, err := readInventoryFile(root, "core/resources/lang/fr.json"); !errors.Is(err, fs.ErrNotExist) {
+@@ -133,10 +117,7 @@ func CheckSourceFiles(root string, entries []InventoryEntry) ([]Diagnostic, []st
+ 	return slices.Compact(diagnostics), coverage
+ }
+ 
+-var (
+-	roleName          = regexp.MustCompile("^[a-z][a-z0-9_-]*$")
+-	sourcePlaceholder = regexp.MustCompile(`\{[^{}]+\}`)
+-)
++var sourcePlaceholder = regexp.MustCompile(`\{[^{}]+\}`)
+ 
+ func readSourceCatalogue(root, file string) (map[string]string, error) {
+ 	raw, err := readInventoryFile(root, file)
+diff --git a/console/moduletools/catalogue/check_source_test.go b/console/moduletools/catalogue/check_source_test.go
+index 9ca2fad..c58c53c 100644
+--- a/console/moduletools/catalogue/check_source_test.go
++++ b/console/moduletools/catalogue/check_source_test.go
+@@ -11,7 +11,7 @@ import (
+ )
+ 
+ func TestSourceChecksReportEvidenceWithoutCompilingModuleBodies(t *testing.T) {
+-	root, manifests := commandFixture(t)
++	root, manifests := presentationFixture(t)
+ 	entry := InventoryEntry{Key: "payroll", Group: "hr", Path: "modules/hr/payroll", Manifest: &manifests[0]}
+ 	before := commandFiles(t, root)
+ 	if diagnostics, coverage := CheckSourceFiles(root, []InventoryEntry{entry}); len(diagnostics) != 0 || len(coverage) == 0 {
+@@ -31,7 +31,7 @@ func TestSourceChecksReportEvidenceWithoutCompilingModuleBodies(t *testing.T) {
+ 		{"foreign catalogue import", "module.go", "package payroll\nimport _ \"example.test/product/catalogue/hr/people/contracts\"\nINVALID BODY\n", "source.cross_module_import"},
+ 	} {
+ 		t.Run(test.name, func(t *testing.T) {
+-			root, manifests := commandFixture(t)
++			root, manifests := presentationFixture(t)
+ 			entry.Manifest = &manifests[0]
+ 			if err := os.WriteFile(filepath.Join(root, entry.Path, test.file), []byte(test.content), 0644); err != nil {
+ 				t.Fatal(err)
+@@ -45,7 +45,7 @@ func TestSourceChecksReportEvidenceWithoutCompilingModuleBodies(t *testing.T) {
+ }
+ 
+ func TestSourceCandidateImportsCannotReachOtherCatalogueModules(t *testing.T) {
+-	root, _ := commandFixture(t)
++	root, _ := presentationFixture(t)
+ 	entry := InventoryEntry{Key: "payroll", Group: "hr", Path: "catalogue/pay/payroll"}
+ 	for _, test := range []struct {
+ 		name    string
+@@ -68,62 +68,40 @@ func TestSourceCandidateImportsCannotReachOtherCatalogueModules(t *testing.T) {
+ 	}
+ }
+ 
+-func TestSourceChecksRequireDeclaredRoleArtworkAndLicences(t *testing.T) {
+-	root, manifests := commandFixture(t)
+-	manifests[0].Icons = []string{"payroll"}
++func TestSourceChecksRequireDeclaredLicencesAndRefuseSymlinks(t *testing.T) {
++	root, manifests := presentationFixture(t)
+ 	manifests[0].Licences = []string{"LICENSE"}
+ 	entry := InventoryEntry{Key: "payroll", Group: "hr", Path: "modules/hr/payroll", Manifest: &manifests[0]}
+-	diagnostics, _ := CheckSourceFiles(root, []InventoryEntry{entry})
+-	for _, code := range []string{"source.icon", "source.licence"} {
+-		if !slices.ContainsFunc(diagnostics, func(d Diagnostic) bool { return d.Code == code }) {
+-			t.Fatalf("missing %s: %v", code, diagnostics)
++	licence := filepath.Join(root, entry.Path, "LICENSE")
++	for _, contents := range []string{"", "   \n"} {
++		if contents != "" {
++			if err := os.WriteFile(licence, []byte(contents), 0o644); err != nil {
++				t.Fatal(err)
++			}
++		}
++		diagnostics, _ := CheckSourceFiles(root, []InventoryEntry{entry})
++		if !slices.ContainsFunc(diagnostics, func(d Diagnostic) bool { return d.Code == "source.licence" }) {
++			t.Fatalf("missing or empty licence was accepted: %v", diagnostics)
+ 		}
+ 	}
+-	if err := os.MkdirAll(filepath.Join(root, "core/resources/brand/icons"), 0755); err != nil {
++	if err := os.WriteFile(licence, []byte("Synthetic fixture licence"), 0o644); err != nil {
+ 		t.Fatal(err)
+ 	}
+-	for file, contents := range map[string]string{
+-		"core/resources/brand/icons/payroll.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\"/>",
+-		entry.Path + "/LICENSE":                  "Synthetic fixture licence",
+-	} {
+-		if err := os.WriteFile(filepath.Join(root, file), []byte(contents), 0644); err != nil {
+-			t.Fatal(err)
+-		}
+-	}
+ 	if diagnostics, _ := CheckSourceFiles(root, []InventoryEntry{entry}); len(diagnostics) != 0 {
+ 		t.Fatal(diagnostics)
+ 	}
+-	outside := filepath.Join(t.TempDir(), "private.svg")
+-	if err := os.WriteFile(outside, []byte("<svg/>"), 0600); err != nil {
++	outside := filepath.Join(t.TempDir(), "private-licence")
++	if err := os.WriteFile(outside, []byte("Private fixture text"), 0o600); err != nil {
+ 		t.Fatal(err)
+ 	}
+-	icon := filepath.Join(root, "core/resources/brand/icons/payroll.svg")
+-	if err := os.Remove(icon); err != nil {
++	if err := os.Remove(licence); err != nil {
+ 		t.Fatal(err)
+ 	}
+-	if err := os.Symlink(outside, icon); err != nil {
++	if err := os.Symlink(outside, licence); err != nil {
+ 		t.Fatal(err)
+ 	}
+ 	if diagnostics, _ := CheckSourceFiles(root, []InventoryEntry{entry}); !slices.ContainsFunc(diagnostics, func(d Diagnostic) bool { return d.Code == "inventory.symlink" }) {
+-		t.Fatalf("followed an icon symlink: %v", diagnostics)
+-	}
+-}
+-
+-// A module's own artwork (RS2-2.6) satisfies its icon role; core keeps the
+-// shared roles. Found during the Phase 4 removal proof.
+-func TestSourceChecksFindModuleOwnedRoleArtwork(t *testing.T) {
+-	root, manifests := commandFixture(t)
+-	manifests[0].Icons = []string{"payroll"}
+-	entry := InventoryEntry{Key: "payroll", Group: "hr", Path: "modules/hr/payroll", Manifest: &manifests[0]}
+-	writeInventoryFile(t, root, entry.Path+"/resources/brand/icons/payroll.svg", "<svg xmlns=\"http://www.w3.org/2000/svg\"/>")
+-	if diagnostics, _ := CheckSourceFiles(root, []InventoryEntry{entry}); slices.ContainsFunc(diagnostics, func(d Diagnostic) bool { return d.Code == "source.icon" }) {
+-		t.Fatalf("module-owned artwork not found: %v", diagnostics)
+-	}
+-	writeInventoryFile(t, root, entry.Path+"/resources/brand/icons/payroll.svg", "not artwork")
+-	if diagnostics, _ := CheckSourceFiles(root, []InventoryEntry{entry}); !slices.ContainsFunc(diagnostics, func(d Diagnostic) bool {
+-		return d.Code == "source.icon" && d.Path == entry.Path+"/resources/brand/icons/payroll.svg"
+-	}) {
+-		t.Fatalf("invalid module artwork accepted: %v", diagnostics)
++		t.Fatalf("followed a licence symlink: %v", diagnostics)
+ 	}
+ }
+ 
+@@ -152,7 +130,7 @@ func TestSourceOptionsUseTargetMetadataAndNeverExposeEnvironmentValues(t *testin
+ }
+ 
+ func TestSourceOptionsRejectNullPackageMetadata(t *testing.T) {
+-	root, _ := commandFixture(t)
++	root, _ := presentationFixture(t)
+ 	writeInventoryFile(t, root, "package.json", "null")
+ 	_, diagnostics := sourceCheckOptions(root)
+ 	if !slices.ContainsFunc(diagnostics, func(d Diagnostic) bool { return d.Code == "source.npm" && d.Path == "package.json" }) {
+diff --git a/console/moduletools/catalogue/command.go b/console/moduletools/catalogue/command.go
+index 4b91968..f3984a4 100644
+--- a/console/moduletools/catalogue/command.go
++++ b/console/moduletools/catalogue/command.go
+@@ -13,7 +13,6 @@ import (
+ 	"sort"
+ 	"strings"
+ 
+-	"github.com/gorazana/core/module"
+ 	"github.com/gorazana/core/module/manifest"
+ )
+ 
+@@ -78,25 +77,7 @@ func runCommand(ctx context.Context, root string, args []string, out io.Writer,
+ 		if err != nil {
+ 			return err
+ 		}
+-		if err := writeResult(out, options.json, result, func() error {
+-			if result.Profile != "" {
+-				if _, err := fmt.Fprintf(out, "Profile %s, variant %s (%s)\n", result.Profile, result.Variant, result.VariantTitle); err != nil {
+-					return err
+-				}
+-			}
+-			for _, item := range result.Modules {
+-				if result.Profile != "" {
+-					if _, err := fmt.Fprintf(out, "%s\t%s\t%s\t%s\t%s\t%s\n", item.Key, item.Mark, item.Area, item.Group, item.State, item.Reason); err != nil {
+-						return err
+-					}
+-					continue
+-				}
+-				if _, err := fmt.Fprintf(out, "%s\t%s\t%s\t%s\t%s\t%s\t%s\n", item.Key, item.Area, item.InstalledVersion, item.AvailableVersion, item.Group, item.State, strings.Join(item.Requires, ", ")); err != nil {
+-					return err
+-				}
+-			}
+-			return writeDiagnostics(out, result.Diagnostics)
+-		}); err != nil {
++		if err := writeResult(out, options.json, result, func() error { return writeModuleList(out, result) }); err != nil {
+ 			return err
+ 		}
+ 		return diagnosticError(result.Diagnostics)
+@@ -109,8 +90,8 @@ func runCommand(ctx context.Context, root string, args []string, out io.Writer,
+ 			if _, err := fmt.Fprintf(out, "%s %s — %s\n%s\nRequires closure: %s\nInstalled dependents: %s\n", result.Manifest.Key, result.Manifest.Version, result.Manifest.Title, result.Manifest.Summary, strings.Join(result.Requires, ", "), strings.Join(result.Dependents, ", ")); err != nil {
+ 				return err
+ 			}
+-			// The manifest includes enhancements, tables, permissions, input
+-			// names, routes and launcher declarations without losing fields.
++			// Preserve the complete package declaration alongside the
++			// dependency evidence shown above.
+ 			if err := encodeJSON(out, result.Manifest); err != nil {
+ 				return err
+ 			}
+@@ -231,7 +212,7 @@ func parseCommand(root string, args []string) (commandOptions, error) {
+ 	}
+ 	if len(positionals) == 1 {
+ 		result.key = positionals[0]
+-		if err := module.ValidateKey(result.key); err != nil {
++		if err := manifest.CheckKey(result.key); err != nil {
+ 			return result, err
+ 		}
+ 	}
+@@ -242,12 +223,12 @@ func parseCommand(root string, args []string) (commandOptions, error) {
+ 		return result, errors.New("usage: module:check [--all | key [--group group]] [--stage=1|2]")
+ 	}
+ 	if result.group != "" {
+-		if err := module.ValidateGroup(result.group); err != nil {
++		if err := manifest.CheckGroup(result.group); err != nil {
+ 			return result, err
+ 		}
+ 	}
+ 	if result.profile != "" {
+-		if err := module.ValidateGroup(result.profile); err != nil {
++		if err := manifest.CheckGroup(result.profile); err != nil {
+ 			return result, fmt.Errorf("profile: %w", err)
+ 		}
+ 	}
+@@ -255,7 +236,7 @@ func parseCommand(root string, args []string) (commandOptions, error) {
+ 		if result.profile == "" {
+ 			return result, errors.New("--variant needs --profile")
+ 		}
+-		if err := module.ValidateKey(result.variant); err != nil {
++		if err := manifest.CheckKey(result.variant); err != nil {
+ 			return result, fmt.Errorf("variant: %w", err)
+ 		}
+ 	}
+@@ -267,13 +248,15 @@ func parseCommand(root string, args []string) (commandOptions, error) {
+ 
+ type moduleListing struct {
+ 	Key              string   `json:"key"`
+-	Area             string   `json:"area"`
++	Title            string   `json:"title"`
++	Summary          string   `json:"summary"`
++	Kind             string   `json:"kind"`
++	Version          string   `json:"version"`
+ 	InstalledVersion string   `json:"installedVersion"`
+ 	AvailableVersion string   `json:"availableVersion"`
+ 	Group            string   `json:"group"`
+ 	State            string   `json:"state"`
+ 	Origin           string   `json:"origin,omitempty"`
+-	Requires         []string `json:"requires"`
+ 	Baseline         bool     `json:"baseline"`
+ 	ChangedFiles     []string `json:"changedFiles"`
+ 	MissingFiles     []string `json:"missingFiles"`
+@@ -302,18 +285,18 @@ func listInventory(inventory Inventory, options commandOptions) (listResult, err
+ 		}
+ 		return profileListing(inventory, options, listed)
+ 	}
++	return listModules(inventory, options), nil
++}
++
++func listModules(inventory Inventory, options commandOptions) listResult {
+ 	result := listResult{Modules: []moduleListing{}, Diagnostics: slices.Clone(inventory.Diagnostics)}
+ 	if result.Diagnostics == nil {
+ 		result.Diagnostics = []Diagnostic{}
+ 	}
+ 	installed, available := map[string]InventoryEntry{}, map[string]InventoryEntry{}
+-	selected := map[string]manifest.Manifest{}
+ 	keys := map[string]bool{}
+ 	for _, entry := range inventory.Installed {
+ 		installed[entry.Key] = entry
+-		if entry.Manifest != nil {
+-			selected[entry.Key] = *entry.Manifest
+-		}
+ 		if !options.available || options.installed {
+ 			keys[entry.Key] = true
+ 		}
+@@ -330,12 +313,12 @@ func listInventory(inventory Inventory, options commandOptions) (listResult, err
+ 		}
+ 	}
+ 	for key := range keys {
+-		row := moduleListing{Key: key, State: "retired", Requires: []string{}, ChangedFiles: []string{}, MissingFiles: []string{}}
++		row := moduleListing{Key: key, State: "retired", ChangedFiles: []string{}, MissingFiles: []string{}}
+ 		if entry, ok := available[key]; ok {
+ 			row.State, row.Group = "available", entry.Group
+ 			if entry.Manifest != nil {
+-				row.Area, row.AvailableVersion = entry.Manifest.Area, entry.Manifest.Version
+-				row.Requires = slices.Clone(entry.Manifest.Requires.Modules)
++				row.Title, row.Summary, row.Kind = entry.Manifest.Title, entry.Manifest.Summary, entry.Manifest.Kind
++				row.Version, row.AvailableVersion = entry.Manifest.Version, entry.Manifest.Version
+ 			}
+ 		}
+ 		if entry, ok := installed[key]; ok {
+@@ -345,8 +328,8 @@ func listInventory(inventory Inventory, options commandOptions) (listResult, err
+ 				row.State = "modified"
+ 			}
+ 			if entry.Manifest != nil {
+-				row.Area, row.InstalledVersion = entry.Manifest.Area, entry.Manifest.Version
+-				row.Requires = SelectedDependencies(*entry.Manifest, selected)
++				row.Title, row.Summary, row.Kind = entry.Manifest.Title, entry.Manifest.Summary, entry.Manifest.Kind
++				row.Version, row.InstalledVersion = entry.Manifest.Version, entry.Manifest.Version
+ 			}
+ 			if inventory.Lock != nil {
+ 				row.Origin = inventory.Lock.Modules[key].Origin
+@@ -357,7 +340,28 @@ func listInventory(inventory Inventory, options commandOptions) (listResult, err
+ 		}
+ 	}
+ 	sort.Slice(result.Modules, func(i, j int) bool { return result.Modules[i].Key < result.Modules[j].Key })
+-	return result, nil
++	return result
++}
++
++func writeModuleList(out io.Writer, result listResult) error {
++	if result.Profile != "" {
++		if _, err := fmt.Fprintf(out, "Profile %s, variant %s (%s)\n", result.Profile, result.Variant, result.VariantTitle); err != nil {
++			return err
++		}
++	}
++	for _, item := range result.Modules {
++		if _, err := fmt.Fprintf(out, "%s\t%s\t%s\t%s\t%s\t%s\t%s", item.Key, item.Title, item.Summary, item.Kind, item.Version, item.Group, item.State); err != nil {
++			return err
++		}
++		if result.Profile != "" {
++			if _, err := fmt.Fprintf(out, "\t%s\t%s\n", item.Mark, item.Reason); err != nil {
++				return err
++			}
++		} else if _, err := fmt.Fprintf(out, "\t%s\t%s\n", item.InstalledVersion, item.AvailableVersion); err != nil {
++			return err
++		}
++	}
++	return writeDiagnostics(out, result.Diagnostics)
+ }
+ 
+ // profileListing keeps the profile's suggestions, in the profile's order,
+@@ -379,10 +383,7 @@ func profileListing(inventory Inventory, options commandOptions, listed listResu
+ 	for _, suggestion := range profile.Suggestions(variant.Key) {
+ 		row, known := rows[suggestion.Key]
+ 		if !known {
+-			row = moduleListing{Key: suggestion.Key, Area: suggestion.Area, State: StateUnavailable, Requires: []string{}, ChangedFiles: []string{}, MissingFiles: []string{}}
+-		}
+-		if row.Area == "" {
+-			row.Area = suggestion.Area
++			row = moduleListing{Key: suggestion.Key, State: StateUnavailable, ChangedFiles: []string{}, MissingFiles: []string{}}
+ 		}
+ 		row.Mark, row.Reason = suggestion.Mark, suggestion.Reason
+ 		installed := row.State == "installed" || row.State == "modified"
+diff --git a/console/moduletools/catalogue/index.go b/console/moduletools/catalogue/index.go
+index 561010d..2bb8482 100644
+--- a/console/moduletools/catalogue/index.go
++++ b/console/moduletools/catalogue/index.go
+@@ -9,7 +9,7 @@ import (
+ 	"slices"
+ 	"strings"
+ 
+-	"github.com/gorazana/core/module"
++	"github.com/gorazana/core/module/manifest"
+ )
+ 
+ // IndexFile is the catalogue index (catalogue plan section 4): the modules
+@@ -36,7 +36,7 @@ type IndexEntry struct {
+ 	Key      string   `json:"key"`
+ 	Group    string   `json:"group"`
+ 	Path     string   `json:"path"`
+-	Area     string   `json:"area"`
++	Kind     string   `json:"kind"`
+ 	Version  string   `json:"version"`
+ 	Title    string   `json:"title"`
+ 	Summary  string   `json:"summary"`
+@@ -119,11 +119,8 @@ func BuildIndex(root string) (Index, error) {
+ 			return Index{}, fmt.Errorf("%s has no valid module.json", entry.Path)
+ 		}
+ 		m := entry.Manifest
+-		if entry.Group != m.DefaultGroup {
+-			return Index{}, fmt.Errorf("%s: a catalogue module lives in its default group %q", entry.Path, m.DefaultGroup)
+-		}
+ 		index.Modules = append(index.Modules, IndexEntry{
+-			Key: m.Key, Group: entry.Group, Path: entry.Path, Area: m.Area, Version: m.Version, Title: m.Title, Summary: m.Summary,
++			Key: m.Key, Group: entry.Group, Path: entry.Path, Kind: m.Kind, Version: m.Version, Title: m.Title, Summary: m.Summary,
+ 			Requires: nonNil(m.Requires.Modules), Enhances: nonNil(m.Enhances.Modules),
+ 		})
+ 	}
+@@ -159,10 +156,10 @@ func DecodeIndex(r io.Reader) (Index, error) {
+ 	}
+ 	seen := map[string]bool{}
+ 	for _, entry := range index.Modules {
+-		if err := module.ValidateKey(entry.Key); err != nil {
++		if err := manifest.CheckKey(entry.Key); err != nil {
+ 			return Index{}, fmt.Errorf("catalogue index: %w", err)
+ 		}
+-		if err := module.ValidateGroup(entry.Group); err != nil {
++		if err := manifest.CheckGroup(entry.Group); err != nil {
+ 			return Index{}, fmt.Errorf("catalogue index %s: %w", entry.Key, err)
+ 		}
+ 		if entry.Path != "catalogue/"+entry.Group+"/"+entry.Key {
+diff --git a/console/moduletools/catalogue/presentation_test.go b/console/moduletools/catalogue/presentation_test.go
+new file mode 100644
+index 0000000..3447c62
+--- /dev/null
++++ b/console/moduletools/catalogue/presentation_test.go
+@@ -0,0 +1,138 @@
++package catalogue
++
++import (
++	"bytes"
++	"encoding/json"
++	"errors"
++	"os"
++	"path/filepath"
++	"reflect"
++	"strings"
++	"testing"
++
++	"github.com/gorazana/core/module/manifest"
++)
++
++// presentationFixture uses the package declaration that static tooling reads,
++// without a runtime module or the former catalogue metadata contract.
++func presentationFixture(t *testing.T) (string, []manifest.Manifest) {
++	t.Helper()
++	root := t.TempDir()
++	m, err := manifest.Decode(strings.NewReader(`{"schema":2,"key":"payroll","package":"example.test/payroll","version":"1.2.0","core":"^0.7","title":"Payroll","summary":"Prepare pay runs.","kind":"module"}`))
++	if err != nil {
++		t.Fatal(err)
++	}
++	raw, err := json.Marshal(m)
++	if err != nil {
++		t.Fatal(err)
++	}
++	for file, contents := range map[string]string{
++		"go.mod":                                    "module example.test/product\n\ngo 1.26.11\n",
++		"modules/hr/payroll/module.go":              "package payroll\nTHIS IS INTENTIONALLY NOT VALID GO\n",
++		"modules/hr/payroll/module.json":            string(raw),
++		"modules/hr/payroll/resources/lang/en.json": `{"app_name":"Payroll"}`,
++		"modules/hr/payroll/resources/lang/fr.json": `{"app_name":"Paie"}`,
++		"package.json":                              `{"dependencies":{},"devDependencies":{}}`,
++		"config/app.go":                             "package config\nfunc defaults(){config.Env(\"APP_NAME\", \"Starter\");config.Env(\"APP_TENANT_LABEL\", \"Organisation\");config.Env(\"APP_TENANT_LABEL_PLURAL\", \"Organisations\")}\n",
++		"core/console/moduletools/catalogue/vocabulary-policy.json": `{"schema":1,"exceptions":[]}`,
++	} {
++		filename := filepath.Join(root, filepath.FromSlash(file))
++		if err := os.MkdirAll(filepath.Dir(filename), 0o755); err != nil {
++			t.Fatal(err)
++		}
++		if err := os.WriteFile(filename, []byte(contents), 0o644); err != nil {
++			t.Fatal(err)
++		}
++	}
++	return root, []manifest.Manifest{m}
++}
++
++func TestModuleListingShowsCurrentManifestMetadataAndProvenance(t *testing.T) {
++	_, manifests := presentationFixture(t)
++	installed := manifests[0]
++	available := installed
++	available.Title, available.Summary, available.Kind, available.Version = "Next payroll", "Preview pay runs.", "integration", "2.0.0"
++	optionalKind := available
++	optionalKind.Key, optionalKind.Title, optionalKind.Kind = "benefits", "Benefits", ""
++	inventory := Inventory{
++		Installed: []InventoryEntry{{Key: "payroll", Group: "finance", Manifest: &installed, Baseline: true, ChangedFiles: []string{"module.go"}}},
++		Available: []InventoryEntry{{Key: "payroll", Group: "hr", Manifest: &available}, {Key: "benefits", Group: "hr", Manifest: &optionalKind}},
++		Lock:      &Lock{Modules: map[string]LockedModule{"payroll": {Origin: "local"}}, Retired: map[string]RetiredModule{"retired": {}}},
++	}
++	result := listModules(inventory, commandOptions{})
++	raw, err := json.Marshal(result)
++	if err != nil {
++		t.Fatal(err)
++	}
++	var wire struct {
++		Modules []map[string]any `json:"modules"`
++	}
++	if err := json.Unmarshal(raw, &wire); err != nil {
++		t.Fatal(err)
++	}
++	if len(wire.Modules) != 3 || wire.Modules[0]["key"] != "benefits" || wire.Modules[1]["key"] != "payroll" || wire.Modules[2]["key"] != "retired" {
++		t.Fatalf("list order or retained evidence = %s", raw)
++	}
++	row := wire.Modules[1]
++	for key, want := range map[string]any{
++		"key": "payroll", "title": "Payroll", "summary": "Prepare pay runs.", "kind": "module", "version": "1.2.0", "group": "finance",
++		"installedVersion": "1.2.0", "availableVersion": "2.0.0", "state": "modified", "origin": "local", "baseline": true,
++	} {
++		if row[key] != want {
++			t.Errorf("%s = %v, want %v; row = %v", key, row[key], want, row)
++		}
++	}
++	if !reflect.DeepEqual(row["changedFiles"], []any{"module.go"}) || !reflect.DeepEqual(row["missingFiles"], []any{}) {
++		t.Errorf("source evidence changed: %v", row)
++	}
++	for _, row := range wire.Modules {
++		for _, key := range []string{"key", "title", "summary", "kind", "version", "group"} {
++			if _, present := row[key]; !present {
++				t.Errorf("missing presentation field %s: %v", key, row)
++			}
++		}
++		for _, removed := range []string{"area", "icons", "launcher", "requires"} {
++			if _, present := row[removed]; present {
++				t.Errorf("obsolete field %s in list: %v", removed, row)
++			}
++		}
++	}
++	if wire.Modules[0]["kind"] != "" || wire.Modules[0]["version"] != "2.0.0" || wire.Modules[2]["title"] != "" {
++		t.Fatalf("listing invented metadata: %s", raw)
++	}
++	filtered := listModules(inventory, commandOptions{group: "finance", installed: true})
++	if len(filtered.Modules) != 1 || filtered.Modules[0].Key != "payroll" {
++		t.Fatalf("installed/group filtering changed: %+v", filtered)
++	}
++	var out bytes.Buffer
++	if err := writeModuleList(&out, filtered); err != nil {
++		t.Fatal(err)
++	}
++	want := "payroll\tPayroll\tPrepare pay runs.\tmodule\t1.2.0\tfinance\tmodified\t1.2.0\t2.0.0\n"
++	if out.String() != want {
++		t.Fatalf("plain listing = %q, want %q", out.String(), want)
++	}
++}
++
++func TestModuleListWriterKeepsProfileEvidenceAndWriterErrors(t *testing.T) {
++	_, manifests := presentationFixture(t)
++	result := listModules(Inventory{Installed: []InventoryEntry{{Key: "payroll", Manifest: &manifests[0], Group: "hr"}}}, commandOptions{})
++	result.Profile, result.Variant, result.VariantTitle = "sample", "large", "Large"
++	result.Modules[0].Mark, result.Modules[0].Reason = MarkRequired, "Pay runs."
++	var out bytes.Buffer
++	if err := writeModuleList(&out, result); err != nil {
++		t.Fatal(err)
++	}
++	want := "Profile sample, variant large (Large)\npayroll\tPayroll\tPrepare pay runs.\tmodule\t1.2.0\thr\tinstalled\trequired\tPay runs.\n"
++	if out.String() != want {
++		t.Fatalf("profile listing = %q, want %q", out.String(), want)
++	}
++	failure := errors.New("synthetic writer failure")
++	if err := writeModuleList(presentationFailedWriter{failure}, result); !errors.Is(err, failure) {
++		t.Fatalf("writer error = %v, want %v", err, failure)
++	}
++}
++
++type presentationFailedWriter struct{ err error }
++
++func (w presentationFailedWriter) Write([]byte) (int, error) { return 0, w.err }
+diff --git a/console/moduletools/catalogue/profile.go b/console/moduletools/catalogue/profile.go
+index 902d764..fc4b42c 100644
+--- a/console/moduletools/catalogue/profile.go
++++ b/console/moduletools/catalogue/profile.go
+@@ -15,6 +15,7 @@ import (
+ 	"unicode"
+ 
+ 	"github.com/gorazana/core/module"
++	"github.com/gorazana/core/module/manifest"
+ )
+ 
+ // ProfilesDirectory holds the machine-readable industry profiles
+@@ -67,14 +68,12 @@ type TenantLabel struct {
+ 	Other string `json:"other"`
+ }
+ 
+-// ProfileModule is one suggested module. Area is set for modules whose
+-// spec area differs from what their manifest says, or that have no manifest
+-// in the catalogue yet. Variants overrides the mark for named variants.
++// ProfileModule is one suggested module. Variants overrides the mark for
++// named variants.
+ type ProfileModule struct {
+ 	Key      string            `json:"key"`
+ 	Mark     string            `json:"mark"`
+ 	Reason   string            `json:"reason"`
+-	Area     string            `json:"area,omitempty"`
+ 	Variants map[string]string `json:"variants,omitempty"`
+ }
+ 
+@@ -97,12 +96,11 @@ type Suggestion struct {
+ 	Key    string `json:"key"`
+ 	Mark   string `json:"mark"`
+ 	Reason string `json:"reason"`
+-	Area   string `json:"area,omitempty"`
+ }
+ 
+ // ReadProfile reads and validates catalogue/profiles/<key>.json below root.
+ func ReadProfile(root, key string) (Profile, error) {
+-	if err := module.ValidateKey(key); err != nil {
++	if err := manifest.CheckKey(key); err != nil {
+ 		return Profile{}, fmt.Errorf("profile: %w", err)
+ 	}
+ 	raw, err := readInventoryFile(root, ProfilesDirectory+"/"+key+".json")
+@@ -139,7 +137,7 @@ func ProfileKeys(root string) ([]string, error) {
+ 	var keys []string
+ 	for _, entry := range entries {
+ 		name, ok := strings.CutSuffix(entry.Name(), ".json")
+-		if ok && entry.Type().IsRegular() && module.ValidateKey(name) == nil {
++		if ok && entry.Type().IsRegular() && manifest.CheckKey(name) == nil {
+ 			keys = append(keys, name)
+ 		}
+ 	}
+@@ -193,7 +191,7 @@ func (p Profile) Validate() error {
+ 	if p.Schema != ProfileSchemaVersion {
+ 		return fmt.Errorf("schema must be %d", ProfileSchemaVersion)
+ 	}
+-	if err := module.ValidateKey(p.Key); err != nil {
++	if err := manifest.CheckKey(p.Key); err != nil {
+ 		return fmt.Errorf("key: %w", err)
+ 	}
+ 	if !plainText(p.Title) || !plainText(p.Summary) {
+@@ -201,7 +199,7 @@ func (p Profile) Validate() error {
+ 	}
+ 	variants := map[string]bool{}
+ 	for _, variant := range p.Variants {
+-		if err := module.ValidateKey(variant.Key); err != nil {
++		if err := manifest.CheckKey(variant.Key); err != nil {
+ 			return fmt.Errorf("variant: %w", err)
+ 		}
+ 		if variants[variant.Key] {
+@@ -217,7 +215,7 @@ func (p Profile) Validate() error {
+ 	}
+ 	seen := map[string]bool{}
+ 	for _, item := range p.Modules {
+-		if err := module.ValidateKey(item.Key); err != nil {
++		if err := manifest.CheckKey(item.Key); err != nil {
+ 			return fmt.Errorf("module: %w", err)
+ 		}
+ 		if seen[item.Key] {
+@@ -230,11 +228,6 @@ func (p Profile) Validate() error {
+ 		if !validMark(item.Mark) || !plainText(item.Reason) {
+ 			return fmt.Errorf("module %q needs a mark (required, recommended or optional) and a reason", item.Key)
+ 		}
+-		if item.Area != "" {
+-			if err := module.ValidateGroup(item.Area); err != nil {
+-				return fmt.Errorf("module %q area: %w", item.Key, err)
+-			}
+-		}
+ 		for variant, mark := range item.Variants {
+ 			if !variants[variant] || !validMark(mark) {
+ 				return fmt.Errorf("module %q: variant %q mark %q is invalid", item.Key, variant, mark)
+@@ -268,7 +261,7 @@ func (p Profile) Validate() error {
+ 	packs := map[string]bool{}
+ 	for _, pack := range p.Packs {
+ 		prefix, name, ok := strings.Cut(pack.Key, ".")
+-		if !ok || prefix != p.Key || module.ValidateKey(name) != nil || packs[pack.Key] {
++		if !ok || prefix != p.Key || manifest.CheckKey(name) != nil || packs[pack.Key] {
+ 			return fmt.Errorf("pack %q must be %s.<name>, once", pack.Key, p.Key)
+ 		}
+ 		packs[pack.Key] = true
+@@ -309,7 +302,7 @@ func (p Profile) Suggestions(variant string) []Suggestion {
+ 		if override, ok := item.Variants[variant]; ok {
+ 			mark = override
+ 		}
+-		out = append(out, Suggestion{Key: item.Key, Mark: mark, Reason: item.Reason, Area: item.Area})
++		out = append(out, Suggestion{Key: item.Key, Mark: mark, Reason: item.Reason})
+ 	}
+ 	return out
+ }
+diff --git a/console/moduletools/catalogue/profile_test.go b/console/moduletools/catalogue/profile_test.go
+index 4d71cbd..fd7c1d6 100644
+--- a/console/moduletools/catalogue/profile_test.go
++++ b/console/moduletools/catalogue/profile_test.go
+@@ -21,7 +21,7 @@ const sampleProfile = `{
+   ],
+   "modules": [
+     {"key": "payroll", "mark": "required", "reason": "Pay runs."},
+-    {"key": "rosters", "mark": "optional", "reason": "Shifts.", "area": "hr", "variants": {"large": "recommended"}}
++    {"key": "rosters", "mark": "optional", "reason": "Shifts.", "variants": {"large": "recommended"}}
+   ],
+   "labels": {
+     "payroll.labels.run": {"*": {"en": "Pay run", "fr": "Paie"}, "large": {"en": "Payroll cycle"}}
+@@ -90,8 +90,11 @@ func TestProfileValidationRefusesBadDocuments(t *testing.T) {
+ 		"default": func(s string) string {
+ 			return strings.Replace(s, `"defaultVariant": "small"`, `"defaultVariant": "tiny"`, 1)
+ 		},
+-		"label key":     func(s string) string { return strings.Replace(s, `"payroll.labels.run"`, `"payroll.run"`, 1) },
+-		"pack prefix":   func(s string) string { return strings.Replace(s, `"sample.codes"`, `"other.codes"`, 1) },
++		"label key":   func(s string) string { return strings.Replace(s, `"payroll.labels.run"`, `"payroll.run"`, 1) },
++		"pack prefix": func(s string) string { return strings.Replace(s, `"sample.codes"`, `"other.codes"`, 1) },
++		"removed area": func(s string) string {
++			return strings.Replace(s, `"reason": "Shifts."`, `"reason": "Shifts.", "area": "hr"`, 1)
++		},
+ 		"unknown field": func(s string) string { return strings.Replace(s, `"schema": 1,`, `"schema": 1, "kits": [],`, 1) },
+ 	} {
+ 		if _, err := DecodeProfile(strings.NewReader(edit(sampleProfile))); err == nil {
+@@ -117,14 +120,14 @@ func TestModuleListShowsProfileSuggestionsWithState(t *testing.T) {
+ 	if row := got.Modules[0]; row.Key != "payroll" || row.State != "installed" || row.Mark != MarkRequired || row.Reason != "Pay runs." {
+ 		t.Fatalf("payroll row = %+v", row)
+ 	}
+-	if row := got.Modules[1]; row.Key != "rosters" || row.State != StateUnavailable || row.Mark != MarkRecommended || row.Area != "hr" {
++	if row := got.Modules[1]; row.Key != "rosters" || row.State != StateUnavailable || row.Mark != MarkRecommended || row.Title != "" || row.Kind != "" || row.Version != "" {
+ 		t.Fatalf("rosters row = %+v", row)
+ 	}
+ 	out.Reset()
+ 	if err := Run(t.Context(), root, []string{"module:list", "--profile", "sample", "--installed"}, &out); err != nil {
+ 		t.Fatal(err)
+ 	}
+-	if text := out.String(); !strings.Contains(text, "payroll\trequired") || strings.Contains(text, "rosters") {
++	if text := out.String(); (!strings.Contains(text, "payroll\t") || !strings.Contains(text, "\trequired\tPay runs.")) || strings.Contains(text, "rosters") {
+ 		t.Fatalf("installed profile listing:\n%s", text)
+ 	}
+ 	if err := Run(t.Context(), root, []string{"module:list", "--variant", "large"}, &out); err == nil {
+diff --git a/console/moduletools/catalogue/vocabulary-policy.json b/console/moduletools/catalogue/vocabulary-policy.json
+index 762bbe4..70bb479 100644
+--- a/console/moduletools/catalogue/vocabulary-policy.json
++++ b/console/moduletools/catalogue/vocabulary-policy.json
+@@ -1,38 +1,6 @@
+ {
+   "schema": 1,
+   "exceptions": [
+-    {
+-      "module": "access",
+-      "language": "fr",
+-      "key": "ask_for_a_new_invitation",
+-      "rule": "industry.guest",
+-      "sha256": "f054bb1d44a57f6e10fd027f901752b26ec698d3da27e63a65b2e87198bc7fb1",
+-      "reason": "Invité is the ordinary participle describing a person who sent an account invitation."
+-    },
+-    {
+-      "module": "access",
+-      "language": "fr",
+-      "key": "event_user_invited",
+-      "rule": "industry.guest",
+-      "sha256": "e480fe312a34fc2c8238571c364c65f73e967fca252cace7b073ef8a9dd0338e",
+-      "reason": "Invité describes an account invitation event, not an industry-specific guest role."
+-    },
+-    {
+-      "module": "access",
+-      "language": "fr",
+-      "key": "mail_invite_body",
+-      "rule": "industry.guest",
+-      "sha256": "0640fb37678c7c76314d037a919f883df0bc0b652b9af5ba1dd57d1a0b037d1f",
+-      "reason": "Invité is the ordinary participle in an account invitation email; {name} remains the supplied record/product name."
+-    },
+-    {
+-      "module": "access",
+-      "language": "fr",
+-      "key": "mail_invite_subject",
+-      "rule": "industry.guest",
+-      "sha256": "c47f06857fc1853f624764a4261d9b6cde28817887e40db9a1b258adf36320ec",
+-      "reason": "Invité is the ordinary participle in an account invitation email subject; {name} remains the supplied record/product name."
+-    },
+     {
+       "module": "calendar",
+       "language": "en",
+@@ -41,14 +9,6 @@
+       "sha256": "350be3643ce78043f7c268bdcee1df0bd01bc04f4eb83a62beb66e76c6e776a7",
+       "reason": "Labels a Directory Organisation audience kind alongside Site and Team choices; not the product tenant."
+     },
+-    {
+-      "module": "calendar",
+-      "language": "en",
+-      "key": "audiences_help",
+-      "rule": "industry.guest",
+-      "sha256": "c1e99b5654b957269909112dcf0b4a25d0f97949c9ba33fd5e02dd9c74803eb6",
+-      "reason": "Describes Directory entity audiences and actual people invited to an event; guest is an event attendee, not industry vocabulary for a product tenant."
+-    },
+     {
+       "module": "calendar",
+       "language": "en",
+@@ -57,54 +17,6 @@
+       "sha256": "c1e99b5654b957269909112dcf0b4a25d0f97949c9ba33fd5e02dd9c74803eb6",
+       "reason": "Describes Directory entity audiences and actual people invited to an event; guest is an event attendee, not industry vocabulary for a product tenant."
+     },
+-    {
+-      "module": "calendar",
+-      "language": "en",
+-      "key": "error_directory",
+-      "rule": "industry.guest",
+-      "sha256": "bff179e70664b6d92c4b63644bb29334d22103b6dcc5495b5d10254e89033bb1",
+-      "reason": "Refers to actual calendar event invitees and their audience selectors backed by the people directory."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "en",
+-      "key": "error_guests",
+-      "rule": "industry.guest",
+-      "sha256": "9ce925b9e71418caa0d012fe3cb9fc2acd7925026ba8aa600437a74719773486",
+-      "reason": "Validates actual calendar event invitees selected from the people directory."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "en",
+-      "key": "error_too_many",
+-      "rule": "industry.guest",
+-      "sha256": "148aad9139d28f86292bf682c4f7f65f802ddd7c38a6be1b91008ab27ae35feb",
+-      "reason": "Limits the number of people invited to a calendar event."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "en",
+-      "key": "guests",
+-      "rule": "industry.guest",
+-      "sha256": "3c8e0fde6fcc71e03103f055350e7243ca6f76448aa18b944a5a1e775c5ebbcd",
+-      "reason": "Labels actual people selected by PersonPicker or displayed in an event attendee list."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "en",
+-      "key": "series_editor_guest_restore",
+-      "rule": "industry.guest",
+-      "sha256": "daaa5d6bb03ed621dec9c0024038e9ce62fa8597f9c2c0a2c136862a7d93c5ff",
+-      "reason": "Describes restoring selections of people invited to a recurring calendar event."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "en",
+-      "key": "visibility_help",
+-      "rule": "industry.guest",
+-      "sha256": "4ce22744f072f2927b23f832d5b4a1fe7e7fbe07af595030241ef6c3a6938cc8",
+-      "reason": "Explains visibility for people invited to the calendar event."
+-    },
+     {
+       "module": "calendar",
+       "language": "fr",
+@@ -113,14 +25,6 @@
+       "sha256": "350be3643ce78043f7c268bdcee1df0bd01bc04f4eb83a62beb66e76c6e776a7",
+       "reason": "Labels a Directory Organisation audience kind alongside Site and Team choices; not the product tenant."
+     },
+-    {
+-      "module": "calendar",
+-      "language": "fr",
+-      "key": "audiences_help",
+-      "rule": "industry.guest",
+-      "sha256": "a153e56c3937d956bb53f083fa1310edcac45967842db2b4c84e7a62d0d1cbbe",
+-      "reason": "Describes Directory entity audiences and actual people invited to an event; guest is an event attendee, not industry vocabulary for a product tenant."
+-    },
+     {
+       "module": "calendar",
+       "language": "fr",
+@@ -129,78 +33,6 @@
+       "sha256": "a153e56c3937d956bb53f083fa1310edcac45967842db2b4c84e7a62d0d1cbbe",
+       "reason": "Describes Directory entity audiences and actual people invited to an event; guest is an event attendee, not industry vocabulary for a product tenant."
+     },
+-    {
+-      "module": "calendar",
+-      "language": "fr",
+-      "key": "error_directory",
+-      "rule": "industry.guest",
+-      "sha256": "591fccfd74bc10a8295d958332cae8a9b29aefef006a3e4a3e95dc442f34151b",
+-      "reason": "Refers to actual calendar event invitees and their audience selectors backed by the people directory."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "fr",
+-      "key": "error_guests",
+-      "rule": "industry.guest",
+-      "sha256": "2f8b44464d4ffbda97af4d51a999f40221f1b8f1679e7e108258e72873384797",
+-      "reason": "Validates actual calendar event invitees selected from the people directory."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "fr",
+-      "key": "error_no_account",
+-      "rule": "industry.guest",
+-      "sha256": "ba5c7ca28eb4bfed6ac8aab2d8b893aac1be259d8fa517ccafcb440946093c38",
+-      "reason": "Invitée is the ordinary participle for inviting a person to a calendar event, not a hospitality role."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "fr",
+-      "key": "error_too_many",
+-      "rule": "industry.guest",
+-      "sha256": "d44422d0df52e2653ef95d67b5333aaee604d5a20db3db8bc9b297a56e6396ce",
+-      "reason": "Limits the number of people invited to a calendar event."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "fr",
+-      "key": "guests",
+-      "rule": "industry.guest",
+-      "sha256": "ea68f511d4431af098795ed759333b4d120a4b499a365f8476f48bd1724d4ab5",
+-      "reason": "Labels actual people selected by PersonPicker or displayed in an event attendee list."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "fr",
+-      "key": "notice_invited_body",
+-      "rule": "industry.guest",
+-      "sha256": "4d24e771746dccd399f1a925dee5397745fcdb2755921a0f25876bae772748ef",
+-      "reason": "Invité is the ordinary participle in an event invitation notice."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "fr",
+-      "key": "notice_series_invited_body",
+-      "rule": "industry.guest",
+-      "sha256": "dd37ba19ea826520193e8c0bebd55a0f6377d141f2bfc126beb133cb31846d9c",
+-      "reason": "Invité is the ordinary participle in a recurring-event invitation notice."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "fr",
+-      "key": "series_editor_guest_restore",
+-      "rule": "industry.guest",
+-      "sha256": "9a7604db5cb43cc78f509406eaa548fcb3c13634d0b4af6311f3c050689b5909",
+-      "reason": "Describes restoring selections of people invited to a recurring calendar event."
+-    },
+-    {
+-      "module": "calendar",
+-      "language": "fr",
+-      "key": "visibility_help",
+-      "rule": "industry.guest",
+-      "sha256": "d0a165e9081535dff580610ace63ca3a9a56a9f4f042c26840a48d47f13f81b8",
+-      "reason": "Explains visibility for people invited to the calendar event."
+-    },
+     {
+       "module": "cms",
+       "language": "en",
+@@ -497,14 +329,6 @@
+       "sha256": "8b2df91492a4bc0dffa92c175342abeeeb15fc72195c678ab9fdcdf47eb3cfe5",
+       "reason": "Exact developer command identifier artisan tenant:migrate; renaming it would make the documented command incorrect."
+     },
+-    {
+-      "module": "tenancy",
+-      "language": "fr",
+-      "key": "owner_invited",
+-      "rule": "industry.guest",
+-      "sha256": "3140df2289bd2a15326dba54b1f212ae7b8f7b47e5c767fe9ffbd6ce3031b240",
+-      "reason": "Invité labels the owner account invitation status mapped from status invited, not an industry-specific guest role."
+-    },
+     {
+       "module": "tenancy",
+       "language": "fr",
+diff --git a/console/moduletools/catalogue/vocabulary.go b/console/moduletools/catalogue/vocabulary.go
+index 154112b..ec10ef1 100644
+--- a/console/moduletools/catalogue/vocabulary.go
++++ b/console/moduletools/catalogue/vocabulary.go
+@@ -22,8 +22,8 @@ import (
+ 	"unicode"
+ 	"unicode/utf8"
+ 
++	"github.com/gorazana/core/module/manifest"
+ 	"golang.org/x/text/unicode/norm"
+-	"github.com/gorazana/core/module"
+ )
+ 
+ type vocabularyRule struct {
+@@ -97,7 +97,6 @@ func checkVocabulary(root string, entries []InventoryEntry, deployment bool) ([]
+ 		if owner.Key != "core" && owner.Manifest == nil {
+ 			continue
+ 		}
+-		industry := owner.Manifest != nil && strings.HasPrefix(owner.Manifest.Vocabulary, "industry:")
+ 		articles, articleDiagnostics := helpArticleFiles(root, owner)
+ 		diagnostics = append(diagnostics, articleDiagnostics...)
+ 		for _, language := range []string{"en", "fr"} {
+@@ -153,7 +152,7 @@ func checkVocabulary(root string, entries []InventoryEntry, deployment bool) ([]
+ 			for key, value := range sources {
+ 				text := normalizeVocabulary(sourcePlaceholder.ReplaceAllString(value.text, " "))
+ 				for _, rule := range rules {
+-					if industry && rule.industry {
++					if rule.industry && owner.Key != "core" {
+ 						continue
+ 					}
+ 					matched := slices.ContainsFunc(rule.words[language], func(word string) bool { return containsVocabularyWord(text, normalizeVocabulary(word)) })
+@@ -187,7 +186,7 @@ func checkVocabulary(root string, entries []InventoryEntry, deployment bool) ([]
+ 	coverage := []string{
+ 		fmt.Sprintf("Vocabulary checked %d English/French catalogue values and %d help article files; %d exact source-hash-bound exceptions applied.", inspected, articlesInspected, accepted),
+ 		"Vocabulary inputs: literal source defaults plus supplied APP_NAME, APP_TENANT_LABEL and APP_TENANT_LABEL_PLURAL inputs; values are not printed. Database settings and custom translation overrides are not inspected.",
+-		"Lexical coverage: configured labels, developer tenant/locataire words, and the explicit school/student/guest/patient examples with listed English/French forms, in catalogue values and help article prose. Identifiers, placeholders, link targets, URLs and Markdown code are excluded; other languages, direct component literals and semantic neutrality still require review.",
++		"Lexical coverage: configured labels and developer tenant/locataire words in every owner's catalogue values and help article prose; the explicit school/student/guest/patient examples with listed English/French forms in Core's own text only. Identifiers, placeholders, link targets, URLs and Markdown code are excluded; other languages, direct component literals and semantic neutrality still require review.",
+ 	}
+ 	sortDiagnostics(diagnostics)
+ 	return slices.Compact(diagnostics), coverage
+@@ -357,7 +356,7 @@ func readVocabularyExceptions(root string, rules []vocabularyRule) ([]vocabulary
+ 	seen := map[string]bool{}
+ 	for _, exception := range data.Exceptions {
+ 		if exception.Module != "core" {
+-			if err := module.ValidateKey(exception.Module); err != nil {
++			if err := manifest.CheckKey(exception.Module); err != nil {
+ 				return nil, fmt.Errorf("vocabulary exception owner: %w", err)
+ 			}
+ 		}
+diff --git a/console/moduletools/catalogue/vocabulary_test.go b/console/moduletools/catalogue/vocabulary_test.go
+index 9541bb2..e333155 100644
+--- a/console/moduletools/catalogue/vocabulary_test.go
++++ b/console/moduletools/catalogue/vocabulary_test.go
+@@ -12,7 +12,7 @@ import (
+ )
+ 
+ func TestVocabularyChecksConfiguredAndDeveloperWordsInValuesOnly(t *testing.T) {
+-	root, manifests := commandFixture(t)
++	root, manifests := presentationFixture(t)
+ 	entry := InventoryEntry{Key: "payroll", Group: "hr", Path: "modules/hr/payroll", Manifest: &manifests[0]}
+ 	t.Setenv("APP_NAME", "Synthetic Hidden Brand")
+ 	t.Setenv("APP_TENANT_LABEL", "SyntheticUnit")
+@@ -23,14 +23,14 @@ func TestVocabularyChecksConfiguredAndDeveloperWordsInValuesOnly(t *testing.T) {
+ 		"developer": "Switch tenants", "industry": "Pay the student", "boundary": "Restart the startermotor; patience is helpful.",
+ 	})
+ 	diagnostics, coverage := CheckVocabulary(root, []InventoryEntry{entry})
+-	for _, key := range []string{"brand", "configured", "default", "developer", "industry"} {
++	for _, key := range []string{"brand", "configured", "default", "developer"} {
+ 		if !slices.ContainsFunc(diagnostics, func(d Diagnostic) bool { return strings.Contains(d.Message, "message "+key+" ") }) {
+ 			t.Fatalf("missing vocabulary finding for %s: %v", key, diagnostics)
+ 		}
+ 	}
+ 	for _, d := range diagnostics {
+-		if strings.Contains(d.Message, "message tenant.key ") || strings.Contains(d.Message, "message boundary ") {
+-			t.Fatalf("matched identifier/placeholder/partial word: %v", d)
++		if strings.Contains(d.Message, "message tenant.key ") || strings.Contains(d.Message, "message boundary ") || strings.Contains(d.Message, "message industry ") {
++			t.Fatalf("matched an identifier, placeholder, partial word or another module's industry term: %v", d)
+ 		}
+ 	}
+ 	encoded, _ := json.Marshal(diagnostics)
+@@ -40,7 +40,7 @@ func TestVocabularyChecksConfiguredAndDeveloperWordsInValuesOnly(t *testing.T) {
+ }
+ 
+ func TestVocabularyExceptionIsExactReviewedAndInvalidatedByTextChanges(t *testing.T) {
+-	root, manifests := commandFixture(t)
++	root, manifests := presentationFixture(t)
+ 	entry := InventoryEntry{Key: "payroll", Group: "hr", Path: "modules/hr/payroll", Manifest: &manifests[0]}
+ 	text := "Partner organisations"
+ 	writeVocabularyLanguage(t, root, entry.Path, "en", map[string]string{"app_name": "Payroll", "partners": text})
+@@ -63,18 +63,80 @@ func TestVocabularyExceptionIsExactReviewedAndInvalidatedByTextChanges(t *testin
+ 	}
+ }
+ 
+-func TestVocabularyChecksFrenchAndDoesNotExemptDeveloperWordsByIndustry(t *testing.T) {
+-	root, manifests := commandFixture(t)
+-	entry := InventoryEntry{Key: "payroll", Group: "hr", Path: "modules/hr/payroll", Manifest: &manifests[0]}
+-	writeVocabularyLanguage(t, root, entry.Path, "fr", map[string]string{"app_name": "Paie", "example": "Les élèves et les étudiants", "technical": "Les locataires"})
+-	diagnostics, _ := CheckVocabulary(root, []InventoryEntry{entry})
+-	if !slices.ContainsFunc(diagnostics, func(d Diagnostic) bool { return d.Code == "vocabulary.industry.student" }) {
+-		t.Fatalf("accented French word not checked: %v", diagnostics)
++func TestVocabularyIndustryRulesApplyOnlyToCoreCataloguesAndHelp(t *testing.T) {
++	root, manifests := presentationFixture(t)
++	t.Setenv("APP_NAME", "SyntheticBrand")
++	t.Setenv("APP_TENANT_LABEL", "SyntheticUnit")
++	t.Setenv("APP_TENANT_LABEL_PLURAL", "SyntheticUnits")
++	candidate := manifests[0]
++	candidate.Key = "benefits"
++	entries := []InventoryEntry{
++		{Key: "payroll", Path: "modules/hr/payroll", Manifest: &manifests[0]},
++		{Key: "benefits", Path: "catalogue/hr/benefits", Manifest: &candidate},
+ 	}
+-	manifests[0].Vocabulary = "industry:education"
+-	diagnostics, _ = CheckVocabulary(root, []InventoryEntry{entry})
+-	if slices.ContainsFunc(diagnostics, func(d Diagnostic) bool { return strings.HasPrefix(d.Code, "vocabulary.industry.") }) || !slices.ContainsFunc(diagnostics, func(d Diagnostic) bool { return d.Code == "vocabulary.developer.tenant" }) {
+-		t.Fatalf("industry exemption changed ordinary-user developer vocabulary policy: %v", diagnostics)
++	owners := append(append([]InventoryEntry{}, entries...), InventoryEntry{Key: "core", Path: "core"})
++	for _, owner := range owners {
++		for language, words := range map[string]string{
++			"en": "tenant school student guest patient",
++			"fr": "locataires écoles élèves invitées patientes",
++		} {
++			text := "SyntheticBrand SyntheticUnit SyntheticUnits " + words
++			for file, contents := range map[string]string{
++				owner.Path + "/resources/lang/" + language + ".json":                `{"app_name":"Example","example":"` + text + `"}`,
++				owner.Path + "/providers/help_articles/example/" + language + ".md": "# Example\n\n" + text + "\n",
++			} {
++				filename := filepath.Join(root, filepath.FromSlash(file))
++				if err := os.MkdirAll(filepath.Dir(filename), 0o755); err != nil {
++					t.Fatal(err)
++				}
++				if err := os.WriteFile(filename, []byte(contents), 0o644); err != nil {
++					t.Fatal(err)
++				}
++			}
++		}
++	}
++	diagnostics, _ := CheckVocabulary(root, entries)
++	counts := map[string]int{}
++	for _, diagnostic := range diagnostics {
++		counts[diagnostic.Module+"/"+diagnostic.Code]++
++	}
++	for _, owner := range owners {
++		for _, rule := range []string{"developer.tenant", "productName", "tenantLabel", "tenantLabelPlural", "industry.school", "industry.student", "industry.guest", "industry.patient"} {
++			want := 4 // English and French catalogue values and help article prose.
++			if owner.Key != "core" && strings.HasPrefix(rule, "industry.") {
++				want = 0
++			}
++			key := owner.Key + "/vocabulary." + rule
++			if got := counts[key]; got != want {
++				t.Errorf("%s: got %d findings, want %d; diagnostics=%v", key, got, want, diagnostics)
++			}
++			delete(counts, key)
++		}
++	}
++	if len(counts) != 0 {
++		t.Fatalf("unexpected findings: %v", counts)
++	}
++}
++
++func TestVocabularyReportsObsoleteOtherModuleIndustryException(t *testing.T) {
++	root, manifests := presentationFixture(t)
++	entry := InventoryEntry{Key: "payroll", Path: "modules/hr/payroll", Manifest: &manifests[0]}
++	text := "Invite a guest"
++	writeVocabularyLanguage(t, root, entry.Path, "en", map[string]string{"app_name": "Payroll", "invitation": text})
++	policy := map[string]any{"schema": 1, "exceptions": []map[string]any{{
++		"module": "payroll", "language": "en", "key": "invitation", "rule": "industry.guest",
++		"sha256": fmt.Sprintf("%x", sha256.Sum256([]byte(text))), "reason": "Synthetic former exception for an invitation.",
++	}}}
++	raw, err := json.Marshal(policy)
++	if err != nil {
++		t.Fatal(err)
++	}
++	if err := os.WriteFile(filepath.Join(root, "core/console/moduletools/catalogue/vocabulary-policy.json"), raw, 0o644); err != nil {
++		t.Fatal(err)
++	}
++	diagnostics, _ := CheckVocabulary(root, []InventoryEntry{entry})
++	if len(diagnostics) != 1 || diagnostics[0].Code != "vocabulary.exception_unused" || !strings.Contains(diagnostics[0].Message, "industry.guest") {
++		t.Fatalf("obsolete industry exception was not reported unused: %v", diagnostics)
+ 	}
+ }
+ 
+@@ -92,7 +154,7 @@ func writeVocabularyLanguage(t *testing.T, root, directory, language string, val
+ // Help article Markdown has no label interpolation, so its prose is checked
+ // like catalogue values; link targets, URLs and code stay technical.
+ func TestVocabularyChecksHelpArticleProseButNotLinksOrCode(t *testing.T) {
+-	root, manifests := commandFixture(t)
++	root, manifests := presentationFixture(t)
+ 	entry := InventoryEntry{Key: "payroll", Group: "hr", Path: "modules/hr/payroll", Manifest: &manifests[0]}
+ 	articles := map[string]string{
+ 		"branding/en.md":  "# Review the name\n\nReview the saved name and logo on your tenant profile.\n",
+@@ -192,7 +254,7 @@ func TestRepositoryHelpArticlesUseEverydayVocabulary(t *testing.T) {
+ // The source-only variant ignores .env and process labels; the artisan check
+ // still reports a deployer's configured label.
+ func TestVocabularySourceOnlyIgnoresDeploymentLabels(t *testing.T) {
+-	root, manifests := commandFixture(t)
++	root, manifests := presentationFixture(t)
+ 	entry := InventoryEntry{Key: "payroll", Group: "hr", Path: "modules/hr/payroll", Manifest: &manifests[0]}
+ 	t.Setenv("APP_TENANT_LABEL", "Space")
+ 	if err := os.WriteFile(filepath.Join(root, ".env"), []byte("APP_NAME=Workspace\n"), 0644); err != nil {
+@@ -223,7 +285,7 @@ func TestVocabularySourceOnlyIgnoresDeploymentLabels(t *testing.T) {
+ // names its organisations differently (starter:init, then module:add): it is
+ // not reported as unused. Fixed rules still report unused exceptions.
+ func TestVocabularyLabelExceptionMayGoUnusedUnderAnotherLabel(t *testing.T) {
+-	root, manifests := commandFixture(t)
++	root, manifests := presentationFixture(t)
+ 	entry := InventoryEntry{Key: "payroll", Group: "hr", Path: "modules/hr/payroll", Manifest: &manifests[0]}
+ 	text := "Partner teams"
+ 	writeVocabularyLanguage(t, root, entry.Path, "en", map[string]string{"app_name": "Payroll", "partners": text})
+diff --git a/console/moduletools/setup/modules.go b/console/moduletools/setup/modules.go
+index 7d2e479..b6eae53 100644
+--- a/console/moduletools/setup/modules.go
++++ b/console/moduletools/setup/modules.go
+@@ -23,7 +23,7 @@ const DefaultModule = "health"
+ // ModuleOffer is one module the menu can tick: an installed module of this
+ // checkout that is not a base module, or a module of its catalogue/.
+ type ModuleOffer struct {
+-	Key, Title, Summary, Area string
++	Key, Title, Summary string
+ 	// Installed is true for a module in modules/; false for one the module
+ 	// step adds from catalogue/.
+ 	Installed    bool
+diff --git a/console/moduletools/setup/modules_test.go b/console/moduletools/setup/modules_test.go
+index ff30a6b..ed4fa5b 100644
+--- a/console/moduletools/setup/modules_test.go
++++ b/console/moduletools/setup/modules_test.go
+@@ -16,12 +16,12 @@ func menuCatalogue() ModuleCatalogue {
+ 	return ModuleCatalogue{
+ 		Base: []string{"access", "files", "jobs", "notifications", "settings"},
+ 		Offers: []ModuleOffer{
+-			{Key: "health", Installed: true, Title: "Health", Area: "platform", Group: "platform", DefaultGroup: "platform", Requires: []string{"jobs"}},
+-			{Key: "messages", Installed: true, Title: "Messages", Area: "collaboration", Group: "collaboration", DefaultGroup: "collaboration", Requires: []string{"files", "jobs", "notifications", "settings"}},
+-			{Key: "directory", Installed: true, Title: "Directory", Area: "records", Group: "records", DefaultGroup: "records", Requires: []string{"access"}},
+-			{Key: "reports", Installed: true, Title: "Reports", Area: "records", Group: "records", DefaultGroup: "records", Requires: []string{"directory"}},
+-			{Key: "tasks", Installed: true, Title: "Tasks", Area: "work", Group: "collaboration", DefaultGroup: "collaboration", Requires: []string{}},
+-			{Key: "cms", Installed: true, Title: "Pages", Area: "content", Group: "content", DefaultGroup: "content", Demo: []string{"CmsDemoSeeder"}},
++			{Key: "health", Installed: true, Title: "Health", Group: "platform", DefaultGroup: "platform", Requires: []string{"jobs"}},
++			{Key: "messages", Installed: true, Title: "Messages", Group: "collaboration", DefaultGroup: "collaboration", Requires: []string{"files", "jobs", "notifications", "settings"}},
++			{Key: "directory", Installed: true, Title: "Directory", Group: "records", DefaultGroup: "records", Requires: []string{"access"}},
++			{Key: "reports", Installed: true, Title: "Reports", Group: "records", DefaultGroup: "records", Requires: []string{"directory"}},
++			{Key: "tasks", Installed: true, Title: "Tasks", Group: "collaboration", DefaultGroup: "collaboration", Requires: []string{}},
++			{Key: "cms", Installed: true, Title: "Pages", Group: "content", DefaultGroup: "content", Demo: []string{"CmsDemoSeeder"}},
+ 		},
+ 		Profiles: []modulecatalogue.Profile{{Schema: 1, Key: "sample", Title: "Sample", Summary: "Synthetic.", DefaultVariant: "small",
+ 			Variants: []modulecatalogue.ProfileVariant{
+@@ -31,7 +31,7 @@ func menuCatalogue() ModuleCatalogue {
+ 				{Key: "reports", Mark: "required", Reason: "Dashboards."},
+ 				{Key: "messages", Mark: "recommended", Reason: "Talk."},
+ 				{Key: "tasks", Mark: "optional", Reason: "Follow-ups.", Variants: map[string]string{"large": "required"}},
+-				{Key: "rosters", Mark: "required", Reason: "Shifts.", Area: "hr"}},
++				{Key: "rosters", Mark: "required", Reason: "Shifts."}},
+ 			Labels: map[string]map[string]modulecatalogue.LabelValue{"reports.labels.report": {"*": {En: "Summary"}}},
+ 			Packs:  []modulecatalogue.ProfilePack{{Key: "sample.codes", UsedBy: []string{"reports"}}, {Key: "sample.demo", UsedBy: []string{}, Demo: true}}}},
+ 	}
+diff --git a/console/moduletools/setup/presentation_test.go b/console/moduletools/setup/presentation_test.go
+new file mode 100644
+index 0000000..071dd6f
+--- /dev/null
++++ b/console/moduletools/setup/presentation_test.go
+@@ -0,0 +1,35 @@
++package setup
++
++import (
++	"reflect"
++	"testing"
++
++	modulecatalogue "github.com/gorazana/core/console/moduletools/catalogue"
++)
++
++func TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks(t *testing.T) {
++	offers := []ModuleOffer{
++		{Key: "zeta", Title: "First by title", Summary: "Review the last item.", Group: "aa"},
++		{Key: "alpha", Title: "Last by title", Summary: "Review the first item.", Group: "zz"},
++		{Key: "middle", Title: "Middle"},
++	}
++	before := append([]ModuleOffer(nil), offers...)
++	selection := &Selection{Catalogue: ModuleCatalogue{
++		Offers: offers,
++		Profiles: []modulecatalogue.Profile{{
++			Key: "sample", DefaultVariant: "small",
++			Modules: []modulecatalogue.ProfileModule{{Key: "alpha", Mark: modulecatalogue.MarkOptional, Variants: map[string]string{"large": modulecatalogue.MarkRequired}}},
++		}},
++	}, Profile: "sample", Variant: "large"}
++	want := []Option{
++		{Label: "alpha — Last by title: Review the first item. (required)", Value: "alpha"},
++		{Label: "middle — Middle", Value: "middle"},
++		{Label: "zeta — First by title: Review the last item.", Value: "zeta"},
++	}
++	if got := moduleChoices(selection); !reflect.DeepEqual(got, want) {
++		t.Fatalf("module choices = %+v, want %+v", got, want)
++	}
++	if !reflect.DeepEqual(offers, before) {
++		t.Fatalf("presentation reordered caller-owned offers: %+v", offers)
++	}
++}
+diff --git a/console/moduletools/setup/system_modules.go b/console/moduletools/setup/system_modules.go
+index c1f8b7b..31c8949 100644
+--- a/console/moduletools/setup/system_modules.go
++++ b/console/moduletools/setup/system_modules.go
+@@ -40,7 +40,7 @@ func ReadModuleCatalogue(root string) (ModuleCatalogue, error) {
+ 		}
+ 		offered[entry.Key] = true
+ 		m := entry.Manifest
+-		c.Offers = append(c.Offers, ModuleOffer{Key: m.Key, Title: m.Title, Summary: m.Summary, Area: m.Area, Installed: installed, Group: entry.Group,
++		c.Offers = append(c.Offers, ModuleOffer{Key: m.Key, Title: m.Title, Summary: m.Summary, Installed: installed, Group: entry.Group,
+ 			DefaultGroup: m.DefaultGroup, Requires: slices.Clone(m.Requires.Modules), Demo: slices.Clone(m.Seeders.Demo)})
+ 	}
+ 	for _, entry := range inventory.Installed {
+diff --git a/console/moduletools/setup/wizard_modules.go b/console/moduletools/setup/wizard_modules.go
+index 9b37b38..a00ed58 100644
+--- a/console/moduletools/setup/wizard_modules.go
++++ b/console/moduletools/setup/wizard_modules.go
+@@ -152,21 +152,7 @@ func (w *Wizard) chooseProfile(sel *Selection) error {
+ }
+ 
+ func (w *Wizard) checklist(sel *Selection) error {
+-	offers := append([]ModuleOffer(nil), sel.Catalogue.Offers...)
+-	sort.Slice(offers, func(i, j int) bool {
+-		if offers[i].Area != offers[j].Area {
+-			return offers[i].Area < offers[j].Area
+-		}
+-		return offers[i].Key < offers[j].Key
+-	})
+-	var options []Option
+-	for _, o := range offers {
+-		label := fmt.Sprintf("%s · %s — %s", o.Area, o.Key, o.Title)
+-		if mark, _ := sel.Mark(o.Key); mark != "" {
+-			label += " (" + mark + ")"
+-		}
+-		options = append(options, Option{label, o.Key})
+-	}
++	options := moduleChoices(sel)
+ 	if len(options) == 0 {
+ 		return nil
+ 	}
+@@ -184,6 +170,25 @@ func (w *Wizard) checklist(sel *Selection) error {
+ 	return nil
+ }
+ 
++func moduleChoices(sel *Selection) []Option {
++	offers := append([]ModuleOffer(nil), sel.Catalogue.Offers...)
++	sort.Slice(offers, func(i, j int) bool {
++		return offers[i].Key < offers[j].Key
++	})
++	var options []Option
++	for _, o := range offers {
++		label := fmt.Sprintf("%s — %s", o.Key, o.Title)
++		if o.Summary != "" {
++			label += ": " + o.Summary
++		}
++		if mark, _ := sel.Mark(o.Key); mark != "" {
++			label += " (" + mark + ")"
++		}
++		options = append(options, Option{label, o.Key})
++	}
++	return options
++}
++
+ // SelectionSummary is printed once after the checklist: how many modules
+ // are chosen and which, then only the modules the selection holds although
+ // they were not picked, each with the reason (another module needs it, or
+diff --git a/console/starter_init_test.go b/console/starter_init_test.go
+index ff418cf..0684ff1 100644
+--- a/console/starter_init_test.go
++++ b/console/starter_init_test.go
+@@ -299,8 +299,8 @@ type moduleHost struct {
+ 
+ func (h *moduleHost) ModuleCatalogue() (setup.ModuleCatalogue, error) {
+ 	return setup.ModuleCatalogue{Base: []string{"access"}, Offers: []setup.ModuleOffer{
+-		{Key: "health", Installed: true, Title: "Health", Area: "platform", Group: "platform"},
+-		{Key: "cms", Installed: true, Title: "Pages", Area: "content", Group: "content"}}}, nil
++		{Key: "health", Installed: true, Title: "Health", Group: "platform"},
++		{Key: "cms", Installed: true, Title: "Pages", Group: "content"}}}, nil
+ }
+ func (h *moduleHost) CheckModules(setup.ModulePlan) []string { return nil }
+ func (h *moduleHost) CheckModuleDatabase(context.Context, setup.ModulePlan) error {
+@@ -409,7 +409,7 @@ type catalogueHost struct {
+ 
+ func (h *catalogueHost) ModuleCatalogue() (setup.ModuleCatalogue, error) {
+ 	return setup.ModuleCatalogue{Base: []string{"access"}, Offers: []setup.ModuleOffer{
+-		{Key: "health", Title: "Health", Area: "platform", Group: "platform", DefaultGroup: "platform"}}}, nil
++		{Key: "health", Title: "Health", Group: "platform", DefaultGroup: "platform"}}}, nil
+ }
+ func (h *catalogueHost) ApplyModules(ctx context.Context, plan setup.ModulePlan) error {
+ 	_, err := os.Stat(filepath.Join(h.Root, "catalogue", "catalogue.json"))

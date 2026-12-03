@@ -1,0 +1,22 @@
+--- FAIL: TestMigrationEarlierCohortEvidenceCoversLaterAPIBreak (0.06s)
+    cohort_history_test.go:18: unexpected surface finding: {Rule:G-2 Path:testing/archtest/api Symbol:630e1ef21928c7ff49eaaa6d285205a9dbbcdc82 Detail:breaking release lacks a new release-bound upgrade rule and Breaking changelog entry: Kept: removed Line:0 Warning:false}
+--- FAIL: TestMigrationCohortOnlyDeclarationsNeedNoUpgradeRule (0.42s)
+    --- FAIL: TestMigrationCohortOnlyDeclarationsNeedNoUpgradeRule/function (0.06s)
+        cohort_history_test.go:45: unexpected surface finding: {Rule:G-2 Path:testing/archtest/api Symbol:a3ef537b00216e3ed2a24d8fa7cc02aa4ec2aba7 Detail:breaking release lacks a new release-bound upgrade rule and Breaking changelog entry: Cohort: changed from func(string) to func(int) Line:0 Warning:false}
+    --- FAIL: TestMigrationCohortOnlyDeclarationsNeedNoUpgradeRule/removed_function (0.06s)
+        cohort_history_test.go:45: unexpected surface finding: {Rule:G-2 Path:testing/archtest/api Symbol:a3ef537b00216e3ed2a24d8fa7cc02aa4ec2aba7 Detail:breaking release lacks a new release-bound upgrade rule and Breaking changelog entry: Cohort: removed Line:0 Warning:false}
+    --- FAIL: TestMigrationCohortOnlyDeclarationsNeedNoUpgradeRule/type_and_field (0.06s)
+        cohort_history_test.go:45: unexpected surface finding: {Rule:G-2 Path:testing/archtest/api Symbol:fe6a06324bc9ea437b19dad4c7cda44a5b2a4b1b Detail:breaking release lacks a new release-bound upgrade rule and Breaking changelog entry: Cohort.Value: changed from string to int Line:0 Warning:false}
+    --- FAIL: TestMigrationCohortOnlyDeclarationsNeedNoUpgradeRule/new_field_on_published_type (0.06s)
+        cohort_history_test.go:45: unexpected surface finding: {Rule:G-2 Path:testing/archtest/api Symbol:2d388a435e9ad22e7398be07d317953a1c0728fb Detail:breaking release lacks a new release-bound upgrade rule and Breaking changelog entry: Published.New: changed from string to int Line:0 Warning:false}
+    --- FAIL: TestMigrationCohortOnlyDeclarationsNeedNoUpgradeRule/new_method_on_published_type (0.06s)
+        cohort_history_test.go:45: unexpected surface finding: {Rule:G-2 Path:testing/archtest/api Symbol:87d82c9ec06a9eeefa0c2fcf5241d6854ecc25d7 Detail:breaking release lacks a new release-bound upgrade rule and Breaking changelog entry: Published.New: changed from func(string) to func(int) Line:0 Warning:false}
+    --- FAIL: TestMigrationCohortOnlyDeclarationsNeedNoUpgradeRule/generic_method (0.06s)
+        cohort_history_test.go:45: unexpected surface finding: {Rule:G-2 Path:testing/archtest/api Symbol:1e48a4ad8bd44c5cb4afc909899618cdf9039fe9 Detail:breaking release lacks a new release-bound upgrade rule and Breaking changelog entry: (*Cohort[T]).Read: changed from func(string) to func(int) Line:0 Warning:false}
+    --- FAIL: TestMigrationCohortOnlyDeclarationsNeedNoUpgradeRule/new_interface (0.06s)
+        cohort_history_test.go:45: unexpected surface finding: {Rule:G-2 Path:testing/archtest/api Symbol:683c794fabcaaadfece0a6001599257640c1f17e Detail:breaking release lacks a new release-bound upgrade rule and Breaking changelog entry: Cohort.Write: added Line:0 Warning:false}
+--- FAIL: TestMigrationUpgradeRecordRequiresUnpublishedRelease (0.03s)
+    cohort_history_test.go:82: a published release supplied new migration evidence
+FAIL
+FAIL	github.com/gorazana/core/testing/archtest	1.139s
+FAIL

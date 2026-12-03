@@ -1,0 +1,16 @@
+{
+  "cwd": "/workspace/scratch/f71682a25aad/c3-work/diagnostics22/postgres-red-source",
+  "command": [
+    "go",
+    "test",
+    "-json",
+    "./console/moduletools/catalogue",
+    "-run",
+    "^TestSingleStoreSharedPostgres$",
+    "-count=1",
+    "-timeout",
+    "60s"
+  ],
+  "base_commit": "896a1cfa3f4b67b026f70b5aaffe630d28369f39",
+  "test_sha256": "f6e88993c540eef2d60d41472a3260f8b3a221f07d5932d4c484171084ce582c"
+}

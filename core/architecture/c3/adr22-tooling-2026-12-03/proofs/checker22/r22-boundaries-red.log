@@ -1,0 +1,16 @@
+--- FAIL: TestPortEngineCatalogueSelectExemption (0.00s)
+    --- FAIL: TestPortEngineCatalogueSelectExemption/mixed_comma_tables (0.00s)
+        rules_catalogues_test.go:63: missing C-6; findings: []
+    --- FAIL: TestPortEngineCatalogueSelectExemption/nested_comma_tables (0.00s)
+        rules_catalogues_test.go:63: missing C-6; findings: []
+    --- FAIL: TestPortEngineCatalogueSelectExemption/single_quoted_foreign_table (0.00s)
+        rules_catalogues_test.go:63: missing C-6; findings: []
+    --- FAIL: TestPortEngineCatalogueSelectExemption/leading_comment (0.00s)
+        rules_catalogues_test.go:63: missing C-6; findings: []
+    --- FAIL: TestPortEngineCatalogueSelectExemption/explain_select (0.00s)
+        rules_catalogues_test.go:63: missing C-6; findings: []
+    --- FAIL: TestPortEngineCatalogueSelectExemption/dollar_quoted_text (0.00s)
+        rules_catalogues_test.go:63: unexpected C-6: {Rule:C-6 Path:database/catalogue.go Symbol:query Detail:SQL references table not migrated by core: other_items Line:2 Warning:false}
+FAIL
+FAIL	github.com/gorazana/core/testing/archtest	0.008s
+FAIL

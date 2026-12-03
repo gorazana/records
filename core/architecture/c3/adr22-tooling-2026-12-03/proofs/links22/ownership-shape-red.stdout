@@ -1,0 +1,376 @@
+TAP version 13
+# (node:14) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: recorded flat link publishes its leaf with relative provenance
+ok 1 - recorded flat link publishes its leaf with relative provenance
+  ---
+  duration_ms: 8.876433
+  type: 'test'
+  ...
+# Subtest: recorded flat link publishes its leaf with absolute provenance
+ok 2 - recorded flat link publishes its leaf with absolute provenance
+  ---
+  duration_ms: 2.083684
+  type: 'test'
+  ...
+# Subtest: recorded grouped link publishes its leaf with relative provenance
+ok 3 - recorded grouped link publishes its leaf with relative provenance
+  ---
+  duration_ms: 3.109282
+  type: 'test'
+  ...
+# Subtest: recorded grouped link publishes its leaf with absolute provenance
+ok 4 - recorded grouped link publishes its leaf with absolute provenance
+  ---
+  duration_ms: 2.853376
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for missing lock
+ok 5 - linked source remains read-only for missing lock
+  ---
+  duration_ms: 1.22581
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for local origin
+ok 6 - linked source remains read-only for local origin
+  ---
+  duration_ms: 0.908141
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for missing from
+ok 7 - linked source remains read-only for missing from
+  ---
+  duration_ms: 1.16638
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for different checkout
+ok 8 - linked source remains read-only for different checkout
+  ---
+  duration_ms: 1.487424
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for different group
+ok 9 - linked source remains read-only for different group
+  ---
+  duration_ms: 1.90242
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for version
+ok 10 - linked source remains read-only for version
+  ---
+  duration_ms: 1.890232
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for files
+ok 11 - linked source remains read-only for files
+  ---
+  duration_ms: 1.523198
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for source
+ok 12 - linked source remains read-only for source
+  ---
+  duration_ms: 1.954358
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for unknown field
+ok 13 - linked source remains read-only for unknown field
+  ---
+  duration_ms: 1.129194
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for case variant
+ok 14 - linked source remains read-only for case variant
+  ---
+  duration_ms: 0.692435
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for duplicate origin
+ok 15 - linked source remains read-only for duplicate origin
+  ---
+  duration_ms: 0.7227
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for duplicate module
+ok 16 - linked source remains read-only for duplicate module
+  ---
+  duration_ms: 0.814049
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for duplicate root
+ok 17 - linked source remains read-only for duplicate root
+  ---
+  duration_ms: 0.724102
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for trailing document
+ok 18 - linked source remains read-only for trailing document
+  ---
+  duration_ms: 0.631703
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for symlink lock
+ok 19 - linked source remains read-only for symlink lock
+  ---
+  duration_ms: 0.71601
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for hardlink lock
+ok 20 - linked source remains read-only for hardlink lock
+  ---
+  duration_ms: 1.065968
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for padded from
+ok 21 - linked source remains read-only for padded from
+  ---
+  duration_ms: 0.792166
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for trailing separator
+ok 22 - linked source remains read-only for trailing separator
+  ---
+  duration_ms: 0.932787
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for null installed date
+not ok 23 - linked source remains read-only for null installed date
+  ---
+  duration_ms: 3.153594
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+        publications: {
+          core: 'core',
+    +     notes: 'modules/records/notes'
+        },
+        sources: {
+          core: 'core',
+          notes: 'modules/records/notes'
+        }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    sources:
+      core: 'core'
+      notes: 'modules/records/notes'
+    publications:
+      core: 'core'
+  actual:
+    sources:
+      core: 'core'
+      notes: 'modules/records/notes'
+    publications:
+      core: 'core'
+      notes: 'modules/records/notes'
+  operator: 'deepStrictEqual'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:82:10
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: linked source remains read-only for invalid installed date
+not ok 24 - linked source remains read-only for invalid installed date
+  ---
+  duration_ms: 2.062382
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+        publications: {
+          core: 'core',
+    +     notes: 'modules/records/notes'
+        },
+        sources: {
+          core: 'core',
+          notes: 'modules/records/notes'
+        }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    sources:
+      core: 'core'
+      notes: 'modules/records/notes'
+    publications:
+      core: 'core'
+  actual:
+    sources:
+      core: 'core'
+      notes: 'modules/records/notes'
+    publications:
+      core: 'core'
+      notes: 'modules/records/notes'
+  operator: 'deepStrictEqual'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:82:10
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: linked source remains read-only for unknown root source field
+not ok 25 - linked source remains read-only for unknown root source field
+  ---
+  duration_ms: 1.07412
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+        publications: {
+          core: 'core',
+    +     notes: 'modules/records/notes'
+        },
+        sources: {
+          core: 'core',
+          notes: 'modules/records/notes'
+        }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    sources:
+      core: 'core'
+      notes: 'modules/records/notes'
+    publications:
+      core: 'core'
+  actual:
+    sources:
+      core: 'core'
+      notes: 'modules/records/notes'
+    publications:
+      core: 'core'
+      notes: 'modules/records/notes'
+  operator: 'deepStrictEqual'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:82:10
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: a null group cannot stand in for an absent group in linked ownership
+not ok 26 - a null group cannot stand in for an absent group in linked ownership
+  ---
+  duration_ms: 0.906948
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:86:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+        publications: {
+          core: 'core',
+    +     notes: 'modules/notes'
+        },
+        sources: {
+          core: 'core',
+          notes: 'modules/notes'
+        }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    sources:
+      core: 'core'
+      notes: 'modules/notes'
+    publications:
+      core: 'core'
+  actual:
+    sources:
+      core: 'core'
+      notes: 'modules/notes'
+    publications:
+      core: 'core'
+      notes: 'modules/notes'
+  operator: 'deepStrictEqual'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:88:9
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:86:81)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: recorded link into the application remains read-only
+ok 27 - recorded link into the application remains read-only
+  ---
+  duration_ms: 0.874911
+  type: 'test'
+  ...
+# Subtest: recorded link cannot authorize a replacement plain directory
+ok 28 - recorded link cannot authorize a replacement plain directory
+  ---
+  duration_ms: 0.813558
+  type: 'test'
+  ...
+# Subtest: removing or changing a link record withdraws publication authority
+ok 29 - removing or changing a link record withdraws publication authority
+  ---
+  duration_ms: 1.891343
+  type: 'test'
+  ...
+# Subtest: a recorded publication still refuses resource-directory symlinks
+ok 30 - a recorded publication still refuses resource-directory symlinks
+  ---
+  duration_ms: 0.991856
+  type: 'test'
+  ...
+# Subtest: Windows junction fallback does not authorize a linked publication
+ok 31 - Windows junction fallback does not authorize a linked publication # SKIP
+  ---
+  duration_ms: 0.050286
+  type: 'test'
+  ...
+# Subtest: Windows link discriminator refuses missing commands, failures and unexpected types
+ok 32 - Windows link discriminator refuses missing commands, failures and unexpected types
+  ---
+  duration_ms: 0.160613
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 27
+# fail 4
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 168.879177

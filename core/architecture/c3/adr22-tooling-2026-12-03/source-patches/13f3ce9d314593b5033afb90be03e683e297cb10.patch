@@ -1,0 +1,472 @@
+From 13f3ce9d314593b5033afb90be03e683e297cb10 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Thu, 3 Dec 2026 18:29:35 +0000
+Subject: [PATCH] Keep passive module keys synchronized with explicit
+ composition
+
+---
+ internal/apppackages/composition.go           |  11 +-
+ internal/apppackages/composition_keys.go      | 184 ++++++++++++++++++
+ internal/apppackages/composition_keys_test.go | 164 ++++++++++++++++
+ internal/apppackages/composition_test.go      |   9 +
+ 4 files changed, 366 insertions(+), 2 deletions(-)
+ create mode 100644 internal/apppackages/composition_keys.go
+ create mode 100644 internal/apppackages/composition_keys_test.go
+
+diff --git a/internal/apppackages/composition.go b/internal/apppackages/composition.go
+index d4d55e8..d4a664e 100644
+--- a/internal/apppackages/composition.go
++++ b/internal/apppackages/composition.go
+@@ -254,13 +254,16 @@ func Register(source []byte, importPath, key, pkgName string) ([]byte, error) {
+ 	if err != nil {
+ 		return nil, err
+ 	}
++	edits, err := registerCompositionKeys(source, parsed, importPath, key)
++	if err != nil {
++		return nil, err
++	}
+ 	entry, imported := parsed.imports[importPath]
+ 	alias := entry.name
+ 	if alias == "." || alias == "_" {
+ 		return nil, fmt.Errorf("bootstrap/modules.go needs a named import for %s", importPath)
+ 	}
+ 	positions := parsed.fset.File(parsed.file.Pos())
+-	edits := []compositionEdit{}
+ 	if imported && entry.spec.Name == nil && pkgName != path.Base(importPath) {
+ 		at := positions.Offset(entry.spec.Path.Pos())
+ 		edits = append(edits, compositionEdit{start: at, end: at, insert: []byte(alias + " ")})
+@@ -350,6 +353,10 @@ func Unregister(source []byte, importPath string) ([]byte, error) {
+ 	if !found {
+ 		return nil, fmt.Errorf("bootstrap/modules.go does not activate %s", importPath)
+ 	}
++	keyEdits, err := unregisterCompositionKeys(source, parsed, importPath)
++	if err != nil {
++		return nil, err
++	}
+ 	entry := parsed.imports[importPath]
+ 	uses := 0
+ 	ast.Inspect(parsed.file, func(node ast.Node) bool {
+@@ -369,7 +376,7 @@ func Unregister(source []byte, importPath string) ([]byte, error) {
+ 	if !ok {
+ 		return nil, fmt.Errorf("bootstrap/modules.go: %s.Module() shares its line; keep one descriptor per line", entry.name)
+ 	}
+-	edits := []compositionEdit{{start: start, end: end}}
++	edits := append(keyEdits, compositionEdit{start: start, end: end})
+ 	from, to := entry.spec.Pos(), entry.spec.End()
+ 	if !entry.decl.Lparen.IsValid() || len(entry.decl.Specs) == 1 {
+ 		from, to = entry.decl.Pos(), entry.decl.End()
+diff --git a/internal/apppackages/composition_keys.go b/internal/apppackages/composition_keys.go
+new file mode 100644
+index 0000000..fca7b39
+--- /dev/null
++++ b/internal/apppackages/composition_keys.go
+@@ -0,0 +1,184 @@
++package apppackages
++
++import (
++	"fmt"
++	"go/ast"
++	"go/scanner"
++	"go/token"
++	"slices"
++	"strconv"
++	"strings"
++
++	"github.com/gorazana/core/module/manifest"
++)
++
++// compositionKeys validates the side-effect-free identity list beside Modules.
++// It never calls a constructor or derives an identity from an import alias.
++func compositionKeys(parsed composition) (*ast.CompositeLit, []string, error) {
++	invalid := func() (*ast.CompositeLit, []string, error) {
++		return nil, nil, fmt.Errorf("bootstrap/modules.go: ModuleKeys must return one explicit []string literal matching Modules; edit the composition by hand")
++	}
++	for _, imported := range parsed.imports {
++		if imported.name == "string" || imported.name == "ModuleKeys" {
++			return invalid()
++		}
++	}
++	var function *ast.FuncDecl
++	for _, declaration := range parsed.file.Decls {
++		candidate, ok := declaration.(*ast.FuncDecl)
++		if !ok || candidate.Recv != nil || candidate.Name.Name != "ModuleKeys" {
++			continue
++		}
++		if function != nil {
++			return invalid()
++		}
++		function = candidate
++	}
++	if function == nil {
++		if parsed.file.Scope.Lookup("ModuleKeys") != nil {
++			return invalid()
++		}
++		return nil, nil, nil
++	}
++	stringSlice := func(expression ast.Expr) bool {
++		array, ok := expression.(*ast.ArrayType)
++		if !ok || array.Len != nil {
++			return false
++		}
++		id, ok := array.Elt.(*ast.Ident)
++		return ok && id.Name == "string"
++	}
++	if function.Type.Params.NumFields() != 0 || function.Type.TypeParams.NumFields() != 0 ||
++		function.Type.Results.NumFields() != 1 || len(function.Type.Results.List[0].Names) != 0 ||
++		!stringSlice(function.Type.Results.List[0].Type) || function.Body == nil || len(function.Body.List) != 1 ||
++		parsed.file.Scope.Lookup("string") != nil {
++		return invalid()
++	}
++	returned, ok := function.Body.List[0].(*ast.ReturnStmt)
++	if !ok || len(returned.Results) != 1 {
++		return invalid()
++	}
++	list, ok := returned.Results[0].(*ast.CompositeLit)
++	if !ok || !stringSlice(list.Type) || len(list.Elts) != len(parsed.list.Elts) {
++		return invalid()
++	}
++	keys := make([]string, 0, len(list.Elts))
++	seen := map[string]bool{}
++	for index, element := range list.Elts {
++		literal, ok := element.(*ast.BasicLit)
++		if !ok || literal.Kind != token.STRING {
++			return invalid()
++		}
++		key, err := strconv.Unquote(literal.Value)
++		if err != nil || seen[key] {
++			return invalid()
++		}
++		call := parsed.list.Elts[index].(*ast.CallExpr)
++		core := parsed.imports[compositionCoreProvidersPath].name
++		if core != "" && compositionSelector(call.Fun, core, "Module") {
++			if key != "core" {
++				return invalid()
++			}
++		} else if err := manifest.CheckKey(key); err != nil {
++			return nil, nil, fmt.Errorf("bootstrap/modules.go: ModuleKeys[%d]: %w", index, err)
++		}
++		seen[key] = true
++		keys = append(keys, key)
++	}
++	return list, keys, nil
++}
++
++func compositionDescriptorIndex(parsed composition, importPath string) int {
++	descriptor := parsed.descriptors[importPath]
++	for index, element := range parsed.list.Elts {
++		if element == descriptor {
++			return index
++		}
++	}
++	return -1
++}
++
++func registerCompositionKeys(source []byte, parsed composition, importPath, key string) ([]compositionEdit, error) {
++	if err := manifest.CheckKey(key); err != nil {
++		return nil, fmt.Errorf("bootstrap/modules.go: module key: %w", err)
++	}
++	list, keys, err := compositionKeys(parsed)
++	if err != nil {
++		return nil, err
++	}
++	index := compositionDescriptorIndex(parsed, importPath)
++	if list == nil {
++		// An empty composition or Core alone has a complete known identity. An
++		// already active descriptor can be repaired only with its explicit key.
++		for _, element := range parsed.list.Elts {
++			if element == parsed.descriptors[importPath] {
++				keys = append(keys, key)
++			} else if core := parsed.imports[compositionCoreProvidersPath].name; core != "" && compositionSelector(element.(*ast.CallExpr).Fun, core, "Module") {
++				keys = append(keys, "core")
++			} else {
++				return nil, fmt.Errorf("bootstrap/modules.go: ModuleKeys is missing for an existing descriptor; add its manifest key explicitly before editing the composition")
++			}
++		}
++		if index < 0 {
++			keys = append(keys, key)
++		}
++		quoted := make([]string, len(keys))
++		for i, item := range keys {
++			quoted[i] = strconv.Quote(item)
++		}
++		text := "\n\n// ModuleKeys mirrors Modules without constructing a second set of values.\nfunc ModuleKeys() []string { return []string{" + strings.Join(quoted, ", ") + "} }\n"
++		return []compositionEdit{{start: len(source), end: len(source), insert: []byte(text)}}, nil
++	}
++	if index >= 0 {
++		if keys[index] != key {
++			return nil, fmt.Errorf("bootstrap/modules.go: ModuleKeys[%d] is %q, but the selected manifest key is %q", index, keys[index], key)
++		}
++		return nil, nil
++	}
++	if slices.Contains(keys, key) {
++		return nil, fmt.Errorf("bootstrap/modules.go: ModuleKeys already contains %q", key)
++	}
++	positions := parsed.fset.File(parsed.file.Pos())
++	closing := positions.Offset(list.Rbrace)
++	edits := []compositionEdit{{start: closing, end: closing, insert: []byte("\n" + strconv.Quote(key) + ",\n")}}
++	if len(list.Elts) > 0 {
++		last := positions.Offset(list.Elts[len(list.Elts)-1].End())
++		if _, found := compositionComma(source[last:closing]); !found {
++			edits = append(edits, compositionEdit{start: last, end: last, insert: []byte(",")})
++		}
++	}
++	return edits, nil
++}
++
++// compositionComma finds the first token, disregarding comments and spaces.
++func compositionComma(source []byte) (int, bool) {
++	var scan scanner.Scanner
++	file := token.NewFileSet().AddFile("", -1, len(source))
++	scan.Init(file, source, nil, 0)
++	position, kind, _ := scan.Scan()
++	return file.Offset(position), kind == token.COMMA
++}
++
++func unregisterCompositionKeys(source []byte, parsed composition, importPath string) ([]compositionEdit, error) {
++	list, _, err := compositionKeys(parsed)
++	if err != nil {
++		return nil, err
++	}
++	if list == nil {
++		return nil, fmt.Errorf("bootstrap/modules.go: ModuleKeys is missing; add the manifest keys explicitly before editing the composition")
++	}
++	index := compositionDescriptorIndex(parsed, importPath)
++	positions := parsed.fset.File(parsed.file.Pos())
++	item := list.Elts[index]
++	start, end := positions.Offset(item.Pos()), positions.Offset(item.End())
++	edits := []compositionEdit{{start: start, end: end}}
++	if comma, found := compositionComma(source[end:positions.Offset(list.Rbrace)]); found {
++		edits = append(edits, compositionEdit{start: end + comma, end: end + comma + 1})
++	} else if index > 0 {
++		previous := positions.Offset(list.Elts[index-1].End())
++		if comma, found := compositionComma(source[previous:start]); found {
++			edits = append(edits, compositionEdit{start: previous + comma, end: previous + comma + 1})
++		}
++	}
++	return edits, nil
++}
+diff --git a/internal/apppackages/composition_keys_test.go b/internal/apppackages/composition_keys_test.go
+new file mode 100644
+index 0000000..cc146ba
+--- /dev/null
++++ b/internal/apppackages/composition_keys_test.go
+@@ -0,0 +1,164 @@
++package apppackages
++
++import (
++	"bytes"
++	"go/ast"
++	"go/parser"
++	"go/token"
++	"reflect"
++	"strconv"
++	"strings"
++	"testing"
++)
++
++func compositionKeysForTest(t *testing.T, source []byte) []string {
++	t.Helper()
++	file, err := parser.ParseFile(token.NewFileSet(), "bootstrap/modules.go", source, 0)
++	if err != nil {
++		t.Fatal(err)
++	}
++	for _, declaration := range file.Decls {
++		function, ok := declaration.(*ast.FuncDecl)
++		if !ok || function.Recv != nil || function.Name.Name != "ModuleKeys" {
++			continue
++		}
++		if function.Body == nil || len(function.Body.List) != 1 {
++			t.Fatal("ModuleKeys must return constants without constructing descriptors")
++		}
++		statement, ok := function.Body.List[0].(*ast.ReturnStmt)
++		if !ok || len(statement.Results) != 1 {
++			t.Fatal("ModuleKeys must have one explicit return")
++		}
++		list, ok := statement.Results[0].(*ast.CompositeLit)
++		if !ok {
++			t.Fatal("ModuleKeys must return an explicit literal")
++		}
++		keys := []string{}
++		for _, element := range list.Elts {
++			value, ok := element.(*ast.BasicLit)
++			if !ok || value.Kind != token.STRING {
++				t.Fatal("ModuleKeys must contain string constants only")
++			}
++			key, err := strconv.Unquote(value.Value)
++			if err != nil {
++				t.Fatal(err)
++			}
++			keys = append(keys, key)
++		}
++		return keys
++	}
++	t.Fatal("ModuleKeys is missing")
++	return nil
++}
++
++func TestCompositionMaintainsKeysInExplicitOrder(t *testing.T) {
++	source := []byte(compositionWithCore)
++	before := bytes.Clone(source)
++	updated, err := Register(source, "example.com/gamma/v2", "event_bus", "events")
++	if err != nil {
++		t.Fatal(err)
++	}
++	if got := compositionKeysForTest(t, updated); !reflect.DeepEqual(got, []string{"alpha", "core", "beta", "event_bus"}) {
++		t.Fatalf("registered keys = %v", got)
++	}
++	repeated, err := Register(updated, "example.com/gamma/v2", "event_bus", "events")
++	if err != nil || !bytes.Equal(repeated, updated) {
++		t.Fatalf("repeat changed keys: %v", err)
++	}
++	removed, err := Unregister(updated, "example.com/alpha")
++	if err != nil {
++		t.Fatal(err)
++	}
++	if got := compositionKeysForTest(t, removed); !reflect.DeepEqual(got, []string{"core", "beta", "event_bus"}) {
++		t.Fatalf("removed keys = %v", got)
++	}
++	if !strings.Contains(string(removed), "// These keys have no constructor side effects.") {
++		t.Fatal("key editing removed an unrelated comment")
++	}
++	if !bytes.Equal(source, before) {
++		t.Fatal("key editing changed the caller's bytes")
++	}
++}
++
++func TestCompositionCreatesKeysOnlyFromExplicitlyKnownIdentity(t *testing.T) {
++	const empty = "package bootstrap\nimport \"github.com/gorazana/core/module\"\nfunc Modules() []module.Module { return []module.Module{} }\n"
++	updated, err := Register([]byte(empty), "example.com/renamed/v3", "events", "eventsapi")
++	if err != nil {
++		t.Fatal(err)
++	}
++	if got := compositionKeysForTest(t, updated); !reflect.DeepEqual(got, []string{"events"}) {
++		t.Fatalf("synthesized keys = %v", got)
++	}
++	unknown := strings.Replace(empty, "import ", "import odd \"example.com/unknown\"\nimport ", 1)
++	unknown = strings.Replace(unknown, "[]module.Module{}", "[]module.Module{odd.Module()}", 1)
++	if _, err := Register([]byte(unknown), "example.com/new", "new", "new"); err == nil || !strings.Contains(err.Error(), "ModuleKeys") {
++		t.Fatalf("guessed an unknown descriptor key: %v", err)
++	}
++	if _, err := Unregister([]byte(unknown), "example.com/unknown"); err == nil || !strings.Contains(err.Error(), "ModuleKeys") {
++		t.Fatalf("removed an unknown key without a located diagnostic: %v", err)
++	}
++}
++
++func TestCompositionRejectsUnsafeKeyListsWithoutMutation(t *testing.T) {
++	const original = "func ModuleKeys() []string { return []string{} }"
++	base := strings.Replace(compositionBare, original, "", 1)
++	for name, keys := range map[string]string{
++		"count":         `func ModuleKeys() []string { return []string{"extra"} }`,
++		"computed":      `func ModuleKeys() []string { return keys() }`,
++		"constructor":   `func ModuleKeys() []string { _ = Modules(); return []string{} }`,
++		"named result":  `func ModuleKeys() (out []string) { return []string{} }`,
++		"parameter":     `func ModuleKeys(enabled bool) []string { return []string{} }`,
++		"wrong type":    `func ModuleKeys() []int { return []int{} }`,
++		"variable":      `var ModuleKeys = func() []string { return []string{} }`,
++		"duplicate":     original + "\n" + original,
++		"shadow string": "type string int\n" + original,
++	} {
++		t.Run(name, func(t *testing.T) {
++			source := []byte(base + "\n" + keys + "\n")
++			before := bytes.Clone(source)
++			if _, err := Register(source, "example.com/alerts", "alerts", "alerts"); err == nil || !strings.Contains(err.Error(), "bootstrap/modules.go") {
++				t.Fatalf("accepted unsafe key function: %v", err)
++			}
++			if !bytes.Equal(source, before) {
++				t.Fatal("refusal mutated source")
++			}
++		})
++	}
++}
++
++func TestCompositionRejectsIncorrectDescriptorKeyIdentity(t *testing.T) {
++	source := []byte(compositionWithCore)
++	for name, edit := range map[string]func(string) string{
++		"Core position": func(s string) string {
++			return strings.Replace(s, `"alpha", "core", "beta"`, `"core", "alpha", "beta"`, 1)
++		},
++		"reserved": func(s string) string {
++			return strings.Replace(s, `"alpha", "core", "beta"`, `"config", "core", "beta"`, 1)
++		},
++		"duplicate": func(s string) string {
++			return strings.Replace(s, `"alpha", "core", "beta"`, `"alpha", "core", "alpha"`, 1)
++		},
++		"dynamic": func(s string) string {
++			return strings.Replace(s, `"alpha", "core", "beta"`, `alpha.Name(), "core", "beta"`, 1)
++		},
++	} {
++		t.Run(name, func(t *testing.T) {
++			input := []byte(edit(string(source)))
++			if bytes.Equal(input, source) {
++				t.Fatal("negative control did not alter the source")
++			}
++			if _, err := Register(input, "example.com/new", "new", "new"); err == nil {
++				t.Fatal("accepted inconsistent ModuleKeys")
++			}
++			if _, err := Unregister(input, "example.com/alpha"); err == nil {
++				t.Fatal("removed from inconsistent ModuleKeys")
++			}
++		})
++	}
++	if _, err := Register(source, "example.com/alpha", "renamed", "alpha"); err == nil {
++		t.Fatal("existing descriptor was silently renamed")
++	}
++	if _, err := Register(source, "example.com/new", "beta", "new"); err == nil {
++		t.Fatal("new descriptor reused an existing key")
++	}
++}
+diff --git a/internal/apppackages/composition_test.go b/internal/apppackages/composition_test.go
+index 8cbb955..c9cfa1d 100644
+--- a/internal/apppackages/composition_test.go
++++ b/internal/apppackages/composition_test.go
+@@ -17,6 +17,8 @@ func Modules() []contracts.Module {
+ 	return []contracts.Module{}
+ }
+ 
++func ModuleKeys() []string { return []string{} }
++
+ // Keep this application helper and its path-like data.
+ const helperPath = "github.com/gorazana/tenancy"
+ `
+@@ -37,6 +39,9 @@ func Modules() []contracts.Module {
+         beta.Module(),
+     }
+ }
++
++// These keys have no constructor side effects.
++func ModuleKeys() []string { return []string{"alpha", "core", "beta"} }
+ `
+ 
+ func TestCompositionPreservesExplicitCoreInputsAcrossPackageChanges(t *testing.T) {
+@@ -145,6 +150,7 @@ func TestCompositionRegistersReadsAndRemovesExternalPackages(t *testing.T) {
+ func TestCompositionNormalizesAnExistingImplicitPackageName(t *testing.T) {
+ 	source := strings.Replace(compositionBare, "// Modules", "import \"github.com/gorazana/tenancy\"\n\n// Modules", 1)
+ 	source = strings.Replace(source, "return []contracts.Module{}", "return []contracts.Module{tenancymodule.Module()}", 1)
++	source = strings.Replace(source, "return []string{}", "return []string{\"tenancy\"}", 1)
+ 	updated, err := Register([]byte(source), "github.com/gorazana/tenancy", "tenancy", "tenancymodule")
+ 	if err != nil {
+ 		t.Fatal(err)
+@@ -185,6 +191,7 @@ func TestCompositionReusesAnExistingAliasAndReservesCustomNames(t *testing.T) {
+ func TestCompositionRegistrationKeepsCompactLiteralsAndComments(t *testing.T) {
+ 	source := strings.Replace(compositionBare, "// Modules", "import old \"example.com/old\"\n\n// Modules", 1)
+ 	source = strings.Replace(source, "return []contracts.Module{}", "return []contracts.Module{old.Module() /* retain comma, comment */}", 1)
++	source = strings.Replace(source, "return []string{}", "return []string{\"old\"}", 1)
+ 	updated, err := Register([]byte(source), "example.com/new", "new", "new")
+ 	if err != nil {
+ 		t.Fatal(err)
+@@ -258,6 +265,7 @@ func Modules() []contracts.Module {
+ 		two.Module(), // second package
+ 	}
+ }
++func ModuleKeys() []string { return []string{"one", "two"} }
+ `
+ 	removed, err := Unregister([]byte(source), "example.com/two")
+ 	if err != nil {
+@@ -278,6 +286,7 @@ func Modules() []contracts.Module {
+ func TestCompositionRefusesSharedLineRemoval(t *testing.T) {
+ 	source := strings.Replace(compositionBare, "// Modules", "import one \"example.com/one\"\n\n// Modules", 1)
+ 	source = strings.Replace(source, "return []contracts.Module{}", "return []contracts.Module{one.Module()}", 1)
++	source = strings.Replace(source, "return []string{}", "return []string{\"one\"}", 1)
+ 	if _, err := Unregister([]byte(source), "example.com/one"); err == nil {
+ 		t.Fatal("removed a descriptor sharing a line with custom source")
+ 	}

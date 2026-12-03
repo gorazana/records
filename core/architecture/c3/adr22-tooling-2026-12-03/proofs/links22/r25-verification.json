@@ -1,0 +1,204 @@
+{
+  "task": "ADR-22 R25 linked publication ownership",
+  "branch": "c3/adr22-linked-outputs",
+  "original_base": "4e85d3f5fa4d027fe94067b26d95d21ca0d753d3",
+  "naming_prerequisite": "73fa364c1ed86cf203157f7cb1cd1fc873037b6d",
+  "environment": "/workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+  "versions": {
+    "go": "go1.26.11 linux/amd64",
+    "node": "v22.23.5",
+    "staticcheck": "2026.2.2 (0.8.2)"
+  },
+  "files": {
+    "console/moduletools/catalogue/lock.go": "2e555f1815c106c25cc03963798decd735bb7be51b50a81678e86ec9f9474d23",
+    "console/moduletools/catalogue/lock_linked.go": "b8f4650b773eaef8ae2c500a254c8ac3bf0d7a8f2a46eca5a314da1ac7e96e30",
+    "console/moduletools/catalogue/lock_linked_path_test.go": "0e110b9d5b0bdd97de061c781a1e85ed6813229365a9752f475bad86070e0717",
+    "console/moduletools/catalogue/lock_linked_schema_test.go": "948789dacea1b6821a8938b407430ac40eafa56832476095574277fe13f29de1",
+    "console/moduletools/catalogue/lock_linked_test.go": "e15b289adcbb848d519ff1c8b64b5bdb61c261172db6613c80e50a1c2c21845d",
+    "console/moduletools/catalogue/schema/lock.schema.json": "6891cddee24a6e006352461b0dfeb526c58570a174459d8b3cdc5f6d29a80102",
+    "console/routes_generate.go": "9b1a901b14a782b66c7594e36488eea987ad11c248ee31d9bd324bbac526b220",
+    "console/routes_linked_record_test.go": "be08b6679535fd11d17124b9d5d01f242eee28a566ea81ade3e945dd3fd2ac09",
+    "internal/modulelayout/directories.go": "ba974ecf098a8dd7b55e5a486ab3122e84138c7463432af8a1b67e323f6cf52d",
+    "internal/modulelayout/directories_test.go": "2b14f09970f5c1135d7db0a2c18f52c8264f1683351a2a70bc38f39c9cf15255",
+    "stubs/scripts/module-discovery.mjs": "ae5daa9f95123b8c60b73ecdc42fde3956b26948ac712401a01c6ea8e47c8883",
+    "stubs/scripts/module-discovery.test.mjs": "57abff054f7d6860de242e311e21bb7d290b9246add93326af81a4045a4d40b0",
+    "stubs/scripts/package-paths-linked.test.mjs": "d7b9e98da6f3d1f2394db113e76385b40589896282e47c57c6ab89acb11fd85d",
+    "stubs/scripts/package-paths.mjs": "3c977726921098df44d5e8d8bb3128665ddc7fec7ea16e0ddbf1af115118f3a0",
+    "stubs/scripts/publication-link-type.ps1": "bc29114a3c210409aba16feb08daabff4ca18e73c619d1ccc208392a1d5105eb",
+    "testbench/dependencies_test.go": "065f8d1c4acc7513016974e6054dcebf4222feeb02dde8bc5dfde93a1dbba7da",
+    "testbench/fixtures_test.go": "fdcdf71ef29165e2513dd9038e30da3fce01c1e7ae98801ec9e2f7e35142fbfa",
+    "testbench/gates_test.go": "20f7e6a275b5b5778ac176cde0268124c2cd19885e622f918f8d4efca6649ec1",
+    "testbench/linked_lock.go": "b1d003e76a4938ccf826bbbeaa9c50caf9e0ffff46589f92a04588d74cd29e8d",
+    "testbench/linked_lock_test.go": "a1f1e9559587fb9ec4fcd20752ef3fd587ded445f33c2b61217e5503b54e65d6",
+    "testbench/packages.go": "b01f9690b8c0a8e9989768005d50ec363344f8e2d14515673e5ab1aa911fa6ab",
+    "testbench/target_test.go": "8c2236f50035bd8aa8a0fe9aba7dd775c05b3b01022b92401f24bb98a6ee88a5",
+    "testbench/ui_test.go": "afabd0e668414f43936075b25d9764fa3a7420d3ddb7c7bb797ddf355a2c6146"
+  },
+  "checks": [
+    {
+      "name": "final-node",
+      "cwd": "/workspace/scratch/f71682a25aad/core-links22",
+      "command": "node --test stubs/scripts/module-discovery.test.mjs stubs/scripts/package-paths-linked.test.mjs",
+      "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+      "exit": 0,
+      "stdout_sha256": "b52139a588bc4a60bf354412ca23496bf620db76a3297abbcc0490f248e3b54e",
+      "stderr_sha256": "357d92a12b89b0b80a0734e8b5802fc8f95280beb9778c6110550b880f7b5e12",
+      "summary": {
+        "tests": 123,
+        "pass": 122,
+        "fail": 0,
+        "skipped": 1
+      }
+    },
+    {
+      "name": "final-directories",
+      "cwd": "/workspace/scratch/f71682a25aad/core-links22/internal/modulelayout",
+      "command": "go test -json directories.go directories_test.go -count=1",
+      "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+      "exit": 0,
+      "stdout_sha256": "58cf26a5eef99e810410d8e71c8cd3fb7294bc0b46bccd39ed7643125e84ffce",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "named_test_events": {
+        "pass": 76,
+        "fail": 0,
+        "skip": 0
+      },
+      "leaf_tests": {
+        "pass": 74,
+        "fail": 0,
+        "skip": 0
+      }
+    },
+    {
+      "name": "final-routes",
+      "cwd": "/workspace/scratch/f71682a25aad/core-links22/console",
+      "command": "go test -json routes_generate.go routes_generate_test.go routes_publication_test.go routes_linked_record_test.go -count=1",
+      "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+      "exit": 0,
+      "stdout_sha256": "7db331de97ea1a6f76f3f9d7eaa2540db21620c00ed01b9c88f4d4047660eb34",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "named_test_events": {
+        "pass": 38,
+        "fail": 0,
+        "skip": 0
+      },
+      "leaf_tests": {
+        "pass": 34,
+        "fail": 0,
+        "skip": 0
+      }
+    },
+    {
+      "name": "final-schema-path",
+      "cwd": "/workspace/scratch/f71682a25aad/core-links22/console/moduletools/catalogue",
+      "command": "go test -json lock_linked.go lock_linked_path_test.go lock_linked_schema_test.go -count=1",
+      "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+      "exit": 0,
+      "stdout_sha256": "330893c8271dc420c2b688592e21f578bc3b24e7bcd1d325ff716193e168c3c6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "named_test_events": {
+        "pass": 13,
+        "fail": 0,
+        "skip": 0
+      },
+      "leaf_tests": {
+        "pass": 12,
+        "fail": 0,
+        "skip": 0
+      }
+    },
+    {
+      "name": "final-package-load",
+      "cwd": "/workspace/scratch/f71682a25aad/core-links22",
+      "command": "go test ./testbench ./console/moduletools/catalogue -run 'Test(Add.*LinkedOwnership|AddRejectsAbsentOrInvalidOwnership|LinkedLock)' -count=1",
+      "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+      "exit": 1,
+      "stdout_sha256": "ca2b4d3914a782d28f9d317ac04be6ab7898aeea2ece47dd56ace7fee33099c9",
+      "stderr_sha256": "6108b7ba9fb0016caa684c5bd7d5388c4e2d47d5585575c9314ad8774d88d5be"
+    },
+    {
+      "name": "vet-directories",
+      "cwd": "/workspace/scratch/f71682a25aad/core-links22/internal/modulelayout",
+      "command": "go vet directories.go directories_test.go",
+      "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "staticcheck-directories",
+      "cwd": "/workspace/scratch/f71682a25aad/core-links22/internal/modulelayout",
+      "command": "staticcheck directories.go directories_test.go",
+      "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "vet-routes",
+      "cwd": "/workspace/scratch/f71682a25aad/core-links22/console",
+      "command": "go vet routes_generate.go routes_generate_test.go routes_publication_test.go routes_linked_record_test.go",
+      "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "staticcheck-routes",
+      "cwd": "/workspace/scratch/f71682a25aad/core-links22/console",
+      "command": "staticcheck routes_generate.go routes_generate_test.go routes_publication_test.go routes_linked_record_test.go",
+      "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "vet-schema-path",
+      "cwd": "/workspace/scratch/f71682a25aad/core-links22/console/moduletools/catalogue",
+      "command": "go vet lock_linked.go lock_linked_path_test.go lock_linked_schema_test.go",
+      "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "staticcheck-schema-path",
+      "cwd": "/workspace/scratch/f71682a25aad/core-links22/console/moduletools/catalogue",
+      "command": "staticcheck lock_linked.go lock_linked_path_test.go lock_linked_schema_test.go",
+      "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "red_evidence": [
+    "node-red",
+    "schema-red",
+    "routes-red",
+    "discovery-red",
+    "names-node-red",
+    "names-go-red",
+    "ownership-shape-red",
+    "resource-links-red"
+  ],
+  "limits": [
+    "Linux verification only. Windows-only junction test was skipped; native Windows execution remains required for the cohort.",
+    "Focused named-file Go tests execute real production files and their existing tests, not runtime substitutes.",
+    "The actual DecodeLock and testbench transaction tests are present but package loading is blocked by uncomposed ADR-22 consumers listed in final-package-load.stderr. No full build or bench GREEN claim.",
+    "The whole internal/modulelayout package has only the obsolete NameRules export parity test pending deletion in its owning helper branch. Directory behavior passed through its full actual named-file closure.",
+    "Legacy schema-1 testbench acquisition and corecompat.AppVersion/Check are scheduled for the following explicitly authorized schema-2 concern, using the shared internal/goenv lookup and actual R14 checker.",
+    "Testbench currently has no individual unlink command. New/relinked ownership is rolled back with the existing link/file transaction, and bench reset removes the whole bench."
+  ],
+  "installer_lock_provenance": "testbench init -> appinit.create -> go run gorazana install -> installer.Install writes modules.lock.json with actual selected Source URL/ref and publication baseline. Production add requires that strict existing lock; test-only fixtures supply explicit synthetic provenance.",
+  "windows_evidence": {
+    "go_source": "/workspace/scratch/f71682a25aad/c3-work/toolchain/go1.26.11/src/os/types_windows.go",
+    "node_source": "/workspace/scratch/f71682a25aad/c3-work/links22/node22-win-fs.c",
+    "interpretation": "Go default ModeSymlink excludes junctions; Node libuv marks junctions as symbolic links. Node adds a bounded read-only native LinkType check, with failure denying publication."
+  },
+  "commit": "c1a2ff15b90f304c8efe3fdc412b580a48845005",
+  "tree": "6669b557dad4ad5cf674b174d2868bcf53947064",
+  "parents": [
+    "73fa364c1ed86cf203157f7cb1cd1fc873037b6d"
+  ],
+  "status_after_commit": ""
+}

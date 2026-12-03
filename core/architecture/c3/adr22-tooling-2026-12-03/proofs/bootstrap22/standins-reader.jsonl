@@ -1,0 +1,32 @@
+{"Time":"2026-12-03T18:32:00.558547398Z","Action":"start","Package":"command-line-arguments"}
+{"Time":"2026-12-03T18:32:00.572818985Z","Action":"run","Package":"command-line-arguments","Test":"TestIdentityDirectPermissionInstallationRetainsOwnersAndGrants"}
+{"Time":"2026-12-03T18:32:00.572843712Z","Action":"output","Package":"command-line-arguments","Test":"TestIdentityDirectPermissionInstallationRetainsOwnersAndGrants","Output":"=== RUN   TestIdentityDirectPermissionInstallationRetainsOwnersAndGrants\n"}
+{"Time":"2026-12-03T18:32:00.573106776Z","Action":"output","Package":"command-line-arguments","Test":"TestIdentityDirectPermissionInstallationRetainsOwnersAndGrants","Output":"--- PASS: TestIdentityDirectPermissionInstallationRetainsOwnersAndGrants (0.00s)\n"}
+{"Time":"2026-12-03T18:32:00.573111843Z","Action":"pass","Package":"command-line-arguments","Test":"TestIdentityDirectPermissionInstallationRetainsOwnersAndGrants","Elapsed":0}
+{"Time":"2026-12-03T18:32:00.573117131Z","Action":"run","Package":"command-line-arguments","Test":"TestIdentityRegisteredPermissionsUseOnlyTheOwningApplicationTenantCatalogue"}
+{"Time":"2026-12-03T18:32:00.573118824Z","Action":"output","Package":"command-line-arguments","Test":"TestIdentityRegisteredPermissionsUseOnlyTheOwningApplicationTenantCatalogue","Output":"=== RUN   TestIdentityRegisteredPermissionsUseOnlyTheOwningApplicationTenantCatalogue\n"}
+{"Time":"2026-12-03T18:32:00.573887464Z","Action":"output","Package":"command-line-arguments","Test":"TestIdentityRegisteredPermissionsUseOnlyTheOwningApplicationTenantCatalogue","Output":"--- PASS: TestIdentityRegisteredPermissionsUseOnlyTheOwningApplicationTenantCatalogue (0.00s)\n"}
+{"Time":"2026-12-03T18:32:00.573893032Z","Action":"pass","Package":"command-line-arguments","Test":"TestIdentityRegisteredPermissionsUseOnlyTheOwningApplicationTenantCatalogue","Elapsed":0}
+{"Time":"2026-12-03T18:32:00.573897819Z","Action":"run","Package":"command-line-arguments","Test":"TestIdentityRegisteredPermissionsFailClosed"}
+{"Time":"2026-12-03T18:32:00.573900062Z","Action":"output","Package":"command-line-arguments","Test":"TestIdentityRegisteredPermissionsFailClosed","Output":"=== RUN   TestIdentityRegisteredPermissionsFailClosed\n"}
+{"Time":"2026-12-03T18:32:00.574086001Z","Action":"output","Package":"command-line-arguments","Test":"TestIdentityRegisteredPermissionsFailClosed","Output":"--- PASS: TestIdentityRegisteredPermissionsFailClosed (0.00s)\n"}
+{"Time":"2026-12-03T18:32:00.574088364Z","Action":"pass","Package":"command-line-arguments","Test":"TestIdentityRegisteredPermissionsFailClosed","Elapsed":0}
+{"Time":"2026-12-03T18:32:00.574091469Z","Action":"run","Package":"command-line-arguments","Test":"TestOnlyDeclaredPermissionsBelongToOneIdentity"}
+{"Time":"2026-12-03T18:32:00.574094453Z","Action":"output","Package":"command-line-arguments","Test":"TestOnlyDeclaredPermissionsBelongToOneIdentity","Output":"=== RUN   TestOnlyDeclaredPermissionsBelongToOneIdentity\n"}
+{"Time":"2026-12-03T18:32:00.574106431Z","Action":"output","Package":"command-line-arguments","Test":"TestOnlyDeclaredPermissionsBelongToOneIdentity","Output":"--- PASS: TestOnlyDeclaredPermissionsBelongToOneIdentity (0.00s)\n"}
+{"Time":"2026-12-03T18:32:00.574109516Z","Action":"pass","Package":"command-line-arguments","Test":"TestOnlyDeclaredPermissionsBelongToOneIdentity","Elapsed":0}
+{"Time":"2026-12-03T18:32:00.57411239Z","Action":"run","Package":"command-line-arguments","Test":"TestTenantRequiresTheOneFixedScope"}
+{"Time":"2026-12-03T18:32:00.574113802Z","Action":"output","Package":"command-line-arguments","Test":"TestTenantRequiresTheOneFixedScope","Output":"=== RUN   TestTenantRequiresTheOneFixedScope\n"}
+{"Time":"2026-12-03T18:32:00.574127853Z","Action":"output","Package":"command-line-arguments","Test":"TestTenantRequiresTheOneFixedScope","Output":"--- PASS: TestTenantRequiresTheOneFixedScope (0.00s)\n"}
+{"Time":"2026-12-03T18:32:00.574130127Z","Action":"pass","Package":"command-line-arguments","Test":"TestTenantRequiresTheOneFixedScope","Elapsed":0}
+{"Time":"2026-12-03T18:32:00.574131989Z","Action":"run","Package":"command-line-arguments","Test":"TestFixturesRequireExplicitBenchOwnershipAndProcess"}
+{"Time":"2026-12-03T18:32:00.574138479Z","Action":"output","Package":"command-line-arguments","Test":"TestFixturesRequireExplicitBenchOwnershipAndProcess","Output":"=== RUN   TestFixturesRequireExplicitBenchOwnershipAndProcess\n"}
+{"Time":"2026-12-03T18:32:00.574357166Z","Action":"output","Package":"command-line-arguments","Test":"TestFixturesRequireExplicitBenchOwnershipAndProcess","Output":"--- PASS: TestFixturesRequireExplicitBenchOwnershipAndProcess (0.00s)\n"}
+{"Time":"2026-12-03T18:32:00.574363656Z","Action":"pass","Package":"command-line-arguments","Test":"TestFixturesRequireExplicitBenchOwnershipAndProcess","Elapsed":0}
+{"Time":"2026-12-03T18:32:00.574365929Z","Action":"run","Package":"command-line-arguments","Test":"TestTenantScopeOnlyOnOwnedRequestPaths"}
+{"Time":"2026-12-03T18:32:00.574367372Z","Action":"output","Package":"command-line-arguments","Test":"TestTenantScopeOnlyOnOwnedRequestPaths","Output":"=== RUN   TestTenantScopeOnlyOnOwnedRequestPaths\n"}
+{"Time":"2026-12-03T18:32:00.574370606Z","Action":"output","Package":"command-line-arguments","Test":"TestTenantScopeOnlyOnOwnedRequestPaths","Output":"--- PASS: TestTenantScopeOnlyOnOwnedRequestPaths (0.00s)\n"}
+{"Time":"2026-12-03T18:32:00.574372419Z","Action":"pass","Package":"command-line-arguments","Test":"TestTenantScopeOnlyOnOwnedRequestPaths","Elapsed":0}
+{"Time":"2026-12-03T18:32:00.574374572Z","Action":"output","Package":"command-line-arguments","Output":"PASS\n"}
+{"Time":"2026-12-03T18:32:00.574531712Z","Action":"output","Package":"command-line-arguments","Output":"ok  \tcommand-line-arguments\t0.016s\n"}
+{"Time":"2026-12-03T18:32:00.574545042Z","Action":"pass","Package":"command-line-arguments","Elapsed":0.016}

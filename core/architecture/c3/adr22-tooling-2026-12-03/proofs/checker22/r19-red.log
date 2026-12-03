@@ -1,0 +1,43 @@
+--- FAIL: TestPackageConfigWritesRequireConfigureParameter (0.36s)
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/register (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/boot (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/package_function (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/wrong_result (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/extra_parameter (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/extra_result (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/variadic_parameter (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/wrong_parameter_type (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/global_configuration (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/local_alias (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/shadowed_parameter (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/reassigned_parameter (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/parameter_address_escaped (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/field_receiver (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/promoted_receiver (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/nested_function (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/method_value_escape (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/method_expression_alias (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    --- FAIL: TestPackageConfigWritesRequireConfigureParameter/expression_on_other_value (0.00s)
+        rules_package_config_test.go:102: P-10 findings = 0; invalid = true
+    rules_package_config_test.go:107: P-10 is missing from the rule inventory
+FAIL
+FAIL	github.com/gorazana/core/testing/archtest	0.361s
+FAIL

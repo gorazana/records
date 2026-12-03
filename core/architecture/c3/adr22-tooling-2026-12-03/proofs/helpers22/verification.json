@@ -1,0 +1,396 @@
+{
+  "repository": "gorazana/core",
+  "worktree": "/workspace/scratch/f71682a25aad/core-helpers22",
+  "branch": "c3/adr22-helper-callers",
+  "base": "8e60e74a83b14fdaf32fb51c832161689de66d7a",
+  "head": "cd1d9c243b83559507ba1381cc50c5deebf7ed0a",
+  "tree": "de361c2b89537ba0389a0732405175770928d9ae",
+  "parents": [
+    "5697a7456fb1a4329652de682562d12acb7bb713"
+  ],
+  "clean": true,
+  "published": false,
+  "authored_commits": [
+    {
+      "commit": "73fa364c1ed86cf203157f7cb1cd1fc873037b6d",
+      "tree": "4c9dd842d8ba928775708217f4f82e14f73297cd",
+      "parents": [
+        "89403ba4ad31d58ddc9cbf56318698d5860813b5"
+      ],
+      "subject": "Generate Node naming rules from module manifests",
+      "files": [
+        "cmd/internal/exportmodulenames/main.go",
+        "cmd/internal/exportmodulenames/main_test.go",
+        "stubs/scripts/module-names.json"
+      ]
+    },
+    {
+      "commit": "4da99b22c23a4f68854b7381ef9bb5d47ebed26b",
+      "tree": "e5c8bfff5d97789df1cbb18619dbf0d95e969e2e",
+      "parents": [
+        "73fa364c1ed86cf203157f7cb1cd1fc873037b6d"
+      ],
+      "subject": "Use manifest grammar for historical ranges and ownership keys",
+      "files": [
+        "internal/packageownership/ownership.go",
+        "internal/packageownership/ownership_test.go",
+        "internal/upgradepkg/manifest.go",
+        "internal/upgradepkg/manifest_history.go",
+        "internal/upgradepkg/manifest_range.go",
+        "internal/upgradepkg/manifest_range_test.go",
+        "internal/upgradepkg/manifest_test.go"
+      ]
+    },
+    {
+      "commit": "a62224f0318b4ce23379e6a3f735b389eb51611f",
+      "tree": "c6b8d843f11d54100e36eefb1b4b45e387e87556",
+      "parents": [
+        "4da99b22c23a4f68854b7381ef9bb5d47ebed26b"
+      ],
+      "subject": "Resolve selected Go module sources through read-only lookup",
+      "files": [
+        "internal/goenv/module.go",
+        "internal/goenv/module_test.go"
+      ]
+    },
+    {
+      "commit": "191b25225e5c4517302d4006164cb6384be7996f",
+      "tree": "bfd3a6ff2cd1c95581e8faeb7bb16bebc33e6be0",
+      "parents": [
+        "a62224f0318b4ce23379e6a3f735b389eb51611f"
+      ],
+      "subject": "Bound Go source lookup output before decoding metadata",
+      "files": [
+        "internal/goenv/module.go",
+        "internal/goenv/module_test.go"
+      ]
+    },
+    {
+      "commit": "c41425086e7152125ba708ef8572cdbb7144d1d1",
+      "tree": "8cfccf78f1c70afd27a6947b086612d0e4be2efe",
+      "parents": [
+        "5572369d4db4efa5b46d483e73678ba0a7a3baf5"
+      ],
+      "subject": "Pass explicit publication inventory to the module scaffold",
+      "files": [
+        "console/make_module.go",
+        "console/moduletools/scaffold/README.md",
+        "console/moduletools/scaffold/generator.go",
+        "console/moduletools/scaffold/generator_paths_test.go",
+        "console/moduletools/scaffold/generator_test.go",
+        "console/moduletools/scaffold/manifest_generation_test.go",
+        "console/moduletools/scaffold/placement_test.go",
+        "console/moduletools/scaffold/provenance_test.go",
+        "console/moduletools/scaffold/render.go",
+        "console/moduletools/scaffold/render_runtime_test.go",
+        "providers/core_provider.go"
+      ]
+    },
+    {
+      "commit": "3277ebee92a5726f5bb301e9c2a39a790cb56501",
+      "tree": "b804e58b2dfa0139ec7de868d5a1cb78abcc9074",
+      "parents": [
+        "c41425086e7152125ba708ef8572cdbb7144d1d1"
+      ],
+      "subject": "Use Core manifest identity and source version in tooling callers",
+      "files": [
+        "cmd/gorazana/main.go",
+        "cmd/gorazana/newpackage.go",
+        "cmd/gorazana/newpackage_manifest.go",
+        "cmd/gorazana/newpackage_manifest_schema2_test.go",
+        "cmd/gorazana/newpackage_manifest_test.go",
+        "cmd/gorazana/upgradepackage.go",
+        "cmd/gorazana/upgradepackage_manifest.go",
+        "cmd/gorazana/upgradepackage_manifest_go_test.go",
+        "installer/installer.go",
+        "internal/corecompat/build.go",
+        "internal/corecompat/build_test.go",
+        "internal/corecompat/range.go",
+        "internal/corecompat/range_test.go",
+        "internal/upgradepkg/rules.go",
+        "profiles/profiles_test.go"
+      ]
+    },
+    {
+      "commit": "fd1fbeaa6b2d887250675814624dc1ddb2b96845",
+      "tree": "3746aa05edae88298f22b89aac8df579db5559a8",
+      "parents": [
+        "8c08e473b308b46eebf8feb154f1b36fefac9e30"
+      ],
+      "subject": "Remove duplicated module naming implementation",
+      "files": [
+        "internal/modulelayout/doc.go",
+        "internal/modulelayout/names.go",
+        "internal/modulelayout/names_test.go"
+      ]
+    },
+    {
+      "commit": "5697a7456fb1a4329652de682562d12acb7bb713",
+      "tree": "c9d3ebf82403f096936834b17fbd7661dc69a592",
+      "parents": [
+        "fd1fbeaa6b2d887250675814624dc1ddb2b96845"
+      ],
+      "subject": "Remove static dependency lists from composition edits",
+      "files": [
+        "console/moduletools/scaffold/README.md",
+        "console/moduletools/scaffold/composition.go",
+        "console/moduletools/scaffold/composition_test.go",
+        "console/moduletools/scaffold/generator.go"
+      ]
+    },
+    {
+      "commit": "cd1d9c243b83559507ba1381cc50c5deebf7ed0a",
+      "tree": "de361c2b89537ba0389a0732405175770928d9ae",
+      "parents": [
+        "5697a7456fb1a4329652de682562d12acb7bb713"
+      ],
+      "subject": "Check application upgrades against selected Core source manifests",
+      "files": [
+        "cmd/gorazana/upgrade.go",
+        "internal/appupgrade/integrity_test.go",
+        "internal/appupgrade/major_guard_test.go",
+        "internal/appupgrade/manifest_check_test.go",
+        "internal/appupgrade/pins_test.go",
+        "internal/appupgrade/ui_ownership_test.go",
+        "internal/appupgrade/upgrade.go",
+        "internal/appupgrade/upgrade_test.go"
+      ]
+    }
+  ],
+  "authored_file_count": 51,
+  "authored_files": [
+    "cmd/gorazana/main.go",
+    "cmd/gorazana/newpackage.go",
+    "cmd/gorazana/newpackage_manifest.go",
+    "cmd/gorazana/newpackage_manifest_schema2_test.go",
+    "cmd/gorazana/newpackage_manifest_test.go",
+    "cmd/gorazana/upgrade.go",
+    "cmd/gorazana/upgradepackage.go",
+    "cmd/gorazana/upgradepackage_manifest.go",
+    "cmd/gorazana/upgradepackage_manifest_go_test.go",
+    "cmd/internal/exportmodulenames/main.go",
+    "cmd/internal/exportmodulenames/main_test.go",
+    "console/make_module.go",
+    "console/moduletools/scaffold/README.md",
+    "console/moduletools/scaffold/composition.go",
+    "console/moduletools/scaffold/composition_test.go",
+    "console/moduletools/scaffold/generator.go",
+    "console/moduletools/scaffold/generator_paths_test.go",
+    "console/moduletools/scaffold/generator_test.go",
+    "console/moduletools/scaffold/manifest_generation_test.go",
+    "console/moduletools/scaffold/placement_test.go",
+    "console/moduletools/scaffold/provenance_test.go",
+    "console/moduletools/scaffold/render.go",
+    "console/moduletools/scaffold/render_runtime_test.go",
+    "installer/installer.go",
+    "internal/appupgrade/integrity_test.go",
+    "internal/appupgrade/major_guard_test.go",
+    "internal/appupgrade/manifest_check_test.go",
+    "internal/appupgrade/pins_test.go",
+    "internal/appupgrade/ui_ownership_test.go",
+    "internal/appupgrade/upgrade.go",
+    "internal/appupgrade/upgrade_test.go",
+    "internal/corecompat/build.go",
+    "internal/corecompat/build_test.go",
+    "internal/corecompat/range.go",
+    "internal/corecompat/range_test.go",
+    "internal/goenv/module.go",
+    "internal/goenv/module_test.go",
+    "internal/modulelayout/doc.go",
+    "internal/modulelayout/names.go",
+    "internal/modulelayout/names_test.go",
+    "internal/packageownership/ownership.go",
+    "internal/packageownership/ownership_test.go",
+    "internal/upgradepkg/manifest.go",
+    "internal/upgradepkg/manifest_history.go",
+    "internal/upgradepkg/manifest_range.go",
+    "internal/upgradepkg/manifest_range_test.go",
+    "internal/upgradepkg/manifest_test.go",
+    "internal/upgradepkg/rules.go",
+    "profiles/profiles_test.go",
+    "providers/core_provider.go",
+    "stubs/scripts/module-names.json"
+  ],
+  "prerequisite_merges": [
+    {
+      "commit": "89403ba4ad31d58ddc9cbf56318698d5860813b5",
+      "source": "249b39836ef09bb02db6c2457e78857265a9114f",
+      "concern": "R13 actual manifest naming and Core identity"
+    },
+    {
+      "commit": "5572369d4db4efa5b46d483e73678ba0a7a3baf5",
+      "source": "42c763fa68ef425f214c47c895835f53fc976f0e",
+      "concern": "R14 actual CoreVersion and CheckManifests"
+    },
+    {
+      "commit": "8c08e473b308b46eebf8feb154f1b36fefac9e30",
+      "source": "c1a2ff15b90f304c8efe3fdc412b580a48845005",
+      "concern": "Peer R25 directory, naming, linked-output checkpoint"
+    }
+  ],
+  "tools": {
+    "Go": "go1.26.11",
+    "Goravel": "v1.18.0",
+    "Node": "v22.23.5",
+    "Staticcheck": "2026.2.2 (0.8.2)"
+  },
+  "verification": {
+    "race": {
+      "status": "PASS",
+      "log": "final-race.jsonl",
+      "counts": {
+        "github.com/gorazana/core/internal/corecompat": {
+          "top_level": 1,
+          "pass_including_subtests": 1,
+          "fail": 0,
+          "skip": 0
+        },
+        "github.com/gorazana/core/internal/goenv": {
+          "top_level": 8,
+          "pass_including_subtests": 25,
+          "fail": 0,
+          "skip": 0
+        },
+        "github.com/gorazana/core/internal/upgradepkg": {
+          "top_level": 91,
+          "pass_including_subtests": 495,
+          "fail": 0,
+          "skip": 0
+        },
+        "github.com/gorazana/core/internal/modulelayout": {
+          "top_level": 9,
+          "pass_including_subtests": 116,
+          "fail": 0,
+          "skip": 0
+        },
+        "github.com/gorazana/core/internal/packageownership": {
+          "top_level": 12,
+          "pass_including_subtests": 104,
+          "fail": 0,
+          "skip": 0
+        },
+        "github.com/gorazana/core/cmd/internal/exportmodulenames": {
+          "top_level": 3,
+          "pass_including_subtests": 3,
+          "fail": 0,
+          "skip": 0
+        }
+      }
+    },
+    "vet": {
+      "status": "PASS",
+      "log": "final-vet.log",
+      "scope": "same six packages as race"
+    },
+    "staticcheck": {
+      "status": "PASS",
+      "log": "final-staticcheck.log",
+      "scope": "same six packages as race"
+    },
+    "scaffold_pure": {
+      "status": "PASS",
+      "log": "final-scaffold-pure.jsonl",
+      "counts": {
+        "command-line-arguments": {
+          "top_level": 17,
+          "pass_including_subtests": 46,
+          "fail": 0,
+          "skip": 0
+        }
+      },
+      "scope": "named render/composition source files and pure renderer, placement, composition tests; excludes three generated runtime execution tests and full generator package"
+    },
+    "new_package_pure": {
+      "status": "PASS",
+      "log": "final-new-package-pure.jsonl",
+      "counts": {
+        "command-line-arguments": {
+          "top_level": 6,
+          "pass_including_subtests": 30,
+          "fail": 0,
+          "skip": 0
+        }
+      },
+      "scope": "newpackage_manifest.go and newpackage_manifest_schema2_test.go"
+    },
+    "shared_ranges": {
+      "status": "PASS",
+      "log": "shared-range-tests.jsonl",
+      "counts": {
+        "github.com/gorazana/core/module": {
+          "top_level": 6,
+          "pass_including_subtests": 168,
+          "fail": 0,
+          "skip": 0
+        }
+      },
+      "scope": "real B4 module TestRange* including every deleted corecompat range regression"
+    },
+    "node": {
+      "status": "PASS",
+      "log": "final-node.log",
+      "tests": 123,
+      "pass": 122,
+      "fail": 0,
+      "skip": 1,
+      "scope": "module-discovery and package-paths*.test.mjs; Windows junction integration skipped on Linux"
+    },
+    "full_affected_packages": {
+      "status": "BLOCKED",
+      "log": "composition-blockers.log",
+      "scope": "internal/appupgrade, console/moduletools/scaffold, cmd/gorazana, installer",
+      "reason": "baseline catalogue retired-manifest/grammar APIs and purge retired runtime APIs still fail compilation before test execution"
+    },
+    "profile": {
+      "status": "FAIL, pre-existing",
+      "log": "helper-tests.log",
+      "reason": "education profile still pins v0.7.0; profile fixture must move with independently verified v0.8 cohort"
+    },
+    "diff_check": {
+      "status": "PASS",
+      "scope": "authored path diff against base"
+    }
+  },
+  "red_evidence": [
+    {
+      "log": "names-export-red.log",
+      "failure": "old pattern-only Node JSON differs from actual manifest.Names key/group export"
+    },
+    {
+      "log": "range-ownership-red.log",
+      "failure": "historical parser accepted vertical-tab and NBSP separators; ownership accepted one-character key"
+    },
+    {
+      "log": "module-source-bounded-red.log",
+      "failure": "exact a62224f implementation accepted unbounded go env/list output instead of stopping at writer bound",
+      "mechanism": "Go source overlay of exact prior implementation, no substitutes"
+    }
+  ],
+  "changed_expectations": [
+    "Private range tests moved to B4 module.TestRangePreservesCoreCompatibilityCases; schema-2 empty range now invalid as R12 explicitly requires.",
+    "Schema-1 absent core remains supported only in upgradepkg historical decoder; nonempty range uses shared ASCII-space/tab/CR/LF grammar.",
+    "Keys need two characters; groups may still have one; empty group handled by callers.",
+    "AppVersion lock-publication and DevelopmentVersion guesses deleted. Actual selected source metadata and providers/module.json supply compatibility; build identity helper remains only for distribution provenance.",
+    "packageManifest no longer accepts a Core-version override; it always writes ^module.CoreVersion. Invalid override test removed because that input no longer exists; dependency provenance independence test added.",
+    "CLI positive fakeauth case now reads actual testing/fixtures/fakeauth/module.json and checks its source go.mod. Historical apppackages fakeauth fixture remains untouched.",
+    "Appupgrade v2 integration now rejects changed Core package identity before any write. Old mixed-major dependency verification remains directly tested; all guard/rollback tests retained.",
+    "AddComposition removed Requires.Modules argument and required-alias precondition. Existing append order, comments, alias safety, roundtrip and golden bytes remain."
+  ],
+  "published_declaration_changes": [
+    "scaffold.Generate gains explicit publicationDirectories map after root",
+    "console.MakeModule gains PublicationDirectories map",
+    "scaffold.CorePath removed; callers use manifest.CorePackage",
+    "scaffold.AddComposition drops requires argument"
+  ],
+  "held": [
+    "Target destination helper remains only for ownership path protection, per root instruction pending precise D2 ruling; no manifest or replacement API fabricated.",
+    "Full affected package and appupgrade new regression execution awaits composed catalogue/purge/R18 migrations; no full-pass claim.",
+    "Profile cohort pins await release acceptance; profiles/education.json unchanged."
+  ],
+  "untouched_controls": [
+    "testing/archtest and all baseline/allow-list files",
+    "API snapshots and policy files",
+    "upgrade rule JSON",
+    "CHANGELOG.md"
+  ]
+}

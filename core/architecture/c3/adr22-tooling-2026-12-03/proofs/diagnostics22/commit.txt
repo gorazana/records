@@ -1,0 +1,15 @@
+commit f418733fcde5c36cf55e31290a611a0bf38f5893
+Author:     Codex <codex@openai.com>
+AuthorDate: Thu Dec 3 17:34:19 2026 +0000
+Commit:     Codex <codex@openai.com>
+CommitDate: Thu Dec 3 17:34:19 2026 +0000
+
+    fix(diagnostics): inspect shared default-store migration history
+
+ console/moduletools/catalogue/doctor_default.go    |  83 ++--
+ .../moduletools/catalogue/doctor_default_config.go |  20 +
+ .../doctor_default_shared_postgres_test.go         | 451 +++++++++++++++++++++
+ .../catalogue/doctor_default_shared_test.go        | 278 +++++++++++++
+ .../moduletools/catalogue/doctor_default_store.go  |  77 +++-
+ .../testdata/diagnostics-bootstrap/shared_test.go  |  84 ++++
+ 6 files changed, 948 insertions(+), 45 deletions(-)

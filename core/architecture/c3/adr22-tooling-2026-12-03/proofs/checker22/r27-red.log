@@ -1,0 +1,65 @@
+--- FAIL: TestPackageProviderBindingClassification (0.00s)
+    --- FAIL: TestPackageProviderBindingClassification/framework_binding (0.00s)
+        rules_package_bindings_test.go:40: P-4 = true; want false; findings: [{Rule:P-4 Path:module.go Symbol:Module Detail:provider provides absent from manifest: goravel.config Line:8 Warning:false}]
+    --- FAIL: TestPackageProviderBindingClassification/framework_dependency (0.00s)
+        rules_package_bindings_test.go:40: P-4 = true; want false; findings: [{Rule:P-4 Path:module.go Symbol:Module Detail:provider requires absent from manifest: goravel.route Line:8 Warning:false}]
+    --- FAIL: TestPackageProviderBindingClassification/private_binding (0.00s)
+        rules_package_bindings_test.go:40: P-4 = true; want false; findings: [{Rule:P-4 Path:module.go Symbol:Module Detail:provider provides absent from manifest: sample.private Line:8 Warning:false}]
+    --- FAIL: TestPackageProviderBindingClassification/capability_under_own_prefix (0.00s)
+        rules_package_bindings_test.go:40: P-4 = true; want false; findings: [{Rule:P-4 Path:module.go Symbol:Module Detail:provider provides absent from manifest: goravel.config, sample.private Line:8 Warning:false}]
+    --- FAIL: TestPackageProviderBindingClassification/same_provider_uses_private_binding (0.00s)
+        rules_package_bindings_test.go:40: P-4 = true; want false; findings: [{Rule:P-4 Path:module.go Symbol:Module Detail:provider provides absent from manifest: sample.private Line:8 Warning:false}]
+    --- FAIL: TestPackageProviderBindingClassification/external_capability_dependency_declared (0.00s)
+        rules_package_bindings_test.go:40: P-4 = true; want false; findings: [{Rule:P-4 Path:module.go Symbol:Module Detail:provider requires absent from manifest: goravel.config Line:8 Warning:false}]
+    --- FAIL: TestPackageProviderBindingClassification/sibling_dependency_declared (0.00s)
+        rules_package_bindings_test.go:40: P-4 = true; want false; findings: [{Rule:P-4 Path:module.go Symbol:Module Detail:provider provides absent from manifest: sample.private Line:8 Warning:false}]
+--- FAIL: TestPackageProviderClassificationKeepsActualTypeIdentities (2.58s)
+    rules_package_bindings_test.go:72: architecture package loading failed (never baselined):
+        -: # example.com/sample/case0
+        case0/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        case0/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case0/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case0/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        -: # example.com/sample/case1
+        case1/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        case1/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case1/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case1/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        -: # example.com/sample/case2
+        case2/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        case2/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case2/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case2/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        -: # example.com/sample/case3
+        case3/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        case3/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case3/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case3/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        -: # example.com/sample/case4
+        case4/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        case4/module.go:7:27: cannot use &P{} (value of type *P) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case4/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case4/module.go:7:27: cannot use &P{} (value of type *P) as string value in argument to module.New
+        -: # example.com/sample/case5
+        case5/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        case5/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case5/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case5/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        -: # example.com/sample/case6
+        case6/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        case6/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case6/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case6/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        -: # example.com/sample/case7
+        case7/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        case7/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case7/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case7/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        -: # example.com/sample/case8
+        case8/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        case8/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case8/module.go:7:23: cannot use raw (variable of type []byte) as string value in argument to module.New
+        /tmp/TestPackageProviderClassificationKeepsActualTypeIdentities2647309342/001/case8/module.go:7:27: cannot use P{} (value of struct type P) as string value in argument to module.New
+FAIL
+FAIL	github.com/gorazana/core/testing/archtest	2.589s
+FAIL

@@ -1,0 +1,124 @@
+{"Time":"2026-12-03T18:22:18.195428932Z","Action":"start","Package":"command-line-arguments"}
+{"Time":"2026-12-03T18:22:18.209871434Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestSchema2"}
+{"Time":"2026-12-03T18:22:18.209889401Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSchema2","Output":"=== RUN   TestPackageManifestSchema2\n"}
+{"Time":"2026-12-03T18:22:18.209914378Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestSchema2/plain"}
+{"Time":"2026-12-03T18:22:18.209916491Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSchema2/plain","Output":"=== RUN   TestPackageManifestSchema2/plain\n"}
+{"Time":"2026-12-03T18:22:18.210969332Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSchema2/plain","Output":"--- PASS: TestPackageManifestSchema2/plain (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.210978196Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestSchema2/plain","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.210982462Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestSchema2/tenant"}
+{"Time":"2026-12-03T18:22:18.210984134Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSchema2/tenant","Output":"=== RUN   TestPackageManifestSchema2/tenant\n"}
+{"Time":"2026-12-03T18:22:18.21131639Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSchema2/tenant","Output":"--- PASS: TestPackageManifestSchema2/tenant (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.211318824Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestSchema2/tenant","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.211321188Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSchema2","Output":"--- PASS: TestPackageManifestSchema2 (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.21132281Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestSchema2","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.211325905Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity"}
+{"Time":"2026-12-03T18:22:18.211327267Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity","Output":"=== RUN   TestPackageManifestSourceIdentity\n"}
+{"Time":"2026-12-03T18:22:18.211329189Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/repository"}
+{"Time":"2026-12-03T18:22:18.211330702Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/repository","Output":"=== RUN   TestPackageManifestSourceIdentity/repository\n"}
+{"Time":"2026-12-03T18:22:18.211730709Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/repository","Output":"--- PASS: TestPackageManifestSourceIdentity/repository (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.211735426Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/repository","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.21173816Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/key_differs_from_repository"}
+{"Time":"2026-12-03T18:22:18.211740333Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/key_differs_from_repository","Output":"=== RUN   TestPackageManifestSourceIdentity/key_differs_from_repository\n"}
+{"Time":"2026-12-03T18:22:18.212018959Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/key_differs_from_repository","Output":"--- PASS: TestPackageManifestSourceIdentity/key_differs_from_repository (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.212022975Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/key_differs_from_repository","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.212025318Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/versioned_module"}
+{"Time":"2026-12-03T18:22:18.212033691Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/versioned_module","Output":"=== RUN   TestPackageManifestSourceIdentity/versioned_module\n"}
+{"Time":"2026-12-03T18:22:18.212224516Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/versioned_module","Output":"--- PASS: TestPackageManifestSourceIdentity/versioned_module (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.212226949Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/versioned_module","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.212228662Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/quoted_module_and_CRLF"}
+{"Time":"2026-12-03T18:22:18.212230585Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/quoted_module_and_CRLF","Output":"=== RUN   TestPackageManifestSourceIdentity/quoted_module_and_CRLF\n"}
+{"Time":"2026-12-03T18:22:18.212557402Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/quoted_module_and_CRLF","Output":"--- PASS: TestPackageManifestSourceIdentity/quoted_module_and_CRLF (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.212560006Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/quoted_module_and_CRLF","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.21256275Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/exact_case"}
+{"Time":"2026-12-03T18:22:18.212564353Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/exact_case","Output":"=== RUN   TestPackageManifestSourceIdentity/exact_case\n"}
+{"Time":"2026-12-03T18:22:18.212882708Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/exact_case","Output":"--- PASS: TestPackageManifestSourceIdentity/exact_case (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.212885051Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity/exact_case","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.212887235Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity","Output":"--- PASS: TestPackageManifestSourceIdentity (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.212889308Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestSourceIdentity","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.21289081Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity"}
+{"Time":"2026-12-03T18:22:18.212892362Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity\n"}
+{"Time":"2026-12-03T18:22:18.212942758Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/missing_source"}
+{"Time":"2026-12-03T18:22:18.212945081Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/missing_source","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity/missing_source\n"}
+{"Time":"2026-12-03T18:22:18.212947925Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/missing_source","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity/missing_source (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.212950379Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/missing_source","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.212953133Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/missing_declaration"}
+{"Time":"2026-12-03T18:22:18.212954615Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/missing_declaration","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity/missing_declaration\n"}
+{"Time":"2026-12-03T18:22:18.213002126Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/missing_declaration","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity/missing_declaration (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.21300443Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/missing_declaration","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213006563Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/invalid_source"}
+{"Time":"2026-12-03T18:22:18.213008115Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/invalid_source","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity/invalid_source\n"}
+{"Time":"2026-12-03T18:22:18.213036157Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/invalid_source","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity/invalid_source (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213039131Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/invalid_source","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213040724Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/repeated_declaration"}
+{"Time":"2026-12-03T18:22:18.213042076Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/repeated_declaration","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity/repeated_declaration\n"}
+{"Time":"2026-12-03T18:22:18.213168264Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/repeated_declaration","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity/repeated_declaration (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213170517Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/repeated_declaration","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.21317219Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/different_repository"}
+{"Time":"2026-12-03T18:22:18.213173812Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/different_repository","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity/different_repository\n"}
+{"Time":"2026-12-03T18:22:18.213208885Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/different_repository","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity/different_repository (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213221844Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/different_repository","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213223877Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/parent_module_is_not_subpackage_identity"}
+{"Time":"2026-12-03T18:22:18.213225379Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/parent_module_is_not_subpackage_identity","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity/parent_module_is_not_subpackage_identity\n"}
+{"Time":"2026-12-03T18:22:18.213240973Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/parent_module_is_not_subpackage_identity","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity/parent_module_is_not_subpackage_identity (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213243536Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/parent_module_is_not_subpackage_identity","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213246271Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/subpackage_is_not_parent_module_identity"}
+{"Time":"2026-12-03T18:22:18.213250006Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/subpackage_is_not_parent_module_identity","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity/subpackage_is_not_parent_module_identity\n"}
+{"Time":"2026-12-03T18:22:18.213255284Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/subpackage_is_not_parent_module_identity","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity/subpackage_is_not_parent_module_identity (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213275504Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/subpackage_is_not_parent_module_identity","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213277367Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/different_case"}
+{"Time":"2026-12-03T18:22:18.21327947Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/different_case","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity/different_case\n"}
+{"Time":"2026-12-03T18:22:18.213282364Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/different_case","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity/different_case (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213297787Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/different_case","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213326751Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/empty_expected_identity"}
+{"Time":"2026-12-03T18:22:18.213328393Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/empty_expected_identity","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity/empty_expected_identity\n"}
+{"Time":"2026-12-03T18:22:18.213348153Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/empty_expected_identity","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity/empty_expected_identity (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213350116Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/empty_expected_identity","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213375994Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/invalid_module_path"}
+{"Time":"2026-12-03T18:22:18.213377707Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/invalid_module_path","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity/invalid_module_path\n"}
+{"Time":"2026-12-03T18:22:18.213409835Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/invalid_module_path","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity/invalid_module_path (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213412609Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/invalid_module_path","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213414932Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/URL_is_not_module_path"}
+{"Time":"2026-12-03T18:22:18.213416495Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/URL_is_not_module_path","Output":"=== RUN   TestPackageManifestRejectsSourceIdentity/URL_is_not_module_path\n"}
+{"Time":"2026-12-03T18:22:18.21343322Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/URL_is_not_module_path","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity/URL_is_not_module_path (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213435713Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity/URL_is_not_module_path","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213441432Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity","Output":"--- PASS: TestPackageManifestRejectsSourceIdentity (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213443365Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsSourceIdentity","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213467691Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs"}
+{"Time":"2026-12-03T18:22:18.213469303Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs","Output":"=== RUN   TestPackageManifestRejectsInvalidInputs\n"}
+{"Time":"2026-12-03T18:22:18.213471266Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/empty_storage"}
+{"Time":"2026-12-03T18:22:18.213472919Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/empty_storage","Output":"=== RUN   TestPackageManifestRejectsInvalidInputs/empty_storage\n"}
+{"Time":"2026-12-03T18:22:18.213487661Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/empty_storage","Output":"--- PASS: TestPackageManifestRejectsInvalidInputs/empty_storage (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213490195Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/empty_storage","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213492458Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/unknown_storage"}
+{"Time":"2026-12-03T18:22:18.21349386Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/unknown_storage","Output":"=== RUN   TestPackageManifestRejectsInvalidInputs/unknown_storage\n"}
+{"Time":"2026-12-03T18:22:18.213497826Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/unknown_storage","Output":"--- PASS: TestPackageManifestRejectsInvalidInputs/unknown_storage (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213511717Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/unknown_storage","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213513449Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/invalid_catalogue"}
+{"Time":"2026-12-03T18:22:18.213514701Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/invalid_catalogue","Output":"=== RUN   TestPackageManifestRejectsInvalidInputs/invalid_catalogue\n"}
+{"Time":"2026-12-03T18:22:18.213565667Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/invalid_catalogue","Output":"--- PASS: TestPackageManifestRejectsInvalidInputs/invalid_catalogue (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213588171Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/invalid_catalogue","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213589903Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/missing_title"}
+{"Time":"2026-12-03T18:22:18.213591195Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/missing_title","Output":"=== RUN   TestPackageManifestRejectsInvalidInputs/missing_title\n"}
+{"Time":"2026-12-03T18:22:18.213694059Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/missing_title","Output":"--- PASS: TestPackageManifestRejectsInvalidInputs/missing_title (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213696072Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/missing_title","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213700298Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/blank_title"}
+{"Time":"2026-12-03T18:22:18.213702151Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/blank_title","Output":"=== RUN   TestPackageManifestRejectsInvalidInputs/blank_title\n"}
+{"Time":"2026-12-03T18:22:18.213735651Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/blank_title","Output":"--- PASS: TestPackageManifestRejectsInvalidInputs/blank_title (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213749121Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/blank_title","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213750964Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/invalid_key"}
+{"Time":"2026-12-03T18:22:18.213752266Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/invalid_key","Output":"=== RUN   TestPackageManifestRejectsInvalidInputs/invalid_key\n"}
+{"Time":"2026-12-03T18:22:18.213820998Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/invalid_key","Output":"--- PASS: TestPackageManifestRejectsInvalidInputs/invalid_key (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213822821Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs/invalid_key","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213825124Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs","Output":"--- PASS: TestPackageManifestRejectsInvalidInputs (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.213827147Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestRejectsInvalidInputs","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.213841669Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestPreservesSourcesAndDeterminism"}
+{"Time":"2026-12-03T18:22:18.213843542Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestPreservesSourcesAndDeterminism","Output":"=== RUN   TestPackageManifestPreservesSourcesAndDeterminism\n"}
+{"Time":"2026-12-03T18:22:18.214054917Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestPreservesSourcesAndDeterminism","Output":"--- PASS: TestPackageManifestPreservesSourcesAndDeterminism (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.214083069Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestPreservesSourcesAndDeterminism","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.214087846Z","Action":"run","Package":"command-line-arguments","Test":"TestPackageManifestUsesSourceVersionIndependentOfDependencyProvenance"}
+{"Time":"2026-12-03T18:22:18.214089799Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestUsesSourceVersionIndependentOfDependencyProvenance","Output":"=== RUN   TestPackageManifestUsesSourceVersionIndependentOfDependencyProvenance\n"}
+{"Time":"2026-12-03T18:22:18.214327484Z","Action":"output","Package":"command-line-arguments","Test":"TestPackageManifestUsesSourceVersionIndependentOfDependencyProvenance","Output":"--- PASS: TestPackageManifestUsesSourceVersionIndependentOfDependencyProvenance (0.00s)\n"}
+{"Time":"2026-12-03T18:22:18.214331089Z","Action":"pass","Package":"command-line-arguments","Test":"TestPackageManifestUsesSourceVersionIndependentOfDependencyProvenance","Elapsed":0}
+{"Time":"2026-12-03T18:22:18.214341935Z","Action":"output","Package":"command-line-arguments","Output":"PASS\n"}
+{"Time":"2026-12-03T18:22:18.214501704Z","Action":"output","Package":"command-line-arguments","Output":"ok  \tcommand-line-arguments\t0.019s\n"}
+{"Time":"2026-12-03T18:22:18.214514503Z","Action":"pass","Package":"command-line-arguments","Elapsed":0.019}

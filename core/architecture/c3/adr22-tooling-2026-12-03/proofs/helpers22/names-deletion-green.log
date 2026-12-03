@@ -1,0 +1,3 @@
+ok  	github.com/gorazana/core/internal/modulelayout	0.016s
+ok  	github.com/gorazana/core/internal/packageownership	0.015s
+ok  	github.com/gorazana/core/cmd/internal/exportmodulenames	0.003s

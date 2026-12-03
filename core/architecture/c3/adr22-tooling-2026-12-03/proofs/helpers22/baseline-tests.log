@@ -1,0 +1,32 @@
+ok  	github.com/gorazana/core/internal/corecompat	0.002s
+?   	github.com/gorazana/core/cmd/internal/exportmodulenames	[no test files]
+# github.com/gorazana/core/console/moduletools/catalogue
+console/moduletools/catalogue/retired.go:25:41: undefined: module.RetiredModule
+console/moduletools/catalogue/check_source.go:96:39: entry.Manifest.Icons undefined (type *manifest.Manifest has no field or method Icons)
+console/moduletools/catalogue/command.go:234:20: undefined: module.ValidateKey
+console/moduletools/catalogue/command.go:245:20: undefined: module.ValidateGroup
+console/moduletools/catalogue/command.go:250:20: undefined: module.ValidateGroup
+console/moduletools/catalogue/command.go:258:20: undefined: module.ValidateKey
+console/moduletools/catalogue/command.go:337:53: entry.Manifest.Area undefined (type *manifest.Manifest has no field or method Area)
+console/moduletools/catalogue/command.go:338:57: entry.Manifest.Requires.Modules undefined (type []manifest.Requirement has no field or method Modules)
+console/moduletools/catalogue/command.go:348:53: entry.Manifest.Area undefined (type *manifest.Manifest has no field or method Area)
+console/moduletools/catalogue/index.go:123:62: m.Area undefined (type *manifest.Manifest has no field or method Area)
+console/moduletools/catalogue/index.go:123:62: too many errors
+ok  	github.com/gorazana/core/internal/upgradepkg	0.272s
+FAIL	github.com/gorazana/core/console/moduletools/scaffold [build failed]
+# github.com/gorazana/core/console/moduletools/purge
+console/moduletools/purge/purge.go:97:20: undefined: module.PurgeHandler
+console/moduletools/purge/purge.go:150:38: undefined: module.PurgeHandler
+console/moduletools/purge/purge.go:151:19: undefined: module.PurgeHandler
+console/moduletools/purge/purge.go:170:19: undefined: module.ValidateKey
+console/moduletools/purge/purge.go:174:14: undefined: module.Kernel
+console/moduletools/purge/purge.go:176:14: undefined: module.Base
+console/moduletools/purge/purge.go:386:38: undefined: module.PurgeHandler
+FAIL	github.com/gorazana/core/cmd/gorazana [build failed]
+FAIL	github.com/gorazana/core/installer [build failed]
+--- FAIL: TestProfilesPinCurrentCore (0.00s)
+    --- FAIL: TestProfilesPinCurrentCore/education (0.00s)
+        profiles_test.go:24: profile core pin v0.7.0, candidate core v0.8.0; update the tested set for this release
+FAIL
+FAIL	github.com/gorazana/core/profiles	0.002s
+FAIL

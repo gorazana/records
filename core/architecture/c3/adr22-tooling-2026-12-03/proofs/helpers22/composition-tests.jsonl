@@ -1,0 +1,56 @@
+{"Time":"2026-12-03T18:17:55.819184127Z","Action":"start","Package":"command-line-arguments"}
+{"Time":"2026-12-03T18:17:55.820869902Z","Action":"run","Package":"command-line-arguments","Test":"TestRemoveCompositionGolden"}
+{"Time":"2026-12-03T18:17:55.82088195Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionGolden","Output":"=== RUN   TestRemoveCompositionGolden\n"}
+{"Time":"2026-12-03T18:17:55.821646398Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionGolden","Output":"--- PASS: TestRemoveCompositionGolden (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.821655091Z","Action":"pass","Package":"command-line-arguments","Test":"TestRemoveCompositionGolden","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.821659688Z","Action":"run","Package":"command-line-arguments","Test":"TestAddCompositionAppendsAfterEveryModule"}
+{"Time":"2026-12-03T18:17:55.821661481Z","Action":"output","Package":"command-line-arguments","Test":"TestAddCompositionAppendsAfterEveryModule","Output":"=== RUN   TestAddCompositionAppendsAfterEveryModule\n"}
+{"Time":"2026-12-03T18:17:55.822895676Z","Action":"output","Package":"command-line-arguments","Test":"TestAddCompositionAppendsAfterEveryModule","Output":"--- PASS: TestAddCompositionAppendsAfterEveryModule (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.822907123Z","Action":"pass","Package":"command-line-arguments","Test":"TestAddCompositionAppendsAfterEveryModule","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.822909847Z","Action":"run","Package":"command-line-arguments","Test":"TestCompositionRoundTrip"}
+{"Time":"2026-12-03T18:17:55.82291183Z","Action":"output","Package":"command-line-arguments","Test":"TestCompositionRoundTrip","Output":"=== RUN   TestCompositionRoundTrip\n"}
+{"Time":"2026-12-03T18:17:55.823762362Z","Action":"output","Package":"command-line-arguments","Test":"TestCompositionRoundTrip","Output":"--- PASS: TestCompositionRoundTrip (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.823767389Z","Action":"pass","Package":"command-line-arguments","Test":"TestCompositionRoundTrip","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.823769813Z","Action":"run","Package":"command-line-arguments","Test":"TestMoveCompositionGolden"}
+{"Time":"2026-12-03T18:17:55.823771245Z","Action":"output","Package":"command-line-arguments","Test":"TestMoveCompositionGolden","Output":"=== RUN   TestMoveCompositionGolden\n"}
+{"Time":"2026-12-03T18:17:55.824357231Z","Action":"output","Package":"command-line-arguments","Test":"TestMoveCompositionGolden","Output":"--- PASS: TestMoveCompositionGolden (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.824362329Z","Action":"pass","Package":"command-line-arguments","Test":"TestMoveCompositionGolden","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.824364342Z","Action":"run","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals"}
+{"Time":"2026-12-03T18:17:55.824365674Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals","Output":"=== RUN   TestRemoveCompositionRefusals\n"}
+{"Time":"2026-12-03T18:17:55.824367997Z","Action":"run","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/missing_import"}
+{"Time":"2026-12-03T18:17:55.82436964Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/missing_import","Output":"=== RUN   TestRemoveCompositionRefusals/missing_import\n"}
+{"Time":"2026-12-03T18:17:55.824427126Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/missing_import","Output":"--- PASS: TestRemoveCompositionRefusals/missing_import (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.824432223Z","Action":"pass","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/missing_import","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.824434256Z","Action":"run","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/missing_descriptor"}
+{"Time":"2026-12-03T18:17:55.824435648Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/missing_descriptor","Output":"=== RUN   TestRemoveCompositionRefusals/missing_descriptor\n"}
+{"Time":"2026-12-03T18:17:55.824504381Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/missing_descriptor","Output":"--- PASS: TestRemoveCompositionRefusals/missing_descriptor (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.824507486Z","Action":"pass","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/missing_descriptor","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.824509298Z","Action":"run","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/shared_line"}
+{"Time":"2026-12-03T18:17:55.824510791Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/shared_line","Output":"=== RUN   TestRemoveCompositionRefusals/shared_line\n"}
+{"Time":"2026-12-03T18:17:55.824618202Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/shared_line","Output":"--- PASS: TestRemoveCompositionRefusals/shared_line (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.824624221Z","Action":"pass","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/shared_line","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.824626915Z","Action":"run","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/used_elsewhere"}
+{"Time":"2026-12-03T18:17:55.824629398Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/used_elsewhere","Output":"=== RUN   TestRemoveCompositionRefusals/used_elsewhere\n"}
+{"Time":"2026-12-03T18:17:55.824646113Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/used_elsewhere","Output":"--- PASS: TestRemoveCompositionRefusals/used_elsewhere (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.824649579Z","Action":"pass","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/used_elsewhere","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.824653795Z","Action":"run","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/no_Modules"}
+{"Time":"2026-12-03T18:17:55.824656499Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/no_Modules","Output":"=== RUN   TestRemoveCompositionRefusals/no_Modules\n"}
+{"Time":"2026-12-03T18:17:55.82467702Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/no_Modules","Output":"--- PASS: TestRemoveCompositionRefusals/no_Modules (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.824693995Z","Action":"pass","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals/no_Modules","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.824696098Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals","Output":"--- PASS: TestRemoveCompositionRefusals (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.824699083Z","Action":"pass","Package":"command-line-arguments","Test":"TestRemoveCompositionRefusals","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.824700585Z","Action":"run","Package":"command-line-arguments","Test":"TestAddCompositionKeepsComments"}
+{"Time":"2026-12-03T18:17:55.824701997Z","Action":"output","Package":"command-line-arguments","Test":"TestAddCompositionKeepsComments","Output":"=== RUN   TestAddCompositionKeepsComments\n"}
+{"Time":"2026-12-03T18:17:55.8248746Z","Action":"output","Package":"command-line-arguments","Test":"TestAddCompositionKeepsComments","Output":"--- PASS: TestAddCompositionKeepsComments (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.824884144Z","Action":"pass","Package":"command-line-arguments","Test":"TestAddCompositionKeepsComments","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.824887599Z","Action":"run","Package":"command-line-arguments","Test":"TestRemoveCompositionTakesLeadingComments"}
+{"Time":"2026-12-03T18:17:55.824890273Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionTakesLeadingComments","Output":"=== RUN   TestRemoveCompositionTakesLeadingComments\n"}
+{"Time":"2026-12-03T18:17:55.824935841Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionTakesLeadingComments","Output":"--- PASS: TestRemoveCompositionTakesLeadingComments (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.824944154Z","Action":"pass","Package":"command-line-arguments","Test":"TestRemoveCompositionTakesLeadingComments","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.824947198Z","Action":"run","Package":"command-line-arguments","Test":"TestRemoveCompositionKeepsSectionHeaders"}
+{"Time":"2026-12-03T18:17:55.824949462Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionKeepsSectionHeaders","Output":"=== RUN   TestRemoveCompositionKeepsSectionHeaders\n"}
+{"Time":"2026-12-03T18:17:55.825047208Z","Action":"output","Package":"command-line-arguments","Test":"TestRemoveCompositionKeepsSectionHeaders","Output":"--- PASS: TestRemoveCompositionKeepsSectionHeaders (0.00s)\n"}
+{"Time":"2026-12-03T18:17:55.825050292Z","Action":"pass","Package":"command-line-arguments","Test":"TestRemoveCompositionKeepsSectionHeaders","Elapsed":0}
+{"Time":"2026-12-03T18:17:55.825053046Z","Action":"output","Package":"command-line-arguments","Output":"PASS\n"}
+{"Time":"2026-12-03T18:17:55.825404302Z","Action":"output","Package":"command-line-arguments","Output":"ok  \tcommand-line-arguments\t0.006s\n"}
+{"Time":"2026-12-03T18:17:55.825418303Z","Action":"pass","Package":"command-line-arguments","Elapsed":0.006}

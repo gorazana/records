@@ -1,0 +1,114 @@
+{
+  "console/moduletools/catalogue/check_manifests.go": {
+    "declarations": [
+      "Diagnostic"
+    ],
+    "selected_sha256": "b355a0f52d9446a4fec684b1b936575141b94358b2d7abf8bd9883938224b1a6",
+    "source_sha256": "551bfaa7a8b6b9edfbed4a6de213d5c91c40a4ff5597ea26a54f9cef78a9ffcc"
+  },
+  "console/moduletools/catalogue/command.go": {
+    "declarations": [
+      "commandOptions",
+      "moduleListing",
+      "listResult",
+      "listModules",
+      "writeModuleList",
+      "writeDiagnostics"
+    ],
+    "selected_sha256": "8254721c7785cf37f9b1a839510e50e0c86ff15d6171efcf65fe5dbb70d7463b",
+    "source_sha256": "4b47c1334bd698b9b5ea69dbd66f53ef34dfb2825f71dc57a6737ab78746c3c9"
+  },
+  "console/moduletools/catalogue/inventory.go": {
+    "declarations": [
+      "InventoryEntry",
+      "Activation",
+      "Inventory"
+    ],
+    "selected_sha256": "6258b746fcc529e8b85e2a88fadafec43ee226d1b6c14f72cd00a9409e48b067",
+    "source_sha256": "3e557c38cb7402fb7be9981ad257ca8c0592e4b12bc48567ce4fcabae57167ea"
+  },
+  "console/moduletools/catalogue/lock.go": {
+    "declarations": [
+      "Lock",
+      "LockPublication",
+      "LockProfile",
+      "PurgedModule",
+      "LockSource",
+      "LockedModule",
+      "ScopedNames",
+      "RetiredModule"
+    ],
+    "selected_sha256": "514ebea0aa8804c2589aea25782386eae4c672821ac2dbd62b87722c2cb6c7cf",
+    "source_sha256": "ceea527174f70032a0d287b889e287ee2dc106c6a57a496a4c567f9f4ab9f002"
+  },
+  "console/moduletools/catalogue/presentation_test.go": {
+    "declarations": [
+      "presentationFixture",
+      "TestModuleListingShowsCurrentManifestMetadataAndProvenance",
+      "TestModuleListWriterKeepsProfileEvidenceAndWriterErrors",
+      "presentationFailedWriter",
+      "(presentationFailedWriter).Write"
+    ],
+    "selected_sha256": "21156d672711c57fb61dea2838aff51d8705f39793a7ee4719c81ed5ec0faf24",
+    "source_sha256": "ed1121736f25125884519d4246765f40b493a0c0d3f2fe2b99dc2a02e4ed3ac1"
+  },
+  "console/moduletools/catalogue/profile.go": {
+    "declarations": [
+      "ProfilesDirectory",
+      "ProfileSchemaVersion",
+      "MarkRequired",
+      "MarkRecommended",
+      "MarkOptional",
+      "EveryVariant",
+      "Profile",
+      "ProfileVariant",
+      "TenantLabel",
+      "ProfileModule",
+      "LabelValue",
+      "ProfilePack",
+      "Suggestion",
+      "(Profile).Suggestions"
+    ],
+    "selected_sha256": "339c69cf222e05af06c0cafd47ad049e06983af723982c851e7d29b1d77326ef",
+    "source_sha256": "1a57a822a78db52cea691737fda6d16560dc2c18a76bd8c3d503e3b75779365a"
+  },
+  "console/moduletools/setup/modules.go": {
+    "declarations": [
+      "ModuleOffer",
+      "ModuleCatalogue",
+      "(ModuleCatalogue).profile",
+      "Selection",
+      "(*Selection).Mark"
+    ],
+    "selected_sha256": "ec1c6d1826ad81fb78b0f6683096d723467509856cf9c15278b8b3cf4f7418de",
+    "source_sha256": "fc92a8c18fd3fed04c064b002cddb67d7afabf45ff6bae41514e013679428723"
+  },
+  "console/moduletools/setup/presentation_test.go": {
+    "declarations": [
+      "TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks"
+    ],
+    "selected_sha256": "b5ac5bb441e0ff6ea0479261a5da96ca0f7768bc3126bf332bff6a402ee6166a",
+    "source_sha256": "b5ac5bb441e0ff6ea0479261a5da96ca0f7768bc3126bf332bff6a402ee6166a"
+  },
+  "console/moduletools/setup/wizard.go": {
+    "declarations": [
+      "Option"
+    ],
+    "selected_sha256": "cbffe4790b71e6c315e2e3a8427f8615bbc077f950e7958bf0c03ede1bc56b2f",
+    "source_sha256": "7634cb8dde3963f859606cd5bc0b282f1e8020a0faed40c51bec9b409cd1b616"
+  },
+  "console/moduletools/setup/wizard_modules.go": {
+    "declarations": [
+      "moduleChoices"
+    ],
+    "selected_sha256": "463d42e577d9ebbe0a51963f498b662711b06cd00644dd22553be2dcbc2ea365",
+    "source_sha256": "1d3af06e382fbd8d38b77a680daabb63b7b4a40b9861af821f3f2210b2c63c8f"
+  },
+  "internal/corepublication/publication.go": {
+    "declarations": [
+      "Baseline"
+    ],
+    "selected_sha256": "d001f57075c1312a6c86225f6b0d0d70ad00656b9a59ff2563ce6e62079424a0",
+    "source_sha256": "ba75ac6c842880fad1a003f57a2507f692938652e39dad10fc39ee72c7eb990c"
+  }
+}

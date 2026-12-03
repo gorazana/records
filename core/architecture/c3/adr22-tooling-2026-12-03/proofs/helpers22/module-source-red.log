@@ -1,0 +1,12 @@
+# github.com/gorazana/core/internal/goenv [github.com/gorazana/core/internal/goenv.test]
+internal/goenv/module_test.go:72:12: undefined: ModuleSource
+internal/goenv/module_test.go:83:16: undefined: LookupModule
+internal/goenv/module_test.go:106:16: undefined: LookupModule
+internal/goenv/module_test.go:107:29: undefined: ModuleSource
+internal/goenv/module_test.go:126:15: undefined: LookupModule
+internal/goenv/module_test.go:143:13: undefined: LookupModule
+internal/goenv/module_test.go:154:15: undefined: LookupModule
+internal/goenv/module_test.go:157:12: undefined: LookupModule
+internal/goenv/module_test.go:188:14: undefined: LookupModule
+FAIL	github.com/gorazana/core/internal/goenv [build failed]
+FAIL

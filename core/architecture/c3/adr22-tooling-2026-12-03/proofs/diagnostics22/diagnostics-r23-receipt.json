@@ -1,0 +1,368 @@
+{
+  "concern": "ADR-22 R23 default-store shared observations and configured migration history",
+  "branch": "c3/adr22-diagnostics",
+  "worktree": "/workspace/scratch/f71682a25aad/core-diagnostics22",
+  "commit": "f418733fcde5c36cf55e31290a611a0bf38f5893",
+  "tree": "3b9eb45b05637eec7c5d3e7b2b9f39429fbde201",
+  "parents": [
+    "896a1cfa3f4b67b026f70b5aaffe630d28369f39"
+  ],
+  "architecture_merge": {
+    "commit": "896a1cfa3f4b67b026f70b5aaffe630d28369f39",
+    "tree": "021aad74bc6fa76c1c69dfa4d625e7c1efb1113e",
+    "parents": [
+      "de5dad22f15905dd003d58ce008b57f5176d8778",
+      "14072fb6ee83e5e46d0d015b8c86ce2b8672933a"
+    ]
+  },
+  "origin_diagnostics_source": "de5dad22f15905dd003d58ce008b57f5176d8778",
+  "ordinary_commit": true,
+  "published": false,
+  "tagged": false,
+  "files": [
+    {
+      "path": "console/moduletools/catalogue/doctor_default.go",
+      "sha256": "6a3079a918ded0cc8a7f16615f4775bab8dc9d220fb08db1ab1006c49d021d67",
+      "bytes": 3714
+    },
+    {
+      "path": "console/moduletools/catalogue/doctor_default_config.go",
+      "sha256": "3e42949a89dc52d9672617db3d99b3475dc18538c020b1f3acc977d3ab32bb4d",
+      "bytes": 7747
+    },
+    {
+      "path": "console/moduletools/catalogue/doctor_default_shared_postgres_test.go",
+      "sha256": "f6e88993c540eef2d60d41472a3260f8b3a221f07d5932d4c484171084ce582c",
+      "bytes": 17134
+    },
+    {
+      "path": "console/moduletools/catalogue/doctor_default_shared_test.go",
+      "sha256": "99496cbf13dd315ef70bd72ffaa18c83dd5b36cc5bfa0da8c66e172d208357f3",
+      "bytes": 12809
+    },
+    {
+      "path": "console/moduletools/catalogue/doctor_default_store.go",
+      "sha256": "06eb689c059cdf7d336c4f2402a0da94a31266be8c148c2591d29563a7c61788",
+      "bytes": 4301
+    },
+    {
+      "path": "console/moduletools/catalogue/testdata/diagnostics-bootstrap/shared_test.go",
+      "sha256": "10f6d91137faee4a742bb41e0829b9932cb2364d29445415b9efecdb567952e9",
+      "bytes": 3814
+    }
+  ],
+  "diff_stat": "console/moduletools/catalogue/doctor_default.go    |  83 ++--\n .../moduletools/catalogue/doctor_default_config.go |  20 +\n .../doctor_default_shared_postgres_test.go         | 451 +++++++++++++++++++++\n .../catalogue/doctor_default_shared_test.go        | 278 +++++++++++++\n .../moduletools/catalogue/doctor_default_store.go  |  77 +++-\n .../testdata/diagnostics-bootstrap/shared_test.go  |  84 ++++\n 6 files changed, 948 insertions(+), 45 deletions(-)",
+  "diff_numstat": "54\t29\tconsole/moduletools/catalogue/doctor_default.go\n20\t0\tconsole/moduletools/catalogue/doctor_default_config.go\n451\t0\tconsole/moduletools/catalogue/doctor_default_shared_postgres_test.go\n278\t0\tconsole/moduletools/catalogue/doctor_default_shared_test.go\n61\t16\tconsole/moduletools/catalogue/doctor_default_store.go\n84\t0\tconsole/moduletools/catalogue/testdata/diagnostics-bootstrap/shared_test.go",
+  "status_after_commit": "",
+  "pins": {
+    "go": "go1.26.11 linux/amd64",
+    "goravel": "github.com/goravel/framework v1.18.0",
+    "staticcheck": "staticcheck 2026.2.2 (0.8.2)"
+  },
+  "unchanged_authorities": {
+    "go.mod": {
+      "sha256": "505afa412c7d1b876b716c954d50f10bfe2d324b3935d8dc57e5a951278dc149",
+      "unchanged_from_parent": true
+    },
+    "go.sum": {
+      "sha256": "7ebc64c7288ce5b197da620fa09f55b149c2b64280c7fef0040fef1a0bd77497",
+      "unchanged_from_parent": true
+    },
+    "stubs/bootstrap/diagnostics.go.stub": {
+      "sha256": "f8b88db67212021707c6da334d4d54e49f5f2fd388166e95ab98b4e66e43a38b",
+      "unchanged_from_parent": true
+    },
+    "testing/archtest/surfaces/errors.txt": {
+      "sha256": "270bc108f575f837a09cb6eeda12f1e6fff45bb7d9400739d1ee63507c7949ff",
+      "unchanged_from_parent": true
+    },
+    "testing/archtest/allow.yaml": {
+      "sha256": "e4f1e932340437c1e97ff9c0cdd454c25b4d0fcca950ed894f56c615e8fec7b1",
+      "unchanged_from_parent": true
+    }
+  },
+  "independent_review": {
+    "reviewer": "/root",
+    "result": "No production blocker found in R23 production diff and shared SQLite tests; fail-closed history-identity guard reviewed."
+  },
+  "runs": [
+    {
+      "command": "go test -mod=readonly -json -count=1 ./console/moduletools/catalogue -run '^TestSingleStoreShared'",
+      "exit_code": 1,
+      "output": "sqlite-red.jsonl",
+      "sha256": "73ee8b042559b7c9fcebc5211331104a165c3918df17448690ab1ddb6c3d3b10",
+      "test_events": {
+        "pass": 0,
+        "fail": 11,
+        "skip": 0
+      },
+      "top_level_tests": {
+        "pass": 0,
+        "fail": 6,
+        "skip": 0
+      },
+      "packages": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "failed_tests": [
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedReadsConfiguredPrefixedHistory"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedScopedOnlyRequests/tables"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedScopedOnlyRequests/migrations"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedScopedOnlyRequests/both"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedScopedOnlyRequests"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedAbsentHistoryMeansNoRecordedMigrations"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedHistoryFailureInvalidatesBothObservations"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedUnreadableDatabaseHasNoAbsenceClaims/missing"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedUnreadableDatabaseHasNoAbsenceClaims/corrupt"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedUnreadableDatabaseHasNoAbsenceClaims"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedCancellationInvalidatesBothObservations"
+        }
+      ],
+      "skipped_tests": []
+    },
+    {
+      "command": "go test -mod=readonly -json -count=1 ./console/moduletools/catalogue -run '^TestSingleStoreSharedRejectsUnsupportedHistoryConfiguration$'",
+      "exit_code": 1,
+      "output": "history-config-red.jsonl",
+      "sha256": "76b043d20ef773d15bb1a4df2f0f3cae9a886c487b8f79c9dd6704c391ffcfc9",
+      "test_events": {
+        "pass": 3,
+        "fail": 7,
+        "skip": 0
+      },
+      "top_level_tests": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "packages": {
+        "pass": 0,
+        "fail": 1,
+        "skip": 0
+      },
+      "failed_tests": [
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedRejectsUnsupportedHistoryConfiguration/qualified_name"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedRejectsUnsupportedHistoryConfiguration/alias_expression"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedRejectsUnsupportedHistoryConfiguration/backtick_expression"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedRejectsUnsupportedHistoryConfiguration/quoted_name"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedRejectsUnsupportedHistoryConfiguration/qualified_prefix"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedRejectsUnsupportedHistoryConfiguration/prefix_whitespace"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStoreSharedRejectsUnsupportedHistoryConfiguration"
+        }
+      ],
+      "skipped_tests": []
+    },
+    {
+      "command": "go test -mod=readonly -json -count=1 ./console/moduletools/catalogue -run '^TestSingleStore|^TestDatabaseDoctor|^TestGeneratedDatabaseDoctorBootstrap$|^TestDoctor'",
+      "exit_code": 0,
+      "output": "diagnostics-normal.jsonl",
+      "sha256": "f34af0e699a3ed64f9c0f04afc97da9f6ab85dbce33a985ea81199d1bc9918d8",
+      "test_events": {
+        "pass": 187,
+        "fail": 0,
+        "skip": 1
+      },
+      "top_level_tests": {
+        "pass": 52,
+        "fail": 0,
+        "skip": 1
+      },
+      "packages": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 0
+      },
+      "failed_tests": [],
+      "skipped_tests": [
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStorePostgresAcceptance"
+        }
+      ]
+    },
+    {
+      "command": "go test -mod=readonly -race -json -count=1 ./console/moduletools/catalogue",
+      "exit_code": 0,
+      "output": "catalogue-race.jsonl",
+      "sha256": "eb2e8dfc4b75e9a45227c76af0be1900e9a75063147cbc71b2d6302097ed2407",
+      "test_events": {
+        "pass": 698,
+        "fail": 0,
+        "skip": 1
+      },
+      "top_level_tests": {
+        "pass": 170,
+        "fail": 0,
+        "skip": 1
+      },
+      "packages": {
+        "pass": 1,
+        "fail": 0,
+        "skip": 0
+      },
+      "failed_tests": [],
+      "skipped_tests": [
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStorePostgresAcceptance"
+        }
+      ]
+    },
+    {
+      "command": "go test -mod=readonly -json -count=1 ./...",
+      "exit_code": 1,
+      "output": "core-normal.jsonl",
+      "sha256": "c9a6795c8a019e7d5fc17e3e27e48695394dfce942c163c9433600b348dc2a86",
+      "test_events": {
+        "pass": 4640,
+        "fail": 1,
+        "skip": 9
+      },
+      "top_level_tests": {
+        "pass": 1638,
+        "fail": 1,
+        "skip": 9
+      },
+      "packages": {
+        "pass": 72,
+        "fail": 1,
+        "skip": 27
+      },
+      "failed_tests": [
+        {
+          "package": "github.com/gorazana/core/testing/archtest",
+          "test": "TestCore"
+        }
+      ],
+      "skipped_tests": [
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStorePostgresAcceptance"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuild"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuildFailureCleansAdapter"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealDevCleansAdapterOnCancel"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativePackagingRealTaskCancellation"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/scaffold",
+          "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestWizardEndToEnd"
+        },
+        {
+          "package": "github.com/gorazana/core/database",
+          "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation"
+        }
+      ]
+    },
+    {
+      "command": "go vet -mod=readonly ./console/moduletools/catalogue",
+      "exit_code": 0,
+      "output": "catalogue-vet.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "command": "staticcheck ./console/moduletools/catalogue",
+      "exit_code": 0,
+      "output": "catalogue-staticcheck.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ],
+  "generated_bootstrap": {
+    "passing_test_subtest_events": 51,
+    "skips": 0,
+    "dependency_mode": "actual generated stub against current core; readonly go.mod/go.sum",
+    "race_note": "The existing nested bootstrap harness invokes normal go test, including when its parent package is run with -race."
+  },
+  "postgres_probe": {
+    "test_file": "console/moduletools/catalogue/doctor_default_shared_postgres_test.go",
+    "test_sha256": "f6e88993c540eef2d60d41472a3260f8b3a221f07d5932d4c484171084ce582c",
+    "red_base": "896a1cfa3f4b67b026f70b5aaffe630d28369f39",
+    "red_exit": 1,
+    "green_exit": 0,
+    "test_source_unchanged_between_red_and_green": true,
+    "subtests": 5,
+    "real_postgres_server_acceptance": false,
+    "scope": "Real SingleStoreInspector and pinned pgx client against isolated local pgproto3 TCP server; actual configuration, parameter bindings, read-only transaction, observation mapping, and sanitized partial/failure evidence."
+  },
+  "limits": [
+    "Real PostgreSQL engine acceptance was skipped: STARTER_INIT_TEST_PG_ADMIN is not set. No external database probes were made.",
+    "One whole-repository test failed: testing/archtest.TestCore. The four new records are C-6 for pg_catalog.pg_class, pg_catalog.pg_namespace and sqlite_schema (separate R22 checker implementation not in this source), plus G-4 error-surface snapshot drift after removing core.module.inspection_scope.",
+    "No checker, baseline, allow-list, snapshot, generic catalogue, CLI, app maps, or upgrade-rule files were edited by the R23 commit.",
+    "History configuration containing qualification, aliases, whitespace or quoting expressions is reported as a sanitized config error when signatures are requested, avoiding inspection of a different literal relation."
+  ]
+}
