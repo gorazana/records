@@ -19,6 +19,7 @@ for Gorazana. Production source and current architecture decisions remain in
 
 | Record | Entry point |
 | --- | --- |
+| A4 Phase 4, Core v0.7.1, 3 December 2026 — PASS for released kit721 | [Complete corrected rerun; original phone harness FAIL preserved](ui-react/phase4/core-v0.7.1-2026-12-03/README.md) |
 | A4 Phase 4, Core v0.7.0, 3 December 2026 — FAIL | [npm and pnpm application acceptance, artifact hashes and release dependency](ui-react/phase4/core-v0.7.0-2026-12-03/README.md) |
 
 ## Core record index
