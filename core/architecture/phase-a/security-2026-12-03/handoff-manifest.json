@@ -1,0 +1,150 @@
+{
+  "base_sha": "b4e0f9184d61c16f4230e10aceffd40baeadd4eb",
+  "base_tree": "e0fe03e5dceb1a21faeb1c97f4c9bf9abeb2d168",
+  "go_version": "go1.26.11",
+  "govulncheck_version": "v1.10.0",
+  "sha256": {
+    "go.mod": "2af8f1b601ba5f126d760109738775650b4c72027d9f468f86423fb94c8c7640",
+    "go.sum": "5c18b052f9892354e7039512ec4bda9402a31a810506f19efcdd436b0bd83cad"
+  },
+  "vulnerability_scan": {
+    "advisories": 4,
+    "scope_count": 6,
+    "levels": {
+      "module": 6,
+      "package": 13,
+      "symbol": 32
+    },
+    "config": {
+      "protocol_version": "v1.0.0",
+      "scanner_name": "govulncheck",
+      "scanner_version": "v1.10.0",
+      "db": "https://vuln.go.dev",
+      "db_last_modified": "2026-11-24T15:56:00Z",
+      "go_version": "go1.26.11",
+      "scan_level": "symbol",
+      "scan_mode": "source"
+    },
+    "scopes": [
+      {
+        "id": "GO-2026-6508",
+        "module": "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc",
+        "version": "v0.20.0",
+        "findings_by_level": {
+          "module": 1,
+          "package": 6,
+          "symbol": 15
+        }
+      },
+      {
+        "id": "GO-2026-6615",
+        "module": "go.opentelemetry.io/otel/sdk/log",
+        "version": "v0.20.0",
+        "findings_by_level": {
+          "module": 1,
+          "package": 3,
+          "symbol": 14
+        }
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/sdk",
+        "version": "v1.46.0",
+        "findings_by_level": {
+          "module": 1,
+          "package": 1,
+          "symbol": 1
+        }
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/sdk/log",
+        "version": "v0.20.0",
+        "findings_by_level": {
+          "module": 1
+        }
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/trace",
+        "version": "v1.46.0",
+        "findings_by_level": {
+          "module": 1,
+          "package": 1,
+          "symbol": 2
+        }
+      },
+      {
+        "id": "GO-2026-6975",
+        "module": "go.opentelemetry.io/otel",
+        "version": "v1.46.0",
+        "findings_by_level": {
+          "module": 1,
+          "package": 2
+        }
+      }
+    ]
+  },
+  "verification": {
+    "compatible-core-build": {
+      "exit_code": 0,
+      "status_file": "compatible-core-build.status.json"
+    },
+    "compatible-graph": {
+      "exit_code": 0,
+      "status_file": "compatible-graph.status.json"
+    },
+    "compatible-log-build": {
+      "exit_code": 0,
+      "status_file": "compatible-log-build.status.json"
+    },
+    "compatible-modules": {
+      "exit_code": 0,
+      "status_file": "compatible-modules.status.json"
+    },
+    "full-otel-build": {
+      "exit_code": 1,
+      "status_file": "full-otel-build.status.json"
+    },
+    "full-otel-get": {
+      "exit_code": 0,
+      "status_file": "full-otel-get.status.json"
+    },
+    "full-otel-graph": {
+      "exit_code": 0,
+      "status_file": "full-otel-graph.status.json"
+    },
+    "full-otel-modules": {
+      "exit_code": 0,
+      "status_file": "full-otel-modules.status.json"
+    },
+    "govulncheck-convert": {
+      "exit_code": 3,
+      "status_file": "govulncheck-convert.status.json"
+    },
+    "govulncheck-install": {
+      "exit_code": 0,
+      "status_file": "govulncheck-install.status.json"
+    },
+    "govulncheck": {
+      "exit_code": 0,
+      "status_file": "govulncheck.status.json"
+    },
+    "minimum-fixed-log-build": {
+      "exit_code": 1,
+      "status_file": "minimum-fixed-log-build.status.json"
+    },
+    "minimum-fixed-log-get": {
+      "exit_code": 0,
+      "status_file": "minimum-fixed-log-get.status.json"
+    },
+    "minimum-fixed-log-graph": {
+      "exit_code": 0,
+      "status_file": "minimum-fixed-log-graph.status.json"
+    },
+    "minimum-fixed-log-modules": {
+      "exit_code": 0,
+      "status_file": "minimum-fixed-log-modules.status.json"
+    }
+  }
+}

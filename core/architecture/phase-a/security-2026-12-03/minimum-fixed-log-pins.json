@@ -1,0 +1,15 @@
+{
+  "go": "1.26.11",
+  "goravel": {
+    "github.com/goravel/framework": "v1.18.0",
+    "github.com/goravel/gin": "v1.18.0",
+    "github.com/goravel/inertia": "v1.18.0",
+    "github.com/goravel/postgres": "v1.18.0",
+    "github.com/goravel/redis": "v1.18.0",
+    "github.com/goravel/s3": "v1.18.0",
+    "github.com/goravel/sqlite": "v1.18.0"
+  },
+  "replace_directives": 0,
+  "module_file_sha256": "f3bb4b9e816ac2d14cf13cd025e48b01aeace19a61ad12472a4670ab22a4e89c",
+  "sum_file_sha256": "d10c95163e112994cabe4ec7818a0e06a8b4c98ea9f80e4386a26a65abb9a3f8"
+}
