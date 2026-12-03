@@ -1,0 +1,3 @@
+<proof-root>/bin/gorazana: go1.26.11
+	path	github.com/gorazana/core/cmd/gorazana
+	mod	github.com/gorazana/core	v0.7.2	h1:wA/ac5S0T8kvnnrJZX+tYM3aGT2m+8LIdhxpxhnKL54=

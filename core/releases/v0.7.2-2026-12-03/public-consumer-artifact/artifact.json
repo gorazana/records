@@ -1,0 +1,288 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-03T12:03:48.162889+00:00",
+  "existing_records_source": "754094759a7516cc8ac6282d1bcd7a5e322cb34e",
+  "existing_receipt": "../README.md",
+  "existing_tag_verification": "../tag-verification.json",
+  "tag_rechecked": {
+    "ref": "refs/tags/v0.7.2",
+    "type": "commit",
+    "target": "c3fd50a3f501c1532a0b109e79135748fc35e06b"
+  },
+  "run_and_job": "https://github.com/gorazana/core/actions/runs/47081219621/job/144165368787",
+  "final_runs_rechecked": [
+    {
+      "id": 47081219566,
+      "name": "core verification",
+      "url": "https://github.com/gorazana/core/actions/runs/47081219566",
+      "path": ".github/workflows/ci.yml",
+      "event": "push",
+      "head_branch": "v0.7.2",
+      "head_sha": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T09:57:35Z",
+      "updated_at": "2026-12-03T10:18:08Z",
+      "job_counts": {
+        "success": 11,
+        "skipped": 2,
+        "failure": 0
+      },
+      "conditional_jobs": [
+        {
+          "id": 144165374561,
+          "name": "cli_acceptance",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 144177395467,
+          "name": "tag_minor_release",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "id": 47081219569,
+      "name": "CLI verification",
+      "url": "https://github.com/gorazana/core/actions/runs/47081219569",
+      "path": ".github/workflows/cli.yml",
+      "event": "push",
+      "head_branch": "v0.7.2",
+      "head_sha": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T09:57:35Z",
+      "updated_at": "2026-12-03T10:24:05Z",
+      "job_counts": {
+        "success": 6,
+        "skipped": 0,
+        "failure": 0
+      },
+      "conditional_jobs": []
+    },
+    {
+      "id": 47081219621,
+      "name": "Anonymous public installation",
+      "url": "https://github.com/gorazana/core/actions/runs/47081219621",
+      "path": ".github/workflows/public-install.yml",
+      "event": "push",
+      "head_branch": "v0.7.2",
+      "head_sha": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T09:57:35Z",
+      "updated_at": "2026-12-03T10:02:15Z",
+      "job_counts": {
+        "success": 1,
+        "skipped": 0,
+        "failure": 0
+      },
+      "conditional_jobs": []
+    }
+  ],
+  "artifact": {
+    "id": 15707086609,
+    "name": "anonymous-public-install",
+    "size_in_bytes": 156078,
+    "digest": "sha256:270ddaf752730c70e4cffecc69e32aed0d3b38574db74603599ce20784bfce78",
+    "created_at": "2026-12-03T10:02:10Z",
+    "expires_at": "2026-12-17T10:02:08Z",
+    "expired": false,
+    "url": "https://github.com/gorazana/core/actions/runs/47081219621/artifacts/15707086609",
+    "workflow_run": {
+      "id": 47081219621,
+      "repository_id": 1476930450,
+      "head_repository_id": 1476930450,
+      "head_branch": "v0.7.2",
+      "head_sha": "c3fd50a3f501c1532a0b109e79135748fc35e06b"
+    },
+    "downloaded_zip_sha256": "270ddaf752730c70e4cffecc69e32aed0d3b38574db74603599ce20784bfce78",
+    "downloaded_zip_bytes": 156078,
+    "metadata_digest_matches_download": true
+  },
+  "original_members": [
+    {
+      "name": "01-go-version.log",
+      "bytes": 33,
+      "sha256": "3008ffc50874cac169bf0446997798346d244c5c1ff94af771a02191f465a4b1",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "02-go-environment.log",
+      "bytes": 218,
+      "sha256": "b1593b1e340624aaf800fe44cb8bdafd11f1d447b81b92942d8a346ac101975f",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "03-node-version.log",
+      "bytes": 9,
+      "sha256": "17e666b140e321b57eec7d7066da9f774ad2457620dc275d6386b5224ab416ac",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "04-git-credentials.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "05-type-generator.log",
+      "bytes": 425,
+      "sha256": "a7baac2b5f05a6f84c1b47ae2f9d74e95537390d11d85d1288eded58a00fa4d7",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "06-create-app.log",
+      "bytes": 7148,
+      "sha256": "ded6722fc6d3621aa10def044318d37a182dd3d37b6adf2a2deb8e76fc423560",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "07-bare-modules.log",
+      "bytes": 112564,
+      "sha256": "2399aeb5f19633a814c84490c7e2af555ad04b71ca830c0ac1712904bfa174f4",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "08-bare-modules-manifest.log",
+      "bytes": 16736,
+      "sha256": "d076611083d06742a28209d05575f98b58f1c32e1f1d18c38234a8d7f25070f5",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "09-core-download.log",
+      "bytes": 783,
+      "sha256": "ed119d430e43ddbaf14e76693c3392499f8a7de9aa6f85b3ab12b011fc777c1d",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "10-core-tag.log",
+      "bytes": 58,
+      "sha256": "fa5934d0891015fb28fe43e337e76b276346c875cf32b713b0cfa6569ff27e23",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "11-install-cli.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "12-cli-build.log",
+      "bytes": 11494,
+      "sha256": "7bb2347b84bf8643a422b2ac7edfc21bc693b3c2645b67d82af7fe8c49ab2ad4",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "13-add-defender.log",
+      "bytes": 381,
+      "sha256": "bb864a7a13289865acd704f0e8e317769c144ba32a64d3fde1bc1a6950517ca1",
+      "retained_exactly_as": "logs/add-defender.log"
+    },
+    {
+      "name": "14-defender-modules.log",
+      "bytes": 113027,
+      "sha256": "205cc9ce95721137b2e9c74735a9944a467f2b286d45bb9d3963e3e6fdb75fed",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "15-defender-modules-manifest.log",
+      "bytes": 16911,
+      "sha256": "f520dd60e2290b24a83e1618e26d0a03a732b16b4de4c58a75b0ff4862281278",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "16-defender-download.log",
+      "bytes": 807,
+      "sha256": "66751338d583f58c255fddc057cce9e36e7d8623a8327a887e2315d15e46f447",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "17-defender-tag.log",
+      "bytes": 58,
+      "sha256": "cefd0993a719985e1224039e080011e894f91fa8bbaba6b8f0d11c43edded9e9",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "18-application-imports.log",
+      "bytes": 42172,
+      "sha256": "2c10e92a64e8fdc09aa8e1bbb02e846971b9793b291ea8daa94e67657a4d9eb3",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "19-module-verification.log",
+      "bytes": 21,
+      "sha256": "b4537ed75f533f993f371954de47e42a793b8e5b0587577de7e27fb3e50696bd",
+      "retained_exactly_as": "logs/module-verification.log"
+    },
+    {
+      "name": "20-seed.log",
+      "bytes": 93,
+      "sha256": "65e1be1a0453f7e282d26902e766eb150af9c4df25ba4e722d97fae25c8f1014",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "21-browser-install.log",
+      "bytes": 42180,
+      "sha256": "b676edab63c9e8da6d37a50932bf453b9dd09cd6ed99c263110231785b7844e4",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "22-server-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "23-browser-signin.log",
+      "bytes": 155,
+      "sha256": "629156ddbfd3adafadb3102efbf972d34ce3cabd67c9b80f4fbc365d8ab25159",
+      "retained_exactly_as": "logs/browser-signin.log"
+    },
+    {
+      "name": "app-go.mod",
+      "bytes": 9035,
+      "sha256": "edf641d3aca47700a42e1696e21dd9358779d053c9852f1b2582a45c03cb6020",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "app-go.sum",
+      "bytes": 46401,
+      "sha256": "489ff60cae6d7d030b07bd70fd07577e2ab11dea84a1495a19e777e4775efda0",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "modules.lock.json",
+      "bytes": 106758,
+      "sha256": "91bd749f68fb35c5d7ffb57ab36355ccd0d7d57427a9b22709819332731de79d",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "public-install.json",
+      "bytes": 22627,
+      "sha256": "d49f262bcab5d138cf921dd6235a5dfce7474ab45c977d501be96d1747a2f597",
+      "retained_exactly_as": null
+    },
+    {
+      "name": "server.log",
+      "bytes": 3761,
+      "sha256": "cb407780adecb5d74b94d03a1cb25492d63d3798ca51f581d2354f3b352a0d7d",
+      "retained_exactly_as": null
+    }
+  ],
+  "retention": {
+    "exact_output_members": {
+      "13-add-defender.log": "logs/add-defender.log",
+      "19-module-verification.log": "logs/module-verification.log",
+      "23-browser-signin.log": "logs/browser-signin.log"
+    },
+    "derived_files": {
+      "proof.json": "Whitelisted outcome fields and normalized command records from public-install.json, independently compared with module manifests, imports, download metadata and browser output. No environment map or full binary dependency listing retained.",
+      "logs/cli-provenance.txt": "First three lines of 12-cli-build.log; only the temporary proof-root prefix is replaced with <proof-root>."
+    },
+    "excluded_content": "Original ZIP and environment/credential output, complete module/import listings, generated application manifests, server log, runtime secrets and transient download URLs are not archived in records."
+  }
+}

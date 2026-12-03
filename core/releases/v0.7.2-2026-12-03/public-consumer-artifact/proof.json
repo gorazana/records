@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "scope": "review-of-existing-v0.7.2-anonymous-consumer-artifact",
+  "status": "PASS",
+  "execution_started": "2026-12-03T09:59:24.329386+00:00",
+  "execution_finished": "2026-12-03T10:02:07.232670+00:00",
+  "source_runner": "https://github.com/gorazana/core/blob/c3fd50a3f501c1532a0b109e79135748fc35e06b/.github/scripts/verify-public-install.py",
+  "browser_assertions": "https://github.com/gorazana/core/blob/c3fd50a3f501c1532a0b109e79135748fc35e06b/testbench/login-smoke.mjs",
+  "initializer_requested": "go run github.com/gorazana/core/cmd/gorazana@latest new myapp",
+  "resolved_core": {
+    "module": "github.com/gorazana/core",
+    "version": "v0.7.2",
+    "sha": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+    "sum": "h1:wA/ac5S0T8kvnnrJZX+tYM3aGT2m+8LIdhxpxhnKL54=",
+    "go_mod_sum": "h1:CnaX5gzVQHnaL7I5QSO4Ar5C9X+PwgLX8GwMSwSqRUI="
+  },
+  "resolved_defender": {
+    "module": "github.com/gorazana/defender",
+    "version": "v0.4.0",
+    "sha": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b",
+    "sum": "h1:kxsScvoXD1TuppWvJZs4EEptX9du1sMEFOvTea8uDKY=",
+    "go_mod_sum": "h1:3IiOjcebI2zcgbHef2Dl+PC2zVxf/zqypV/FQaWqKb8="
+  },
+  "goravel": "v1.18.0",
+  "tools": {
+    "go": "go version go1.26.11 linux/amd64",
+    "node": "v22.23.5"
+  },
+  "isolated_access_checks": {
+    "credential_helpers_empty": true,
+    "tokens_absent": true,
+    "private_module_overrides_absent": true,
+    "consumer_go_caches_initially_empty": true,
+    "go_configuration_file_disabled": true,
+    "go_workspace_disabled": true
+  },
+  "selection": {
+    "replacements": [],
+    "tenancy_selected": false,
+    "tenancy_imported": false,
+    "module_keys": [
+      "access"
+    ],
+    "standin_imports_absent": true
+  },
+  "browser": {
+    "login": 200,
+    "submitted": true,
+    "authenticated": 200,
+    "destination": "/dashboard",
+    "browserErrors": 0,
+    "labels": {
+      "email": "Email address",
+      "submit": "Sign in\n→"
+    },
+    "submitted_identity_match_assertion_completed": true
+  },
+  "recorded_subprocess_count": 23,
+  "recorded_subprocess_exit_codes": [
+    0
+  ],
+  "individual_test_count": null,
+  "commands": [
+    {
+      "started": "2026-12-03T09:59:24.330053+00:00",
+      "finished": "2026-12-03T09:59:24.333929+00:00",
+      "seconds": 0.004,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "version"
+      ],
+      "cwd": "<proof-root>",
+      "artifact_member": "01-go-version.log"
+    },
+    {
+      "started": "2026-12-03T09:59:24.334176+00:00",
+      "finished": "2026-12-03T09:59:24.338088+00:00",
+      "seconds": 0.004,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "env",
+        "-json",
+        "GOVERSION",
+        "GOENV",
+        "GOWORK",
+        "GOTOOLCHAIN",
+        "GOPRIVATE",
+        "GONOPROXY",
+        "GONOSUMDB",
+        "GOPROXY",
+        "GOSUMDB"
+      ],
+      "cwd": "<proof-root>",
+      "artifact_member": "02-go-environment.log"
+    },
+    {
+      "started": "2026-12-03T09:59:24.338332+00:00",
+      "finished": "2026-12-03T09:59:24.342108+00:00",
+      "seconds": 0.004,
+      "returncode": 0,
+      "argv": [
+        "node",
+        "--version"
+      ],
+      "cwd": "<proof-root>",
+      "artifact_member": "03-node-version.log"
+    },
+    {
+      "started": "2026-12-03T09:59:24.342404+00:00",
+      "finished": "2026-12-03T09:59:24.344204+00:00",
+      "seconds": 0.002,
+      "returncode": 0,
+      "argv": [
+        "git",
+        "config",
+        "--get-all",
+        "credential.helper"
+      ],
+      "cwd": "<proof-root>",
+      "artifact_member": "04-git-credentials.log"
+    },
+    {
+      "started": "2026-12-03T09:59:24.344452+00:00",
+      "finished": "2026-12-03T09:59:33.384994+00:00",
+      "seconds": 9.04,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "install",
+        "github.com/gzuidhof/tygo@v0.2.21"
+      ],
+      "cwd": "<proof-root>",
+      "artifact_member": "05-type-generator.log"
+    },
+    {
+      "started": "2026-12-03T09:59:33.385738+00:00",
+      "finished": "2026-12-03T10:01:17.154243+00:00",
+      "seconds": 103.768,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "run",
+        "github.com/gorazana/core/cmd/gorazana@latest",
+        "new",
+        "myapp"
+      ],
+      "cwd": "<proof-root>",
+      "artifact_member": "06-create-app.log"
+    },
+    {
+      "started": "2026-12-03T10:01:17.154818+00:00",
+      "finished": "2026-12-03T10:01:17.820113+00:00",
+      "seconds": 0.665,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "list",
+        "-m",
+        "-json",
+        "all"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "07-bare-modules.log"
+    },
+    {
+      "started": "2026-12-03T10:01:17.822644+00:00",
+      "finished": "2026-12-03T10:01:17.826645+00:00",
+      "seconds": 0.004,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "mod",
+        "edit",
+        "-json"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "08-bare-modules-manifest.log"
+    },
+    {
+      "started": "2026-12-03T10:01:17.827227+00:00",
+      "finished": "2026-12-03T10:01:17.835115+00:00",
+      "seconds": 0.008,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "mod",
+        "download",
+        "-json",
+        "github.com/gorazana/core@v0.7.2"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "09-core-download.log"
+    },
+    {
+      "started": "2026-12-03T10:01:17.835408+00:00",
+      "finished": "2026-12-03T10:01:18.099908+00:00",
+      "seconds": 0.264,
+      "returncode": 0,
+      "argv": [
+        "git",
+        "ls-remote",
+        "--tags",
+        "https://github.com/gorazana/core.git",
+        "refs/tags/v0.7.2",
+        "refs/tags/v0.7.2^{}"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "10-core-tag.log"
+    },
+    {
+      "started": "2026-12-03T10:01:18.100525+00:00",
+      "finished": "2026-12-03T10:01:20.067964+00:00",
+      "seconds": 1.967,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "install",
+        "github.com/gorazana/core/cmd/gorazana@v0.7.2"
+      ],
+      "cwd": "<proof-root>",
+      "artifact_member": "11-install-cli.log"
+    },
+    {
+      "started": "2026-12-03T10:01:20.068503+00:00",
+      "finished": "2026-12-03T10:01:20.072477+00:00",
+      "seconds": 0.004,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "version",
+        "-m",
+        "<proof-root>/bin/gorazana"
+      ],
+      "cwd": "<proof-root>",
+      "artifact_member": "12-cli-build.log"
+    },
+    {
+      "started": "2026-12-03T10:01:20.072846+00:00",
+      "finished": "2026-12-03T10:01:42.102649+00:00",
+      "seconds": 22.029,
+      "returncode": 0,
+      "argv": [
+        "gorazana",
+        "add",
+        "defender"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "13-add-defender.log"
+    },
+    {
+      "started": "2026-12-03T10:01:42.103142+00:00",
+      "finished": "2026-12-03T10:01:42.135394+00:00",
+      "seconds": 0.032,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "list",
+        "-m",
+        "-json",
+        "all"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "14-defender-modules.log"
+    },
+    {
+      "started": "2026-12-03T10:01:42.138361+00:00",
+      "finished": "2026-12-03T10:01:42.142336+00:00",
+      "seconds": 0.004,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "mod",
+        "edit",
+        "-json"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "15-defender-modules-manifest.log"
+    },
+    {
+      "started": "2026-12-03T10:01:42.142903+00:00",
+      "finished": "2026-12-03T10:01:42.146887+00:00",
+      "seconds": 0.004,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "mod",
+        "download",
+        "-json",
+        "github.com/gorazana/defender@v0.4.0"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "16-defender-download.log"
+    },
+    {
+      "started": "2026-12-03T10:01:42.147267+00:00",
+      "finished": "2026-12-03T10:01:42.411820+00:00",
+      "seconds": 0.264,
+      "returncode": 0,
+      "argv": [
+        "git",
+        "ls-remote",
+        "--tags",
+        "https://github.com/gorazana/defender.git",
+        "refs/tags/v0.4.0",
+        "refs/tags/v0.4.0^{}"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "17-defender-tag.log"
+    },
+    {
+      "started": "2026-12-03T10:01:42.412516+00:00",
+      "finished": "2026-12-03T10:01:42.577461+00:00",
+      "seconds": 0.165,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "list",
+        "-deps",
+        "."
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "18-application-imports.log"
+    },
+    {
+      "started": "2026-12-03T10:01:42.578097+00:00",
+      "finished": "2026-12-03T10:01:44.445100+00:00",
+      "seconds": 1.867,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "mod",
+        "verify"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "19-module-verification.log"
+    },
+    {
+      "started": "2026-12-03T10:01:44.446201+00:00",
+      "finished": "2026-12-03T10:01:45.662669+00:00",
+      "seconds": 1.216,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "run",
+        ".",
+        "artisan",
+        "db:seed"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "20-seed.log"
+    },
+    {
+      "started": "2026-12-03T10:01:45.663233+00:00",
+      "finished": "2026-12-03T10:02:02.209853+00:00",
+      "seconds": 16.546,
+      "returncode": 0,
+      "argv": [
+        "npx",
+        "--no-install",
+        "playwright",
+        "install",
+        "--with-deps",
+        "chromium"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "21-browser-install.log"
+    },
+    {
+      "started": "2026-12-03T10:02:02.210520+00:00",
+      "finished": "2026-12-03T10:02:04.779467+00:00",
+      "seconds": 2.569,
+      "returncode": 0,
+      "argv": [
+        "go",
+        "build",
+        "-o",
+        "<proof-root>/public-consumer-server",
+        "."
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "22-server-build.log"
+    },
+    {
+      "started": "2026-12-03T10:02:05.759479+00:00",
+      "finished": "2026-12-03T10:02:07.228741+00:00",
+      "seconds": 1.469,
+      "returncode": 0,
+      "argv": [
+        "node",
+        "<checkout>/testbench/login-smoke.mjs"
+      ],
+      "cwd": "<proof-root>/myapp",
+      "artifact_member": "23-browser-signin.log"
+    }
+  ],
+  "limits": [
+    "This is an independent review of an existing Linux hosted run, not a new execution.",
+    "The initializer used @latest and resolved v0.7.2 at the recorded time; the subsequent CLI install was explicitly pinned to v0.7.2.",
+    "No Windows anonymous browser proof or Tenancy-enabled proof is contained in this artifact.",
+    "The full Go, architecture, CLI and Native job results remain in the existing A4 tag-verification receipt; they are not rerun or recounted here.",
+    "The environment dump, complete dependency lists, local cache paths, runtime credentials and signed download locator are not retained."
+  ]
+}
