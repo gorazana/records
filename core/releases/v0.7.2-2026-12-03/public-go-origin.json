@@ -1,0 +1,12 @@
+{
+  "Path": "github.com/gorazana/core",
+  "Version": "v0.7.2",
+  "Sum": "h1:wA/ac5S0T8kvnnrJZX+tYM3aGT2m+8LIdhxpxhnKL54=",
+  "GoModSum": "h1:CnaX5gzVQHnaL7I5QSO4Ar5C9X+PwgLX8GwMSwSqRUI=",
+  "Origin": {
+    "VCS": "git",
+    "URL": "https://github.com/gorazana/core",
+    "Hash": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+    "Ref": "refs/tags/v0.7.2"
+  }
+}

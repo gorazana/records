@@ -1,0 +1,628 @@
+{
+  "title": "Exact-main manual gate audit",
+  "auditedAt": "2026-12-03 09:57:47 UTC",
+  "source": {
+    "commit": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+    "tree": "67d81789f64d15022575303efa68941849fc029d",
+    "parents": [
+      "c55c8e72ba6a454674d0e0098d97c75706544ff5",
+      "e3c8a88a57addcd9afa3673ada2b56250813ecbd"
+    ],
+    "uiCandidate": "b216d7202cede706406aff8d38e17519a9f546e6"
+  },
+  "run": {
+    "id": 47075162769,
+    "url": "https://github.com/gorazana/core/actions/runs/47075162769",
+    "event": "workflow_dispatch",
+    "branch": "main",
+    "ref": "refs/heads/main",
+    "head": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+    "path": ".github/workflows/ci.yml",
+    "workflowId": 435052710,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "createdAt": "2026-12-03T09:21:10Z",
+    "completedAt": "2026-12-03T09:55:24Z"
+  },
+  "releaseInputs": {
+    "release_minor": false,
+    "declaredType": "boolean",
+    "inputEvidence": "The authenticated dispatch command supplied release_minor=false. Run REST metadata independently verifies event/head/branch/path but does not echo inputs; the completed run separately records the minor helper as skipped."
+  },
+  "verification": {
+    "requiredJobs": 17,
+    "success": 17,
+    "failure": 0,
+    "skipped": 0,
+    "allCheckoutLogsMatchSource": true
+  },
+  "jobs": [
+    {
+      "id": 144144382400,
+      "name": "go",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382400",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "complete_go",
+        "race": true,
+        "vet": true,
+        "go": {
+          "pass": 3909,
+          "fail": 0,
+          "skip": 8,
+          "topLevelPass": 1552,
+          "nestedPass": 2357
+        },
+        "appui": {
+          "pass": 105,
+          "fail": 0,
+          "skip": 0,
+          "topLevelPass": 51,
+          "nestedPass": 54
+        },
+        "passingPackages": 71
+      }
+    },
+    {
+      "id": 144144382508,
+      "name": "govulncheck",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382508",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "vulnerability_policy",
+        "unitTests": 15,
+        "exactExceptionScopes": 6,
+        "unlistedFindings": 0
+      }
+    },
+    {
+      "id": 144144382517,
+      "name": "staticcheck",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382517",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "proof_or_analyzer",
+        "individualTestCounts": null
+      }
+    },
+    {
+      "id": 144144382577,
+      "name": "architecture",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382577",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "architecture",
+        "pass": 575,
+        "topLevelPass": 142,
+        "nestedPass": 433,
+        "fail": 0,
+        "skip": 0
+      }
+    },
+    {
+      "id": 144144382657,
+      "name": "ui_contract",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382657",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "ui_contract",
+        "javascriptTests": 103,
+        "javascriptFiles": 3,
+        "passingGoPackages": 5,
+        "concreteGoNodeGoResponses": 5
+      }
+    },
+    {
+      "id": 144144382658,
+      "name": "Linux packages (generated)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382658",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "proof_or_analyzer",
+        "individualTestCounts": null
+      }
+    },
+    {
+      "id": 144144382707,
+      "name": "Linux packages (profiles)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382707",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "profiles",
+        "passingGoPackages": 3,
+        "individualTestCounts": null
+      }
+    },
+    {
+      "id": 144144382747,
+      "name": "Linux packages (lifecycle)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382747",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "proof_or_analyzer",
+        "individualTestCounts": null
+      }
+    },
+    {
+      "id": 144144382781,
+      "name": "windows",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382781",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Microsoft Windows Server 2025",
+      "runnerImage": "windows-2025-vs2026",
+      "counts": {
+        "kind": "complete_go_windows",
+        "race": false,
+        "vet": true,
+        "additionalGoPackagePassRecords": 8,
+        "plainFixtureJavaScriptPasses": 2,
+        "tenantFixtureJavaScriptPasses": 2,
+        "go": {
+          "pass": 3869,
+          "fail": 0,
+          "skip": 10,
+          "topLevelPass": 1545,
+          "nestedPass": 2324
+        },
+        "appui": {
+          "pass": 104,
+          "fail": 0,
+          "skip": 0,
+          "topLevelPass": 50,
+          "nestedPass": 54
+        },
+        "passingPackages": 71
+      }
+    },
+    {
+      "id": 144144382865,
+      "name": "Linux packages (defender-signin)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382865",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "proof_or_analyzer",
+        "individualTestCounts": null
+      }
+    },
+    {
+      "id": 144144382916,
+      "name": "Linux packages (fakeauth-tenancy)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382916",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "proof_or_analyzer",
+        "individualTestCounts": null
+      }
+    },
+    {
+      "id": 144144382922,
+      "name": "cli_acceptance / native",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144382922",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "native",
+        "pass": 145,
+        "topLevelPass": 28,
+        "nestedPass": 117,
+        "fail": 0,
+        "skip": 0,
+        "includesRealTaskCancellation": true,
+        "separateRealManagerInvocations": [
+          "npm",
+          "pnpm"
+        ],
+        "separateManagerIndividualCounts": null
+      }
+    },
+    {
+      "id": 144144383132,
+      "name": "cli_acceptance / Windows Native task cancellation",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144383132",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Microsoft Windows Server 2025",
+      "runnerImage": "windows-2025-vs2026",
+      "counts": {
+        "kind": "windows_native_cancellation",
+        "pass": 1,
+        "fail": 0,
+        "skip": 0,
+        "requiredNativePackaging": true
+      }
+    },
+    {
+      "id": 144144383155,
+      "name": "cli_acceptance / cli (ubuntu-24.04, npm)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144383155",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "cli_matrix",
+        "passingGoPackages": 8,
+        "individualTestCounts": null
+      }
+    },
+    {
+      "id": 144144383289,
+      "name": "cli_acceptance / cli (windows-latest, npm)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144383289",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Microsoft Windows Server 2025",
+      "runnerImage": "windows-2025-vs2026",
+      "counts": {
+        "kind": "cli_matrix",
+        "passingGoPackages": 8,
+        "individualTestCounts": null
+      }
+    },
+    {
+      "id": 144144383345,
+      "name": "cli_acceptance / cli (windows-latest, pnpm)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144383345",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Microsoft Windows Server 2025",
+      "runnerImage": "windows-2025-vs2026",
+      "counts": {
+        "kind": "cli_matrix",
+        "passingGoPackages": 8,
+        "individualTestCounts": null
+      }
+    },
+    {
+      "id": 144144383351,
+      "name": "cli_acceptance / cli (ubuntu-24.04, pnpm)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144144383351",
+      "checkout": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "os": "Ubuntu",
+      "runnerImage": "ubuntu-24.04",
+      "counts": {
+        "kind": "cli_matrix",
+        "passingGoPackages": 8,
+        "individualTestCounts": null
+      }
+    }
+  ],
+  "minorHelper": {
+    "id": 144164098473,
+    "name": "tag_minor_release",
+    "conclusion": "skipped",
+    "countedAsVerification": false,
+    "url": "https://github.com/gorazana/core/actions/runs/47075162769/job/144164098473"
+  },
+  "toolchains": {
+    "go": "1.26.11",
+    "node": "22.23.5",
+    "pnpm": "10.11.0",
+    "wails": "3.0.0",
+    "goravelFramework": "v1.18.0"
+  },
+  "gateUnitTests": {
+    "architectureBaseSelection": 11,
+    "vulnerabilityPolicy": 15
+  },
+  "artifacts": [
+    {
+      "id": 15706121607,
+      "name": "real-package-verification-logs",
+      "bytes": 8518,
+      "sha256": "e900520fe56c4a75364fee68cdb16537e9bad8149d8d03ab576047461c29ef8f",
+      "source": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/artifacts/15706121607",
+      "digestEvidence": "GitHub artifact metadata"
+    },
+    {
+      "id": 15705742564,
+      "name": "core-source-and-go-results",
+      "bytes": 3281413,
+      "sha256": "2dad246c388e3d20670df4fa5f41418950be1015e1b26bbcba3c905b09bccd8d",
+      "source": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/artifacts/15705742564",
+      "digestEvidence": "GitHub artifact metadata"
+    },
+    {
+      "id": 15705570995,
+      "name": "cli-help-windows-latest-pnpm",
+      "bytes": 935,
+      "sha256": "8a0c11019ef75813257b3647c149e4818549f9443fdac79806713f3d5ede70da",
+      "source": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/artifacts/15705570995",
+      "digestEvidence": "GitHub artifact metadata"
+    },
+    {
+      "id": 15704947732,
+      "name": "core-vulnerability-report",
+      "bytes": 97329,
+      "sha256": "da72ae7f8bab1387f5cac970800abed169c4300df8a42dc5e129ea592cca2ea1",
+      "source": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/artifacts/15704947732",
+      "digestEvidence": "GitHub artifact metadata"
+    },
+    {
+      "id": 15704713895,
+      "name": "cli-help-windows-latest-npm",
+      "bytes": 935,
+      "sha256": "b97c89d468d70c8d9a06388beeb387fb00b631ecba60535ea0aa86b58cae47ca",
+      "source": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/artifacts/15704713895",
+      "digestEvidence": "GitHub artifact metadata"
+    },
+    {
+      "id": 15704647121,
+      "name": "cli-help-ubuntu-24.04-pnpm",
+      "bytes": 914,
+      "sha256": "f960043fa75be3a14593c986fa3d4539c26c9223eb6277ae96d003e13a5620f3",
+      "source": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/artifacts/15704647121",
+      "digestEvidence": "GitHub artifact metadata"
+    },
+    {
+      "id": 15704611165,
+      "name": "native-linux",
+      "bytes": 24727963,
+      "sha256": "0c9f37ca856836624e95c5b027ee2a51134dbcef5bcc8c8a89963d1d6a2289f3",
+      "source": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/artifacts/15704611165",
+      "digestEvidence": "GitHub metadata and independent downloaded-byte SHA-256 verification"
+    },
+    {
+      "id": 15704013124,
+      "name": "windows-core-go-results",
+      "bytes": 208990,
+      "sha256": "0d895f4e43a31d4fe7e4cef4ce73c18d17d64ee48888dd732a3cd077cae27c75",
+      "source": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/artifacts/15704013124",
+      "digestEvidence": "GitHub metadata and independent downloaded-byte SHA-256 verification"
+    },
+    {
+      "id": 15703479680,
+      "name": "cli-help-ubuntu-24.04-npm",
+      "bytes": 914,
+      "sha256": "8b01967ad13d145daa48b0c543d643ce098a14f582b85f3c41f42f0880f5bd2c",
+      "source": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "url": "https://github.com/gorazana/core/actions/runs/47075162769/artifacts/15703479680",
+      "digestEvidence": "GitHub artifact metadata"
+    }
+  ],
+  "notes": [
+    "Test/subtest event counts overlap across jobs and are not a deduplicated aggregate.",
+    "No per-test totals are inferred from nonverbose CLI, manager, profile, or package-proof logs.",
+    "The four CLI matrix jobs passed the exact b216 existing/new app installation, fixture add/remove, and repeated-selection identity checks; both pnpm jobs also passed two offline frozen follow-up installs.",
+    "The native job separately ran real npm and pnpm Wails-manager cases; its 145 packaging records include real task cancellation exactly once."
+  ],
+  "goResults": {
+    "linux": {
+      "go": {
+        "pass": 3909,
+        "fail": 0,
+        "skip": 8,
+        "topLevelPass": 1552,
+        "nestedPass": 2357
+      },
+      "appui": {
+        "pass": 105,
+        "fail": 0,
+        "skip": 0,
+        "topLevelPass": 51,
+        "nestedPass": 54
+      },
+      "passingPackages": 71,
+      "skips": [
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuild",
+          "reason": "native_manager_test.go:148: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuildFailureCleansAdapter",
+          "reason": "native_manager_test.go:317: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealDevCleansAdapterOnCancel",
+          "reason": "native_manager_test.go:333: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativePackagingRealTaskCancellation",
+          "reason": "native_packaging_cancel_test.go:24: real task cancellation requires the pinned Wails v3.0.0 CLI"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/scaffold",
+          "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature",
+          "reason": "generator_test.go:171: set GORAZANA_SCAFFOLD_TEST_APP to an app with Defender and Tenancy"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode",
+          "reason": "database_test.go:270: STARTER_INIT_TEST_PG_ADMIN is not set"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestWizardEndToEnd",
+          "reason": "e2e_test.go:25: STARTER_INIT_E2E_ROOT is not set"
+        },
+        {
+          "package": "github.com/gorazana/core/database",
+          "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation",
+          "reason": "account_foreign_keys_postgres_test.go:18: set GORAZANA_TEST_POSTGRES_DSN for the PostgreSQL migration gate"
+        }
+      ]
+    },
+    "windows": {
+      "go": {
+        "pass": 3869,
+        "fail": 0,
+        "skip": 10,
+        "topLevelPass": 1545,
+        "nestedPass": 2324
+      },
+      "appui": {
+        "pass": 104,
+        "fail": 0,
+        "skip": 0,
+        "topLevelPass": 50,
+        "nestedPass": 54
+      },
+      "passingPackages": 71,
+      "skips": [
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestDatabaseDoctorChildFailureNeverIncludesRawStderrAndKeepsValidPartialOutput",
+          "reason": "doctor_wire_test.go:148: synthetic child uses a local POSIX shell"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuild",
+          "reason": "native_manager_test.go:148: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuildFailureCleansAdapter",
+          "reason": "native_manager_test.go:317: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealDevCleansAdapterOnCancel",
+          "reason": "native_manager_test.go:333: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativePackagingRealTaskCancellation",
+          "reason": "native_packaging_cancel_test.go:24: real task cancellation requires the pinned Wails v3.0.0 CLI"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativePackagingDispatchesExperimentalAndroidPackage",
+          "reason": "native_packaging_test.go:226: the Android recipe requires Linux amd64 or macOS"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/scaffold",
+          "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature",
+          "reason": "generator_test.go:171: set GORAZANA_SCAFFOLD_TEST_APP to an app with Defender and Tenancy"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode",
+          "reason": "database_test.go:270: STARTER_INIT_TEST_PG_ADMIN is not set"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestWizardEndToEnd",
+          "reason": "e2e_test.go:25: STARTER_INIT_E2E_ROOT is not set"
+        },
+        {
+          "package": "github.com/gorazana/core/database",
+          "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation",
+          "reason": "account_foreign_keys_postgres_test.go:18: set GORAZANA_TEST_POSTGRES_DSN for the PostgreSQL migration gate"
+        }
+      ]
+    }
+  },
+  "platformDifference": {
+    "linuxOnly": {
+      "passEvents": 70,
+      "byPackage": {
+        "github.com/gorazana/core/cmd/gorazana": 26,
+        "github.com/gorazana/core/console": 1,
+        "github.com/gorazana/core/console/moduletools/catalogue": 21,
+        "github.com/gorazana/core/console/supervise": 20,
+        "github.com/gorazana/core/internal/apppackages": 1,
+        "github.com/gorazana/core/internal/appui": 1
+      },
+      "topLevelIdentityCount": 24
+    },
+    "windowsOnly": {
+      "passEvents": 30,
+      "byPackage": {
+        "github.com/gorazana/core/console/moduletools/catalogue": 5,
+        "github.com/gorazana/core/console/moduletools/moduleops": 1,
+        "github.com/gorazana/core/console/supervise": 22,
+        "github.com/gorazana/core/internal/apppackages": 1,
+        "github.com/gorazana/core/testbench": 1
+      },
+      "topLevelIdentityCount": 17
+    },
+    "netLinuxAdditionalPassEvents": 40,
+    "appuiExplanation": {
+      "linuxPass": 105,
+      "windowsPass": 104,
+      "linuxOnlyTest": "TestUIPublicationWholeApplicationRebasesExternalRelativeLink",
+      "source": "internal/appui/publication_application_unix_test.go",
+      "constraint": "//go:build !windows"
+    }
+  },
+  "nativePayload": {
+    "zipSha256": "0c9f37ca856836624e95c5b027ee2a51134dbcef5bcc8c8a89963d1d6a2289f3",
+    "files": [
+      {
+        "name": "artifacts.json",
+        "bytes": 265,
+        "sha256": "2b293f64e3762805a6c7edb6ea191eb71d8247e71a186f43aa1ba88b47359b2e"
+      },
+      {
+        "name": "cli-native-linux-amd64-local.deb",
+        "bytes": 24839216,
+        "sha256": "d39b6e555e4e03d54ba62e09afc32669b6ec10bbe47de052a067ad4bf026cd44"
+      }
+    ],
+    "checksumsMatch": true
+  }
+}
