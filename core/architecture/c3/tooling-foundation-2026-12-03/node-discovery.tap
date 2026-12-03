@@ -1,0 +1,83 @@
+TAP version 13
+ok 1 - discovery and generation are sorted, idempotent and preserve compiler options
+ok 2 - tsconfig include keeps other entries and replaces module globs in place
+ok 3 - grouped modules resolve by key and examples are excluded
+ok 4 - starter generator imports follow module moves and removals
+ok 5 - rejects reserved key
+ok 6 - rejects reserved grouped key
+ok 7 - rejects reserved group
+ok 8 - rejects malformed key
+ok 9 - rejects duplicate across groups
+ok 10 - rejects duplicate flat and grouped
+ok 11 - rejects key equals group
+ok 12 - rejects key equals another group
+ok 13 - catalogue naming rejects "bad-name" as key and group
+ok 14 - catalogue naming rejects "1name" as key and group
+ok 15 - catalogue naming rejects "_name" as key and group
+ok 16 - catalogue naming rejects "name\\n" as key and group
+ok 17 - catalogue naming rejects "naïve" as key and group
+ok 18 - catalogue naming rejects "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" as key and group
+ok 19 - catalogue naming rejects "app" as key and group
+ok 20 - catalogue naming rejects "auth" as key and group
+ok 21 - catalogue naming rejects "database" as key and group
+ok 22 - catalogue naming rejects "http" as key and group
+ok 23 - catalogue naming rejects "session" as key and group
+ok 24 - catalogue naming rejects "cache" as key and group
+ok 25 - catalogue naming rejects "queue" as key and group
+ok 26 - catalogue naming rejects "mail" as key and group
+ok 27 - catalogue naming rejects "logging" as key and group
+ok 28 - catalogue naming rejects "filesystems" as key and group
+ok 29 - catalogue naming rejects "hashing" as key and group
+ok 30 - catalogue naming rejects "cors" as key and group
+ok 31 - catalogue naming rejects "inertia" as key and group
+ok 32 - catalogue naming rejects "jwt" as key and group
+ok 33 - catalogue naming rejects "grpc" as key and group
+ok 34 - catalogue naming rejects "telemetry" as key and group
+ok 35 - catalogue naming rejects "ai" as key and group
+ok 36 - catalogue naming rejects "workspace" as key and group
+ok 37 - catalogue naming rejects "security" as key and group
+ok 38 - catalogue naming rejects "public" as key and group
+ok 39 - catalogue naming rejects "tenant" as key and group
+ok 40 - catalogue naming rejects "member" as key and group
+ok 41 - catalogue naming rejects "ui" as key and group
+ok 42 - catalogue naming rejects "types" as key and group
+ok 43 - catalogue naming rejects "vitejs" as key and group
+ok 44 - catalogue naming rejects "testing_library" as key and group
+ok 45 - catalogue naming rejects "inertiajs" as key and group
+ok 46 - catalogue naming rejects "eslint" as key and group
+ok 47 - catalogue naming rejects "break" as key and group
+ok 48 - catalogue naming rejects "default" as key and group
+ok 49 - catalogue naming rejects "func" as key and group
+ok 50 - catalogue naming rejects "interface" as key and group
+ok 51 - catalogue naming rejects "select" as key and group
+ok 52 - catalogue naming rejects "case" as key and group
+ok 53 - catalogue naming rejects "defer" as key and group
+ok 54 - catalogue naming rejects "go" as key and group
+ok 55 - catalogue naming rejects "map" as key and group
+ok 56 - catalogue naming rejects "struct" as key and group
+ok 57 - catalogue naming rejects "chan" as key and group
+ok 58 - catalogue naming rejects "else" as key and group
+ok 59 - catalogue naming rejects "goto" as key and group
+ok 60 - catalogue naming rejects "package" as key and group
+ok 61 - catalogue naming rejects "switch" as key and group
+ok 62 - catalogue naming rejects "const" as key and group
+ok 63 - catalogue naming rejects "fallthrough" as key and group
+ok 64 - catalogue naming rejects "if" as key and group
+ok 65 - catalogue naming rejects "range" as key and group
+ok 66 - catalogue naming rejects "type" as key and group
+ok 67 - catalogue naming rejects "continue" as key and group
+ok 68 - catalogue naming rejects "for" as key and group
+ok 69 - catalogue naming rejects "import" as key and group
+ok 70 - catalogue naming rejects "return" as key and group
+ok 71 - catalogue naming rejects "var" as key and group
+ok 72 - platform is reserved only as a key
+ok 73 - catalogue exceptions, maximum length and underscores are accepted
+ok 74 - linked packages use checkout imports and application-relative asset paths
+1..74
+# tests 74
+# suites 0
+# pass 74
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0

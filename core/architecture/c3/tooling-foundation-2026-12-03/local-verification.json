@@ -1,0 +1,271 @@
+{
+  "schema": 1,
+  "final_source": "2708b14ba555f6189824d0aca3b98f1c19bb74d3",
+  "final_source_tree": "39baecc06b49e0c43dc52b404b45746dc96ec4ca",
+  "environment": {
+    "go": "go1.26.11 linux/amd64",
+    "node": "v22.23.5",
+    "staticcheck": "2026.2.2 (0.8.2)",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=2"
+  },
+  "normal_runs": [
+    {
+      "phase": "integration before final generator placement",
+      "exit_code": 0,
+      "test_and_subtest_events": {
+        "pass": 845,
+        "fail": 0,
+        "skip": 4
+      },
+      "start_utc": "2026-12-03T09:44:37.145774036Z",
+      "end_utc": "2026-12-03T09:44:54.005715288Z",
+      "package_outcomes": [
+        {
+          "Time": "2026-12-03T09:44:37.829619303Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/internal/apppackages",
+          "Elapsed": 0.684
+        },
+        {
+          "Time": "2026-12-03T09:44:38.432661045Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/testbench",
+          "Elapsed": 0.091
+        },
+        {
+          "Time": "2026-12-03T09:44:39.380657063Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/testbench/standins",
+          "Elapsed": 0.028
+        },
+        {
+          "Time": "2026-12-03T09:44:39.990415317Z",
+          "Action": "skip",
+          "Package": "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-03T09:44:40.008039539Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/internal/modulelayout",
+          "Elapsed": 0.018
+        },
+        {
+          "Time": "2026-12-03T09:44:40.008639385Z",
+          "Action": "skip",
+          "Package": "github.com/gorazana/core/internal/modulelayout/internal/exportnames",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-03T09:44:40.028521883Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/internal/packageownership",
+          "Elapsed": 0.02
+        },
+        {
+          "Time": "2026-12-03T09:44:54.005715288Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/cmd/gorazana",
+          "Elapsed": 14.015
+        }
+      ],
+      "native_prerequisite_skips": [
+        {
+          "test": "TestNativeManagerRealBuild",
+          "reason": [
+            "native_manager_test.go:148: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+          ]
+        },
+        {
+          "test": "TestNativeManagerRealBuildFailureCleansAdapter",
+          "reason": [
+            "native_manager_test.go:317: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+          ]
+        },
+        {
+          "test": "TestNativeManagerRealDevCleansAdapterOnCancel",
+          "reason": [
+            "native_manager_test.go:333: real native-manager execution requires the pinned Wails v3.0.0 CLI"
+          ]
+        },
+        {
+          "test": "TestNativePackagingRealTaskCancellation",
+          "reason": [
+            "native_packaging_cancel_test.go:24: real task cancellation requires the pinned Wails v3.0.0 CLI"
+          ]
+        }
+      ],
+      "archive": "local-integration.results.jsonl",
+      "original_jsonl": {
+        "filename": "tooling-foundation-release-tests.jsonl",
+        "bytes": 822809,
+        "sha256": "c8fc847d85703cbc57ae00a54110b0cf5ca2cc300284e78ebcd8c932c34b7363"
+      },
+      "transformation": "every pass/fail/skip result event retained; repetitive progress and output omitted",
+      "no_test_file_package_events": "package-level skip events for commands/helpers with no test files are distinct from the test/subtest skip count",
+      "command_capture": "saved JSONL records package scope and result events, not the original shell command"
+    },
+    {
+      "phase": "final focused packages",
+      "exit_code": 0,
+      "test_and_subtest_events": {
+        "pass": 219,
+        "fail": 0,
+        "skip": 0
+      },
+      "start_utc": "2026-12-03T09:48:18.486983455Z",
+      "end_utc": "2026-12-03T09:48:18.50928421Z",
+      "package_outcomes": [
+        {
+          "Time": "2026-12-03T09:48:18.5083608Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/internal/packageownership",
+          "Elapsed": 0.021
+        },
+        {
+          "Time": "2026-12-03T09:48:18.508560676Z",
+          "Action": "skip",
+          "Package": "github.com/gorazana/core/cmd/internal/exportmodulenames",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-03T09:48:18.50928421Z",
+          "Action": "pass",
+          "Package": "github.com/gorazana/core/internal/modulelayout",
+          "Elapsed": 0.022
+        }
+      ],
+      "native_prerequisite_skips": [],
+      "archive": "local-final-packages.results.jsonl",
+      "original_jsonl": {
+        "filename": "tooling-foundation-release-packages.jsonl",
+        "bytes": 197529,
+        "sha256": "3484bc26e2b0e52a92f610b1b836905320f21e9fd1712406122bc05309a12e5a"
+      },
+      "transformation": "every pass/fail/skip result event retained; repetitive progress and output omitted",
+      "no_test_file_package_events": "package-level skip events for commands/helpers with no test files are distinct from the test/subtest skip count",
+      "command_capture": "saved JSONL records package scope and result events, not the original shell command"
+    }
+  ],
+  "phase_caveat": "The 845-pass integration run predates the final generator relocation and still lists internal/modulelayout/internal/exportnames. It is not an exact final-tree rerun. The later 219-pass focused run lists final cmd/internal/exportmodulenames; the same 219 test identities occur within the 845 total and must not be added to it. No later broad exact-source local run was available. Exact-source hosted runs cover final source 2708b14.",
+  "review": {
+    "kind": "independent local root review",
+    "scope": "ownership readers, extraction and caller changes",
+    "reported": "completed in Core PR76 verification description",
+    "url": "https://github.com/gorazana/core/pull/76",
+    "separate_saved_review_log": null,
+    "formal_github_approval_claim": false
+  },
+  "focused_static_checks": [
+    {
+      "command": "go vet ./internal/modulelayout/... ./internal/packageownership ./cmd/internal/exportmodulenames",
+      "exit_code": 0,
+      "output": "",
+      "freshly_rechecked_at_utc": "2026-12-03T10:19:02Z"
+    },
+    {
+      "command": "staticcheck ./internal/modulelayout/... ./internal/packageownership ./cmd/internal/exportmodulenames",
+      "exit_code": 0,
+      "output": "",
+      "freshly_rechecked_at_utc": "2026-12-03T10:19:02Z"
+    }
+  ],
+  "focused_tests_are_integration_subset": {
+    "verified": true,
+    "matching_package_and_test_identities": 219,
+    "counts_are_not_additive": true
+  },
+  "red": {
+    "phase": "strict-reader regression tests against the preceding reader behavior",
+    "exit_code": 1,
+    "test_and_subtest_events": {
+      "pass": 73,
+      "fail": 29
+    },
+    "archive": "ownership-reader-red.txt",
+    "original_jsonl": {
+      "filename": "packageownership-red.jsonl",
+      "bytes": 101684,
+      "sha256": "a1fcc424556c2770718a93208e3f48fde658047893092c242e19935a4cf93dd8"
+    },
+    "transformation": "exact output strings only from failed tests/subtests; unrelated passing test output omitted",
+    "command_capture": "producer shell command is not present in the saved JSONL"
+  },
+  "architecture": {
+    "command": "go test -count=1 -json ./testing/archtest/...",
+    "exit_code": 0,
+    "test_and_subtest_events": {
+      "pass": 583,
+      "fail": 0,
+      "skip": 0
+    },
+    "findings": 2370,
+    "baseline_records": 3124,
+    "new_records_including_advisory": 0,
+    "archive": "architecture-audit.txt",
+    "original_jsonl": {
+      "filename": "tooling-foundation-release-architecture.jsonl",
+      "bytes": 535948,
+      "sha256": "af690a241f526ffe544aba0abf164f7e7fa755841c4e91ca7c24c9e887742487"
+    },
+    "transformation": "exact TestCore output and package-level output; unrelated checker unit-test progress omitted"
+  },
+  "race": {
+    "scope": [
+      "./internal/modulelayout",
+      "./internal/packageownership",
+      "./cmd/internal/exportmodulenames"
+    ],
+    "exit_code": 0,
+    "archive": "focused-race.log",
+    "original_log": {
+      "filename": "tooling-foundation-release-race.log",
+      "bytes": 199,
+      "sha256": "c511301ddfe39e531a4b37018f21b27634f71c5b2b7082f179784d087d4572b2"
+    },
+    "command_capture": "saved output establishes package scope and PASS; no per-test event count is inferred",
+    "whole_integration_race_claim": false
+  },
+  "node": {
+    "command": "node --test stubs/scripts/module-discovery.test.mjs",
+    "exit_code": 0,
+    "tests": 74,
+    "pass": 74,
+    "fail": 0,
+    "skip": 0,
+    "archive": "node-discovery.tap",
+    "original_log": {
+      "filename": "tooling-foundation-release-node.log",
+      "bytes": 12998,
+      "sha256": "6992c1f68a5b77de7ddfa55ec361400a7572eec57775da9dd722234a7e95745f"
+    },
+    "transformation": "TAP outcomes and totals only; timing and unrelated Node proxy warnings omitted"
+  },
+  "generation": {
+    "command": "go run ./cmd/internal/exportmodulenames -out <scratch>/foundation76-generated-module-names.json",
+    "exit_code": 0,
+    "rechecked_against_final_source": true,
+    "generated_bytes": 2126,
+    "generated_sha256": "ce280217f7405c649434c82b5eebbb74b24b4bab3f653d7bdc676eefb922a7ec",
+    "published_path": "stubs/scripts/module-names.json",
+    "published_checks": {
+      "7774026798562ac020ecbbd69929feced01dd441": "ce280217f7405c649434c82b5eebbb74b24b4bab3f653d7bdc676eefb922a7ec",
+      "2708b14ba555f6189824d0aca3b98f1c19bb74d3": "ce280217f7405c649434c82b5eebbb74b24b4bab3f653d7bdc676eefb922a7ec",
+      "a8d2c95af8b54c4a21b18d0ab3affe6dbedbd411": "ce280217f7405c649434c82b5eebbb74b24b4bab3f653d7bdc676eefb922a7ec"
+    },
+    "declaration": "internal/modulelayout/names.go: go:generate go run ../../cmd/internal/exportmodulenames -out ../../stubs/scripts/module-names.json",
+    "source_worktree_changed": false,
+    "scope": "fresh generator execution wrote only a scratch output and matched the published naming bytes; it did not rerun go generate in the source worktree"
+  },
+  "reproduction_commands": [
+    "go test -count=1 -json ./internal/apppackages ./testbench/... ./cmd/gorazana/... ./internal/modulelayout/... ./internal/packageownership ./cmd/internal/exportmodulenames",
+    "go test -race -count=1 ./internal/modulelayout/... ./internal/packageownership ./cmd/internal/exportmodulenames",
+    "go vet ./internal/modulelayout/... ./internal/packageownership ./cmd/internal/exportmodulenames",
+    "staticcheck ./internal/modulelayout/... ./internal/packageownership ./cmd/internal/exportmodulenames",
+    "node --test stubs/scripts/module-discovery.test.mjs",
+    "go test -count=1 -v ./testing/archtest/..."
+  ]
+}
