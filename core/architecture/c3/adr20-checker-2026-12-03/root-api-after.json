@@ -1,0 +1,15 @@
+[
+  {
+    "name": "ModulePath",
+    "declaration": "const github.com/gorazana/core.ModulePath untyped string",
+    "value": "\"github.com/gorazana/core\""
+  },
+  {
+    "name": "Resources",
+    "declaration": "var github.com/gorazana/core.Resources embed.FS"
+  },
+  {
+    "name": "Stubs",
+    "declaration": "var github.com/gorazana/core.Stubs embed.FS"
+  }
+]

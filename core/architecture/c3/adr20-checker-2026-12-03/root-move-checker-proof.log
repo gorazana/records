@@ -1,0 +1,5 @@
+=== RUN   TestRootMoveActualFiles
+    root_move_proof_test.go:31: checked 2 actual root Go files through B-1, F-1, and F-5
+--- PASS: TestRootMoveActualFiles (0.06s)
+PASS
+ok  	github.com/gorazana/core/testing/archtest	0.065s

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "concern": "C3 ADR-20 R9 checker verification",
+  "repository": "gorazana/core",
+  "source_commit": "b4e0f9184d61c16f4230e10aceffd40baeadd4eb",
+  "source_tree": "e0fe03e5dceb1a21faeb1c97f4c9bf9abeb2d168",
+  "merge_commit": "f16207350342420eb46e08629abc1b6acb7f0af7",
+  "collected_at_utc": "2026-12-03T08:27:06Z",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6169,
+      "sha256": "7226ea6620fcbd144f3e082e99f325da1154cbc611d99b157a3b2f79510df3ee"
+    },
+    {
+      "path": "architecture-audit.txt",
+      "bytes": 3711,
+      "sha256": "c7c6c84912ec966b1b138c7c14cf2860acef76606c2148d953d5805c03bdbb3a"
+    },
+    {
+      "path": "checker-all.results.jsonl",
+      "bytes": 101695,
+      "sha256": "05d6a50b74ca0ce96d4b891fda84d9155c515912bb7a17ab9803f42453b9ff91"
+    },
+    {
+      "path": "checker-race.results.jsonl",
+      "bytes": 742018,
+      "sha256": "ee33af796dd7f5631bb4ab97f6ab113ed139eaea17c8d4692c25bcb837d89029"
+    },
+    {
+      "path": "core-pr.json",
+      "bytes": 847,
+      "sha256": "d666f59e72fc8154e09640feb955de1a6613cf3d61c311574061c2f93d8cfd10"
+    },
+    {
+      "path": "credentials-red.log",
+      "bytes": 12214,
+      "sha256": "66b1cabc0cf007134e6b08678f5188a759d495efd09ff3327b2717d481b2a5cb"
+    },
+    {
+      "path": "hosted-cli-jobs.json",
+      "bytes": 11826,
+      "sha256": "4b1d97369377b99cc8dae6514bf886cc0e3d73dc910612c682a70e910523bd18"
+    },
+    {
+      "path": "hosted-core-jobs.json",
+      "bytes": 27185,
+      "sha256": "03a232591955cb09c1a1aff44bb4ec1f7f8c79fdd2d8f7442ec8701c40a06805"
+    },
+    {
+      "path": "root-api-after.json",
+      "bytes": 359,
+      "sha256": "859683169c19de3345c104c2b446d489c0390017ddfaa6d23efc0bad4c07c5be"
+    },
+    {
+      "path": "root-api-before.json",
+      "bytes": 359,
+      "sha256": "859683169c19de3345c104c2b446d489c0390017ddfaa6d23efc0bad4c07c5be"
+    },
+    {
+      "path": "root-api-proof.go",
+      "bytes": 1236,
+      "sha256": "7f8caf9a388eef5e24c5abc6fe2e7b02ab334f8f8ff74055333fcfd0634d46de"
+    },
+    {
+      "path": "root-embed-after.json",
+      "bytes": 122178,
+      "sha256": "3d0b6161ff750c6044f3143675d8dc0db4135fbc96be4488b13975ec69af3bd9"
+    },
+    {
+      "path": "root-embed-before.json",
+      "bytes": 122178,
+      "sha256": "3d0b6161ff750c6044f3143675d8dc0db4135fbc96be4488b13975ec69af3bd9"
+    },
+    {
+      "path": "root-embed-manifest.go",
+      "bytes": 1655,
+      "sha256": "b73167795b6a16418f2382464e8271a1e6a45ef8b29882e1d59b129430e50581"
+    },
+    {
+      "path": "root-move-checker-proof.log",
+      "bytes": 224,
+      "sha256": "d88b9638464684700507478e29d5c19626b75204244994a56cadc36f11605f08"
+    },
+    {
+      "path": "units-folders-methods-green.log",
+      "bytes": 16565,
+      "sha256": "80d813c86718131ae40bde03e3157dfdc88ff7bc38e6def65d6d8f1e6d61e988"
+    },
+    {
+      "path": "units-folders-methods-red.log",
+      "bytes": 7786,
+      "sha256": "6b66790c168c474a18471011d7da36e9f1bfe5763f80f1bb72dde704507dfb3d"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 5360,
+      "sha256": "e9a285a86645e5f8a2f89bf2aa5a401325ea9e67e23648bb6d2ab526b2adb970"
+    }
+  ],
+  "integrity_note": "This manifest inventories all evidence files in this directory except manifest.json and checksums.sha256. checksums.sha256 includes the manifest and excludes only itself."
+}
