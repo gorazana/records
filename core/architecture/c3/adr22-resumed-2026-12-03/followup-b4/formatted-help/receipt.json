@@ -1,0 +1,65 @@
+{
+  "source": "cc03d47bc671dd80a8cc7a4b99c49e6634c40e58",
+  "tree": "32c738e09a889947b914ee7bb13eae79428cf053",
+  "command": [
+    "go",
+    "test",
+    "-count=1",
+    "-race",
+    "-json",
+    "./workspace/http/controllers"
+  ],
+  "go_version": "go version go1.26.11 linux/amd64",
+  "started_utc": "2026-12-03T21:53:52.295738+00:00",
+  "finished_utc": "2026-12-03T21:54:03.010479+00:00",
+  "exit_code": 0,
+  "counts": {
+    "pass": 82,
+    "fail": 0,
+    "skip": 0
+  },
+  "format_files": [
+    "console/demo_seed.go",
+    "console/demo_seed_fixture_test.go",
+    "console/demo_seed_runtime_test.go",
+    "contracts/settings/length.go",
+    "contracts/settings/length_test.go",
+    "contracts/tenancy/contracttest/store_purges.go",
+    "contracts/tenancy/fake/store_purges.go",
+    "contracts/tenancy/fake/store_purges_test.go",
+    "database/owned.go",
+    "database/owned_rows_test.go",
+    "database/seeders_test.go",
+    "http/pipeline/runtime_readiness_test.go",
+    "http/product_labels_test.go",
+    "module/entitlements.go",
+    "module/named_routes.go",
+    "module/route_capture.go",
+    "module/runtime_readiness_test.go",
+    "providers/core_provider.go",
+    "providers/product_settings.go",
+    "target/run_test.go",
+    "ui/help_test.go",
+    "ui/points.go",
+    "workspace/http/controllers/help_article.go",
+    "workspace/http/controllers/help_article_test.go",
+    "workspace/http/controllers/help_controller_test.go",
+    "workspace/http/controllers/help_markdown.go",
+    "workspace/http/controllers/help_markdown_test.go",
+    "workspace/http/controllers/help_reader_test.go",
+    "workspace/providers/routes.go",
+    "workspace/providers/routes_test.go"
+  ],
+  "unformatted": [],
+  "status_after": "",
+  "logs": {
+    "stdout.jsonl": {
+      "bytes": 79721,
+      "sha256": "3ae756e31a1d20674c574dc8457e5769ef6d4921454d52b896d5aec79429442d"
+    },
+    "stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

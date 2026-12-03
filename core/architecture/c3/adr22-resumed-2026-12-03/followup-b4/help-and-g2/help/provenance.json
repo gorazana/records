@@ -1,0 +1,38 @@
+{
+  "component_source": "9d54f4af1d5d087021761c91be6f4b4b4939357f",
+  "composed_source": "34e3f40f42803adec7f1439c3990be974dd7d408",
+  "help_staged_and_both_source_trees_sha256": {
+    "resources/js/components/Help/Help.test.tsx": "beea74f9e3997d6751d06ecd2192e0a5a628e6a9c8acb62188b9550ce6428655",
+    "resources/js/components/Help/HelpProvider.tsx": "c0cc06924213d37c84ac7e431e81939007bfda70fce2d8452f43a1dc203bbdf4",
+    "resources/js/components/Help/HelpPanel.tsx": "4d391a7aa5581f8f39465e5fe216ff281242b8f03cf32374f449da5601fa0136",
+    "resources/js/types/generated.ts": "ab4bb32bc69b6dc25eedde3a99138d80ed9a8c7e7fc67c285f5a0183f6210d9c",
+    "stubs/vitest.setup.ts": "10b61bfa38ebddb20d3d1e9e1e45107f6f154013c988184ea7bc3264d53aaa6f",
+    "stubs/vitest.config.ts": "514f94737e3011542dcb3e56976d8b27e6a53b86569e062ffaeacae2b7258342",
+    "stubs/package-lock.json": "243b73c66697e9db31d73d1e6016c4a5d2355419baccd6b202bc36b44cc0126b"
+  },
+  "actual_help_suite_files": 7,
+  "actual_help_suite_tests": 100,
+  "held_api_packages": [
+    "github.com/gorazana/core/testbench",
+    "github.com/gorazana/core/cmd/gorazana"
+  ],
+  "tygo_compiler_build_info": [
+    "\tpath\tgithub.com/gzuidhof/tygo",
+    "\tmod\tgithub.com/gzuidhof/tygo\tv0.2.21\th1:Jfbz80h3LcUtzXJEWnTUZ/UzMKMl+A56Ao3nAm1OMvk="
+  ],
+  "tygo_binary_sha256": "b2bbbcb016f1f7613cefe191e39e41fbeab6618dbcdda5b519514dd108fe48b5",
+  "HelpArticleView_declaration_sha256": "136b5119bbdd0201a65241214333e3d659456a3e7e2345ae09e13cc54dd672c7",
+  "node_modules_source": "/workspace/scratch/21f5df764368/enterprise-starter/node_modules",
+  "installed_lock_matching_count": 373,
+  "installed_lock_version_differences_in_common": 0,
+  "runner_versions": {
+    "vitest": "3.2.7",
+    "vite": "6.4.6",
+    "@vitejs/plugin-react": "5.2.0",
+    "react": "19.3.1",
+    "@inertiajs/react": "3.11.0",
+    "jsdom": "31.0.1",
+    "@testing-library/react": "16.3.3",
+    "axe-core": "4.14.0"
+  }
+}

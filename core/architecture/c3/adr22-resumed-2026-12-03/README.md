@@ -24,6 +24,23 @@ source closure has been upgraded to a complete package, cohort, or release pass.
 
 ## Latest published checkpoint
 
+The latest composed checkpoint is **`7f4657b2502af2738e9d89d6eb8cc1d97db68c37`**,
+tree **`32c738e09a889947b914ee7bb13eae79428cf053`**. It integrates the newly
+published B4 follow-ups through PR123 and repairs the Help article client against
+the actual generated route and four-field response. The complete hosted Go run on
+this exact published tree and the complete local composition each record
+**6,342 passing test/subtest events**, five environment-gated skips and
+the same held testbench/CLI/architecture failures. The final formatting-only delta
+has its own complete controller race proof; the Help suite passes 100 tests.
+
+The [B4 follow-up record](followup-b4/README.md) contains exact source identities,
+full logs, failing client controls, bounded G2 comparisons for 100 of 102 packages,
+eight additional verified source-reconstruction patches, and the two newer R19
+configuration holds. Its results supersede no earlier source-specific receipt.
+PR109 remains a draft; full cohort, Windows and release acceptance remain pending.
+
+## Previous retained-source checkpoint
+
 The resumed follow-up is **`9fcff66b8132f3c38b571607d58063010ff16e46`**, tree
 **`af0a5fd790460717680970b2a968a5dd67716c54`**, on the same draft PR109. It exactly
 matches authored composition `64a1716a4044baaf2dd1928763c36c690c6ad32f`; the fetched
@@ -61,7 +78,7 @@ PR119 (the exact settings Length exception). It preserves their ordinary ancestr
 | Doctor | Nonproduction diagnosis compares captured and live names and ordered migration signatures. Missing capture, unavailable observation and drift are reported without mutating the operational database or product lock. Complete CLI acceptance remains blocked by testbench compilation. |
 | Unheld testbench consumers | Strict schema-2 fixtures, explicit Core, flat new installation, existing recorded groups, command order, and rollback assertions replace obsolete carriers. The unused private composition editor was deleted in favor of the shared editor. Automatic fixture projection remains held. |
 
-## Verification
+## Verification of the first two resumed checkpoints
 
 All commands use Go **1.26.11**, Goravel **1.18.0**, Wails **3.0.0**, Node
 **22.23.5**, and Staticcheck **2026.2.2 (0.8.2)** where applicable. Commands, source
@@ -106,7 +123,7 @@ The full command, source, output and failure details are in
 [proofs/complete-composition](proofs/complete-composition).
 
 The only subsequent source concern was the historical retained-source conversion.
-The complete `internal/appupgrade` package at final authored source
+The complete `internal/appupgrade` package at the retained-source checkpoint's authored source
 `64a1716a4044baaf2dd1928763c36c690c6ad32f` passed all **58 test/subtest events**.
 The concern also passed race, vet, Staticcheck, and an independent reproduction
 using the actual released generators. Before that final concern, the four-package
@@ -123,7 +140,7 @@ The complete `internal/upgradepkg` suite passed independently and again after
 composition: **92 top-level tests plus 436 subtests, 528 events, no skips**.
 
 The bounded API diagnostic invokes the repository checker's own incompatibility,
-published-tag filtering and migration-record checks. It typed 98 of 100 current
+published-tag filtering and migration-record checks. It typed 98 of 100
 packages; `testbench` and its dependent `cmd/gorazana` were excluded, with matching
 historical records removed from each comparison. The source and overlay are
 preserved under [proofs/g2](proofs/g2).
@@ -168,9 +185,9 @@ and Native failure logs. The vulnerability job's compile failure is not a clean
 vulnerability result. The profile failure is not a claim about unpublished
 companion readiness. No tag or release was created.
 
-### Latest published source hosted checks
+### Retained-source checkpoint hosted checks
 
-The latest source has [Core run 47206180697](https://github.com/gorazana/core/actions/runs/47206180697)
+Source `9fcff66b8132f3c38b571607d58063010ff16e46` has [Core run 47206180697](https://github.com/gorazana/core/actions/runs/47206180697)
 and [CLI run 47206180743](https://github.com/gorazana/core/actions/runs/47206180743).
 Both workflows are now complete and failed. The exact published source's hosted
 Go job records **6,242 passing test/subtest events, five skips and one failing
@@ -180,7 +197,7 @@ The hosted merge is `7f9131feabf3de1d6ac7241fef80980a0a074611`, whose tree was
 verified identical to the published source. Windows and the release job are
 skipped; the UI contract job passes. The profile job passes the eight verifier
 regressions and corrected Core pin test before stopping on the CLI dependency.
-The complete latest Go, architecture, profile, npm CLI and Native logs and final
+The complete Go, architecture, profile, npm CLI and Native logs and final
 status metadata are retained under [hosted/checkpoint-2](hosted/checkpoint-2).
 Earlier in-progress snapshots are preserved as chronology. These failed checks
 do not establish release acceptance.
@@ -210,11 +227,13 @@ Steps 9/11 remain ordered after step 5 and the required port releases.
 ## Reproduction and integrity
 
 Use the exact source tree named for a receipt and the pinned tools. Published
-checkpoints are reachable in Core. For local verification commits,
+checkpoints are reachable in Core. For the earlier local verification commits,
 [source/trees.json](source/trees.json) provides a complete binary-capable patch
 against published `ad383c45a6e0f960c70a6c16be0d61cdc505f980` and its expected tree.
 Each patch was applied to a separate Git index and checked with `git write-tree`
-to reproduce that exact tree. Apply a decompressed patch with `git apply --index`
+to reproduce that exact tree. The [new B4 follow-up patches](followup-b4/source/trees.json)
+use published `9fcff66b8132f3c38b571607d58063010ff16e46` as their base instead.
+Apply a decompressed patch with `git apply --index`
 in a clean checkout of the named base before running its command.
 Ordinary package receipts run the complete named packages. The temporary G-2
 overlay is a diagnostic only; adapt its absolute source/report paths to the

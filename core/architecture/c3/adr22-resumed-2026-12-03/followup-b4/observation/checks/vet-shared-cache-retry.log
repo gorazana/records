@@ -1,0 +1,13 @@
+2026-12-03T21:50:43Z
+3c058b7b8c9457b80534581c1f9ad7f50f6c549d
+go version go1.26.11 linux/amd64
+command go vet ./module ./http/pipeline ./ui ./workspace/http/controllers ./workspace/providers ./internal/appui
+# github.com/gorazana/core/subjects
+# [github.com/gorazana/core/subjects]
+vet: in github.com/gorazana/core/subjects, can't import facts for package "github.com/gorazana/core/module": open ../c3-work/env/gocache/cb/cb6980572a43021a0a533d98addbd972bd588e5b7061adba89de9799e1f73e0e-d: no such file or directory
+# github.com/gorazana/core/testing/fakes
+# [github.com/gorazana/core/testing/fakes]
+vet: in github.com/gorazana/core/testing/fakes, can't import facts for package "github.com/gorazana/core/module": open ../c3-work/env/gocache/cb/cb6980572a43021a0a533d98addbd972bd588e5b7061adba89de9799e1f73e0e-d: no such file or directory
+# github.com/gorazana/core/module_test
+# [github.com/gorazana/core/module_test]
+vet: in github.com/gorazana/core/module_test, can't import facts for package "github.com/gorazana/core/module": open ../c3-work/env/gocache/cb/cb6980572a43021a0a533d98addbd972bd588e5b7061adba89de9799e1f73e0e-d: no such file or directory

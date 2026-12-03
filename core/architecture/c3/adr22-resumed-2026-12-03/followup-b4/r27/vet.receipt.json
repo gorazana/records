@@ -1,0 +1,46 @@
+{
+  "name": "vet",
+  "argv": [
+    "go",
+    "vet",
+    "./contracts/settings/...",
+    "./contracts/tenancy/...",
+    "./brand",
+    "./http",
+    "./providers",
+    "./database",
+    "./console/moduletools/purge",
+    "./console"
+  ],
+  "cwd": "/workspace/scratch/f71682a25aad/core-r27-followups22",
+  "commit": "67a3c96f9a18f7675d6a99580a1480371716b6e5",
+  "tree": "d7c758711aac497f6804b268fe0ec0e9f2a88178",
+  "status_before": "",
+  "go_version": "go version go1.26.11 linux/amd64",
+  "environment": {
+    "GOROOT": "/workspace/scratch/f71682a25aad/c3-work/toolchain/go1.26.11",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOFLAGS": "-p=2",
+    "GOMAXPROCS": "2",
+    "GORAZANA_ARCHTEST_BASE": "b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f"
+  },
+  "started_utc": "2026-12-03T21:43:05.299966+00:00",
+  "exit_code": 0,
+  "elapsed_seconds": 8.814067805997183,
+  "finished_utc": "2026-12-03T21:43:14.114052+00:00",
+  "commit_after": "67a3c96f9a18f7675d6a99580a1480371716b6e5",
+  "status_after": "",
+  "logs": {
+    "vet.stdout.log": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/r27-followups-verification/vet.stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vet.stderr.log": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/r27-followups-verification/vet.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

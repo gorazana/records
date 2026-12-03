@@ -1,0 +1,196 @@
+{
+  "published_commit": "7f4657b2502af2738e9d89d6eb8cc1d97db68c37",
+  "tree": "32c738e09a889947b914ee7bb13eae79428cf053",
+  "authored_commit": "cc03d47bc671dd80a8cc7a4b99c49e6634c40e58",
+  "local_integration_commit": "c8c87a6330fc278c1a2fdd66bd31fd71aad870c4",
+  "previous_published_commit": "9fcff66b8132f3c38b571607d58063010ff16e46",
+  "full_local_verification_commit": "34e3f40f42803adec7f1439c3990be974dd7d408",
+  "full_local_verification_tree": "a261f0d86f47a8db571f2d1276221b1680348c8e",
+  "full_local_result": {
+    "exit_code": 1,
+    "started_utc": "2026-12-03T21:51:03.913480+00:00",
+    "finished_utc": "2026-12-03T21:53:17.406328+00:00",
+    "elapsed_seconds": 133.48859878599978,
+    "commit_after": "34e3f40f42803adec7f1439c3990be974dd7d408",
+    "status_after": ""
+  },
+  "full_local_package_outcomes": {
+    "skip": 20,
+    "pass": 79,
+    "fail": 3
+  },
+  "full_local_test_outcomes": {
+    "top_level": {
+      "pass": 1878,
+      "skip": 5,
+      "fail": 1
+    },
+    "subtests": {
+      "pass": 4464
+    }
+  },
+  "final_delta": "Four Help controller source files formatted by gofmt; no behavior change. Complete controller package rerun under race at authored final source.",
+  "formatted_controller_result": {
+    "source": "cc03d47bc671dd80a8cc7a4b99c49e6634c40e58",
+    "tree": "32c738e09a889947b914ee7bb13eae79428cf053",
+    "command": [
+      "go",
+      "test",
+      "-count=1",
+      "-race",
+      "-json",
+      "./workspace/http/controllers"
+    ],
+    "go_version": "go version go1.26.11 linux/amd64",
+    "started_utc": "2026-12-03T21:53:52.295738+00:00",
+    "finished_utc": "2026-12-03T21:54:03.010479+00:00",
+    "exit_code": 0,
+    "counts": {
+      "pass": 82,
+      "fail": 0,
+      "skip": 0
+    },
+    "format_files": [
+      "console/demo_seed.go",
+      "console/demo_seed_fixture_test.go",
+      "console/demo_seed_runtime_test.go",
+      "contracts/settings/length.go",
+      "contracts/settings/length_test.go",
+      "contracts/tenancy/contracttest/store_purges.go",
+      "contracts/tenancy/fake/store_purges.go",
+      "contracts/tenancy/fake/store_purges_test.go",
+      "database/owned.go",
+      "database/owned_rows_test.go",
+      "database/seeders_test.go",
+      "http/pipeline/runtime_readiness_test.go",
+      "http/product_labels_test.go",
+      "module/entitlements.go",
+      "module/named_routes.go",
+      "module/route_capture.go",
+      "module/runtime_readiness_test.go",
+      "providers/core_provider.go",
+      "providers/product_settings.go",
+      "target/run_test.go",
+      "ui/help_test.go",
+      "ui/points.go",
+      "workspace/http/controllers/help_article.go",
+      "workspace/http/controllers/help_article_test.go",
+      "workspace/http/controllers/help_controller_test.go",
+      "workspace/http/controllers/help_markdown.go",
+      "workspace/http/controllers/help_markdown_test.go",
+      "workspace/http/controllers/help_reader_test.go",
+      "workspace/providers/routes.go",
+      "workspace/providers/routes_test.go"
+    ],
+    "unformatted": [],
+    "status_after": "",
+    "logs": {
+      "stdout.jsonl": {
+        "bytes": 79721,
+        "sha256": "3ae756e31a1d20674c574dc8457e5769ef6d4921454d52b896d5aec79429442d"
+      },
+      "stderr.log": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "additional_published_parents": [
+    "1badc08a5930c8e8062b924f263ec31d692d6ba7",
+    "f1f4148eb12f50e753489b64451bef59307f1e52",
+    "9d7bc47695c236c97adfe53c973c8f3ebd1c67ce",
+    "6781c7401785d7da6e0c3c25b03e9e8629e10c93",
+    "2ea471791b01b4ec4430e8be59da59064558136c",
+    "5e793807ad0a3ccc7f9cab20e95347fc2c8e307b"
+  ],
+  "status": "Published draft integration; full acceptance remains held. No tag or release.",
+  "hosted_source": {
+    "published_source": "7f4657b2502af2738e9d89d6eb8cc1d97db68c37",
+    "hosted_merge": "e52c5cc058a3ce8ea1aa1f634bd6d3d3d47a3289",
+    "tree": "32c738e09a889947b914ee7bb13eae79428cf053",
+    "same_tree": true
+  },
+  "hosted_status_snapshot": {
+    "workflow_runs": [
+      {
+        "id": 47211722308,
+        "name": "CLI verification",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_number": 389,
+        "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722308/jobs",
+        "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722308/logs",
+        "workflow_id": 436011767
+      },
+      {
+        "id": 47211722568,
+        "name": "core verification",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_number": 323,
+        "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722568/jobs",
+        "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722568/logs",
+        "workflow_id": 435052710
+      }
+    ]
+  },
+  "hosted_go_result": {
+    "published_source": "7f4657b2502af2738e9d89d6eb8cc1d97db68c37",
+    "hosted_source": {
+      "published_source": "7f4657b2502af2738e9d89d6eb8cc1d97db68c37",
+      "hosted_merge": "e52c5cc058a3ce8ea1aa1f634bd6d3d3d47a3289",
+      "tree": "32c738e09a889947b914ee7bb13eae79428cf053",
+      "same_tree": true
+    },
+    "go_job": 144630586385,
+    "go_test_summary": {
+      "fail": 1,
+      "pass": 6342,
+      "skip": 5
+    },
+    "failed_packages": [
+      "github.com/gorazana/core/cmd/gorazana",
+      "github.com/gorazana/core/testbench",
+      "github.com/gorazana/core/testing/archtest"
+    ],
+    "runs": {
+      "workflow_runs": [
+        {
+          "id": 47211722308,
+          "name": "CLI verification",
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 389,
+          "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722308/jobs",
+          "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722308/logs",
+          "workflow_id": 436011767
+        },
+        {
+          "id": 47211722568,
+          "name": "core verification",
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 323,
+          "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722568/jobs",
+          "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722568/logs",
+          "workflow_id": 435052710
+        }
+      ]
+    },
+    "retained_failed_job_logs": [
+      "144630585132.log.gz",
+      "144630585553.log.gz",
+      "144630585650.log.gz",
+      "144630585804.log.gz",
+      "144630586307.log.gz",
+      "144630586377.log.gz",
+      "144630586385.log.gz",
+      "144630586420.log.gz",
+      "144630586530.log.gz",
+      "144630586626.log.gz",
+      "144630586844.log.gz",
+      "144630586854.log.gz"
+    ],
+    "go_job_log_sha256": "99f56b48f586e613bb98995e1c150af6c4af097491cf5b3ff925a15de881ec51"
+  }
+}

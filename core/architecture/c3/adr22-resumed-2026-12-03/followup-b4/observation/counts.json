@@ -1,0 +1,54 @@
+{
+  "source": "8b8fccc56a9ad93fb0ff8a50d3ce96cd63934bc8",
+  "raw_jsonl_sha256": "42e588f42d22aaccb07cd7369872a5d08d507589e1af9cfd9ca8615a189ca32e",
+  "totals": {
+    "passed_top_level": 201,
+    "passed_including_subtests": 957,
+    "skipped": 0,
+    "failed": 0
+  },
+  "packages": {
+    "github.com/gorazana/core/module": {
+      "passed_top_level": 81,
+      "passed_including_subtests": 503,
+      "skipped": 0,
+      "failed": 0,
+      "package_result": "pass"
+    },
+    "github.com/gorazana/core/http/pipeline": {
+      "passed_top_level": 11,
+      "passed_including_subtests": 35,
+      "skipped": 0,
+      "failed": 0,
+      "package_result": "pass"
+    },
+    "github.com/gorazana/core/ui": {
+      "passed_top_level": 28,
+      "passed_including_subtests": 163,
+      "skipped": 0,
+      "failed": 0,
+      "package_result": "pass"
+    },
+    "github.com/gorazana/core/workspace/http/controllers": {
+      "passed_top_level": 18,
+      "passed_including_subtests": 82,
+      "skipped": 0,
+      "failed": 0,
+      "package_result": "pass"
+    },
+    "github.com/gorazana/core/workspace/providers": {
+      "passed_top_level": 4,
+      "passed_including_subtests": 27,
+      "skipped": 0,
+      "failed": 0,
+      "package_result": "pass"
+    },
+    "github.com/gorazana/core/internal/appui": {
+      "passed_top_level": 59,
+      "passed_including_subtests": 147,
+      "skipped": 0,
+      "failed": 0,
+      "package_result": "pass"
+    }
+  }
+}
