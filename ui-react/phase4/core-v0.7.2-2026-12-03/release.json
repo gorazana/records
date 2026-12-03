@@ -56,9 +56,21 @@
     "qualification": "The repository release tag is v0.1.0. The accepted embedded kit build identity remains 0.2.0."
   },
   "postTagVerification": {
-    "result": "PENDING",
-    "asOf": "2026-12-03 10:46:59 UTC",
-    "qualification": "These automatic tag-push runs are a distinct follow-up; pre-tag main success is not substituted for their results.",
+    "result": "PASS",
+    "record": "tag-verification.json",
+    "publicationSnapshot": {
+      "result": "PENDING",
+      "asOf": "2026-12-03 10:46:59 UTC",
+      "record": "https://github.com/gorazana/records/blob/1bf8be5310d9fcfe929c002add18f389ed85dba0/ui-react/phase4/core-v0.7.2-2026-12-03/release.json"
+    },
+    "qualification": "All five actual tag-push jobs completed successfully. The prior candidate/main results remain independent gates.",
+    "jobs": {
+      "standard": 3,
+      "application": 2,
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0
+    },
     "runs": [
       {
         "kind": "standard",
@@ -66,7 +78,10 @@
         "url": "https://github.com/gorazana/ui-react/actions/runs/47089181078",
         "source": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
         "ref": "refs/tags/v0.1.0",
-        "result": "PENDING"
+        "event": "push",
+        "attempt": 1,
+        "result": "PASS",
+        "completedAt": "2026-12-03T10:55:41Z"
       },
       {
         "kind": "application",
@@ -74,7 +89,10 @@
         "url": "https://github.com/gorazana/ui-react/actions/runs/47089181231",
         "source": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
         "ref": "refs/tags/v0.1.0",
-        "result": "PENDING"
+        "event": "push",
+        "attempt": 1,
+        "result": "PASS",
+        "completedAt": "2026-12-03T10:58:12Z"
       }
     ]
   }

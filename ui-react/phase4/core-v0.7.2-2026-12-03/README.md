@@ -1,7 +1,7 @@
 # A4 Phase 4 — Core v0.7.2 and UI v0.1.0 release evidence
 
 **Candidate and resulting main: PASS. UI v0.1.0 Git tag: PUBLISHED.**
-The automatic post-tag checks remain **PENDING** as a separate follow-up.
+All five automatic post-tag jobs are now **PASS**; their separate evidence is retained in [tag-verification.json](tag-verification.json).
 This record separates the exact candidate, its resulting main commit, and the
 UI tag handoff. It preserves the earlier
 [Core v0.7.0 title failure](../core-v0.7.0-2026-12-03/README.md) and
@@ -20,7 +20,7 @@ records all 18 later verification and anonymous actual-tag installation proofs.
 | --- | --- | --- |
 | Candidate | [`3b2822e2716807c0d27da1b8d8dee7fccc7ab9e1`](https://github.com/gorazana/ui-react/commit/3b2822e2716807c0d27da1b8d8dee7fccc7ab9e1) | [candidate.json](candidate.json): standard push, standard PR and both application managers PASS. |
 | Resulting main | [`5db838be3d68dee3cf6bb63d7ed4d39785677100`](https://github.com/gorazana/ui-react/commit/5db838be3d68dee3cf6bb63d7ed4d39785677100) | [main.json](main.json): all three standard jobs and both application managers PASS. |
-| Initial UI release | [v0.1.0](https://github.com/gorazana/ui-react/tree/v0.1.0), exact resulting main | [release.json](release.json): immutable tag and public Go origin verified; post-tag checks PENDING. |
+| Initial UI release | [v0.1.0](https://github.com/gorazana/ui-react/tree/v0.1.0), exact resulting main | [release.json](release.json): immutable tag and public Go origin verified; all five post-tag jobs PASS. |
 
 Candidate and resulting main share tree
 `ad729064e795faa3b1a200c60b3112d3edc583ea`. Tree equality is not substituted
@@ -136,11 +136,74 @@ hash and `refs/tags/v0.1.0`, with checksum
 are retained in [release.json](release.json). The repository release tag is
 v0.1.0; the accepted embedded kit build remains 0.2.0.
 
-As of **3 December 2026, 10:46:59 UTC**, automatic tag standard run
-[47089181078](https://github.com/gorazana/ui-react/actions/runs/47089181078)
-and application run
-[47089181231](https://github.com/gorazana/ui-react/actions/runs/47089181231)
-are **PENDING** in this record. They are separate tag-push evidence at the
-same immutable source. The pre-tag main passes are not reused as tag-run
-results. This follow-up does not alter the already verified publication or
-the historical application results.
+The [initial publication snapshot](https://github.com/gorazana/records/blob/1bf8be5310d9fcfe929c002add18f389ed85dba0/ui-react/phase4/core-v0.7.2-2026-12-03/release.json)
+recorded both automatic tag workflows as **PENDING** on 3 December 2026 at
+10:46:59 UTC. Their completed results are recorded below as a later follow-up.
+The earlier candidate/main gates and historical application results retain
+their original scope.
+
+## Completed UI v0.1.0 tag verification
+
+**PASS: all five actual tag-push jobs, with zero failed or skipped jobs.**
+Both runs use push/v0.1.0, attempt 1, exact commit
+`5db838be3d68dee3cf6bb63d7ed4d39785677100` and tree
+`ad729064e795faa3b1a200c60b3112d3edc583ea`. Their results are freshly observed;
+the earlier main passes are not substituted for them.
+
+| Tag workflow | Run | Result | Completed UTC |
+| --- | --- | --- | --- |
+| Standard | [47089181078](https://github.com/gorazana/ui-react/actions/runs/47089181078) | 3 of 3 PASS | 2026-12-03T10:55:41Z |
+| Application | [47089181231](https://github.com/gorazana/ui-react/actions/runs/47089181231) | 2 of 2 PASS | 2026-12-03T10:58:12Z |
+
+The standard run passes 869 unit tests in 109 files, 360 gallery browser cases,
+72 renderer browser cases, and the real 355-file / 681,718-byte packed consumer
+with strict ES2020 and SSR. The measured distribution budget remains 172,355
+gzip bytes against 180,000, with `networkVerified: false`.
+
+The installation job passes root Go tests, vet, contract drift, the published
+fixture, and anonymous public Git installation with a fresh npm cache, Vite
+and Go compilation, and seven lazy workspace chunks. All three checkout logs
+identify the exact tagged source.
+
+### Actual fixture version and explicit public tag origin
+
+The tag-run fixture is fetched by exact commit SHA and reports
+`v0.0.0-20261203102521-5db838be3d68`, with checksum
+`h1:jOofbitF2ngSF0PLrwHWBQZjA6dpjKAMkqYbS4m4mmI=`. That observed
+pseudo-version is preserved. It is not described as an installation selecting
+the semantic tag.
+
+The separate exact-Go 1.26.11 public download explicitly resolves **Version
+v0.1.0**, **Origin.Ref refs/tags/v0.1.0**, and **Origin.Hash
+5db838be3d68dee3cf6bb63d7ed4d39785677100**, with the public tag checksum recorded
+in the publication section. The JSON retains both forms of evidence and their
+different module checksums.
+
+### Fresh tag application proof
+
+The tag application source uses released Core v0.7.2 and its selected b216
+kit/fixture, build 0.2.0. npm's 38 commands and pnpm's 41 commands all exit zero.
+For each manager, all four viewport/theme scenarios pass, with 16 captures,
+16 interactive query responses returning 200, four schema responses returning
+200, and four additional authorized API responses returning 200. All 16 titles
+match the server title with exactly one title element. Page, console, HTTP and
+CSP problem arrays are empty.
+
+The four unchanged UI selections cover 548 / 548 / 882 / 872 files per manager.
+Normal removal and rebuild followed by a fresh server produce all 12 expected
+page/data/schema 404 results; Defender remains installed. Each lane includes
+20 screenshots and 16 installed axe scans. Axe records zero violations and
+16 incomplete color-contrast records / 18 node occurrences per manager. The
+manual contrast qualification above continues to apply.
+
+| Manager | Job | Artifact | ZIP bytes | Independently verified ZIP SHA-256 |
+| --- | --- | --- | ---: | --- |
+| npm | [144193254200](https://github.com/gorazana/ui-react/actions/runs/47089181231/job/144193254200) | [15710069365](https://github.com/gorazana/ui-react/actions/runs/47089181231/artifacts/15710069365) | 1,134,321 | `c4bf6068192bc315ac9b45ac63ab217ad8ccd812e14268ad6b2f9930f6cdeb4b` |
+| pnpm | [144193254680](https://github.com/gorazana/ui-react/actions/runs/47089181231/job/144193254680) | [15711725052](https://github.com/gorazana/ui-react/actions/runs/47089181231/artifacts/15711725052) | 1,140,602 | `46c2587896ef173d81221cbefa4d3df3f1c68a37d0ab58bb8f63c27b534811cc` |
+
+All 81 npm and 84 pnpm application members were independently checked against
+the original ZIP bytes. The small installation ZIP and its four members were
+also rehashed. Kit and renderer ZIP digests are GitHub metadata only, clearly
+marked as such. [tag-verification.json](tag-verification.json) retains every
+application member hash, lifecycle/browser summary hash, idempotency snapshot,
+title/query/removal counts, exact identities, job links and artifact expiry.
