@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "record": "A4 Phase 4 Core v0.7.0 application acceptance",
+  "recordDate": "2026-12-03",
+  "result": "FAIL",
+  "scope": "released-core-application-acceptance",
+  "representation": "Compact facts derived from the original Actions ZIP members; original byte hashes are preserved. Archive contents were read as data and were not executed while preparing this record.",
+  "source": {
+    "repository": "https://github.com/gorazana/ui-react",
+    "commit": "14602a5ed914636adf3b4a5e2e417ec3b3b01834",
+    "commitURL": "https://github.com/gorazana/ui-react/commit/14602a5ed914636adf3b4a5e2e417ec3b3b01834",
+    "runId": 47064090715,
+    "runURL": "https://github.com/gorazana/ui-react/actions/runs/47064090715",
+    "lifecycleScriptURL": "https://github.com/gorazana/ui-react/blob/14602a5ed914636adf3b4a5e2e417ec3b3b01834/scripts/phase4/lifecycle.mjs",
+    "browserScriptURL": "https://github.com/gorazana/ui-react/blob/14602a5ed914636adf3b4a5e2e417ec3b3b01834/scripts/phase4/browser.mjs"
+  },
+  "requiredRuntime": {
+    "go": "1.26.11",
+    "goravel": "1.18.0",
+    "nodeMajor": 22,
+    "reactMajor": 19,
+    "inertiaMajor": 3
+  },
+  "observedRuntime": {
+    "go": "go1.26.11",
+    "goravel": "v1.18.0",
+    "node": "v22.23.5",
+    "npm": "10.9.9",
+    "pnpm": "10.11.0",
+    "react": "19.3.1",
+    "inertia": "3.11.0"
+  },
+  "installedRevisions": {
+    "core": {
+      "release": "v0.7.0",
+      "commit": "38a77dca6dfa9843ae9e47d1c7288969cfe7caf8",
+      "url": "https://github.com/gorazana/core/tree/v0.7.0"
+    },
+    "defender": {
+      "release": "v0.4.0",
+      "commit": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b",
+      "origin": "https://github.com/gorazana/defender"
+    },
+    "kit": {
+      "commit": "721d35bad219275f3689dadbcb191befec805d87",
+      "goVersion": "v0.0.0-20261201090806-721d35bad219",
+      "buildId": "0.2.0",
+      "origin": "https://github.com/gorazana/ui-react",
+      "npmCommit": "721d35bad219275f3689dadbcb191befec805d87",
+      "goCommit": "721d35bad219275f3689dadbcb191befec805d87"
+    },
+    "fixture": {
+      "commit": "721d35bad219275f3689dadbcb191befec805d87",
+      "goVersion": "v0.0.0-20261201090806-721d35bad219",
+      "moduleVersion": "0.1.0",
+      "origin": "https://github.com/gorazana/ui-react",
+      "subdirectory": "fixtures/described-module"
+    }
+  },
+  "lanes": [
+    {
+      "manager": "npm",
+      "packageManager": "npm@10.9.9",
+      "result": "FAIL",
+      "jobId": 144106518287,
+      "jobURL": "https://github.com/gorazana/ui-react/actions/runs/47064090715/job/144106518287",
+      "artifact": {
+        "id": 15697973365,
+        "name": "phase4-application-npm",
+        "url": "https://github.com/gorazana/ui-react/actions/runs/47064090715/artifacts/15697973365",
+        "zipBytes": 248376,
+        "zipSHA256": "23169db2648166a909e5d8210b2aeff281f237ad15725f2ca2f5c5112ae7fc7f",
+        "createdAt": "2026-12-03T08:16:43Z",
+        "expiresAt": "2026-12-17T08:16:42Z",
+        "members": {
+          "summary.json": {
+            "bytes": 283439,
+            "sha256": "1b0fdce4cdbcd7595ee4c328ef3ae6adc45aba23fc1f3d0ae2a8a6f5890b35e6"
+          },
+          "installed/summary.json": {
+            "bytes": 5594,
+            "sha256": "e343d23aadef9ac062d93157d0fe5482589aa660ba5cb3e867a15cd4ec9d8444"
+          },
+          "installed/desktop-light-initial-axe.json": {
+            "bytes": 2263,
+            "sha256": "79bdc90a4070bd0dc467c6c3e67984a405d5040811d16e2a4d4a5e785456eb70"
+          },
+          "installed/desktop-light-initial.png": {
+            "bytes": 72056,
+            "sha256": "66450c77ff0acc5aef16a3e89f60243bb7ce3fc82869f52d6727ead3cf30c6c6"
+          },
+          "installed/desktop-light-failed.png": {
+            "bytes": 72056,
+            "sha256": "66450c77ff0acc5aef16a3e89f60243bb7ce3fc82869f52d6727ead3cf30c6c6"
+          }
+        }
+      },
+      "browserStartedAt": "2026-12-03T08:16:20.351Z",
+      "browserFinishedAt": "2026-12-03T08:16:37.173Z",
+      "kitResolution": "git+ssh://git@github.com/gorazana/ui-react.git#721d35bad219275f3689dadbcb191befec805d87",
+      "successfulLifecycleCommands": 27,
+      "failedLifecycleCommand": {
+        "label": "browser-installed",
+        "exitStatus": 1
+      },
+      "completedIdempotencyChecks": [
+        {
+          "name": "existing-app idempotency",
+          "files": 548
+        },
+        {
+          "name": "new-app idempotency",
+          "files": 548
+        },
+        {
+          "name": "installed-fixture idempotency",
+          "files": 882
+        }
+      ]
+    },
+    {
+      "manager": "pnpm",
+      "packageManager": "pnpm@10.11.0",
+      "result": "FAIL",
+      "jobId": 144106518497,
+      "jobURL": "https://github.com/gorazana/ui-react/actions/runs/47064090715/job/144106518497",
+      "artifact": {
+        "id": 15698347976,
+        "name": "phase4-application-pnpm",
+        "url": "https://github.com/gorazana/ui-react/actions/runs/47064090715/artifacts/15698347976",
+        "zipBytes": 249378,
+        "zipSHA256": "ff695c2c577f18662fa6ab5cfdd411f509ca16e58e5196a318be0aa8f8d9fe4b",
+        "createdAt": "2026-12-03T08:16:48Z",
+        "expiresAt": "2026-12-17T08:16:46Z",
+        "members": {
+          "summary.json": {
+            "bytes": 284069,
+            "sha256": "b027d55de2b1856dcbc9037153f7428e3797551ff38d8695aea6edf4b59bfdb6"
+          },
+          "installed/summary.json": {
+            "bytes": 5597,
+            "sha256": "8fa0e195dfbd9e23a575800a40656c8634afbfcb1312951648beeceb19c022da"
+          },
+          "installed/desktop-light-initial-axe.json": {
+            "bytes": 2263,
+            "sha256": "79bdc90a4070bd0dc467c6c3e67984a405d5040811d16e2a4d4a5e785456eb70"
+          },
+          "installed/desktop-light-initial.png": {
+            "bytes": 72056,
+            "sha256": "66450c77ff0acc5aef16a3e89f60243bb7ce3fc82869f52d6727ead3cf30c6c6"
+          },
+          "installed/desktop-light-failed.png": {
+            "bytes": 72056,
+            "sha256": "66450c77ff0acc5aef16a3e89f60243bb7ce3fc82869f52d6727ead3cf30c6c6"
+          }
+        }
+      },
+      "browserStartedAt": "2026-12-03T08:16:22.214Z",
+      "browserFinishedAt": "2026-12-03T08:16:40.906Z",
+      "kitResolution": "https://codeload.github.com/gorazana/ui-react/tar.gz/721d35bad219275f3689dadbcb191befec805d87",
+      "successfulLifecycleCommands": 29,
+      "failedLifecycleCommand": {
+        "label": "browser-installed",
+        "exitStatus": 1
+      },
+      "completedIdempotencyChecks": [
+        {
+          "name": "existing-app idempotency",
+          "files": 548
+        },
+        {
+          "name": "new-app idempotency",
+          "files": 548
+        },
+        {
+          "name": "installed-fixture idempotency",
+          "files": 882
+        }
+      ]
+    }
+  ],
+  "sharedObservedChecks": {
+    "normalCLIFlow": {
+      "result": "PASS",
+      "steps": [
+        "create existing app with --skip-frontend",
+        "ui use react on existing app",
+        "new app with --ui react",
+        "add Defender at recorded commit",
+        "add described fixture at recorded commit",
+        "repeat ui use react for all three idempotency checkpoints"
+      ],
+      "forceUsed": false
+    },
+    "dependencyOrigins": {
+      "result": "PASS",
+      "publicOriginsVerified": true,
+      "replacedModules": [],
+      "note": "The installed kit and fixture are the exact public 721d35bad219 revision selected by Core v0.7.0; the acceptance source revision is different."
+    },
+    "manifestIdentity": {
+      "result": "PASS",
+      "embeddedSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+      "installedSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+    },
+    "login": {
+      "result": "pass",
+      "problems": {
+        "page": [],
+        "console": [],
+        "http": [],
+        "csp": []
+      },
+      "method": "POST /login",
+      "status": 303,
+      "destination": "/dashboard"
+    },
+    "anonymousDenial": [
+      {
+        "path": "/described_fixture/records",
+        "status": 403
+      },
+      {
+        "path": "/described_fixture/records?format=data",
+        "status": 403
+      },
+      {
+        "path": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+        "status": 403
+      }
+    ],
+    "initialAuthenticatedDocument": {
+      "result": "PASS",
+      "status": 200,
+      "heading": "Described fixture records",
+      "component": "kit/DescribedPage",
+      "embeddedInitialDataRowKeys": [
+        "flora",
+        "idris"
+      ],
+      "pagination": {
+        "mode": "page_number",
+        "limit": 2,
+        "page": 1,
+        "total": 3
+      },
+      "basis": "Assertions before the first capture() in the pinned browser script, plus the recorded component and initial data."
+    },
+    "schema": {
+      "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+      "status": 200,
+      "page": "described_fixture.records.list"
+    },
+    "schemaRef": {
+      "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+      "version": 2
+    },
+    "desktopLightInitial": {
+      "appearance": {
+        "theme": "system",
+        "colorScheme": "light",
+        "prefersDark": false,
+        "viewport": 1366,
+        "document": 1366,
+        "body": 1350
+      },
+      "horizontalOverflow": false,
+      "observedProblems": {
+        "page": [],
+        "console": [],
+        "http": [],
+        "csp": []
+      },
+      "csp": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'",
+      "coverage": "Only the initial desktop-light state before the failing axe assertion."
+    },
+    "accessibility": {
+      "result": "FAIL",
+      "violations": [
+        {
+          "id": "document-title",
+          "impact": "serious",
+          "description": "Ensure each HTML document contains a non-empty <title> element",
+          "help": "Documents must have <title> element to aid in navigation",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                "html"
+              ],
+              "failureSummary": "Fix any of the following:\n  Document does not have a non-empty <title> element"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                "#ui-page-_r_1_"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ],
+      "note": "One color-contrast node is incomplete because of a background gradient. No full accessibility or contrast acceptance is claimed."
+    }
+  },
+  "notReached": [
+    "Desktop-light page 2, search, empty results and reset states",
+    "Explicit authorized same-origin ?format=data API check",
+    "Desktop-dark, phone-light and phone-dark scenarios",
+    "Remaining full axe, theme and CSP acceptance matrix",
+    "Fixture removal and removed-fixture idempotency",
+    "Build after removal and post-removal dependency checks",
+    "Application restart and removed page/data/schema 404 checks",
+    "Complete installed and removed application lifecycle acceptance"
+  ],
+  "relatedVerification": {
+    "standardRun": {
+      "id": 47064090764,
+      "url": "https://github.com/gorazana/ui-react/actions/runs/47064090764",
+      "installation": {
+        "jobId": 144106518482,
+        "result": "PASS"
+      },
+      "renderers": {
+        "jobId": 144106518872,
+        "result": "PASS",
+        "testsPassed": 72,
+        "initialListGzipBytes": 172355,
+        "limitBytes": 180000,
+        "budgetSource": "renderer-dist",
+        "budgetNetworkVerified": false
+      },
+      "kit": {
+        "jobId": 144106518904,
+        "result": "FAIL",
+        "step": "Verify the packed package in an isolated consumer",
+        "error": "SyntaxError: Unexpected token G: Generated output is not valid JSON",
+        "unreached": "Gallery production CSP and axe checks"
+      }
+    },
+    "verifierCorrection": {
+      "commit": "4924197defe3b3a11e6e986883567cbc233d5eb5",
+      "url": "https://github.com/gorazana/ui-react/commit/4924197defe3b3a11e6e986883567cbc233d5eb5",
+      "scope": "scripts/verify-package.mjs only; npm 10 pack JSON output handling",
+      "standardRunId": 47064967719,
+      "standardRunURL": "https://github.com/gorazana/ui-react/actions/runs/47064967719",
+      "acceptanceImplication": "None; this is separate verifier evidence and does not replace either failed application run.",
+      "standardRunResult": "PASS",
+      "jobs": {
+        "kit": {
+          "id": 144109504074,
+          "url": "https://github.com/gorazana/ui-react/actions/runs/47064967719/job/144109504074",
+          "result": "PASS",
+          "unitTestFiles": 109,
+          "unitTestsPassed": 869,
+          "browserTestsPassed": 360,
+          "packageFiles": 355,
+          "packageBytes": 681542,
+          "strictES2020Consumer": "PASS",
+          "SSR": "PASS"
+        },
+        "renderers": {
+          "id": 144109503662,
+          "url": "https://github.com/gorazana/ui-react/actions/runs/47064967719/job/144109503662",
+          "result": "PASS",
+          "browserTestsPassed": 72,
+          "initialListGzipBytes": 172355,
+          "limitBytes": 180000,
+          "budgetSource": "renderer-dist",
+          "budgetNetworkVerified": false
+        },
+        "installation": {
+          "id": 144109504129,
+          "url": "https://github.com/gorazana/ui-react/actions/runs/47064967719/job/144109504129",
+          "result": "PASS",
+          "checks": [
+            "typed Go catalogue and generated contract drift",
+            "described module against published kit revision",
+            "public Git installation and prepared package composition"
+          ]
+        }
+      }
+    }
+  },
+  "releaseGate": {
+    "uiTarget": "v0.1.0",
+    "status": "BLOCKED",
+    "noV1Release": true,
+    "coreTitleCorrection": {
+      "pullRequest": "https://github.com/gorazana/core/pull/47",
+      "commit": "d9fe9c16c63d8e631ef162d18c5f299498b943e8",
+      "mergeCommit": "09d9f1d0ae306d198fc4bc6da537304e6d071a8d",
+      "includedInTestedCoreV070": false
+    },
+    "dependency": "A stable Core 0.x publication must contain the title correction and intended exact UI kit pin. Complete fresh npm and pnpm application acceptance against that publication, with normal CLI operations and public origins, before UI v0.1.0 release.",
+    "baselineDisposition": "Keep this Core v0.7.0 failure unchanged. Record any later run separately with its own source, release, run IDs and artifact hashes."
+  }
+}
