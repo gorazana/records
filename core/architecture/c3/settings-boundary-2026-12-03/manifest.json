@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "concern": "C3 settings payload boundary verification",
+  "status": "complete: Core merge and completed exact-source hosted jobs recorded",
+  "repository": "gorazana/core",
+  "source_commit": "87321ca28ed75fcad29c750638998b6230afe975",
+  "source_tree": "aefd23fe10c2dd9885331ab7cef3ed698dd0411a",
+  "merge_commit": "95cfdb0b75dc573767cb1bf526f7802a18cc4cb4",
+  "finalized_at_utc": "2026-12-03T09:03:39Z",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5707,
+      "sha256": "d97a5e62b80e3a36ef331c1fbf3e23f54f68494356718bb36902f1022ff159f2"
+    },
+    {
+      "path": "architecture-audit.txt",
+      "bytes": 3711,
+      "sha256": "fc8af9747ba80d52c073cb5e087c5975df8e785df1efcdfa2ea742cb84019386"
+    },
+    {
+      "path": "checker-settings-all.results.jsonl",
+      "bytes": 109455,
+      "sha256": "c6f763cd09d2e3b579e8ac7467348114f6645bda01c1d319b71a7bf5282c22a0"
+    },
+    {
+      "path": "checker-settings-green.results.jsonl",
+      "bytes": 23626,
+      "sha256": "4698976010c9a1cc1f4a25ea54441d3dd0ee6f53134bea964d08b9f235151266"
+    },
+    {
+      "path": "checker-settings-race.log",
+      "bytes": 54,
+      "sha256": "ff0d6c4e5bfd4cd5dd5aa7343b52a000bde0ec5e6acfe6f12560c5f9ca6653c0"
+    },
+    {
+      "path": "checker-settings-red.log",
+      "bytes": 2823,
+      "sha256": "84f5e5eddee2262332616febebd1e95d7e55932f4bb47884b7bef7653b97dffe"
+    },
+    {
+      "path": "core-pr.json",
+      "bytes": 867,
+      "sha256": "fd4a7fa9106a50bb813f320b3b36164b19a451720a333a4af9954f694a4f1d50"
+    },
+    {
+      "path": "hosted-cli-jobs.json",
+      "bytes": 11826,
+      "sha256": "0768674c74ffe9a44e2e8a3b7bc77fb143ce931b20de473e00302a5c47570587"
+    },
+    {
+      "path": "hosted-core-jobs.json",
+      "bytes": 27185,
+      "sha256": "d05988b43621b356bba6852a41028d61307d5bcab43e22bc10bc23b9783db092"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 6986,
+      "sha256": "b191af9db8a075171fa8a8d0ef0256ea1bec9d991ef6569909cfd9910f988ed0"
+    }
+  ],
+  "integrity_note": "This manifest excludes itself and checksums.sha256. The checksum list includes the manifest and excludes only itself."
+}

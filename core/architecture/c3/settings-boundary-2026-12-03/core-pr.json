@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-03T09:03:39Z",
+  "repository": "gorazana/core",
+  "url": "https://github.com/gorazana/core/pull/59",
+  "number": 59,
+  "title": "fix(archtest): recognize approved settings payload boundaries",
+  "state": "closed",
+  "merged": true,
+  "base": "main",
+  "base_sha": "f16207350342420eb46e08629abc1b6acb7f0af7",
+  "head": "c3/settings-payload-checker",
+  "head_sha": "87321ca28ed75fcad29c750638998b6230afe975",
+  "merge_commit_sha": "95cfdb0b75dc573767cb1bf526f7802a18cc4cb4",
+  "merged_at": "2026-12-03T08:59:19Z",
+  "commits": 1,
+  "changed_files": 4,
+  "additions": 137,
+  "deletions": 2,
+  "source_tree": "aefd23fe10c2dd9885331ab7cef3ed698dd0411a",
+  "merge_tree": "aefd23fe10c2dd9885331ab7cef3ed698dd0411a",
+  "tree_comparison": "Local fetched Git commit objects: source and merged main trees are identical."
+}
