@@ -683,7 +683,16 @@
       "merge_commit": "7f9131feabf3de1d6ac7241fef80980a0a074611",
       "source_head": "9fcff66b8132f3c38b571607d58063010ff16e46",
       "scope": "Latest head. Profile verifier regression tests and Core pin pass before CLI build stops on held testbench projection. Job status snapshots and complete selected failing logs retained.",
-      "merge_tree": "af0a5fd790460717680970b2a968a5dd67716c54"
+      "merge_tree": "af0a5fd790460717680970b2a968a5dd67716c54",
+      "final_core_status": "failure",
+      "final_cli_status": "failure",
+      "final_go_test_summary": {
+        "pass": 6242,
+        "fail": 1,
+        "skip": 5
+      },
+      "go_job": 144610855804,
+      "final_results": "hosted/checkpoint-2/final-results.json"
     }
   },
   "checkpoint_2": {

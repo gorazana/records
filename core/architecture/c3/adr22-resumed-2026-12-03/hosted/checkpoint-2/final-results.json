@@ -1,0 +1,34 @@
+{
+  "source_head": "9fcff66b8132f3c38b571607d58063010ff16e46",
+  "merge_commit": "7f9131feabf3de1d6ac7241fef80980a0a074611",
+  "tree": "af0a5fd790460717680970b2a968a5dd67716c54",
+  "runs": [
+    {
+      "id": 47206180697,
+      "name": "core verification",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 47206180743,
+      "name": "CLI verification",
+      "status": "completed",
+      "conclusion": "failure"
+    }
+  ],
+  "go_job": 144610855804,
+  "go_summary": {
+    "pass": 6242,
+    "fail": 1,
+    "skip": 5
+  },
+  "failing_packages": [
+    "github.com/gorazana/core/testbench",
+    "github.com/gorazana/core/cmd/gorazana",
+    "github.com/gorazana/core/testing/archtest"
+  ],
+  "failing_test": "TestCore",
+  "cause": "Held automatic testbench projection prevents package compilation and full architecture loading.",
+  "windows": "skipped",
+  "tag_minor_release": "skipped"
+}

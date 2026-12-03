@@ -172,14 +172,18 @@ companion readiness. No tag or release was created.
 
 The latest source has [Core run 47206180697](https://github.com/gorazana/core/actions/runs/47206180697)
 and [CLI run 47206180743](https://github.com/gorazana/core/actions/runs/47206180743).
-At the retained snapshot, CLI is complete and failed; Core still has a Go job in
-progress alongside failed architecture, Staticcheck and other prerequisite jobs.
-Windows is skipped and the UI contract job passes. The latest profile job passes
-the eight verifier regressions and the corrected Core pin test, then stops while
-building the CLI through the held testbench dependency. The complete latest
-architecture, profile, npm CLI and Native logs are retained under
-[hosted/checkpoint-2](hosted/checkpoint-2). These checks do not establish release
-acceptance.
+Both workflows are now complete and failed. The exact published source's hosted
+Go job records **6,242 passing test/subtest events, five skips and one failing
+test (`TestCore`)**. The failed packages are testbench, its CLI consumer and the
+architecture package; all failures remain at the held projection boundary.
+The hosted merge is `7f9131feabf3de1d6ac7241fef80980a0a074611`, whose tree was
+verified identical to the published source. Windows and the release job are
+skipped; the UI contract job passes. The profile job passes the eight verifier
+regressions and corrected Core pin test before stopping on the CLI dependency.
+The complete latest Go, architecture, profile, npm CLI and Native logs and final
+status metadata are retained under [hosted/checkpoint-2](hosted/checkpoint-2).
+Earlier in-progress snapshots are preserved as chronology. These failed checks
+do not establish release acceptance.
 
 ## Outstanding owner decisions and integration cases
 

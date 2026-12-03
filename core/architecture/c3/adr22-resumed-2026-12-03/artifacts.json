@@ -1,8 +1,8 @@
 [
   {
     "path": "README.md",
-    "bytes": 15290,
-    "sha256": "cf7a1d18fe8916e0496369d76d3a0dd5b96b57910eb37ca1026cf978307e6f5f"
+    "bytes": 15634,
+    "sha256": "484e3d7d6404e00651c5ee1c5e603fd534dcd5a08b6329a716ded702df71e65d"
   },
   {
     "path": "hosted/checkpoint-1/144590861388.log.gz",
@@ -81,6 +81,13 @@
     "decompressed_sha256": "b2065f6cba50c6a9f35b5b13906ca52773025fae9e0755d91cc9e8800b9de5a3"
   },
   {
+    "path": "hosted/checkpoint-2/144610855804.log.gz",
+    "bytes": 12956,
+    "sha256": "900f1072bdd5b922a0fca3ec5b941846a520060678573a449fe9b9ac0c55f772",
+    "decompressed_bytes": 66427,
+    "decompressed_sha256": "a466f9cea562ac93a0547bf5f8d63e3f6e3ed23e39b911a025ccb5684c8542d5"
+  },
+  {
     "path": "hosted/checkpoint-2/144610855899.log.gz",
     "bytes": 31913,
     "sha256": "8b4f8bc28103ef09107c3b1fc8642c5a906ccd30e2b540f837572cbfea3fe76f",
@@ -110,6 +117,16 @@
     "path": "hosted/checkpoint-2/47206180743-jobs.json",
     "bytes": 11049,
     "sha256": "fad004ec4d7a4bde4f33163c725a8ea1ec4b6f889b63d9aac833d6fbf49c0993"
+  },
+  {
+    "path": "hosted/checkpoint-2/final-core-jobs.json",
+    "bytes": 26399,
+    "sha256": "20f954272584932bc82a06407f08320feab7879705cc71525ce86603e87e8527"
+  },
+  {
+    "path": "hosted/checkpoint-2/final-results.json",
+    "bytes": 917,
+    "sha256": "ae391b1e6fd39173d8989391c52ae2f90e4fa2e3ab211f9994be51993a3c7137"
   },
   {
     "path": "hosted/checkpoint-2/runs.json",
@@ -491,8 +508,8 @@
   },
   {
     "path": "receipt.json",
-    "bytes": 29832,
-    "sha256": "26353b998239712bf457d3db7de68bfda26499df00bfff18eb0b49116fe4fe7e"
+    "bytes": 30103,
+    "sha256": "a8fe35f4b0a78143c44b16f1d56ea301e48bfc9d12a18e1a819ed200302715b9"
   },
   {
     "path": "source/0d6d3e7b9f2c.patch.gz",
