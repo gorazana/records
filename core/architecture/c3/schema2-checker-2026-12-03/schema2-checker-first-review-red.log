@@ -1,0 +1,12 @@
+=== RUN   TestToolchainCheckerReviewNamedCallbackSurface
+    toolchain_review_test.go:36: registered named callback missing from table surface: got "\n"
+--- FAIL: TestToolchainCheckerReviewNamedCallbackSurface (0.03s)
+=== RUN   TestToolchainCheckerReviewReassignedMigration
+    toolchain_review_test.go:50: reassigned migration was proved from its obsolete initializer: []
+--- FAIL: TestToolchainCheckerReviewReassignedMigration (0.00s)
+=== RUN   TestToolchainCheckerReviewParenthesizedRangeWrite
+    toolchain_review_test.go:63: parenthesized write preserved invalid literal-range proof: got "sample_items\n"
+--- FAIL: TestToolchainCheckerReviewParenthesizedRangeWrite (0.00s)
+FAIL
+FAIL	github.com/gorazana/core/testing/archtest	0.035s
+FAIL

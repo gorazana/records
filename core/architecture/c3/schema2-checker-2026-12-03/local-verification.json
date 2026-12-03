@@ -1,0 +1,79 @@
+{
+  "toolchain": {
+    "go": "go1.26.11",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOFLAGS": "-p=2",
+    "GOMAXPROCS": "2"
+  },
+  "source_attribution": "Lane execution record; the original JSON logs do not embed a Git SHA or shell command. Published source, local producer and normal merge have the same final tree. Focused normal/race checks precede the mechanical cohort merge; no final-tree race rerun is claimed.",
+  "command_note": "Focused reproduction commands select the exact top-level identities observed in the retained log summaries; they do not claim to quote an embedded command.",
+  "phases": [
+    {
+      "phase": "final_full",
+      "source_association": "1394e7b08eff83c4a9f721e38d5ddaa479860615",
+      "original_log": "schema2-checker-cohort-all.jsonl",
+      "original_log_bytes": 689251,
+      "original_log_sha256": "6bf472240a338505a24119dee25229081eeae589e0a23d6ad3ee2fd6888d4d36",
+      "named_event_counts": {
+        "pass": 751
+      },
+      "top_level": 171,
+      "subtests": 580,
+      "result_identity_sha256": "29f5d08077cef36d6512f03fa34c500ff3116d872fc0275d5929d3ed1ba91d0e",
+      "reproducible_selection_command": "GORAZANA_ARCHTEST_BASE=b874fffe1afa7587a26b7fe11b0857971200724b go test -count=1 -json ./testing/archtest",
+      "package_results": [
+        {
+          "package": "github.com/gorazana/core/testing/archtest",
+          "action": "pass"
+        }
+      ]
+    },
+    {
+      "phase": "pre_merge_focused_normal",
+      "source_association": "39d5c16664d48815945645a9369f4a287813c141",
+      "original_log": "schema2-checker-providers-green.jsonl",
+      "original_log_bytes": 196658,
+      "original_log_sha256": "d262769b37679806b3a4456c541645a53ad7df41cb4fa0b76ea728c8c05c7ccb",
+      "named_event_counts": {
+        "pass": 216
+      },
+      "top_level": 55,
+      "subtests": 161,
+      "result_identity_sha256": "d9234e2a78439849bd1ecdb8bbd6b589680e4828958a11dbfff568f7b28400fd",
+      "reproducible_selection_command": "go test -count=1 -json ./testing/archtest -run '^(TestLoadAuditIncludesExternalTestModuleMetadata|TestLoadAuditRejectsIllTypedCompanion|TestPackageComputedPublicationNeedsRuntimeProof|TestPackageComputedScopedMigrationNeedsProof|TestPackageConditionalScopeIsNotGuaranteed|TestPackageCoreTestImportAllowedOnlyInTestFiles|TestPackageDynamicRelationshipNeedsRuntimeProof|TestPackageEntrypointAcceptsMinimalCompanion|TestPackageEntrypointRejectsSchema1|TestPackageEntrypointRejectsTestOnlyViolation|TestPackageEventPayloadAndListenerCatalogue|TestPackageFinalPointElidedAliasUsesDeclaredType|TestPackageFinalPointItemNames|TestPackageFinalPointTypeIdentity|TestPackageFinalScopedMigrationContributions|TestPackageImplicitModelQueryMustBeScoped|TestPackageLayersRejectImportOfOwnRoot|TestPackageListenerEventsAreChecked|TestPackageManifestFinalEvidence|TestPackageManifestFinalStorageOwnership|TestPackageManifestStrictSchema2|TestPackageMigrationCallbackParameterIsNotSameNamedFunction|TestPackageMigrationVariableIdentityPreservesScope|TestPackageMigrationWrittenOrEscapedValueNeedsProof|TestPackagePermissionElidedLiteral|TestPackagePermissionRequiresNonOptionalSecurityPort|TestPackageProviderComputedModuleDescriptorNeedsObservedContract|TestPackageProviderComputedRelationshipNeedsObservedContract|TestPackageProviderDirectModuleDescriptorDoesNotDuplicateInventory|TestPackageProviderDuplicateHasOneLocatedDiagnostic|TestPackageProviderIntegrationOptionalMembership|TestPackageProviderInventoryComputedNeedsObservedContract|TestPackageProviderInventoryCountsInstances|TestPackageProviderInventoryLiteralForms|TestPackageProviderOwnCrossProviderRequirement|TestPackageProviderParityRemainsTwoWay|TestPackageProviderPositionalRelationshipNeedsObservedContract|TestPackageProviderRealLoaderPreservesAliasesAndPromotedMethods|TestPackageProviderRelationshipRequiresExactMethodSignature|TestPackagePublicCoreNameIsNotAnImportViolation|TestPackageRegisteredDefinitionFieldNames|TestPackageRestrictedCoreImportsAreProductionOnly|TestPackageRulesDetectViolations|TestPackageScopedQueryMustOriginateFromScoped|TestPackageTableOwnershipAndMigrationParity|TestPackageTenantDTOIsNotAnORMModel|TestPackageUnregisteredMigrationDoesNotProveParity|TestPackageUnusedDefinitionDoesNotProveCatalogue|TestProtocolInventoryUsesTypedConstantsAndActualTableDeclarations|TestSurfaceFinalMigrationExcludesLookalikesAndRetiredMetadata|TestSurfaceInventorySeparatesProtocolNames|TestSurfaceMigrationConstantRangeUsesExactVariable|TestSurfaceMigrationNamedCallbackOutsideMigrationDirectory|TestSurfaceRulesCannotHideBreaksByRegeneratingSnapshots|TestSurfaceWithoutHistoricalSnapshotsChecksActualTypes)$'",
+      "package_results": [
+        {
+          "package": "github.com/gorazana/core/testing/archtest",
+          "action": "pass"
+        }
+      ]
+    },
+    {
+      "phase": "pre_merge_focused_race",
+      "source_association": "39d5c16664d48815945645a9369f4a287813c141",
+      "original_log": "schema2-checker-providers-race.jsonl",
+      "original_log_bytes": 196685,
+      "original_log_sha256": "cf554ca5590af2988cd8b5801b4b7b8d5cc249213b1d6fd4e9f0609cf20a15dd",
+      "named_event_counts": {
+        "pass": 216
+      },
+      "top_level": 55,
+      "subtests": 161,
+      "result_identity_sha256": "d9234e2a78439849bd1ecdb8bbd6b589680e4828958a11dbfff568f7b28400fd",
+      "reproducible_selection_command": "go test -race -count=1 -json ./testing/archtest -run '^(TestLoadAuditIncludesExternalTestModuleMetadata|TestLoadAuditRejectsIllTypedCompanion|TestPackageComputedPublicationNeedsRuntimeProof|TestPackageComputedScopedMigrationNeedsProof|TestPackageConditionalScopeIsNotGuaranteed|TestPackageCoreTestImportAllowedOnlyInTestFiles|TestPackageDynamicRelationshipNeedsRuntimeProof|TestPackageEntrypointAcceptsMinimalCompanion|TestPackageEntrypointRejectsSchema1|TestPackageEntrypointRejectsTestOnlyViolation|TestPackageEventPayloadAndListenerCatalogue|TestPackageFinalPointElidedAliasUsesDeclaredType|TestPackageFinalPointItemNames|TestPackageFinalPointTypeIdentity|TestPackageFinalScopedMigrationContributions|TestPackageImplicitModelQueryMustBeScoped|TestPackageLayersRejectImportOfOwnRoot|TestPackageListenerEventsAreChecked|TestPackageManifestFinalEvidence|TestPackageManifestFinalStorageOwnership|TestPackageManifestStrictSchema2|TestPackageMigrationCallbackParameterIsNotSameNamedFunction|TestPackageMigrationVariableIdentityPreservesScope|TestPackageMigrationWrittenOrEscapedValueNeedsProof|TestPackagePermissionElidedLiteral|TestPackagePermissionRequiresNonOptionalSecurityPort|TestPackageProviderComputedModuleDescriptorNeedsObservedContract|TestPackageProviderComputedRelationshipNeedsObservedContract|TestPackageProviderDirectModuleDescriptorDoesNotDuplicateInventory|TestPackageProviderDuplicateHasOneLocatedDiagnostic|TestPackageProviderIntegrationOptionalMembership|TestPackageProviderInventoryComputedNeedsObservedContract|TestPackageProviderInventoryCountsInstances|TestPackageProviderInventoryLiteralForms|TestPackageProviderOwnCrossProviderRequirement|TestPackageProviderParityRemainsTwoWay|TestPackageProviderPositionalRelationshipNeedsObservedContract|TestPackageProviderRealLoaderPreservesAliasesAndPromotedMethods|TestPackageProviderRelationshipRequiresExactMethodSignature|TestPackagePublicCoreNameIsNotAnImportViolation|TestPackageRegisteredDefinitionFieldNames|TestPackageRestrictedCoreImportsAreProductionOnly|TestPackageRulesDetectViolations|TestPackageScopedQueryMustOriginateFromScoped|TestPackageTableOwnershipAndMigrationParity|TestPackageTenantDTOIsNotAnORMModel|TestPackageUnregisteredMigrationDoesNotProveParity|TestPackageUnusedDefinitionDoesNotProveCatalogue|TestProtocolInventoryUsesTypedConstantsAndActualTableDeclarations|TestSurfaceFinalMigrationExcludesLookalikesAndRetiredMetadata|TestSurfaceInventorySeparatesProtocolNames|TestSurfaceMigrationConstantRangeUsesExactVariable|TestSurfaceMigrationNamedCallbackOutsideMigrationDirectory|TestSurfaceRulesCannotHideBreaksByRegeneratingSnapshots|TestSurfaceWithoutHistoricalSnapshotsChecksActualTypes)$'",
+      "package_results": [
+        {
+          "package": "github.com/gorazana/core/testing/archtest",
+          "action": "pass"
+        }
+      ]
+    }
+  ],
+  "other_observed_checks": [
+    "Final package vet: exit 0",
+    "Final pinned Staticcheck: exit 0",
+    "Independent read-only final source review: PASS; no formal GitHub approval inferred"
+  ],
+  "limitation": "No generated-application, full-cohort, Windows or release acceptance inferred from checker fixtures."
+}

@@ -15,6 +15,7 @@ for Gorazana. Production source and current architecture decisions remain in
 
 | Record | Entry point |
 | --- | --- |
+| C3 schema-2 architecture checker, 3 December 2026 — PASS | [Strict declarations, provider inventories and exact-source hosted checks](core/architecture/c3/schema2-checker-2026-12-03/README.md) |
 | C3 Core composition, 3 December 2026 | [Preserved Core inputs, add/remove regressions and exact-source hosted checks](core/architecture/c3/bootstrap-composition-2026-12-03/README.md) |
 | C3 historical manifest upgrader, 3 December 2026 | [Accepted conversion, source-equivalent local proof and exact-source hosted checks](core/architecture/c3/manifest-upgrade-2026-12-03/README.md) |
 | C3 tooling foundation, 3 December 2026 | [Strict provenance, local verification phases and exact-source hosted checks](core/architecture/c3/tooling-foundation-2026-12-03/README.md) |
