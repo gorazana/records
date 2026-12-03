@@ -1,0 +1,446 @@
+﻿2026-12-03T18:38:49.0435822Z Current runner version: '2.338.2'
+2026-12-03T18:38:49.0461059Z ##[group]Runner Image Provisioner
+2026-12-03T18:38:49.0461965Z Hosted Compute Agent
+2026-12-03T18:38:49.0462567Z Version: 20261111.635
+2026-12-03T18:38:49.0463285Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-03T18:38:49.0464216Z Build Date: 2026-11-11T01:49:01Z
+2026-12-03T18:38:49.0464944Z Worker ID: {c86f75f3-4670-4c2d-bec6-71f031f711d6}
+2026-12-03T18:38:49.0465784Z Region: westus
+2026-12-03T18:38:49.0466339Z Cloud: Azure
+2026-12-03T18:38:49.0466928Z ##[endgroup]
+2026-12-03T18:38:49.0468472Z ##[group]Operating System
+2026-12-03T18:38:49.0469110Z Ubuntu
+2026-12-03T18:38:49.0469729Z 24.04.5
+2026-12-03T18:38:49.0470284Z LTS
+2026-12-03T18:38:49.0470849Z ##[endgroup]
+2026-12-03T18:38:49.0471445Z ##[group]Runner Image
+2026-12-03T18:38:49.0472065Z Image: ubuntu-24.04
+2026-12-03T18:38:49.0472693Z Version: 20261129.29.1
+2026-12-03T18:38:49.0473958Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-03T18:38:49.0475944Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-03T18:38:49.0476926Z ##[endgroup]
+2026-12-03T18:38:49.0478143Z ##[group]GITHUB_TOKEN Permissions
+2026-12-03T18:38:49.0480219Z Contents: read
+2026-12-03T18:38:49.0480897Z Metadata: read
+2026-12-03T18:38:49.0481451Z ##[endgroup]
+2026-12-03T18:38:49.0483614Z Secret source: Actions
+2026-12-03T18:38:49.0484822Z Cache mode: write
+2026-12-03T18:38:49.0485647Z Prepare workflow directory
+2026-12-03T18:38:49.1044916Z Prepare all required actions
+2026-12-03T18:38:49.1116978Z Getting action download info
+2026-12-03T18:38:49.5581370Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-03T18:38:49.7247036Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+2026-12-03T18:38:50.2133118Z Complete job name: staticcheck
+2026-12-03T18:38:50.2989388Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-03T18:38:50.2990710Z with:
+2026-12-03T18:38:50.2991191Z   persist-credentials: false
+2026-12-03T18:38:50.2991762Z   fetch-depth: 0
+2026-12-03T18:38:50.2992258Z   repository: gorazana/core
+2026-12-03T18:38:50.2997406Z   token: ***
+2026-12-03T18:38:50.2997873Z   ssh-strict: true
+2026-12-03T18:38:50.2998347Z   ssh-user: git
+2026-12-03T18:38:50.2998816Z   clean: true
+2026-12-03T18:38:50.2999294Z   sparse-checkout-cone-mode: true
+2026-12-03T18:38:50.2999888Z   fetch-tags: false
+2026-12-03T18:38:50.3000376Z   show-progress: true
+2026-12-03T18:38:50.3000871Z   lfs: false
+2026-12-03T18:38:50.3001306Z   submodules: false
+2026-12-03T18:38:50.3001788Z   set-safe-directory: true
+2026-12-03T18:38:50.3002356Z   allow-unsafe-pr-checkout: false
+2026-12-03T18:38:50.3003191Z env:
+2026-12-03T18:38:50.3003653Z   GOPRIVATE: github.com/gorazana/*
+2026-12-03T18:38:50.3004387Z   GH_TOKEN: 
+2026-12-03T18:38:50.3004940Z   GIT_TERMINAL_PROMPT: 0
+2026-12-03T18:38:50.3005456Z   GOWORK: off
+2026-12-03T18:38:50.3005903Z   GOTOOLCHAIN: local
+2026-12-03T18:38:50.3006387Z   GOMAXPROCS: 2
+2026-12-03T18:38:50.3006871Z   GOFLAGS: -p=2
+2026-12-03T18:38:50.3007330Z ##[endgroup]
+2026-12-03T18:38:50.5652311Z Syncing repository: gorazana/core
+2026-12-03T18:38:50.5655457Z ##[group]Getting Git version info
+2026-12-03T18:38:50.5656612Z Working directory is '/home/runner/work/core/core'
+2026-12-03T18:38:50.5658951Z [command]/usr/bin/git version
+2026-12-03T18:38:50.5732944Z git version 2.56.1
+2026-12-03T18:38:50.5757374Z ##[endgroup]
+2026-12-03T18:38:50.5775927Z Temporarily overriding HOME='/home/runner/work/_temp/80333938-da2c-4d0a-b69d-de77aa0a1d0e' before making global git config changes
+2026-12-03T18:38:50.5780249Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-03T18:38:50.5785321Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/core/core
+2026-12-03T18:38:50.5839732Z Deleting the contents of '/home/runner/work/core/core'
+2026-12-03T18:38:50.5844832Z ##[group]Initializing the repository
+2026-12-03T18:38:50.5848946Z [command]/usr/bin/git init /home/runner/work/core/core
+2026-12-03T18:38:50.6007125Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-03T18:38:50.6009704Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-03T18:38:50.6012544Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-03T18:38:50.6015884Z hint: call:
+2026-12-03T18:38:50.6017238Z hint:
+2026-12-03T18:38:50.6018965Z hint: 	git config --global init.defaultBranch <name>
+2026-12-03T18:38:50.6021129Z hint:
+2026-12-03T18:38:50.6023206Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-03T18:38:50.6026710Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-03T18:38:50.6029773Z hint:
+2026-12-03T18:38:50.6031359Z hint: 	git branch -m <name>
+2026-12-03T18:38:50.6033302Z hint:
+2026-12-03T18:38:50.6037470Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-03T18:38:50.6041473Z Initialized empty Git repository in /home/runner/work/core/core/.git/
+2026-12-03T18:38:50.6049617Z [command]/usr/bin/git remote add origin https://github.com/gorazana/core
+2026-12-03T18:38:50.6115467Z ##[endgroup]
+2026-12-03T18:38:50.6117616Z ##[group]Disabling automatic garbage collection
+2026-12-03T18:38:50.6119965Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-03T18:38:50.6176613Z ##[endgroup]
+2026-12-03T18:38:50.6179330Z ##[group]Setting up auth
+2026-12-03T18:38:50.6182600Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-03T18:38:50.6223706Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-03T18:38:50.6637105Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-03T18:38:50.6705010Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-03T18:38:50.6953831Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-03T18:38:50.6998770Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-03T18:38:50.7240267Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-03T18:38:50.7289773Z ##[endgroup]
+2026-12-03T18:38:50.7291433Z ##[group]Fetching the repository
+2026-12-03T18:38:50.7306602Z [command]/usr/bin/git -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/* +9a0e5fd397c60f5b068b0fc42fadcd557bb9b9e0:refs/remotes/pull/109/merge
+2026-12-03T18:38:51.6663921Z From https://github.com/gorazana/core
+2026-12-03T18:38:51.6667118Z  * [new branch]      a1/ui-phase1                             -> origin/a1/ui-phase1
+2026-12-03T18:38:51.6670937Z  * [new branch]      a3/phase4-archive-drain                  -> origin/a3/phase4-archive-drain
+2026-12-03T18:38:51.6675241Z  * [new branch]      a3/phase4-document-title                 -> origin/a3/phase4-document-title
+2026-12-03T18:38:51.6679722Z  * [new branch]      a3/phase4-generated-i18n                 -> origin/a3/phase4-generated-i18n
+2026-12-03T18:38:51.6684301Z  * [new branch]      a3/phase4-owner-catalogue                -> origin/a3/phase4-owner-catalogue
+2026-12-03T18:38:51.6688573Z  * [new branch]      a3/phase4-shell-fallback                 -> origin/a3/phase4-shell-fallback
+2026-12-03T18:38:51.6692636Z  * [new branch]      a3/phase4-theme-fallback                 -> origin/a3/phase4-theme-fallback
+2026-12-03T18:38:51.6696290Z  * [new branch]      a4/step5-ui-fixture                      -> origin/a4/step5-ui-fixture
+2026-12-03T18:38:51.6699082Z  * [new branch]      a4/ui-v07-integration-pin                -> origin/a4/ui-v07-integration-pin
+2026-12-03T18:38:51.6702894Z  * [new branch]      architecture/adr21-provider-selection    -> origin/architecture/adr21-provider-selection
+2026-12-03T18:38:51.6707494Z  * [new branch]      architecture/b3-rulings                  -> origin/architecture/b3-rulings
+2026-12-03T18:38:51.6711531Z  * [new branch]      architecture/d2-rulings                  -> origin/architecture/d2-rulings
+2026-12-03T18:38:51.6715442Z  * [new branch]      architecture/no-legacy                   -> origin/architecture/no-legacy
+2026-12-03T18:38:51.6719566Z  * [new branch]      architecture/pa-owner-unblocks           -> origin/architecture/pa-owner-unblocks
+2026-12-03T18:38:51.6723886Z  * [new branch]      architecture/phase-b-shapes              -> origin/architecture/phase-b-shapes
+2026-12-03T18:38:51.6728114Z  * [new branch]      architecture/phase1-review               -> origin/architecture/phase1-review
+2026-12-03T18:38:51.6732335Z  * [new branch]      architecture/same-definition             -> origin/architecture/same-definition
+2026-12-03T18:38:51.6736126Z  * [new branch]      b2/app-upgrade                           -> origin/b2/app-upgrade
+2026-12-03T18:38:51.6738275Z  * [new branch]      b2/cli                                   -> origin/b2/cli
+2026-12-03T18:38:51.6740449Z  * [new branch]      b2/cli-help-evidence                     -> origin/b2/cli-help-evidence
+2026-12-03T18:38:51.6742798Z  * [new branch]      b2/compatibility                         -> origin/b2/compatibility
+2026-12-03T18:38:51.6745445Z  * [new branch]      b2/package-testbench                     -> origin/b2/package-testbench
+2026-12-03T18:38:51.6747832Z  * [new branch]      b2/release-records                       -> origin/b2/release-records
+2026-12-03T18:38:51.6750465Z  * [new branch]      b3/entitlement-point                     -> origin/b3/entitlement-point
+2026-12-03T18:38:51.6752786Z  * [new branch]      b3/manifest-v2                           -> origin/b3/manifest-v2
+2026-12-03T18:38:51.6755296Z  * [new branch]      b3/neutral-points                        -> origin/b3/neutral-points
+2026-12-03T18:38:51.6757625Z  * [new branch]      b3/neutral-staging                       -> origin/b3/neutral-staging
+2026-12-03T18:38:51.6760300Z  * [new branch]      b3/package-removal                       -> origin/b3/package-removal
+2026-12-03T18:38:51.6762749Z  * [new branch]      b3/staticcheck-fixture                   -> origin/b3/staticcheck-fixture
+2026-12-03T18:38:51.6766072Z  * [new branch]      b4/business-contracts                    -> origin/b4/business-contracts
+2026-12-03T18:38:51.6769105Z  * [new branch]      b4/console-runtime                       -> origin/b4/console-runtime
+2026-12-03T18:38:51.6771593Z  * [new branch]      b4/contract-items                        -> origin/b4/contract-items
+2026-12-03T18:38:51.6773985Z  * [new branch]      b4/core-composition                      -> origin/b4/core-composition
+2026-12-03T18:38:51.6776557Z  * [new branch]      b4/event-points                          -> origin/b4/event-points
+2026-12-03T18:38:51.6778859Z  * [new branch]      b4/http-runtime                          -> origin/b4/http-runtime
+2026-12-03T18:38:51.6781342Z  * [new branch]      b4/integration-fixtures                  -> origin/b4/integration-fixtures
+2026-12-03T18:38:51.6783640Z  * [new branch]      b4/job-points                            -> origin/b4/job-points
+2026-12-03T18:38:51.6786076Z  * [new branch]      b4/manifest-targets                      -> origin/b4/manifest-targets
+2026-12-03T18:38:51.6788356Z  * [new branch]      b4/module-config                         -> origin/b4/module-config
+2026-12-03T18:38:51.6790591Z  * [new branch]      b4/module-lifecycle                      -> origin/b4/module-lifecycle
+2026-12-03T18:38:51.6792906Z  * [new branch]      b4/module-manifests                      -> origin/b4/module-manifests
+2026-12-03T18:38:51.6795595Z  * [new branch]      b4/module-names                          -> origin/b4/module-names
+2026-12-03T18:38:51.6797865Z  * [new branch]      b4/module-observation                    -> origin/b4/module-observation
+2026-12-03T18:38:51.6800157Z  * [new branch]      b4/module-ranges                         -> origin/b4/module-ranges
+2026-12-03T18:38:51.6802409Z  * [new branch]      b4/module-registry                       -> origin/b4/module-registry
+2026-12-03T18:38:51.6804784Z  * [new branch]      b4/module-sensitive                      -> origin/b4/module-sensitive
+2026-12-03T18:38:51.6807772Z  * [new branch]      b4/permission-availability               -> origin/b4/permission-availability
+2026-12-03T18:38:51.6810346Z  * [new branch]      b4/routes-workspace                      -> origin/b4/routes-workspace
+2026-12-03T18:38:51.6813047Z  * [new branch]      b4/runtime-points                        -> origin/b4/runtime-points
+2026-12-03T18:38:51.6815718Z  * [new branch]      b4/security-declarations                 -> origin/b4/security-declarations
+2026-12-03T18:38:51.6818192Z  * [new branch]      b4/settings-values                       -> origin/b4/settings-values
+2026-12-03T18:38:51.6820366Z  * [new branch]      b4/subjects                              -> origin/b4/subjects
+2026-12-03T18:38:51.6822654Z  * [new branch]      b4/target-runtime                        -> origin/b4/target-runtime
+2026-12-03T18:38:51.6825075Z  * [new branch]      b4/uihttp-runtime                        -> origin/b4/uihttp-runtime
+2026-12-03T18:38:51.6827289Z  * [new branch]      c3/adr20-checker                         -> origin/c3/adr20-checker
+2026-12-03T18:38:51.6829493Z  * [new branch]      c3/adr22-checker                         -> origin/c3/adr22-checker
+2026-12-03T18:38:51.6831625Z  * [new branch]      c3/adr22-tooling                         -> origin/c3/adr22-tooling
+2026-12-03T18:38:51.6833950Z  * [new branch]      c3/apppackages-schema2                   -> origin/c3/apppackages-schema2
+2026-12-03T18:38:51.6837595Z  * [new branch]      c3/bootstrap-composition                 -> origin/c3/bootstrap-composition
+2026-12-03T18:38:51.6840159Z  * [new branch]      c3/bootstrap-runtime                     -> origin/c3/bootstrap-runtime
+2026-12-03T18:38:51.6842617Z  * [new branch]      c3/browser-module-callers                -> origin/c3/browser-module-callers
+2026-12-03T18:38:51.6845350Z  * [new branch]      c3/catalogue-schema2                     -> origin/c3/catalogue-schema2
+2026-12-03T18:38:51.6847872Z  * [new branch]      c3/ci-existing-format-files              -> origin/c3/ci-existing-format-files
+2026-12-03T18:38:51.6850416Z  * [new branch]      c3/ci-format-cohort                      -> origin/c3/ci-format-cohort
+2026-12-03T18:38:51.6852841Z  * [new branch]      c3/final-module-standins                 -> origin/c3/final-module-standins
+2026-12-03T18:38:51.6855462Z  * [new branch]      c3/integration-upgrade                   -> origin/c3/integration-upgrade
+2026-12-03T18:38:51.6857920Z  * [new branch]      c3/manual-upgrade-rules                  -> origin/c3/manual-upgrade-rules
+2026-12-03T18:38:51.6860419Z  * [new branch]      c3/remaining-staging-rules               -> origin/c3/remaining-staging-rules
+2026-12-03T18:38:51.6862997Z  * [new branch]      c3/routes-publication-links              -> origin/c3/routes-publication-links
+2026-12-03T18:38:51.6865656Z  * [new branch]      c3/schema2-checker                       -> origin/c3/schema2-checker
+2026-12-03T18:38:51.6867997Z  * [new branch]      c3/schema2-newpackage                    -> origin/c3/schema2-newpackage
+2026-12-03T18:38:51.6870305Z  * [new branch]      c3/schema2-upgrade                       -> origin/c3/schema2-upgrade
+2026-12-03T18:38:51.6872677Z  * [new branch]      c3/security-review-20261203              -> origin/c3/security-review-20261203
+2026-12-03T18:38:51.6875468Z  * [new branch]      c3/settings-payload-checker              -> origin/c3/settings-payload-checker
+2026-12-03T18:38:51.6877911Z  * [new branch]      c3/store-diagnostics                     -> origin/c3/store-diagnostics
+2026-12-03T18:38:51.6880453Z  * [new branch]      c3/tooling-foundation                    -> origin/c3/tooling-foundation
+2026-12-03T18:38:51.6882689Z  * [new branch]      c3/ui-step5-inputs                       -> origin/c3/ui-step5-inputs
+2026-12-03T18:38:51.6885163Z  * [new branch]      c3/upgrade-typed-api                     -> origin/c3/upgrade-typed-api
+2026-12-03T18:38:51.6887644Z  * [new branch]      cli/modern-command-surface               -> origin/cli/modern-command-surface
+2026-12-03T18:38:51.6890062Z  * [new branch]      cli/named-ui-variants                    -> origin/cli/named-ui-variants
+2026-12-03T18:38:51.6892520Z  * [new branch]      cli/native-packaging-contract            -> origin/cli/native-packaging-contract
+2026-12-03T18:38:51.6895467Z  * [new branch]      cli/windows-handle-ownership-proof       -> origin/cli/windows-handle-ownership-proof
+2026-12-03T18:38:51.6898059Z  * [new branch]      docs/a-records-closure                   -> origin/docs/a-records-closure
+2026-12-03T18:38:51.6900635Z  * [new branch]      fix/architecture-point-definitions       -> origin/fix/architecture-point-definitions
+2026-12-03T18:38:51.6903264Z  * [new branch]      fix/n25-audit-report-path                -> origin/fix/n25-audit-report-path
+2026-12-03T18:38:51.6905894Z  * [new branch]      fix/node-validator-json                  -> origin/fix/node-validator-json
+2026-12-03T18:38:51.6908320Z  * [new branch]      impl/a-api-minor-releases                -> origin/impl/a-api-minor-releases
+2026-12-03T18:38:51.6910740Z  * [new branch]      impl/a-c3-same-definition                -> origin/impl/a-c3-same-definition
+2026-12-03T18:38:51.6913130Z  * [new branch]      impl/a-child-reaping-test                -> origin/impl/a-child-reaping-test
+2026-12-03T18:38:51.6915822Z  * [new branch]      impl/a-clioutput-race                    -> origin/impl/a-clioutput-race
+2026-12-03T18:38:51.6918227Z  * [new branch]      impl/a-e4-middleware                     -> origin/impl/a-e4-middleware
+2026-12-03T18:38:51.6920533Z  * [new branch]      impl/a-extension-boundary                -> origin/impl/a-extension-boundary
+2026-12-03T18:38:51.6922914Z  * [new branch]      impl/a-fixtures-core-v2                  -> origin/impl/a-fixtures-core-v2
+2026-12-03T18:38:51.6925255Z  * [new branch]      impl/a-guardrails                        -> origin/impl/a-guardrails
+2026-12-03T18:38:51.6927536Z  * [new branch]      impl/a-guardrails-hygiene                -> origin/impl/a-guardrails-hygiene
+2026-12-03T18:38:51.6929886Z  * [new branch]      impl/a-no-legacy-guard                   -> origin/impl/a-no-legacy-guard
+2026-12-03T18:38:51.6932300Z  * [new branch]      impl/a-pair-cycle-baseline               -> origin/impl/a-pair-cycle-baseline
+2026-12-03T18:38:51.6934924Z  * [new branch]      impl/a-records-cleanup                   -> origin/impl/a-records-cleanup
+2026-12-03T18:38:51.6937226Z  * [new branch]      impl/a-security-gate                     -> origin/impl/a-security-gate
+2026-12-03T18:38:51.6939580Z  * [new branch]      impl/a-staticcheck-cleanup               -> origin/impl/a-staticcheck-cleanup
+2026-12-03T18:38:51.6941974Z  * [new branch]      impl/a-upgrade-package                   -> origin/impl/a-upgrade-package
+2026-12-03T18:38:51.6944385Z  * [new branch]      impl/b-kernel                            -> origin/impl/b-kernel
+2026-12-03T18:38:51.6946477Z  * [new branch]      impl/b-kernel-errs                       -> origin/impl/b-kernel-errs
+2026-12-03T18:38:51.6948716Z  * [new branch]      impl/b-module-binding                    -> origin/impl/b-module-binding
+2026-12-03T18:38:51.6951047Z  * [new branch]      impl/b-module-validation                 -> origin/impl/b-module-validation
+2026-12-03T18:38:51.6953432Z  * [new branch]      impl/b-native-procfs-exit                -> origin/impl/b-native-procfs-exit
+2026-12-03T18:38:51.6956114Z  * [new branch]      impl/c2-step4-candidate-pins             -> origin/impl/c2-step4-candidate-pins
+2026-12-03T18:38:51.6958770Z  * [new branch]      impl/c2-step4-stable-pins                -> origin/impl/c2-step4-stable-pins
+2026-12-03T18:38:51.6961237Z  * [new branch]      impl/c2-v070-release-evidence            -> origin/impl/c2-v070-release-evidence
+2026-12-03T18:38:51.6963350Z  * [new branch]      main                                     -> origin/main
+2026-12-03T18:38:51.6965463Z  * [new branch]      release/v0.8                             -> origin/release/v0.8
+2026-12-03T18:38:51.6967658Z  * [new branch]      test/tooling-fixture-roots               -> origin/test/tooling-fixture-roots
+2026-12-03T18:38:51.6970001Z  * [new branch]      work/core-v020-20261129                  -> origin/work/core-v020-20261129
+2026-12-03T18:38:51.6972631Z  * [new branch]      work/native-headless-evidence-d60f73e1   -> origin/work/native-headless-evidence-d60f73e1
+2026-12-03T18:38:51.6975508Z  * [new branch]      work/native-headless-targets             -> origin/work/native-headless-targets
+2026-12-03T18:38:51.6978336Z  * [new branch]      work/native-repository-provision-d04a7661 -> origin/work/native-repository-provision-d04a7661
+2026-12-03T18:38:51.6981103Z  * [new branch]      work/tag-v020-local-43ef7514             -> origin/work/tag-v020-local-43ef7514
+2026-12-03T18:38:51.6983603Z  * [new branch]      work/tag-v040-local-d04a7661             -> origin/work/tag-v040-local-d04a7661
+2026-12-03T18:38:51.6985713Z  * [new tag]         v0.1.0                                   -> v0.1.0
+2026-12-03T18:38:51.6987289Z  * [new tag]         v0.2.0                                   -> v0.2.0
+2026-12-03T18:38:51.6988864Z  * [new tag]         v0.3.0                                   -> v0.3.0
+2026-12-03T18:38:51.6990423Z  * [new tag]         v0.4.0                                   -> v0.4.0
+2026-12-03T18:38:51.6992022Z  * [new tag]         v0.5.0                                   -> v0.5.0
+2026-12-03T18:38:51.6993568Z  * [new tag]         v0.6.0                                   -> v0.6.0
+2026-12-03T18:38:51.6995404Z  * [new tag]         v0.6.1                                   -> v0.6.1
+2026-12-03T18:38:51.6996979Z  * [new tag]         v0.6.2                                   -> v0.6.2
+2026-12-03T18:38:51.6998535Z  * [new tag]         v0.6.3                                   -> v0.6.3
+2026-12-03T18:38:51.7000085Z  * [new tag]         v0.7.0                                   -> v0.7.0
+2026-12-03T18:38:51.7001642Z  * [new tag]         v0.7.1                                   -> v0.7.1
+2026-12-03T18:38:51.7003193Z  * [new tag]         v0.7.2                                   -> v0.7.2
+2026-12-03T18:38:51.7005138Z  * [new ref]         9a0e5fd397c60f5b068b0fc42fadcd557bb9b9e0 -> pull/109/merge
+2026-12-03T18:38:51.7008908Z ##[endgroup]
+2026-12-03T18:38:51.7010465Z ##[group]Determining the checkout info
+2026-12-03T18:38:51.7012166Z ##[endgroup]
+2026-12-03T18:38:51.7013180Z [command]/usr/bin/git sparse-checkout disable
+2026-12-03T18:38:51.7016214Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-03T18:38:51.7019618Z ##[group]Checking out the ref
+2026-12-03T18:38:51.7021146Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/109/merge
+2026-12-03T18:38:51.8136650Z Note: switching to 'refs/remotes/pull/109/merge'.
+2026-12-03T18:38:51.8138071Z 
+2026-12-03T18:38:51.8138953Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-03T18:38:51.8140884Z changes and commit them, and you can discard any commits you make in this
+2026-12-03T18:38:51.8142793Z state without impacting any branches by switching back to a branch.
+2026-12-03T18:38:51.8143903Z 
+2026-12-03T18:38:51.8145882Z If you want to create a new branch to retain commits you create, you may
+2026-12-03T18:38:51.8147719Z do so (now or later) by using -c with the switch command. Example:
+2026-12-03T18:38:51.8149266Z 
+2026-12-03T18:38:51.8149747Z   git switch -c <new-branch-name>
+2026-12-03T18:38:51.8150506Z 
+2026-12-03T18:38:51.8150959Z Or undo this operation with:
+2026-12-03T18:38:51.8151625Z 
+2026-12-03T18:38:51.8152449Z   git switch -
+2026-12-03T18:38:51.8153000Z 
+2026-12-03T18:38:51.8153882Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-03T18:38:51.8155369Z 
+2026-12-03T18:38:51.8157010Z HEAD is now at 9a0e5fd Merge bc0b95e13f8b1ecf3bc1401ec5faeb05cc467da2 into b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f
+2026-12-03T18:38:51.8166466Z ##[endgroup]
+2026-12-03T18:38:51.8216482Z [command]/usr/bin/git log -1 --format=%H
+2026-12-03T18:38:51.8257297Z 9a0e5fd397c60f5b068b0fc42fadcd557bb9b9e0
+2026-12-03T18:38:51.8271024Z ##[group]Removing auth
+2026-12-03T18:38:51.8277454Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-03T18:38:51.8332890Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-03T18:38:51.8612322Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-03T18:38:51.8661132Z http.https://github.com/.extraheader
+2026-12-03T18:38:51.8669430Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-03T18:38:51.8719286Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-03T18:38:51.8992948Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-03T18:38:51.9045813Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-03T18:38:51.9320340Z ##[endgroup]
+2026-12-03T18:38:51.9739018Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+2026-12-03T18:38:51.9740544Z with:
+2026-12-03T18:38:51.9741375Z   go-version: 1.26.11
+2026-12-03T18:38:51.9742300Z   check-latest: false
+2026-12-03T18:38:51.9752157Z   token: ***
+2026-12-03T18:38:51.9753041Z   cache: true
+2026-12-03T18:38:51.9753946Z env:
+2026-12-03T18:38:51.9754949Z   GOPRIVATE: github.com/gorazana/*
+2026-12-03T18:38:51.9756019Z   GH_TOKEN: 
+2026-12-03T18:38:51.9756873Z   GIT_TERMINAL_PROMPT: 0
+2026-12-03T18:38:51.9757884Z   GOWORK: off
+2026-12-03T18:38:51.9758799Z   GOTOOLCHAIN: local
+2026-12-03T18:38:51.9759762Z   GOMAXPROCS: 2
+2026-12-03T18:38:51.9760669Z   GOFLAGS: -p=2
+2026-12-03T18:38:51.9761529Z ##[endgroup]
+2026-12-03T18:38:52.1147382Z Setup go version spec 1.26.11
+2026-12-03T18:38:52.1159579Z Found in cache @ /opt/hostedtoolcache/go/1.26.11/x64
+2026-12-03T18:38:52.1163161Z (node:2395) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-03T18:38:52.1167631Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-03T18:38:52.1170583Z Added go to the path
+2026-12-03T18:38:52.1172212Z Successfully set up Go version 1.26.11
+2026-12-03T18:38:52.1936718Z [command]/opt/hostedtoolcache/go/1.26.11/x64/bin/go env GOMODCACHE
+2026-12-03T18:38:52.1982851Z [command]/opt/hostedtoolcache/go/1.26.11/x64/bin/go env GOCACHE
+2026-12-03T18:38:52.2087068Z /home/runner/go/pkg/mod
+2026-12-03T18:38:52.2101598Z /home/runner/.cache/go-build
+2026-12-03T18:38:52.4970768Z Cache hit for: setup-go-Linux-x64-ubuntu24-go-1.26.11-aa4355a0fa3f5eb44eb52b1e171419fc595f4093ab542a4c097fa9afb06910dc
+2026-12-03T18:38:52.5097242Z (node:2395) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-03T18:38:53.8024611Z Received 16777216 of 1119722920 (1.5%), 16.0 MBs/sec
+2026-12-03T18:38:54.8030984Z Received 134217728 of 1119722920 (12.0%), 64.0 MBs/sec
+2026-12-03T18:38:55.8031614Z Received 264241152 of 1119722920 (23.6%), 84.0 MBs/sec
+2026-12-03T18:38:56.8192681Z Received 402653184 of 1119722920 (36.0%), 95.6 MBs/sec
+2026-12-03T18:38:57.8196930Z Received 562036736 of 1119722920 (50.2%), 106.8 MBs/sec
+2026-12-03T18:38:58.8204933Z Received 721420288 of 1119722920 (64.4%), 114.3 MBs/sec
+2026-12-03T18:38:59.8200321Z Received 834666496 of 1119722920 (74.5%), 113.4 MBs/sec
+2026-12-03T18:39:00.8202474Z Received 935329792 of 1119722920 (83.5%), 111.2 MBs/sec
+2026-12-03T18:39:01.8365252Z Received 1073741824 of 1119722920 (95.9%), 113.4 MBs/sec
+2026-12-03T18:39:02.8357297Z Received 1115684864 of 1119722920 (99.6%), 106.0 MBs/sec
+2026-12-03T18:39:03.4223535Z Received 1119722920 of 1119722920 (100.0%), 100.5 MBs/sec
+2026-12-03T18:39:03.4225079Z Cache Size: ~1068 MB (1119722920 B)
+2026-12-03T18:39:03.4348936Z [command]/usr/bin/tar -xf /home/runner/work/_temp/fa4f040b-a687-4341-9f6d-87d51569b124/cache.tzst -P -C /home/runner/work/core/core --use-compress-program unzstd
+2026-12-03T18:39:13.2513740Z Cache restored successfully
+2026-12-03T18:39:13.3669142Z Cache restored from key: setup-go-Linux-x64-ubuntu24-go-1.26.11-aa4355a0fa3f5eb44eb52b1e171419fc595f4093ab542a4c097fa9afb06910dc
+2026-12-03T18:39:13.3696143Z go version go1.26.11 linux/amd64
+2026-12-03T18:39:13.3696403Z 
+2026-12-03T18:39:13.3696809Z ##[group]go env
+2026-12-03T18:39:13.5142224Z AR='ar'
+2026-12-03T18:39:13.5142708Z CC='gcc'
+2026-12-03T18:39:13.5143116Z CGO_CFLAGS='-O2 -g'
+2026-12-03T18:39:13.5143682Z CGO_CPPFLAGS=''
+2026-12-03T18:39:13.5144291Z CGO_CXXFLAGS='-O2 -g'
+2026-12-03T18:39:13.5144731Z CGO_ENABLED='1'
+2026-12-03T18:39:13.5145097Z CGO_FFLAGS='-O2 -g'
+2026-12-03T18:39:13.5145457Z CGO_LDFLAGS='-O2 -g'
+2026-12-03T18:39:13.5145808Z CXX='g++'
+2026-12-03T18:39:13.5146126Z GCCGO='gccgo'
+2026-12-03T18:39:13.5146495Z GO111MODULE=''
+2026-12-03T18:39:13.5146863Z GOAMD64='v1'
+2026-12-03T18:39:13.5147232Z GOARCH='amd64'
+2026-12-03T18:39:13.5148020Z GOAUTH='netrc'
+2026-12-03T18:39:13.5148389Z GOBIN=''
+2026-12-03T18:39:13.5148766Z GOCACHE='/home/runner/.cache/go-build'
+2026-12-03T18:39:13.5149233Z GOCACHEPROG=''
+2026-12-03T18:39:13.5149578Z GODEBUG=''
+2026-12-03T18:39:13.5149934Z GOENV='/home/runner/.config/go/env'
+2026-12-03T18:39:13.5150375Z GOEXE=''
+2026-12-03T18:39:13.5150708Z GOEXPERIMENT=''
+2026-12-03T18:39:13.5151049Z GOFIPS140='off'
+2026-12-03T18:39:13.5151396Z GOFLAGS='-p=2'
+2026-12-03T18:39:13.5152507Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build4069255154=/tmp/go-build -gno-record-gcc-switches'
+2026-12-03T18:39:13.5153676Z GOHOSTARCH='amd64'
+2026-12-03T18:39:13.5154218Z GOHOSTOS='linux'
+2026-12-03T18:39:13.5154584Z GOINSECURE=''
+2026-12-03T18:39:13.5155038Z GOMOD='/home/runner/work/core/core/go.mod'
+2026-12-03T18:39:13.5155600Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-12-03T18:39:13.5156110Z GONOPROXY='github.com/gorazana/*'
+2026-12-03T18:39:13.5156747Z GONOSUMDB='github.com/gorazana/*'
+2026-12-03T18:39:13.5157164Z GOOS='linux'
+2026-12-03T18:39:13.5157515Z GOPATH='/home/runner/go'
+2026-12-03T18:39:13.5157920Z GOPRIVATE='github.com/gorazana/*'
+2026-12-03T18:39:13.5158465Z GOPROXY='https://proxy.golang.org,direct'
+2026-12-03T18:39:13.5159037Z GOROOT='/opt/hostedtoolcache/go/1.26.11/x64'
+2026-12-03T18:39:13.5159558Z GOSUMDB='sum.golang.org'
+2026-12-03T18:39:13.5159955Z GOTELEMETRY='local'
+2026-12-03T18:39:13.5160385Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-12-03T18:39:13.5160896Z GOTMPDIR=''
+2026-12-03T18:39:13.5161305Z GOTOOLCHAIN='local'
+2026-12-03T18:39:13.5161881Z GOTOOLDIR='/opt/hostedtoolcache/go/1.26.11/x64/pkg/tool/linux_amd64'
+2026-12-03T18:39:13.5162559Z GOVCS=''
+2026-12-03T18:39:13.5162883Z GOVERSION='go1.26.11'
+2026-12-03T18:39:13.5163252Z GOWORK='off'
+2026-12-03T18:39:13.5163593Z PKG_CONFIG='pkg-config'
+2026-12-03T18:39:13.5163831Z 
+2026-12-03T18:39:13.5164598Z ##[endgroup]
+2026-12-03T18:39:13.5723622Z ##[group]Run go install honnef.co/go/tools/cmd/staticcheck@v0.8.2
+2026-12-03T18:39:13.5724440Z [36;1mgo install honnef.co/go/tools/cmd/staticcheck@v0.8.2[0m
+2026-12-03T18:39:13.5724827Z [36;1mstaticcheck ./...[0m
+2026-12-03T18:39:13.5775935Z shell: /usr/bin/bash -e {0}
+2026-12-03T18:39:13.5776385Z env:
+2026-12-03T18:39:13.5776615Z   GOPRIVATE: github.com/gorazana/*
+2026-12-03T18:39:13.5777146Z   GH_TOKEN: 
+2026-12-03T18:39:13.5777376Z   GIT_TERMINAL_PROMPT: 0
+2026-12-03T18:39:13.5777740Z   GOWORK: off
+2026-12-03T18:39:13.5778088Z   GOTOOLCHAIN: local
+2026-12-03T18:39:13.5778318Z   GOMAXPROCS: 2
+2026-12-03T18:39:13.5778644Z   GOFLAGS: -p=2
+2026-12-03T18:39:13.5778856Z ##[endgroup]
+2026-12-03T18:39:14.1088245Z go: downloading honnef.co/go/tools v0.8.2
+2026-12-03T18:39:17.6444574Z go: downloading golang.org/x/exp/typeparams v0.0.0-20231108232855-2478ac86f678
+2026-12-03T18:39:17.7160003Z go: downloading golang.org/x/exp v0.0.0-20231110203233-9a3e6036ecaa
+2026-12-03T18:39:17.8936042Z go: downloading github.com/BurntSushi/toml v1.4.1-0.20240526193622-a339e1f7089c
+2026-12-03T18:40:19.2623756Z -: # github.com/gorazana/core/console/moduletools/catalogue
+2026-12-03T18:40:19.2658036Z ##[error]console/moduletools/catalogue/index.go:124:32: m.Requires.Modules undefined (type []manifest.Requirement has no field or method Modules)
+2026-12-03T18:40:19.2667251Z ##[error]console/moduletools/catalogue/index.go:124:61: m.Enhances undefined (type *manifest.Manifest has no field or method Enhances)
+2026-12-03T18:40:19.2669296Z ##[error]console/moduletools/catalogue/selected_dependencies.go:15:58: declaration.Requires.Modules undefined (type []manifest.Requirement has no field or method Modules)
+2026-12-03T18:40:19.2671315Z ##[error]console/moduletools/catalogue/selected_dependencies.go:16:61: declaration.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)
+2026-12-03T18:40:19.2673394Z ##[error]console/moduletools/catalogue/selected_dependencies.go:16:87: declaration.RuntimeRequires undefined (type manifest.Manifest has no field or method RuntimeRequires)
+2026-12-03T18:40:19.2675753Z ##[error]console/moduletools/catalogue/selected_dependencies.go:17:59: declaration.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)
+2026-12-03T18:40:19.2677899Z ##[error]console/moduletools/catalogue/selected_dependencies.go:17:81: declaration.RuntimeRequires undefined (type manifest.Manifest has no field or method RuntimeRequires)
+2026-12-03T18:40:19.2679984Z ##[error]console/moduletools/catalogue/selected_dependencies.go:26:42: provider.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings) (compile)
+2026-12-03T18:40:19.2681490Z -: # github.com/gorazana/core/console/moduletools/catalogue [github.com/gorazana/core/console/moduletools/catalogue.test]
+2026-12-03T18:40:19.2682499Z ##[error]console/moduletools/catalogue/check_manifests_test.go:365:53: undefined: Manifest
+2026-12-03T18:40:19.2683716Z ##[error]console/moduletools/catalogue/command_test.go:220:46: undefined: Manifest
+2026-12-03T18:40:19.2685340Z ##[error]console/moduletools/catalogue/export_test.go:13:39: undefined: module.ModuleSnapshot
+2026-12-03T18:40:19.2686969Z ##[error]console/moduletools/catalogue/index.go:124:32: m.Requires.Modules undefined (type []manifest.Requirement has no field or method Modules)
+2026-12-03T18:40:19.2688842Z ##[error]console/moduletools/catalogue/index.go:124:61: m.Enhances undefined (type *manifest.Manifest has no field or method Enhances)
+2026-12-03T18:40:19.2690736Z ##[error]console/moduletools/catalogue/selected_dependencies.go:15:58: declaration.Requires.Modules undefined (type []manifest.Requirement has no field or method Modules)
+2026-12-03T18:40:19.2714574Z ##[error]console/moduletools/catalogue/selected_dependencies.go:16:61: declaration.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)
+2026-12-03T18:40:19.2719033Z ##[error]console/moduletools/catalogue/selected_dependencies.go:16:87: declaration.RuntimeRequires undefined (type manifest.Manifest has no field or method RuntimeRequires)
+2026-12-03T18:40:19.2723015Z ##[error]console/moduletools/catalogue/selected_dependencies.go:17:59: declaration.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)
+2026-12-03T18:40:19.2727230Z ##[error]console/moduletools/catalogue/selected_dependencies.go:17:81: declaration.RuntimeRequires undefined (type manifest.Manifest has no field or method RuntimeRequires)
+2026-12-03T18:40:19.2729264Z ##[error]console/moduletools/catalogue/selected_dependencies.go:17:81: too many errors (compile)
+2026-12-03T18:40:19.2730284Z -: # github.com/gorazana/core/console/moduletools/purge
+2026-12-03T18:40:19.2731091Z ##[error]console/moduletools/purge/purge.go:97:20: undefined: module.PurgeHandler
+2026-12-03T18:40:19.2732448Z ##[error]console/moduletools/purge/purge.go:150:38: undefined: module.PurgeHandler
+2026-12-03T18:40:19.2733656Z ##[error]console/moduletools/purge/purge.go:151:19: undefined: module.PurgeHandler
+2026-12-03T18:40:19.2735269Z ##[error]console/moduletools/purge/purge.go:170:19: undefined: module.ValidateKey
+2026-12-03T18:40:19.2736460Z ##[error]console/moduletools/purge/purge.go:174:14: undefined: module.Kernel
+2026-12-03T18:40:19.2737571Z ##[error]console/moduletools/purge/purge.go:176:14: undefined: module.Base
+2026-12-03T18:40:19.2738767Z ##[error]console/moduletools/purge/purge.go:386:38: undefined: module.PurgeHandler (compile)
+2026-12-03T18:40:19.2739967Z -: # github.com/gorazana/core/console/moduletools/purge [github.com/gorazana/core/console/moduletools/purge.test]
+2026-12-03T18:40:19.2740839Z ##[error]console/moduletools/purge/purge.go:97:20: undefined: module.PurgeHandler
+2026-12-03T18:40:19.2742008Z ##[error]console/moduletools/purge/purge.go:150:38: undefined: module.PurgeHandler
+2026-12-03T18:40:19.2743167Z ##[error]console/moduletools/purge/purge.go:151:19: undefined: module.PurgeHandler
+2026-12-03T18:40:19.2744687Z ##[error]console/moduletools/purge/purge.go:170:19: undefined: module.ValidateKey
+2026-12-03T18:40:19.2745927Z ##[error]console/moduletools/purge/purge.go:174:14: undefined: module.Kernel
+2026-12-03T18:40:19.2747015Z ##[error]console/moduletools/purge/purge.go:176:14: undefined: module.Base
+2026-12-03T18:40:19.2748131Z ##[error]console/moduletools/purge/purge.go:386:38: undefined: module.PurgeHandler
+2026-12-03T18:40:19.2749367Z ##[error]console/moduletools/purge/purge_test.go:174:91: undefined: module.PurgeHandler
+2026-12-03T18:40:19.2750556Z ##[error]console/moduletools/purge/purge_test.go:184:20: undefined: module.PurgeHandler
+2026-12-03T18:40:19.2751724Z ##[error]console/moduletools/purge/purge_test.go:225:22: undefined: module.PurgeHandler
+2026-12-03T18:40:19.2752859Z ##[error]console/moduletools/purge/purge_test.go:225:22: too many errors (compile)
+2026-12-03T18:40:19.2753736Z -: # github.com/gorazana/core/workspace/providers
+2026-12-03T18:40:19.2754750Z ##[error]workspace/providers/help.go:25:30: undefined: module.Help
+2026-12-03T18:40:19.2755950Z ##[error]workspace/providers/provider.go:40:9: undefined: module.TenantMigrations
+2026-12-03T18:40:19.2757147Z ##[error]workspace/providers/provider.go:40:41: undefined: module.WorkspaceMigrations
+2026-12-03T18:40:19.2758404Z ##[error]workspace/providers/provider.go:40:69: undefined: module.CoreTenantMigrations (compile)
+2026-12-03T18:40:19.2759522Z -: # github.com/gorazana/core/workspace/providers [github.com/gorazana/core/workspace/providers.test]
+2026-12-03T18:40:19.2760286Z ##[error]workspace/providers/help.go:25:30: undefined: module.Help
+2026-12-03T18:40:19.2761398Z ##[error]workspace/providers/provider.go:40:9: undefined: module.TenantMigrations
+2026-12-03T18:40:19.2762577Z ##[error]workspace/providers/provider.go:40:41: undefined: module.WorkspaceMigrations
+2026-12-03T18:40:19.2763813Z ##[error]workspace/providers/provider.go:40:69: undefined: module.CoreTenantMigrations (compile)
+2026-12-03T18:40:19.2802922Z ##[error]Process completed with exit code 1.
+2026-12-03T18:40:19.2940633Z Post job cleanup.
+2026-12-03T18:40:19.3905702Z [command]/usr/bin/git version
+2026-12-03T18:40:19.3956115Z git version 2.56.1
+2026-12-03T18:40:19.4004378Z Temporarily overriding HOME='/home/runner/work/_temp/514e4299-42ab-4495-9daa-cdaeca6aaae7' before making global git config changes
+2026-12-03T18:40:19.4005385Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-03T18:40:19.4011441Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/core/core
+2026-12-03T18:40:19.4058736Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-03T18:40:19.4098866Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-03T18:40:19.4393724Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-03T18:40:19.4435150Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-03T18:40:19.4745772Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-03T18:40:19.4793949Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-03T18:40:19.5269180Z Cleaning up orphan processes
+2026-12-03T18:40:19.5747168Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,10 @@
+--- FAIL: TestPortCatalogueChecksCompleteConstantSQL (0.00s)
+    --- FAIL: TestPortCatalogueChecksCompleteConstantSQL/second_statement (0.00s)
+        rules_catalogues_test.go:104: missing C-6; findings: []
+    --- FAIL: TestPortCatalogueChecksCompleteConstantSQL/foreign_join (0.00s)
+        rules_catalogues_test.go:104: missing C-6; findings: []
+    --- FAIL: TestPortCatalogueChecksCompleteConstantSQL/foreign_comma_table (0.00s)
+        rules_catalogues_test.go:104: missing C-6; findings: []
+FAIL
+FAIL	github.com/gorazana/core/testing/archtest	0.004s
+FAIL

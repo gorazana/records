@@ -1,0 +1,15 @@
+# github.com/gorazana/core/console/moduletools/catalogue
+console/moduletools/catalogue/retired.go:25:41: undefined: module.RetiredModule
+console/moduletools/catalogue/check_source.go:96:39: entry.Manifest.Icons undefined (type *manifest.Manifest has no field or method Icons)
+console/moduletools/catalogue/command.go:234:20: undefined: module.ValidateKey
+console/moduletools/catalogue/command.go:245:20: undefined: module.ValidateGroup
+console/moduletools/catalogue/command.go:250:20: undefined: module.ValidateGroup
+console/moduletools/catalogue/command.go:258:20: undefined: module.ValidateKey
+console/moduletools/catalogue/command.go:337:53: entry.Manifest.Area undefined (type *manifest.Manifest has no field or method Area)
+console/moduletools/catalogue/command.go:338:57: entry.Manifest.Requires.Modules undefined (type []manifest.Requirement has no field or method Modules)
+console/moduletools/catalogue/command.go:348:53: entry.Manifest.Area undefined (type *manifest.Manifest has no field or method Area)
+console/moduletools/catalogue/index.go:122:23: m.DefaultGroup undefined (type *manifest.Manifest has no field or method DefaultGroup)
+console/moduletools/catalogue/index.go:122:23: too many errors
+FAIL	github.com/gorazana/core/console/moduletools/catalogue [build failed]
+FAIL	github.com/gorazana/core/console/moduletools/setup [build failed]
+FAIL

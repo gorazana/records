@@ -1,0 +1,8 @@
+--- FAIL: TestLockObservedPreservesCapturedEmptyAndOrderedFacts (0.00s)
+    --- FAIL: TestLockObservedPreservesCapturedEmptyAndOrderedFacts/{"names":[],"migrations":{"landlord":[],"tenant":[]}} (0.00s)
+        lock_observed_test.go:23: lock.modules["local_notes"].observed is an unknown field
+    --- FAIL: TestLockObservedPreservesCapturedEmptyAndOrderedFacts/{"names":["notes.run","shared.legacy"],"migrations":{"landlord":["second","first"],"tenant":["parent","child"]}} (0.00s)
+        lock_observed_test.go:23: lock.modules["local_notes"].observed is an unknown field
+FAIL
+FAIL	command-line-arguments	0.004s
+FAIL

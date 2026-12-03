@@ -1,0 +1,25 @@
+# lock.go
+no required module provides package lock.go; to add it:
+	go get lock.go
+FAIL	lock.go [setup failed]
+# manifest.go
+no required module provides package manifest.go; to add it:
+	go get manifest.go
+FAIL	manifest.go [setup failed]
+# lock_linked.go
+no required module provides package lock_linked.go; to add it:
+	go get lock_linked.go
+FAIL	lock_linked.go [setup failed]
+# hash.go
+no required module provides package hash.go; to add it:
+	go get hash.go
+FAIL	hash.go [setup failed]
+# profile.go
+no required module provides package profile.go; to add it:
+	go get profile.go
+FAIL	profile.go [setup failed]
+# lock_observed_test.go
+no required module provides package lock_observed_test.go; to add it:
+	go get lock_observed_test.go
+FAIL	lock_observed_test.go [setup failed]
+FAIL

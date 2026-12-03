@@ -1,0 +1,9 @@
+{"Time":"2026-12-03T17:52:23.420883841Z","Action":"start","Package":"github.com/gorazana/core/internal/modulelayout"}
+{"Time":"2026-12-03T17:52:23.422753545Z","Action":"run","Package":"github.com/gorazana/core/internal/modulelayout","Test":"TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey"}
+{"Time":"2026-12-03T17:52:23.422773605Z","Action":"output","Package":"github.com/gorazana/core/internal/modulelayout","Test":"TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey","Output":"=== RUN   TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey\n"}
+{"Time":"2026-12-03T17:52:23.422874708Z","Action":"output","Package":"github.com/gorazana/core/internal/modulelayout","Test":"TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey","Output":"    directories_test.go:87: flat linked source was not discovered at its leaf: map[string]string{}, \u003cnil\u003e\n"}
+{"Time":"2026-12-03T17:52:23.42290889Z","Action":"output","Package":"github.com/gorazana/core/internal/modulelayout","Test":"TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey","Output":"--- FAIL: TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey (0.00s)\n"}
+{"Time":"2026-12-03T17:52:23.42291544Z","Action":"fail","Package":"github.com/gorazana/core/internal/modulelayout","Test":"TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey","Elapsed":0}
+{"Time":"2026-12-03T17:52:23.4229218Z","Action":"output","Package":"github.com/gorazana/core/internal/modulelayout","Output":"FAIL\n"}
+{"Time":"2026-12-03T17:52:23.423234303Z","Action":"output","Package":"github.com/gorazana/core/internal/modulelayout","Output":"FAIL\tgithub.com/gorazana/core/internal/modulelayout\t0.002s\n"}
+{"Time":"2026-12-03T17:52:23.423248345Z","Action":"fail","Package":"github.com/gorazana/core/internal/modulelayout","Elapsed":0.002}

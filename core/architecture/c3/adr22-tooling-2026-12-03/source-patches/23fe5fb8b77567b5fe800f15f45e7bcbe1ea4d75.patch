@@ -1,0 +1,703 @@
+From 23fe5fb8b77567b5fe800f15f45e7bcbe1ea4d75 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Thu, 3 Dec 2026 18:33:28 +0000
+Subject: [PATCH] Persist optional observed facts and render retained storage
+ inputs
+
+---
+ console/moduletools/catalogue/lock.go         |  55 ++++++---
+ .../catalogue/lock_observed_test.go           |  80 +++++++++++++
+ console/moduletools/catalogue/manifest.go     |   5 +
+ console/moduletools/catalogue/retained.go     |  96 ++++++++++++++++
+ .../moduletools/catalogue/retained_test.go    |  68 +++++++++++
+ console/moduletools/catalogue/retired.go      | 107 +-----------------
+ console/moduletools/catalogue/retired_test.go |  82 +++++++-------
+ 7 files changed, 332 insertions(+), 161 deletions(-)
+ create mode 100644 console/moduletools/catalogue/lock_observed_test.go
+ create mode 100644 console/moduletools/catalogue/retained.go
+ create mode 100644 console/moduletools/catalogue/retained_test.go
+
+diff --git a/console/moduletools/catalogue/lock.go b/console/moduletools/catalogue/lock.go
+index 3f87f27..d11cbf6 100644
+--- a/console/moduletools/catalogue/lock.go
++++ b/console/moduletools/catalogue/lock.go
+@@ -111,6 +111,16 @@ type LockedModule struct {
+ 	// the ref asked for and the commit it resolved to. Absent for a module
+ 	// copied from a local folder or this repository's catalogue/.
+ 	Source LockSource `json:"source,omitzero"`
++	// Observed records one successful boot under the application's selection.
++	// Nil means no capture yet; an empty observation has explicit empty lists.
++	Observed *ObservedModule `json:"observed,omitempty"`
++}
++
++// ObservedModule records contributed names and migration signatures. Tables
++// remain owned by the installed manifest's storage declaration.
++type ObservedModule struct {
++	Names      []string    `json:"names"`
++	Migrations ScopedNames `json:"migrations"`
+ }
+ 
+ // ScopedNames is the retained lock-file wire shape. It is not a package manifest
+@@ -263,6 +273,14 @@ func (lock Lock) validateValues() error {
+ 				return fmt.Errorf("%s.files[%q] must be sha256: followed by 64 lowercase hexadecimal digits", location, name)
+ 			}
+ 		}
++		if item.Observed != nil {
++			if err := validateNamedLists(location+".observed",
++				namedList{"names", item.Observed.Names},
++				namedList{"migrations.landlord", item.Observed.Migrations.Landlord},
++				namedList{"migrations.tenant", item.Observed.Migrations.Tenant}); err != nil {
++				return err
++			}
++		}
+ 	}
+ 	retiredTables := map[string]string{}
+ 	for _, key := range slices.Sorted(maps.Keys(lock.Retired)) {
+@@ -280,21 +298,12 @@ func (lock Lock) validateValues() error {
+ 		if !validLockDate(item.RemovedAt) {
+ 			return fmt.Errorf("%s.removedAt must be a calendar date in YYYY-MM-DD form", location)
+ 		}
+-		for _, list := range []namedList{
+-			{"tables.landlord", item.Tables.Landlord}, {"tables.tenant", item.Tables.Tenant},
+-			{"migrations.landlord", item.Migrations.Landlord}, {"migrations.tenant", item.Migrations.Tenant},
+-			{"names", item.Names},
+-		} {
+-			seen := map[string]bool{}
+-			for _, name := range list.values {
+-				if seen[name] {
+-					return fmt.Errorf("%s.%s repeats %q", location, list.name, name)
+-				}
+-				if name == "" || strings.TrimSpace(name) != name || strings.IndexFunc(name, unicode.IsControl) >= 0 {
+-					return fmt.Errorf("%s.%s has an empty or padded name %q", location, list.name, name)
+-				}
+-				seen[name] = true
+-			}
++		if err := validateNamedLists(location,
++			namedList{"tables.landlord", item.Tables.Landlord}, namedList{"tables.tenant", item.Tables.Tenant},
++			namedList{"migrations.landlord", item.Migrations.Landlord}, namedList{"migrations.tenant", item.Migrations.Tenant},
++			namedList{"names", item.Names},
++		); err != nil {
++			return err
+ 		}
+ 		// A table is retained in exactly one realm, by exactly one module.
+ 		for _, table := range append(slices.Clone(item.Tables.Landlord), item.Tables.Tenant...) {
+@@ -345,6 +354,22 @@ func (lock Lock) validateValues() error {
+ 	return nil
+ }
+ 
++func validateNamedLists(location string, lists ...namedList) error {
++	for _, list := range lists {
++		seen := map[string]bool{}
++		for _, name := range list.values {
++			if seen[name] {
++				return fmt.Errorf("%s.%s repeats %q", location, list.name, name)
++			}
++			if name == "" || strings.TrimSpace(name) != name || strings.IndexFunc(name, unicode.IsControl) >= 0 {
++				return fmt.Errorf("%s.%s has an empty or padded name %q", location, list.name, name)
++			}
++			seen[name] = true
++		}
++	}
++	return nil
++}
++
+ func validLockDate(value string) bool {
+ 	if !lockDatePattern.MatchString(value) {
+ 		return false
+diff --git a/console/moduletools/catalogue/lock_observed_test.go b/console/moduletools/catalogue/lock_observed_test.go
+new file mode 100644
+index 0000000..da3fe22
+--- /dev/null
++++ b/console/moduletools/catalogue/lock_observed_test.go
+@@ -0,0 +1,80 @@
++package catalogue
++
++import (
++	"bytes"
++	"encoding/json"
++	"reflect"
++	"strings"
++	"testing"
++)
++
++func observedLockJSON(observed string) string {
++	return `{"schema":1,"source":{"url":"https://example.test/core.git","ref":"v0.8.0"},"modulePath":"example.test/app","modules":{"alpha":{"origin":"local"},"local_notes":{"origin":"local","observed":` + observed + `}},"retired":{}}`
++}
++
++func TestLockObservedPreservesCapturedEmptyAndOrderedFacts(t *testing.T) {
++	for _, observed := range []string{
++		`{"names":[],"migrations":{"landlord":[],"tenant":[]}}`,
++		`{"names":["notes.run","shared.legacy"],"migrations":{"landlord":["second","first"],"tenant":["parent","child"]}}`,
++	} {
++		t.Run(observed, func(t *testing.T) {
++			lock, err := DecodeLock(strings.NewReader(observedLockJSON(observed)))
++			if err != nil {
++				t.Fatal(err)
++			}
++			if lock.Schema != 1 {
++				t.Fatal("optional capture changed the persisted lock version")
++			}
++			encoded, err := json.Marshal(lock)
++			if err != nil {
++				t.Fatal(err)
++			}
++			var document struct {
++				Modules map[string]map[string]json.RawMessage `json:"modules"`
++			}
++			if err := json.Unmarshal(encoded, &document); err != nil {
++				t.Fatal(err)
++			}
++			if !bytes.Equal(document.Modules["local_notes"]["observed"], []byte(observed)) {
++				t.Fatalf("capture changed during round-trip: %s", document.Modules["local_notes"]["observed"])
++			}
++			if _, invented := document.Modules["alpha"]["observed"]; invented {
++				t.Fatal("an uncaptured legacy entry gained an observation")
++			}
++			again, err := DecodeLock(bytes.NewReader(encoded))
++			if err != nil || !reflect.DeepEqual(again, lock) {
++				t.Fatalf("captured lock did not round-trip: %#v, %v", again, err)
++			}
++		})
++	}
++}
++
++func TestLockObservedRejectsAmbiguousOrInvalidFacts(t *testing.T) {
++	for name, observed := range map[string]string{
++		"null":                 `null`,
++		"empty object":         `{}`,
++		"unknown":              `{"names":[],"migrations":{"landlord":[],"tenant":[]},"tables":[]}`,
++		"case variant":         `{"Names":[],"migrations":{"landlord":[],"tenant":[]}}`,
++		"repeated":             `{"names":[],"names":[],"migrations":{"landlord":[],"tenant":[]}}`,
++		"null names":           `{"names":null,"migrations":{"landlord":[],"tenant":[]}}`,
++		"missing names":        `{"migrations":{"landlord":[],"tenant":[]}}`,
++		"null migrations":      `{"names":[],"migrations":null}`,
++		"missing realm":        `{"names":[],"migrations":{"landlord":[]}}`,
++		"renamed realm":        `{"names":[],"migrations":{"installation":[],"scoped":[]}}`,
++		"null realm":           `{"names":[],"migrations":{"landlord":[],"tenant":null}}`,
++		"repeated realm":       `{"names":[],"migrations":{"landlord":[],"tenant":[],"tenant":[]}}`,
++		"duplicate names":      `{"names":["notes.run","notes.run"],"migrations":{"landlord":[],"tenant":[]}}`,
++		"duplicate migrations": `{"names":[],"migrations":{"landlord":["same","same"],"tenant":[]}}`,
++		"blank name":           `{"names":[""],"migrations":{"landlord":[],"tenant":[]}}`,
++		"padded name":          `{"names":[" notes.run"],"migrations":{"landlord":[],"tenant":[]}}`,
++		"control name":         `{"names":["notes.\u0085run"],"migrations":{"landlord":[],"tenant":[]}}`,
++		"padded migration":     `{"names":[],"migrations":{"landlord":[],"tenant":["first "]}}`,
++		"non-string migration": `{"names":[],"migrations":{"landlord":[],"tenant":[1]}}`,
++	} {
++		t.Run(name, func(t *testing.T) {
++			if _, err := DecodeLock(strings.NewReader(observedLockJSON(observed))); err == nil {
++				t.Fatal("invalid observation authorized a lock entry")
++			}
++		})
++	}
++}
+diff --git a/console/moduletools/catalogue/manifest.go b/console/moduletools/catalogue/manifest.go
+index 5b853ef..4ecd4a5 100644
+--- a/console/moduletools/catalogue/manifest.go
++++ b/console/moduletools/catalogue/manifest.go
+@@ -11,6 +11,11 @@ import (
+ // These helpers validate the independent lock, profile and index formats.
+ // Package declarations are decoded only by module/manifest.Decode.
+ func validateJSONValue(decoder *json.Decoder, typ reflect.Type, path string, allowEmptyString bool) error {
++	// Optional pointer fields distinguish absent evidence from a captured
++	// empty record. A present field must still satisfy its non-null shape.
++	for typ.Kind() == reflect.Pointer {
++		typ = typ.Elem()
++	}
+ 	token, err := decoder.Token()
+ 	if err != nil {
+ 		return fmt.Errorf("%s: %w", path, err)
+diff --git a/console/moduletools/catalogue/retained.go b/console/moduletools/catalogue/retained.go
+new file mode 100644
+index 0000000..8ca18f8
+--- /dev/null
++++ b/console/moduletools/catalogue/retained.go
+@@ -0,0 +1,96 @@
++package catalogue
++
++import (
++	"bytes"
++	"fmt"
++	"go/format"
++	"maps"
++	"slices"
++	"strconv"
++
++	"github.com/gorazana/core/database"
++)
++
++// RetiredSourcePath is the generated composition file that supplies the lock's
++// retained and purged storage to Core through providers.Inputs.
++const RetiredSourcePath = "bootstrap/retired.go"
++
++// Retained converts the lock's retained and purged storage to runtime inputs in
++// module-key order. Table and migration order is preserved, and returned slices
++// are independent of the lock. Names remain in the lock for purge tooling.
++func Retained(lock Lock) []database.Retained {
++	names := func(in []string) []string {
++		if len(in) == 0 {
++			return nil
++		}
++		return slices.Clone(in)
++	}
++	keys := map[string]bool{}
++	for key := range lock.Retired {
++		keys[key] = true
++	}
++	for key := range lock.Purged {
++		keys[key] = true
++	}
++	var out []database.Retained
++	for _, key := range slices.Sorted(maps.Keys(keys)) {
++		if item, ok := lock.Retired[key]; ok {
++			out = append(out, database.Retained{
++				Module: key, Installation: names(item.Tables.Landlord), Scoped: names(item.Tables.Tenant),
++				ScopedMigrations: names(item.Migrations.Tenant),
++			})
++		}
++		if item, ok := lock.Purged[key]; ok {
++			out = append(out, database.Retained{Module: key, Scoped: names(item.Tables), Purged: true})
++		}
++	}
++	return out
++}
++
++// RenderRetired returns the exact gofmt-formatted bootstrap/retired.go for a
++// lock. The file is deterministic, so tooling and tests compare bytes. It can
++// also be written by hand: it holds nothing the lock does not record.
++func RenderRetired(lock Lock) ([]byte, error) {
++	if err := lock.Validate(); err != nil {
++		return nil, err
++	}
++	var b bytes.Buffer
++	b.WriteString("// Code generated from the \"retired\" and \"purged\" entries of modules.lock.json. DO NOT EDIT.\n\n")
++	b.WriteString("package bootstrap\n\n")
++	b.WriteString("import \"github.com/gorazana/core/database\"\n\n")
++	b.WriteString("// Retained describes data kept from removed modules and older installed versions.\n")
++	b.WriteString("// Core contributes these records; construction opens no connection or table.\n")
++	retained := Retained(lock)
++	if len(retained) == 0 {
++		b.WriteString("func Retained() []database.Retained { return nil }\n")
++	} else {
++		b.WriteString("func Retained() []database.Retained {\nreturn []database.Retained{\n")
++		for _, item := range retained {
++			fmt.Fprintf(&b, "{\nModule: %s,\n", strconv.Quote(item.Module))
++			fmt.Fprintf(&b, "Installation: %s,\nScoped: %s,\n", retainedNamesLiteral(item.Installation), retainedNamesLiteral(item.Scoped))
++			fmt.Fprintf(&b, "ScopedMigrations: %s,\n", retainedNamesLiteral(item.ScopedMigrations))
++			if item.Purged {
++				b.WriteString("Purged: true,\n")
++			}
++			b.WriteString("},\n")
++		}
++		b.WriteString("}\n}\n")
++	}
++	return format.Source(b.Bytes())
++}
++
++func retainedNamesLiteral(names []string) string {
++	if len(names) == 0 {
++		return "nil"
++	}
++	var out bytes.Buffer
++	out.WriteString("[]string{")
++	for i, name := range names {
++		if i > 0 {
++			out.WriteString(", ")
++		}
++		out.WriteString(strconv.Quote(name))
++	}
++	out.WriteString("}")
++	return out.String()
++}
+diff --git a/console/moduletools/catalogue/retained_test.go b/console/moduletools/catalogue/retained_test.go
+new file mode 100644
+index 0000000..e6e848a
+--- /dev/null
++++ b/console/moduletools/catalogue/retained_test.go
+@@ -0,0 +1,68 @@
++package catalogue
++
++import (
++	"bytes"
++	"os"
++	"reflect"
++	"strings"
++	"testing"
++
++	"github.com/gorazana/core/database"
++)
++
++func retainedFixture() Lock {
++	return Lock{Schema: 1, Source: LockSource{URL: "https://example.test/core.git", Ref: "v0.8.0"}, ModulePath: "example.test/app",
++		Modules: map[string]LockedModule{}, Retired: map[string]RetiredModule{
++			"notes": {RemovedAt: "2026-12-03", Tables: ScopedNames{Landlord: []string{"notes_meta"}, Tenant: []string{"notes_parent", "notes_child"}},
++				Migrations: ScopedNames{Landlord: []string{"installation_history"}, Tenant: []string{"parent_history", "child_history"}}, Names: []string{"notes.run"}},
++		}, Purged: map[string]PurgedModule{"notes": {PurgedAt: "2026-11-01", Tables: []string{"notes_previous"}}}}
++}
++
++func TestRetainedUsesActualRuntimeStorageShape(t *testing.T) {
++	lock := retainedFixture()
++	want := []database.Retained{
++		{Module: "notes", Installation: []string{"notes_meta"}, Scoped: []string{"notes_parent", "notes_child"}, ScopedMigrations: []string{"parent_history", "child_history"}},
++		{Module: "notes", Scoped: []string{"notes_previous"}, Purged: true},
++	}
++	if got := Retained(lock); !reflect.DeepEqual(got, want) {
++		t.Fatalf("runtime retained records = %#v; want %#v", got, want)
++	}
++	source, err := RenderRetired(lock)
++	if err != nil {
++		t.Fatal(err)
++	}
++	for _, exact := range []string{`"github.com/gorazana/core/database"`, "func Retained() []database.Retained", `[]string{"notes_parent", "notes_child"}`, `[]string{"parent_history", "child_history"}`, "Purged:           true"} {
++		if !bytes.Contains(source, []byte(exact)) {
++			t.Errorf("runtime source lacks %q:\n%s", exact, source)
++		}
++	}
++	for _, obsolete := range []string{"core/module", "RetiredModule", "RetiredNames", "PurgedTables", "notes.run", "installation_history"} {
++		if bytes.Contains(source, []byte(obsolete)) {
++			t.Errorf("runtime source copied %q outside the retained storage contract", obsolete)
++		}
++	}
++	got := Retained(lock)
++	got[1].Scoped[0] = "changed"
++	if lock.Purged["notes"].Tables[0] != "notes_previous" {
++		t.Fatal("purged runtime data aliases the persisted record")
++	}
++	if !strings.Contains(string(source), "Module:") {
++		t.Fatal("retained owners were lost")
++	}
++}
++
++func TestEmptyRetainedRenderingMatchesTheShippedBootstrap(t *testing.T) {
++	lock := retainedFixture()
++	lock.Retired, lock.Purged = map[string]RetiredModule{}, nil
++	got, err := RenderRetired(lock)
++	if err != nil {
++		t.Fatal(err)
++	}
++	want, err := os.ReadFile("../../../stubs/bootstrap/retired.go.stub")
++	if err != nil {
++		t.Fatal(err)
++	}
++	if !bytes.Equal(got, want) {
++		t.Fatalf("empty generated source and initial bootstrap disagree:\n%s", got)
++	}
++}
+diff --git a/console/moduletools/catalogue/retired.go b/console/moduletools/catalogue/retired.go
+index 3d0a88b..e00147e 100644
+--- a/console/moduletools/catalogue/retired.go
++++ b/console/moduletools/catalogue/retired.go
+@@ -5,112 +5,11 @@ import (
+ 	"encoding/json"
+ 	"errors"
+ 	"fmt"
+-	"go/format"
+-	"maps"
+ 	"os"
+ 	"path/filepath"
+ 	"slices"
+-	"strconv"
+-
+-	"github.com/gorazana/core/module"
+ )
+ 
+-// RetiredSourcePath is the generated composition file that registers the
+-// lock's retired entries with core/module at boot.
+-const RetiredSourcePath = "bootstrap/retired.go"
+-
+-// RetiredModules converts the lock's retired entries to registry records in
+-// key order. The lock stays the reviewed record; the registry is its
+-// compiled copy, so a built binary needs no source tree.
+-func RetiredModules(lock Lock) []module.RetiredModule {
+-	// An empty list is nil, as the rendered source writes it and as the
+-	// registry returns it: the three must compare equal.
+-	names := func(in []string) []string {
+-		if len(in) == 0 {
+-			return nil
+-		}
+-		return slices.Clone(in)
+-	}
+-	out := make([]module.RetiredModule, 0, len(lock.Retired))
+-	for _, key := range slices.Sorted(maps.Keys(lock.Retired)) {
+-		item := lock.Retired[key]
+-		out = append(out, module.RetiredModule{
+-			Key:        key,
+-			Tables:     module.RetiredNames{Landlord: names(item.Tables.Landlord), Tenant: names(item.Tables.Tenant)},
+-			Migrations: module.RetiredNames{Landlord: names(item.Migrations.Landlord), Tenant: names(item.Migrations.Tenant)},
+-			Names:      names(item.Names),
+-			Leftover:   item.Leftover,
+-		})
+-	}
+-	return out
+-}
+-
+-// PurgedTables lists the lock's purged tenant tables in key order.
+-func PurgedTables(lock Lock) []string {
+-	var out []string
+-	for _, key := range slices.Sorted(maps.Keys(lock.Purged)) {
+-		out = append(out, lock.Purged[key].Tables...)
+-	}
+-	return out
+-}
+-
+-// RenderRetired returns the exact gofmt-formatted bootstrap/retired.go for a
+-// lock. The file is deterministic, so tooling and tests compare bytes. It can
+-// also be written by hand: it holds nothing the lock does not record.
+-func RenderRetired(lock Lock) ([]byte, error) {
+-	if err := lock.Validate(); err != nil {
+-		return nil, err
+-	}
+-	var b bytes.Buffer
+-	b.WriteString("// Code generated from the \"retired\" entry of modules.lock.json. DO NOT EDIT.\n")
+-	b.WriteString("// Regenerate it whenever that entry changes (module:remove and module:purge do).\n\n")
+-	b.WriteString("package bootstrap\n\n")
+-	fmt.Fprintf(&b, "import %s\n\n", strconv.Quote(lock.ModulePath+"/core/module"))
+-	b.WriteString("// RetiredModules lists removed modules whose tables are still retained. The\n")
+-	b.WriteString("// tenant store accepts and carries those tables until module:purge drops\n")
+-	b.WriteString("// them; nothing here creates or migrates a table.\n")
+-	b.WriteString("func RetiredModules() []module.RetiredModule {\n")
+-	retired := RetiredModules(lock)
+-	list := func(names []string) string {
+-		if len(names) == 0 {
+-			return "nil"
+-		}
+-		var out bytes.Buffer
+-		out.WriteString("[]string{")
+-		for i, name := range names {
+-			if i > 0 {
+-				out.WriteString(", ")
+-			}
+-			out.WriteString(strconv.Quote(name))
+-		}
+-		out.WriteString("}")
+-		return out.String()
+-	}
+-	if len(retired) == 0 {
+-		b.WriteString("return nil\n}\n")
+-	} else {
+-		b.WriteString("return []module.RetiredModule{\n")
+-		for _, item := range retired {
+-			fmt.Fprintf(&b, "{\nKey: %s,\n", strconv.Quote(item.Key))
+-			fmt.Fprintf(&b, "Tables: module.RetiredNames{Landlord: %s, Tenant: %s},\n", list(item.Tables.Landlord), list(item.Tables.Tenant))
+-			fmt.Fprintf(&b, "Migrations: module.RetiredNames{Landlord: %s, Tenant: %s},\n", list(item.Migrations.Landlord), list(item.Migrations.Tenant))
+-			if len(item.Names) > 0 {
+-				fmt.Fprintf(&b, "Names: %s,\n", list(item.Names))
+-			}
+-			if item.Leftover {
+-				b.WriteString("Leftover: true,\n")
+-			}
+-			b.WriteString("},\n")
+-		}
+-		b.WriteString("}\n}\n")
+-	}
+-	b.WriteString("\n// PurgedTables lists tenant tables module:purge removed. A backup taken\n")
+-	b.WriteString("// before the purge still lists them; restore accepts it and skips them.\n")
+-	b.WriteString("func PurgedTables() []string {\n")
+-	fmt.Fprintf(&b, "return %s\n}\n", list(PurgedTables(lock)))
+-	return format.Source(b.Bytes())
+-}
+-
+ // CheckRetiredSource compares bootstrap/retired.go with the lock without
+ // executing it. A missing file is a problem only when the lock retains data:
+ // a product created before the registry existed has nothing to register.
+@@ -121,16 +20,16 @@ func CheckRetiredSource(root string, lock Lock) error {
+ 	}
+ 	got, err := os.ReadFile(filepath.Join(root, filepath.FromSlash(RetiredSourcePath)))
+ 	if errors.Is(err, os.ErrNotExist) {
+-		if len(lock.Retired) == 0 {
++		if len(lock.Retired)+len(lock.Purged) == 0 {
+ 			return nil
+ 		}
+-		return fmt.Errorf("%s is missing although modules.lock.json retains %d retired module(s)", RetiredSourcePath, len(lock.Retired))
++		return fmt.Errorf("%s is missing although modules.lock.json records %d retained or purged module(s)", RetiredSourcePath, len(lock.Retired)+len(lock.Purged))
+ 	}
+ 	if err != nil {
+ 		return fmt.Errorf("read %s: %w", RetiredSourcePath, err)
+ 	}
+ 	if !bytes.Equal(got, want) {
+-		return fmt.Errorf("%s differs from the retired entry of modules.lock.json; regenerate it", RetiredSourcePath)
++		return fmt.Errorf("%s differs from the retired and purged entries of modules.lock.json; regenerate it", RetiredSourcePath)
+ 	}
+ 	return nil
+ }
+diff --git a/console/moduletools/catalogue/retired_test.go b/console/moduletools/catalogue/retired_test.go
+index cd59523..2a75d81 100644
+--- a/console/moduletools/catalogue/retired_test.go
++++ b/console/moduletools/catalogue/retired_test.go
+@@ -5,12 +5,9 @@ import (
+ 	"encoding/json"
+ 	"os"
+ 	"path/filepath"
+-	"reflect"
+ 	"slices"
+ 	"strings"
+ 	"testing"
+-
+-	"github.com/gorazana/core/module"
+ )
+ 
+ func retiredLock() Lock {
+@@ -39,12 +36,12 @@ func TestRenderRetiredIsDeterministicAndKeepsTableOrder(t *testing.T) {
+ 	}
+ 	source := string(first)
+ 	for _, want := range []string{
+-		`import "product/core/module"`,
+-		`Key:        "alpha"`,
+-		`Tables:     module.RetiredNames{Landlord: []string{"alpha_runs"}, Tenant: nil}`,
++		`import "github.com/gorazana/core/database"`,
++		`Module:           "alpha"`,
++		`Installation:     []string{"alpha_runs"}`,
+ 		// Parents stay before children: purge drops in reverse.
+-		`Tenant: []string{"zeta_parents", "zeta_children"}`,
+-		`Migrations: module.RetiredNames{Landlord: nil, Tenant: []string{"20270101000000_create_zeta_tables"}}`,
++		`Scoped:           []string{"zeta_parents", "zeta_children"}`,
++		`ScopedMigrations: []string{"20270101000000_create_zeta_tables"}`,
+ 	} {
+ 		if !strings.Contains(source, want) {
+ 			t.Errorf("rendered source lacks %q:\n%s", want, source)
+@@ -53,8 +50,8 @@ func TestRenderRetiredIsDeterministicAndKeepsTableOrder(t *testing.T) {
+ 	if strings.Index(source, `"alpha"`) > strings.Index(source, `"zeta"`) {
+ 		t.Error("retired modules are not rendered in key order")
+ 	}
+-	retired := RetiredModules(retiredLock())
+-	if len(retired) != 2 || retired[0].Key != "alpha" || retired[1].Tables.Tenant[1] != "zeta_children" {
++	retired := Retained(retiredLock())
++	if len(retired) != 2 || retired[0].Module != "alpha" || retired[1].Scoped[1] != "zeta_children" {
+ 		t.Fatalf("retired modules = %+v", retired)
+ 	}
+ }
+@@ -66,7 +63,7 @@ func TestRenderRetiredForAnEmptyLockReturnsNil(t *testing.T) {
+ 	if err != nil {
+ 		t.Fatal(err)
+ 	}
+-	if !strings.Contains(string(source), "return nil") || strings.Contains(string(source), "RetiredNames{") {
++	if !strings.Contains(string(source), "return nil") || strings.Contains(string(source), "[]database.Retained{") {
+ 		t.Fatalf("empty lock rendered:\n%s", source)
+ 	}
+ }
+@@ -90,6 +87,11 @@ func TestCheckRetiredSource(t *testing.T) {
+ 	if err := CheckRetiredSource(root, lock); err == nil || !strings.Contains(err.Error(), "is missing") {
+ 		t.Fatalf("missing file error = %v", err)
+ 	}
++	purgedOnly := empty
++	purgedOnly.Purged = map[string]PurgedModule{"old_notes": {PurgedAt: "2026-12-03", Tables: []string{"old_notes_rows"}}}
++	if err := CheckRetiredSource(root, purgedOnly); err == nil || !strings.Contains(err.Error(), "is missing") {
++		t.Fatalf("purged backup exclusions lost their required runtime input: %v", err)
++	}
+ 	if err := os.Mkdir(filepath.Join(root, "bootstrap"), 0o755); err != nil {
+ 		t.Fatal(err)
+ 	}
+@@ -98,7 +100,7 @@ func TestCheckRetiredSource(t *testing.T) {
+ 	if err := os.WriteFile(file, stale, 0o644); err != nil {
+ 		t.Fatal(err)
+ 	}
+-	if err := CheckRetiredSource(root, lock); err == nil || !strings.Contains(err.Error(), "differs from the retired entry") {
++	if err := CheckRetiredSource(root, lock); err == nil || !strings.Contains(err.Error(), "differs from the retired and purged entries") {
+ 		t.Fatalf("stale file error = %v", err)
+ 	}
+ 	current, _ := RenderRetired(lock)
+@@ -170,7 +172,7 @@ func TestRemoveRetiredUpdatesTheLockAndTheRegistryTogether(t *testing.T) {
+ 		t.Fatalf("purged record = %+v", lock.Purged)
+ 	}
+ 	source, err := os.ReadFile(filepath.Join(root, "bootstrap", "retired.go"))
+-	if err != nil || !strings.Contains(string(source), `return []string{"zeta_parents", "zeta_children"}`) {
++	if err != nil || !strings.Contains(string(source), `Scoped:           []string{"zeta_parents", "zeta_children"}`) {
+ 		t.Fatalf("the registry file does not list the purged tables: %v\n%s", err, source)
+ 	}
+ 	// The other record and the registry file follow the lock exactly.
+@@ -248,23 +250,19 @@ func TestRemoveRetiredRestoresTheLockWhenTheRegistryCannotBeWritten(t *testing.T
+ 	}
+ }
+ 
+-// Review F3: the lock writes an empty list as [], the rendered source as nil
+-// and the registry returns nil. All three must compare equal, or the
+-// bootstrap parity test fails for a correctly generated file.
+-func TestRetiredModulesNormaliseEmptyLists(t *testing.T) {
++// Empty runtime slices are nil, as generated source expresses them. Lock
++// lists remain explicit arrays so absent capture is never inferred from them.
++func TestRetainedNormalisesEmptyListsAndOwnsItsSlices(t *testing.T) {
+ 	lock := retiredLock()
+-	retired := RetiredModules(lock)
+-	if retired[0].Key != "alpha" || retired[0].Tables.Tenant != nil || retired[0].Migrations.Tenant != nil || retired[1].Tables.Landlord != nil {
+-		t.Fatalf("empty lists were not normalised to nil: %+v", retired)
++	retained := Retained(lock)
++	if retained[0].Module != "alpha" || retained[0].Scoped != nil || retained[0].ScopedMigrations != nil || retained[1].Installation != nil {
++		t.Fatalf("empty lists were not normalised to nil: %+v", retained)
+ 	}
+-	registry := module.New("core")
+-	registry.RetiredTables(retired...)
+-	registered, err := registry.RetiredModuleList()
+-	if err != nil {
+-		t.Fatal(err)
+-	}
+-	if !reflect.DeepEqual(registered, retired) {
+-		t.Fatalf("registry returns %+v, the lock converts to %+v", registered, retired)
++	retained[0].Installation[0] = "mutated"
++	retained[1].Scoped[0] = "mutated"
++	retained[1].ScopedMigrations[0] = "mutated"
++	if lock.Retired["alpha"].Tables.Landlord[0] != "alpha_runs" || lock.Retired["zeta"].Tables.Tenant[0] != "zeta_parents" || lock.Retired["zeta"].Migrations.Tenant[0] != "20270101000000_create_zeta_tables" {
++		t.Fatal("runtime inputs alias the persisted lock")
+ 	}
+ }
+ 
+@@ -274,7 +272,7 @@ func TestLockPurgedRecordIsValidated(t *testing.T) {
+ 	if err := lock.Validate(); err != nil {
+ 		t.Fatal(err)
+ 	}
+-	if got := PurgedTables(lock); !slices.Equal(got, []string{"ledger_accounts"}) {
++	if got := Retained(lock); got[1].Module != "ledger" || !got[1].Purged || !slices.Equal(got[1].Scoped, []string{"ledger_accounts"}) {
+ 		t.Fatalf("purged tables = %v", got)
+ 	}
+ 	for name, change := range map[string]func(*Lock){
+@@ -294,17 +292,18 @@ func TestLockPurgedRecordIsValidated(t *testing.T) {
+ 			t.Errorf("%s: accepted", name)
+ 		}
+ 	}
+-	// Owner decision P2: no base module is ever retired or purged.
++	// ADR-21 removed the old mandatory-base set. Ordinary provider modules
++	// can retain data after removal; reserved Core identity still fails above.
+ 	for _, key := range []string{"access", "tenancy", "localisation", "settings", "jobs", "notifications", "files", "audit"} {
+ 		broken := retiredLock()
+ 		broken.Purged = map[string]PurgedModule{key: {PurgedAt: "2027-03-01", Tables: []string{key + "_rows"}}}
+-		if err := broken.Validate(); err == nil || !strings.Contains(err.Error(), "base module") {
+-			t.Errorf("purged base module %s: %v", key, err)
++		if err := broken.Validate(); err != nil {
++			t.Errorf("purged provider module %s: %v", key, err)
+ 		}
+ 		broken = retiredLock()
+ 		broken.Retired[key] = RetiredModule{RemovedAt: "2027-01-31", Tables: ScopedNames{Landlord: []string{}, Tenant: []string{key + "_rows"}}, Migrations: ScopedNames{Landlord: []string{}, Tenant: []string{}}}
+-		if err := broken.Validate(); err == nil || !strings.Contains(err.Error(), "base module") {
+-			t.Errorf("retired base module %s: %v", key, err)
++		if err := broken.Validate(); err != nil {
++			t.Errorf("retired provider module %s: %v", key, err)
+ 		}
+ 	}
+ 	// A lock written before the record existed has no "purged" member.
+@@ -330,9 +329,9 @@ func TestRemoveRetiredMergesAnEarlierPurgedRecord(t *testing.T) {
+ 	}
+ }
+ 
+-// P4: a retired record keeps every registry name the module registered, in
+-// the lock and in the compiled registry, whatever its namespace.
+-func TestRetiredNamesAreRecordedAndRendered(t *testing.T) {
++// ADR-22 R18 keeps observed names in the lock for purge. Runtime retained
++// data carries only the storage facts owned by database.Retained.
++func TestRetiredNamesRemainInTheLock(t *testing.T) {
+ 	lock := retiredLock()
+ 	zeta := lock.Retired["zeta"]
+ 	zeta.Names = []string{"notify.zeta_digest", "zeta.items.view", "zeta.settings.mode"}
+@@ -355,11 +354,10 @@ func TestRetiredNamesAreRecordedAndRendered(t *testing.T) {
+ 	if err != nil {
+ 		t.Fatal(err)
+ 	}
+-	if !strings.Contains(string(source), `Names:      []string{"notify.zeta_digest", "zeta.items.view", "zeta.settings.mode"},`) {
+-		t.Fatalf("names not rendered:\n%s", source)
+-	}
+-	if got := RetiredModules(lock); !slices.Equal(got[1].Names, zeta.Names) || got[0].Names != nil {
+-		t.Fatalf("registry records = %+v", got)
++	for _, name := range zeta.Names {
++		if strings.Contains(string(source), name) {
++			t.Fatalf("purge names were copied into runtime retained storage:\n%s", source)
++		}
+ 	}
+ 	for _, bad := range [][]string{{"x", "x"}, {""}, {" padded"}} {
+ 		zeta.Names = bad

@@ -1,0 +1,13 @@
+{
+	"Path": "github.com/gorazana/ui-react",
+	"Version": "v0.1.1-0.20261203173023-15a08f8cbd4a",
+	"Query": "15a08f8cbd4a24dce795f45ae18b31e5da51ca85",
+	"Time": "2026-12-03T17:30:23Z",
+	"GoMod": "/workspace/scratch/f71682a25aad/c3-work/env/gopath/pkg/mod/cache/download/github.com/gorazana/ui-react/@v/v0.1.1-0.20261203173023-15a08f8cbd4a.mod",
+	"GoVersion": "1.26.11",
+	"Origin": {
+		"VCS": "git",
+		"URL": "https://github.com/gorazana/ui-react",
+		"Hash": "15a08f8cbd4a24dce795f45ae18b31e5da51ca85"
+	}
+}

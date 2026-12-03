@@ -1,0 +1,1597 @@
+From c1a2ff15b90f304c8efe3fdc412b580a48845005 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Thu, 3 Dec 2026 18:08:53 +0000
+Subject: [PATCH] Record linked publication ownership transactionally
+
+---
+ console/moduletools/catalogue/lock.go         |  24 ++-
+ console/moduletools/catalogue/lock_linked.go  |  17 ++
+ .../catalogue/lock_linked_path_test.go        |  26 +++
+ .../catalogue/lock_linked_schema_test.go      |  68 ++++++
+ .../moduletools/catalogue/lock_linked_test.go |  62 ++++++
+ .../catalogue/schema/lock.schema.json         |  19 +-
+ console/routes_generate.go                    |  26 ++-
+ console/routes_linked_record_test.go          |  97 +++++++++
+ internal/modulelayout/directories.go          |  27 ++-
+ internal/modulelayout/directories_test.go     |  44 +++-
+ stubs/scripts/module-discovery.mjs            |  13 +-
+ stubs/scripts/module-discovery.test.mjs       |   5 +-
+ stubs/scripts/package-paths-linked.test.mjs   | 141 +++++++++++++
+ stubs/scripts/package-paths.mjs               | 122 ++++++++++-
+ stubs/scripts/publication-link-type.ps1       |   5 +
+ testbench/dependencies_test.go                |   4 +
+ testbench/fixtures_test.go                    |   2 +
+ testbench/gates_test.go                       |   1 +
+ testbench/linked_lock.go                      | 124 +++++++++++
+ testbench/linked_lock_test.go                 | 194 ++++++++++++++++++
+ testbench/packages.go                         |  39 +++-
+ testbench/target_test.go                      |   1 +
+ testbench/ui_test.go                          |   2 +
+ 23 files changed, 1016 insertions(+), 47 deletions(-)
+ create mode 100644 console/moduletools/catalogue/lock_linked.go
+ create mode 100644 console/moduletools/catalogue/lock_linked_path_test.go
+ create mode 100644 console/moduletools/catalogue/lock_linked_schema_test.go
+ create mode 100644 console/moduletools/catalogue/lock_linked_test.go
+ create mode 100644 console/routes_linked_record_test.go
+ create mode 100644 stubs/scripts/package-paths-linked.test.mjs
+ create mode 100644 stubs/scripts/publication-link-type.ps1
+ create mode 100644 testbench/linked_lock.go
+ create mode 100644 testbench/linked_lock_test.go
+
+diff --git a/console/moduletools/catalogue/lock.go b/console/moduletools/catalogue/lock.go
+index d19b5df..4673bc0 100644
+--- a/console/moduletools/catalogue/lock.go
++++ b/console/moduletools/catalogue/lock.go
+@@ -16,6 +16,7 @@ import (
+ 
+ 	"github.com/gorazana/core/internal/corepublication"
+ 	"github.com/gorazana/core/module"
++	"github.com/gorazana/core/module/manifest"
+ 	"golang.org/x/mod/semver"
+ )
+ 
+@@ -97,8 +98,9 @@ type LockSource struct {
+ }
+ 
+ // LockedModule separates current placement (Group) from source provenance
+-// (From). From's final component is the module key, but its source group can
+-// differ after installing in a chosen group or moving an installed module.
++// (From). Copied source paths end in the module key. A linked origin records
++// the checkout path, absolute or relative to the application, without a copied
++// source baseline or release version.
+ type LockedModule struct {
+ 	Origin      string            `json:"origin"`
+ 	Version     string            `json:"version,omitempty"`
+@@ -217,7 +219,7 @@ func (lock Lock) validateValues() error {
+ 	for _, key := range slices.Sorted(maps.Keys(lock.Modules)) {
+ 		item := lock.Modules[key]
+ 		location := fmt.Sprintf("lock.modules[%q]", key)
+-		if err := module.ValidateKey(key); err != nil {
++		if err := manifest.CheckKey(key); err != nil {
+ 			return fmt.Errorf("%s: %w", location, err)
+ 		}
+ 		switch item.Origin {
+@@ -226,21 +228,25 @@ func (lock Lock) validateValues() error {
+ 				return fmt.Errorf("%s requires version and from for origin %q", location, item.Origin)
+ 			}
+ 		case "local":
++		case "linked":
++			if !linkedSourcePath(item.From) || item.Version != "" || item.Files != nil || item.Source != (LockSource{}) {
++				return fmt.Errorf("%s requires a clean checkout from path and no version, files or source for origin linked", location)
++			}
+ 		default:
+-			return fmt.Errorf("%s.origin must be base, catalogue or local", location)
++			return fmt.Errorf("%s.origin must be base, catalogue, local or linked", location)
+ 		}
+ 		if item.Version != "" && !versionPattern.MatchString(item.Version) {
+ 			return fmt.Errorf("%s.version must be a semantic version with major, minor and patch numbers", location)
+ 		}
+ 		if item.Group != "" {
+-			if err := module.ValidateGroup(item.Group); err != nil {
++			if err := manifest.CheckGroup(item.Group); err != nil {
+ 				return fmt.Errorf("%s.group: %w", location, err)
+ 			}
+ 			if _, occupied := lock.Modules[item.Group]; occupied {
+ 				return fmt.Errorf("%s.group %q is an installed module key", location, item.Group)
+ 			}
+ 		}
+-		if item.From != "" && (!portableRelativePath(item.From) || path.Base(item.From) != key) {
++		if item.Origin != "linked" && item.From != "" && (!portableRelativePath(item.From) || path.Base(item.From) != key) {
+ 			return fmt.Errorf("%s.from must be a relative source path ending in %q", location, key)
+ 		}
+ 		if item.Source != (LockSource{}) && (item.Source.URL == "" || item.Source.Ref == "" || item.Source.Commit != "" && !commitPattern.MatchString(item.Source.Commit)) {
+@@ -263,7 +269,7 @@ func (lock Lock) validateValues() error {
+ 	for _, key := range slices.Sorted(maps.Keys(lock.Retired)) {
+ 		item := lock.Retired[key]
+ 		location := fmt.Sprintf("lock.retired[%q]", key)
+-		if err := module.ValidateKey(key); err != nil {
++		if err := manifest.CheckKey(key); err != nil {
+ 			return fmt.Errorf("%s: %w", location, err)
+ 		}
+ 		if module.Base(key) {
+@@ -308,7 +314,7 @@ func (lock Lock) validateValues() error {
+ 	for _, key := range slices.Sorted(maps.Keys(lock.Purged)) {
+ 		item := lock.Purged[key]
+ 		location := fmt.Sprintf("lock.purged[%q]", key)
+-		if err := module.ValidateKey(key); err != nil {
++		if err := manifest.CheckKey(key); err != nil {
+ 			return fmt.Errorf("%s: %w", location, err)
+ 		}
+ 		if module.Base(key) {
+@@ -329,7 +335,7 @@ func (lock Lock) validateValues() error {
+ 		}
+ 	}
+ 	if lock.Profile.Key != "" || lock.Profile.Variant != "" || lock.Profile.Labels != nil || lock.Profile.Packs != nil {
+-		if module.ValidateKey(lock.Profile.Key) != nil || module.ValidateKey(lock.Profile.Variant) != nil {
++		if manifest.CheckKey(lock.Profile.Key) != nil || manifest.CheckKey(lock.Profile.Variant) != nil {
+ 			return fmt.Errorf("lock.profile needs a valid key and variant")
+ 		}
+ 		for setting, value := range lock.Profile.Labels {
+diff --git a/console/moduletools/catalogue/lock_linked.go b/console/moduletools/catalogue/lock_linked.go
+new file mode 100644
+index 0000000..e82ecd6
+--- /dev/null
++++ b/console/moduletools/catalogue/lock_linked.go
+@@ -0,0 +1,17 @@
++package catalogue
++
++import (
++	"path/filepath"
++	"strings"
++	"unicode"
++)
++
++// Filesystem identity is checked where the link is consumed. The lock itself
++// keeps an unambiguous checkout path, including parent-relative paths. Slash
++// spelling remains portable when a Windows application records it by hand.
++func linkedSourcePath(name string) bool {
++	native := filepath.FromSlash(name)
++	return name != "" && strings.TrimSpace(name) == name && strings.IndexFunc(name, unicode.IsControl) < 0 &&
++		!strings.HasSuffix(name, "/") && !strings.HasSuffix(name, `\`) && filepath.Clean(native) == native &&
++		(filepath.IsAbs(native) || (filepath.VolumeName(native) == "" && !strings.HasPrefix(native, string(filepath.Separator))))
++}
+diff --git a/console/moduletools/catalogue/lock_linked_path_test.go b/console/moduletools/catalogue/lock_linked_path_test.go
+new file mode 100644
+index 0000000..c98077d
+--- /dev/null
++++ b/console/moduletools/catalogue/lock_linked_path_test.go
+@@ -0,0 +1,26 @@
++package catalogue
++
++import (
++	"path/filepath"
++	"runtime"
++	"testing"
++)
++
++func TestLinkedSourcePath(t *testing.T) {
++	valid := []string{"../checkout", "../../work/notes", "checkout", filepath.Join(t.TempDir(), "notes")}
++	invalid := []string{"", " ../notes", "../notes ", "../notes/", "../notes\\", "../notes\n", "../notes\x00", "../notes/../other", "./checkout"}
++	if runtime.GOOS == "windows" {
++		valid = append(valid, `C:\work\notes`, `C:/work/notes`, `\\host\share\notes`)
++		invalid = append(invalid, `C:notes`, `C:`, `\notes`)
++	}
++	for _, value := range valid {
++		if !linkedSourcePath(value) {
++			t.Errorf("clean checkout path %q was refused", value)
++		}
++	}
++	for _, value := range invalid {
++		if linkedSourcePath(value) {
++			t.Errorf("ambiguous checkout path %q was accepted", value)
++		}
++	}
++}
+diff --git a/console/moduletools/catalogue/lock_linked_schema_test.go b/console/moduletools/catalogue/lock_linked_schema_test.go
+new file mode 100644
+index 0000000..5e455fc
+--- /dev/null
++++ b/console/moduletools/catalogue/lock_linked_schema_test.go
+@@ -0,0 +1,68 @@
++package catalogue
++
++import (
++	"bytes"
++	"os"
++	"strings"
++	"testing"
++
++	"github.com/dlclark/regexp2"
++	"github.com/santhosh-tekuri/jsonschema/v6"
++)
++
++type linkedLockSchemaRegexp struct{ *regexp2.Regexp }
++
++func (r linkedLockSchemaRegexp) MatchString(value string) bool {
++	matched, err := r.Regexp.MatchString(value)
++	return err == nil && matched
++}
++
++func TestLinkedLockSchema(t *testing.T) {
++	raw, err := os.ReadFile("schema/lock.schema.json")
++	if err != nil {
++		t.Fatal(err)
++	}
++	document, err := jsonschema.UnmarshalJSON(bytes.NewReader(raw))
++	if err != nil {
++		t.Fatal(err)
++	}
++	compiler := jsonschema.NewCompiler()
++	compiler.UseRegexpEngine(func(pattern string) (jsonschema.Regexp, error) {
++		re, err := regexp2.Compile(pattern, regexp2.ECMAScript)
++		return linkedLockSchemaRegexp{re}, err
++	})
++	if err := compiler.AddResource("lock.schema.json", document); err != nil {
++		t.Fatal(err)
++	}
++	schema, err := compiler.Compile("lock.schema.json")
++	if err != nil {
++		t.Fatal(err)
++	}
++	for _, tc := range []struct {
++		entry string
++		valid bool
++	}{
++		{`{"origin":"linked","from":"../checkout"}`, true},
++		{`{"origin":"linked","from":"/work/checkout","group":"records"}`, true},
++		{`{"origin":"linked","from":"../checkout","group":""}`, true},
++		{`{"origin":"linked"}`, false},
++		{`{"origin":"linked","from":""}`, false},
++		{`{"origin":"linked","from":"../checkout/"}`, false},
++		{`{"origin":"linked","from":"../checkout","version":"1.0.0"}`, false},
++		{`{"origin":"linked","from":"../checkout","files":{}}`, false},
++		{`{"origin":"linked","from":"../checkout","source":{"url":"https://example.test/repo.git","ref":"main"}}`, false},
++		{`{"origin":"catalogue","from":"../checkout","version":"1.0.0"}`, false},
++		{`{"origin":"catalogue","from":"catalogue/records/notes","version":"1.0.0"}`, true},
++	} {
++		t.Run(tc.entry, func(t *testing.T) {
++			input := `{"schema":1,"source":{"url":"https://example.test/core.git","ref":"v0.8.0"},"modulePath":"example.test/app","modules":{"notes":` + tc.entry + `},"retired":{}}`
++			instance, err := jsonschema.UnmarshalJSON(strings.NewReader(input))
++			if err != nil {
++				t.Fatal(err)
++			}
++			if err := schema.Validate(instance); (err == nil) != tc.valid {
++				t.Fatalf("valid = %v, want %v: %v", err == nil, tc.valid, err)
++			}
++		})
++	}
++}
+diff --git a/console/moduletools/catalogue/lock_linked_test.go b/console/moduletools/catalogue/lock_linked_test.go
+new file mode 100644
+index 0000000..c5a757e
+--- /dev/null
++++ b/console/moduletools/catalogue/lock_linked_test.go
+@@ -0,0 +1,62 @@
++package catalogue
++
++import (
++	"encoding/json"
++	"path/filepath"
++	"strings"
++	"testing"
++)
++
++func TestLinkedLockKeepsCheckoutPathWithoutCopyProvenance(t *testing.T) {
++	for _, from := range []string{"../checkout", "../../work/notes", filepath.Join(t.TempDir(), "different-directory-name")} {
++		for _, group := range []string{"", "records"} {
++			t.Run(from+"/"+group, func(t *testing.T) {
++				entry, err := json.Marshal(LockedModule{Origin: "linked", Group: group, From: from})
++				if err != nil {
++					t.Fatal(err)
++				}
++				input := `{"schema":1,"source":{"url":"https://example.test/core.git","ref":"v0.8.0"},"modulePath":"example.test/app","modules":{"notes":` + string(entry) + `},"retired":{}}`
++				lock, err := DecodeLock(strings.NewReader(input))
++				if err != nil {
++					t.Fatal(err)
++				}
++				if err := lock.Validate(); err != nil {
++					t.Fatal(err)
++				}
++				if got := lock.Modules["notes"]; got.Origin != "linked" || got.From != from || got.Group != group || got.Version != "" || got.Files != nil || got.Source != (LockSource{}) {
++					t.Fatalf("linked ownership was rewritten or acquired copy provenance: %#v", got)
++				}
++			})
++		}
++	}
++}
++
++func TestLinkedLockRejectsAmbiguousOrCopiedOwnership(t *testing.T) {
++	for _, entry := range []string{
++		`{"origin":"linked"}`, `{"origin":"linked","from":""}`, `{"origin":"linked","from":" ../notes"}`,
++		`{"origin":"linked","from":"../notes/"}`, `{"origin":"linked","from":"../notes\n"}`,
++		`{"origin":"linked","from":"../notes","version":"1.0.0"}`,
++		`{"origin":"linked","from":"../notes","version":""}`,
++		`{"origin":"linked","from":"../notes","files":{}}`,
++		`{"origin":"linked","from":"../notes","files":null}`,
++		`{"origin":"linked","from":"../notes","group":null}`,
++		`{"origin":"linked","from":"../notes","source":{"url":"https://example.test/notes.git","ref":"main"}}`,
++		`{"origin":"linked","from":"../notes","source":{}}`,
++		`{"origin":"local","origin":"linked","from":"../notes"}`,
++		`{"Origin":"linked","from":"../notes"}`, `{"origin":"linked","From":"../notes"}`,
++		`{"origin":"linked","from":"../notes","extra":true}`,
++	} {
++		t.Run(entry, func(t *testing.T) {
++			input := `{"schema":1,"source":{"url":"https://example.test/core.git","ref":"v0.8.0"},"modulePath":"example.test/app","modules":{"notes":` + entry + `},"retired":{}}`
++			if _, err := DecodeLock(strings.NewReader(input)); err == nil {
++				t.Fatal("invalid linked ownership accepted")
++			}
++		})
++	}
++	valid := `{"schema":1,"source":{"url":"https://example.test/core.git","ref":"v0.8.0"},"modulePath":"example.test/app","modules":{"notes":{"origin":"linked","from":"../notes"}},"retired":{}}`
++	for _, input := range []string{valid + ` {}`, strings.Replace(valid, `"notes":{`, `"notes":{"origin":"local"},"notes":{`, 1)} {
++		if _, err := DecodeLock(strings.NewReader(input)); err == nil {
++			t.Fatal("ambiguous linked lock document accepted")
++		}
++	}
++}
+diff --git a/console/moduletools/catalogue/schema/lock.schema.json b/console/moduletools/catalogue/schema/lock.schema.json
+index ab72826..ba65ceb 100644
+--- a/console/moduletools/catalogue/schema/lock.schema.json
++++ b/console/moduletools/catalogue/schema/lock.schema.json
+@@ -76,15 +76,21 @@
+       "type": "string",
+       "pattern": "^(?!\\.{1,2}(?:/|$))(?!.*\/\\.{1,2}(?:/|$))[^/\\\\:\\u0000-\\u001f\\u007f-\\u009f]+(?:/[^/\\\\:\\u0000-\\u001f\\u007f-\\u009f]+)*$"
+     },
++    "linkedPath": {
++      "type": "string",
++      "minLength": 1,
++      "pattern": "^(?!\\s)(?![\\s\\S]*\\s$)(?![\\s\\S]*[/\\\\]$)[^\\u0000-\\u001f\\u007f-\\u009f]+$",
++      "description": "Checkout path, absolute or relative to the application. Go validation also requires native canonical path spelling."
++    },
+     "module": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": ["origin"],
+       "properties": {
+-        "origin": { "enum": ["base", "catalogue", "local"] },
++        "origin": { "enum": ["base", "catalogue", "local", "linked"] },
+         "version": { "$ref": "#/$defs/version" },
+         "group": { "type": "string", "pattern": "^(?:|[a-z][a-z0-9_]{0,31})$", "description": "Installed group. Omitted or empty means a flat modules/<key> placement." },
+-        "from": { "$ref": "#/$defs/relativePath", "description": "Path in the source revision, ending in the module key; its group need not equal the installed group." },
++        "from": { "type": "string", "description": "Copied source path ending in the module key, or the recorded checkout path for a linked origin." },
+         "installedAt": { "$ref": "#/$defs/date" },
+         "files": {
+           "type": "object",
+@@ -102,6 +108,15 @@
+         {
+           "if": { "properties": { "origin": { "enum": ["base", "catalogue"] } }, "required": ["origin"] },
+           "then": { "required": ["version", "from"] }
++        },
++        {
++          "if": { "properties": { "origin": { "const": "linked" } }, "required": ["origin"] },
++          "then": {
++            "required": ["from"],
++            "properties": { "from": { "$ref": "#/$defs/linkedPath" } },
++            "not": { "anyOf": [{ "required": ["version"] }, { "required": ["files"] }, { "required": ["source"] }] }
++          },
++          "else": { "properties": { "from": { "$ref": "#/$defs/relativePath" } } }
+         }
+       ]
+     },
+diff --git a/console/routes_generate.go b/console/routes_generate.go
+index eb8983c..ea976fb 100644
+--- a/console/routes_generate.go
++++ b/console/routes_generate.go
+@@ -141,7 +141,7 @@ func WriteRoutes(root string, publicationDirectories map[string]string, routes [
+ 	for owner, list := range byOwner {
+ 		dir, ok := dirs[owner]
+ 		if !ok {
+-			return nil, fmt.Errorf("routes named by %q, but no writable publication directory is configured", owner)
++			return nil, fmt.Errorf("routes named by %q, but no writable publication directory is configured; a linked checkout requires a matching origin linked record in modules.lock.json", owner)
+ 		}
+ 		content, err := RenderRoutes(owner, list)
+ 		if err != nil {
+@@ -153,6 +153,9 @@ func WriteRoutes(root string, publicationDirectories map[string]string, routes [
+ 	// publication directory is explicit ownership; a final file link is not.
+ 	previous := make(map[string]routeOutput, len(owners))
+ 	for _, owner := range owners {
++		if err := checkRouteResourceDirectories(dirs[owner]); err != nil {
++			return nil, err
++		}
+ 		file := filepath.Join(dirs[owner], "resources", "js", RoutesFile)
+ 		output, err := readRouteOutput(file)
+ 		if err != nil {
+@@ -190,6 +193,27 @@ func WriteRoutes(root string, publicationDirectories map[string]string, routes [
+ 	return changed, nil
+ }
+ 
++// The publication leaf may be an authorized link. Its output descendants
++// remain real directories, so a resource link cannot redirect route writes,
++// checks or stale-file cleanup outside that recorded publication.
++func checkRouteResourceDirectories(publication string) error {
++	directory := publication
++	for _, component := range []string{"resources", "js"} {
++		directory = filepath.Join(directory, component)
++		info, err := os.Lstat(directory)
++		if os.IsNotExist(err) {
++			continue
++		}
++		if err != nil {
++			return err
++		}
++		if info.Mode().Type() != os.ModeDir {
++			return fmt.Errorf("route output directory %s must be a real directory without a symbolic link", directory)
++		}
++	}
++	return nil
++}
++
+ type routeOutput struct {
+ 	data   []byte
+ 	mode   os.FileMode
+diff --git a/console/routes_linked_record_test.go b/console/routes_linked_record_test.go
+new file mode 100644
+index 0000000..b52e08f
+--- /dev/null
++++ b/console/routes_linked_record_test.go
+@@ -0,0 +1,97 @@
++package console
++
++import (
++	"os"
++	"path/filepath"
++	"strings"
++	"testing"
++
++	"github.com/gorazana/core/module"
++)
++
++func TestRoutesMissingLinkedPublicationNamesOwnershipRecord(t *testing.T) {
++	root, checkout := t.TempDir(), t.TempDir()
++	leaf := filepath.Join(root, "modules", "notes")
++	if err := os.MkdirAll(filepath.Dir(leaf), 0o755); err != nil {
++		t.Fatal(err)
++	}
++	if err := os.Symlink(checkout, leaf); err != nil {
++		t.Fatal(err)
++	}
++	output := filepath.Join(checkout, "resources", "js", RoutesFile)
++	if err := os.MkdirAll(filepath.Dir(output), 0o755); err != nil {
++		t.Fatal(err)
++	}
++	const original = "// authored checkout output\n"
++	if err := os.WriteFile(output, []byte(original), 0o644); err != nil {
++		t.Fatal(err)
++	}
++	routes := []module.NamedRoute{{Owner: "notes", Name: "notes.index", Method: "GET", Path: "/notes"}}
++	for _, check := range []bool{false, true} {
++		_, err := WriteRoutes(root, map[string]string{"core": filepath.Join(root, "core")}, routes, check)
++		if err == nil || !strings.Contains(err.Error(), "notes") || !strings.Contains(err.Error(), "modules.lock.json") || !strings.Contains(err.Error(), "linked") {
++			t.Fatalf("unrecorded linked publication lacks its ownership diagnostic: %v", err)
++		}
++		if raw, err := os.ReadFile(output); err != nil || string(raw) != original {
++			t.Fatalf("unrecorded checkout output changed: %q, %v", raw, err)
++		}
++	}
++}
++
++func TestRoutesLinkedPublicationRejectsLinkedResourceDirectories(t *testing.T) {
++	for _, component := range []string{"resources", "resources/js"} {
++		for _, operation := range []string{"write", "check", "remove stale"} {
++			t.Run(component+"/"+operation, func(t *testing.T) {
++				root, checkout, outside := t.TempDir(), t.TempDir(), t.TempDir()
++				leaf := filepath.Join(root, "modules", "notes")
++				if err := os.MkdirAll(filepath.Dir(leaf), 0o755); err != nil {
++					t.Fatal(err)
++				}
++				if err := os.Symlink(checkout, leaf); err != nil {
++					t.Fatal(err)
++				}
++				linked := filepath.Join(checkout, filepath.FromSlash(component))
++				if err := os.MkdirAll(filepath.Dir(linked), 0o755); err != nil {
++					t.Fatal(err)
++				}
++				if err := os.Symlink(outside, linked); err != nil {
++					t.Fatal(err)
++				}
++				output := filepath.Join(outside, RoutesFile)
++				if component == "resources" {
++					output = filepath.Join(outside, "js", RoutesFile)
++				}
++				if err := os.MkdirAll(filepath.Dir(output), 0o755); err != nil {
++					t.Fatal(err)
++				}
++				const before = routesHeader + "outside the recorded checkout\n"
++				if err := os.WriteFile(output, []byte(before), 0o640); err != nil {
++					t.Fatal(err)
++				}
++				first := filepath.Join(root, "modules", "alpha", "resources", "js", RoutesFile)
++				if err := os.MkdirAll(filepath.Dir(first), 0o755); err != nil {
++					t.Fatal(err)
++				}
++				if err := os.WriteFile(first, []byte(before), 0o640); err != nil {
++					t.Fatal(err)
++				}
++				publications := map[string]string{"alpha": filepath.Join(root, "modules", "alpha"), "notes": leaf}
++				routes := []module.NamedRoute{{Owner: "notes", Name: "notes.index", Method: "GET", Path: "/notes"}}
++				if operation == "remove stale" {
++					routes = nil
++				}
++				if _, err := WriteRoutes(root, publications, routes, operation == "check"); err == nil {
++					t.Fatal("resource link escaped the recorded publication leaf")
++				}
++				for _, name := range []string{first, output} {
++					if raw, err := os.ReadFile(name); err != nil || string(raw) != before {
++						t.Fatalf("rejected resource link changed %s: %q, %v", name, raw, err)
++					}
++				}
++				if target, err := os.Readlink(linked); err != nil || target != outside {
++					t.Fatalf("rejected resource link changed: %q, %v", target, err)
++				}
++			})
++		}
++	}
++}
+diff --git a/internal/modulelayout/directories.go b/internal/modulelayout/directories.go
+index 8011998..4f0cea0 100644
+--- a/internal/modulelayout/directories.go
++++ b/internal/modulelayout/directories.go
+@@ -8,6 +8,8 @@ import (
+ 	"path/filepath"
+ 	"sort"
+ 	"strings"
++
++	"github.com/gorazana/core/module/manifest"
+ )
+ 
+ // ExamplesGroup is the group directory under modules/ that holds examples.
+@@ -42,7 +44,7 @@ func directories(root string, examples bool) (map[string]string, error) {
+ 	dirs := map[string]string{}
+ 	groups := map[string]bool{}
+ 	add := func(key, dir string) error {
+-		if err := ValidateKey(key); err != nil {
++		if err := manifest.CheckKey(key); err != nil {
+ 			return fmt.Errorf("%w (%s)", err, dir)
+ 		}
+ 		if previous, duplicate := dirs[key]; duplicate {
+@@ -53,10 +55,29 @@ func directories(root string, examples bool) (map[string]string, error) {
+ 	}
+ 	for _, entry := range entries {
+ 		name := entry.Name()
+-		if !entry.IsDir() || skipDirectory(name) {
++		if skipDirectory(name) {
+ 			continue
+ 		}
+ 		dir := filepath.Join(base, name)
++		if entry.Type()&os.ModeSymlink != 0 {
++			info, err := os.Stat(dir)
++			if errors.Is(err, fs.ErrNotExist) {
++				continue
++			}
++			if err != nil {
++				return nil, err
++			}
++			if info.IsDir() && isModule(dir) {
++				if err := add(name, dir); err != nil {
++					return nil, err
++				}
++			}
++			// A link is eligible as a flat package leaf, never as a group.
++			continue
++		}
++		if !entry.IsDir() {
++			continue
++		}
+ 		if isModule(dir) {
+ 			if err := add(name, dir); err != nil {
+ 				return nil, err
+@@ -92,7 +113,7 @@ func directories(root string, examples bool) (map[string]string, error) {
+ 			}
+ 			if directory && isModule(moduleDir) {
+ 				if name != ExamplesGroup {
+-					if err := ValidateGroup(name); err != nil {
++					if err := manifest.CheckGroup(name); err != nil {
+ 						return nil, fmt.Errorf("%w (%s)", err, dir)
+ 					}
+ 				}
+diff --git a/internal/modulelayout/directories_test.go b/internal/modulelayout/directories_test.go
+index 37bcf6f..8f58584 100644
+--- a/internal/modulelayout/directories_test.go
++++ b/internal/modulelayout/directories_test.go
+@@ -7,6 +7,8 @@ import (
+ 	"runtime"
+ 	"strings"
+ 	"testing"
++
++	"github.com/gorazana/core/module/manifest"
+ )
+ 
+ func layout(t *testing.T, modules ...string) string {
+@@ -70,6 +72,41 @@ func TestDirectoriesWithoutModulesFolder(t *testing.T) {
+ 	}
+ }
+ 
++func TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey(t *testing.T) {
++	root, checkout := t.TempDir(), t.TempDir()
++	if err := os.WriteFile(filepath.Join(checkout, "module.go"), []byte("package notes\n"), 0o644); err != nil {
++		t.Fatal(err)
++	}
++	if err := os.MkdirAll(filepath.Join(root, "modules"), 0o755); err != nil {
++		t.Fatal(err)
++	}
++	leaf := filepath.Join(root, "modules", "notes")
++	if err := os.Symlink(checkout, leaf); err != nil {
++		t.Fatal(err)
++	}
++	dirs, err := Directories(root)
++	if err != nil || len(dirs) != 1 || dirs["notes"] != leaf {
++		t.Fatalf("flat linked source was not discovered at its leaf: %#v, %v", dirs, err)
++	}
++	grouped := filepath.Join(root, "modules", "records", "notes")
++	if err := os.MkdirAll(grouped, 0o755); err != nil {
++		t.Fatal(err)
++	}
++	if err := os.WriteFile(filepath.Join(grouped, "module.go"), []byte("package notes\n"), 0o644); err != nil {
++		t.Fatal(err)
++	}
++	if _, err := Directories(root); err == nil {
++		t.Fatal("a flat linked source hid a duplicate grouped module key")
++	}
++	if err := os.RemoveAll(checkout); err != nil {
++		t.Fatal(err)
++	}
++	dirs, err = Directories(root)
++	if err != nil || len(dirs) != 1 || dirs["notes"] != grouped {
++		t.Fatalf("dangling flat link prevented repair: %#v, %v", dirs, err)
++	}
++}
++
+ func TestDirectoriesRefusesAmbiguousLayouts(t *testing.T) {
+ 	for name, modules := range map[string][]string{
+ 		"duplicate across groups":  {"records/alpha", "identity/alpha"},
+@@ -77,6 +114,7 @@ func TestDirectoriesRefusesAmbiguousLayouts(t *testing.T) {
+ 		"key equals group":         {"records/records"},
+ 		"key equals another group": {"records/identity", "identity/beta"},
+ 		"reserved key":             {"records/core"},
++		"one-character key":        {"records/a"},
+ 		"reserved target key":      {"platform/target"},
+ 		"reserved group":           {"tests/alpha"},
+ 		"examples key":             {"records/examples"},
+@@ -104,7 +142,7 @@ func TestDirectoriesUseCatalogueNameRules(t *testing.T) {
+ 		t.Run(name, func(t *testing.T) {
+ 			// Windows rejects control characters before the catalogue can inspect the directory.
+ 			if runtime.GOOS == "windows" && strings.Contains(name, "\n") {
+-				if ValidateKey(name) == nil || ValidateGroup(name) == nil {
++				if manifest.CheckKey(name) == nil || manifest.CheckGroup(name) == nil {
+ 					t.Errorf("accepted invalid catalogue name %q", name)
+ 				}
+ 				return
+@@ -122,7 +160,7 @@ func TestDirectoriesUseCatalogueNameRules(t *testing.T) {
+ }
+ 
+ func TestDirectoriesAllowCatalogueExceptionsAndBoundaries(t *testing.T) {
+-	root := layout(t, "platform/api", "records/a", "records/a_1", "records/"+strings.Repeat("x", 32), "records/constructor")
++	root := layout(t, "platform/api", "a/aa", "records/a_1", "records/"+strings.Repeat("x", 32), "records/constructor")
+ 	if err := os.MkdirAll(filepath.Join(root, "modules", "not-a-group", "notes"), 0o755); err != nil {
+ 		t.Fatal(err)
+ 	}
+@@ -131,7 +169,7 @@ func TestDirectoriesAllowCatalogueExceptionsAndBoundaries(t *testing.T) {
+ 		t.Fatal(err)
+ 	}
+ 	want := map[string]string{
+-		"api": "modules/platform/api", "a": "modules/records/a", "a_1": "modules/records/a_1",
++		"api": "modules/platform/api", "aa": "modules/a/aa", "a_1": "modules/records/a_1",
+ 		strings.Repeat("x", 32): "modules/records/" + strings.Repeat("x", 32),
+ 		"constructor":           "modules/records/constructor",
+ 	}
+diff --git a/stubs/scripts/module-discovery.mjs b/stubs/scripts/module-discovery.mjs
+index 6efe72b..4d39ede 100644
+--- a/stubs/scripts/module-discovery.mjs
++++ b/stubs/scripts/module-discovery.mjs
+@@ -1,4 +1,4 @@
+-import { readdirSync, statSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
++import { readdirSync, statSync, lstatSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+ import { dirname, resolve, join } from 'node:path'
+ import { fileURLToPath } from 'node:url'
+ import { packagePathsFile, packagePathsOutput, writePackagePaths } from './package-paths.mjs'
+@@ -7,14 +7,14 @@ import { packagePathsFile, packagePathsOutput, writePackagePaths } from './packa
+ // Core prop types that module props may embed (core/http).
+ export const sharedCoreTypes = ['Pager','PageLink','PageSize', 'HelpArticleView', 'RegisterView']
+ export const projectRoot = fileURLToPath(new URL('../', import.meta.url))
+-// Generated from core/internal/modulelayout/names.go by go generate ./internal/modulelayout.
++// Generated from manifest.NameRules by go generate ./cmd/internal/exportmodulenames.
+ const nameRules = JSON.parse(readFileSync(new URL('./module-names.json', import.meta.url), 'utf8'))
+-const namePattern = new RegExp(nameRules.pattern)
++const namePatterns = {key:new RegExp(nameRules.key), group:new RegExp(nameRules.group)}
+ export const reservedNames = Object.keys(nameRules.reserved).sort()
+ const validateName = (role, name) => {
+- const match = name.match(namePattern)
++ const match = name.match(namePatterns[role])
+  // JavaScript's $ can match before a final newline; Go's cannot.
+- if (!match || match[0] !== name) throw new Error(`${role} ${JSON.stringify(name)} is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32`)
++ if (!match || match[0] !== name) throw new Error(`${role} ${JSON.stringify(name)} is invalid: use ${role === 'key' ? '2' : '1'}-32 lowercase letters, digits and "_", beginning with a letter`)
+  const reason = Object.hasOwn(nameRules.reserved, name) ? nameRules.reserved[name]
+   : role === 'key' && Object.hasOwn(nameRules.keyOnlyReserved, name) ? nameRules.keyOnlyReserved[name] : undefined
+  if (reason) throw new Error(`${role} ${JSON.stringify(name)} is reserved: it is ${reason}`)
+@@ -45,8 +45,9 @@ export function moduleDirectories(root = projectRoot) {
+   if (Object.hasOwn(dirs, key)) throw new Error(`Module key ${key} is held by ${dirs[key]} and ${directory}`)
+   dirs[key] = directory
+  }
+- for (const name of subdirectories(base)) {
++ for (const name of subdirectories(base, true)) {
+   if (isModule(join(base, name))) { add(name, `modules/${name}`); continue }
++  if (lstatSync(join(base,name)).isSymbolicLink()) continue
+   if (name === examplesGroup) continue
+   for (const child of subdirectories(join(base, name), true)) {
+    if (isModule(join(base, name, child))) { validateName('group', name); groups.add(name); add(child, `modules/${name}/${child}`) }
+diff --git a/stubs/scripts/module-discovery.test.mjs b/stubs/scripts/module-discovery.test.mjs
+index 7497013..fb9b510 100644
+--- a/stubs/scripts/module-discovery.test.mjs
++++ b/stubs/scripts/module-discovery.test.mjs
+@@ -103,6 +103,7 @@ for (const [name, paths] of Object.entries({
+  'reserved grouped key': ['records/core'],
+  'reserved group': ['tests/alpha'],
+  'malformed key': ['records/Bad'],
++ 'one-character key': ['records/a'],
+  'duplicate across groups': ['records/alpha','identity/alpha'],
+  'duplicate flat and grouped': ['alpha','records/alpha'],
+  'key equals group': ['records/records'],
+@@ -137,10 +138,10 @@ test('platform is reserved only as a key',()=>withRoot(root=>{
+ }))
+ test('catalogue exceptions, maximum length and underscores are accepted',()=>withRoot(root=>{
+  const maximum = 'x'.repeat(32)
+- fixture(root,'platform/api','records/a','records/a_1',`records/${maximum}`,'records/constructor')
++ fixture(root,'platform/api','a/aa','records/a_1',`records/${maximum}`,'records/constructor')
+  mkdirSync(join(root,'modules/not-a-group/notes'),{recursive:true})
+  assert.deepEqual(moduleDirectories(root),{
+-  a:'modules/records/a', a_1:'modules/records/a_1', api:'modules/platform/api',
++  aa:'modules/a/aa', a_1:'modules/records/a_1', api:'modules/platform/api',
+   constructor:'modules/records/constructor', [maximum]:`modules/records/${maximum}`,
+  })
+ }))
+diff --git a/stubs/scripts/package-paths-linked.test.mjs b/stubs/scripts/package-paths-linked.test.mjs
+new file mode 100644
+index 0000000..8823a5e
+--- /dev/null
++++ b/stubs/scripts/package-paths-linked.test.mjs
+@@ -0,0 +1,141 @@
++import test from 'node:test'
++import assert from 'node:assert/strict'
++import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync, symlinkSync, linkSync } from 'node:fs'
++import { tmpdir } from 'node:os'
++import { join, dirname, relative } from 'node:path'
++import { moduleDirectories, syncModules } from './module-discovery.mjs'
++import { windowsPublicationLink } from './package-paths.mjs'
++
++function fixture(body, group = 'records') {
++ const parent = mkdtempSync(join(tmpdir(), 'linked-publication-'))
++ try {
++  const root = join(parent,'app'), checkout = join(parent,'checkout'), directory = group ? `modules/${group}/notes` : 'modules/notes'
++  mkdirSync(join(checkout,'resources/js'),{recursive:true})
++  mkdirSync(dirname(join(root,directory)),{recursive:true})
++  writeFileSync(join(checkout,'module.go'),'package notes\n')
++  writeFileSync(join(checkout,'go.mod'),'module example.test/notes\n')
++  writeFileSync(join(checkout,'sentinel'),'untouched')
++  writeFileSync(join(root,'go.mod'),'module example.test/app\n')
++  writeFileSync(join(root,'tsconfig.json'),'{}')
++  symlinkSync(checkout,join(root,directory),'dir')
++  body({root,checkout,directory,group,parent})
++  assert.equal(readFileSync(join(checkout,'sentinel'),'utf8'),'untouched')
++ } finally { rmSync(parent,{recursive:true,force:true}) }
++}
++
++function lock(root, entry) {
++ const value = {schema:1,source:{url:'https://example.test/core.git',ref:'v0.8.0'},modulePath:'example.test/app',modules:{notes:entry},retired:{}}
++ writeFileSync(join(root,'modules.lock.json'),JSON.stringify(value))
++ return value
++}
++
++function inventory(root) {
++ syncModules(root)
++ const source = readFileSync(join(root,'bootstrap/package_paths.generated.go'),'utf8')
++ return JSON.parse(source.match(/^\/\/ Path inventory: (.*)$/m)[1])
++}
++
++for (const group of ['', 'records']) for (const absolute of [false,true]) {
++ test(`recorded ${group ? 'grouped' : 'flat'} link publishes its leaf with ${absolute ? 'absolute' : 'relative'} provenance`,()=>fixture(({root,checkout,directory})=>{
++  lock(root,{origin:'linked',group,from:absolute ? checkout : relative(root,checkout).replaceAll('\\','/')})
++  assert.deepEqual(moduleDirectories(root),{notes:directory})
++  assert.deepEqual(inventory(root),{sources:{core:'core',notes:directory},publications:{core:'core',notes:directory}})
++  assert.deepEqual(syncModules(root),[])
++  assert.doesNotMatch(readFileSync(join(root,'bootstrap/package_paths.generated.go'),'utf8'),new RegExp(checkout.replaceAll('\\','\\\\')))
++ },group))
++}
++
++for (const scenario of ['missing lock','local origin','missing from','different checkout','different group','version','files','source','unknown field','case variant','duplicate origin','duplicate module','duplicate root','trailing document','symlink lock','hardlink lock','padded from','trailing separator','null installed date','invalid installed date','unknown root source field']) {
++ test(`linked source remains read-only for ${scenario}`,()=>fixture(({root,checkout,directory,group,parent})=>{
++  const entry = {origin:'linked',group,from:checkout}
++  switch (scenario) {
++   case 'local origin': entry.origin='local'; break
++   case 'missing from': delete entry.from; break
++   case 'different checkout': entry.from=parent; break
++   case 'different group': entry.group='other'; break
++   case 'version': entry.version='1.0.0'; break
++   case 'files': entry.files={}; break
++   case 'source': entry.source={url:'https://example.test/notes.git',ref:'main'}; break
++   case 'unknown field': entry.writable=true; break
++   case 'case variant': entry.Origin='linked'; break
++   case 'padded from': entry.from=` ${checkout}`; break
++   case 'trailing separator': entry.from=`${checkout}/`; break
++   case 'null installed date': entry.installedAt=null; break
++   case 'invalid installed date': entry.installedAt='2026-02-30'; break
++  }
++  const value=lock(root,entry), filename=join(root,'modules.lock.json')
++  let raw=JSON.stringify(value)
++  switch (scenario) {
++   case 'missing lock': rmSync(filename); break
++   case 'duplicate origin': writeFileSync(filename,raw.replace('"origin":"linked"','"origin":"local","origin":"linked"')); break
++   case 'duplicate module': writeFileSync(filename,raw.replace('"notes":{','"notes":{"origin":"local"},"notes":{')); break
++   case 'duplicate root': writeFileSync(filename,raw.replace('"schema":1','"schema":1,"schema":1')); break
++   case 'trailing document': writeFileSync(filename,raw+' {}'); break
++   case 'unknown root source field': value.source.URL=value.source.url; writeFileSync(filename,JSON.stringify(value)); break
++   case 'symlink lock':
++   case 'hardlink lock':
++    writeFileSync(join(parent,'lock.json'),raw); rmSync(filename)
++    if (scenario==='symlink lock') symlinkSync(join(parent,'lock.json'),filename)
++    else linkSync(join(parent,'lock.json'),filename)
++    break
++  }
++  assert.deepEqual(inventory(root),{sources:{core:'core',notes:directory},publications:{core:'core'}})
++ }))
++}
++
++test('a null group cannot stand in for an absent group in linked ownership',()=>fixture(({root,checkout,directory})=>{
++ lock(root,{origin:'linked',group:null,from:checkout})
++ assert.deepEqual(inventory(root),{sources:{core:'core',notes:directory},publications:{core:'core'}})
++},''))
++
++test('recorded link into the application remains read-only',()=>fixture(({root,directory,group})=>{
++ const internal=join(root,'owned')
++ mkdirSync(internal)
++ writeFileSync(join(internal,'module.go'),'package notes\n')
++ rmSync(join(root,directory)); symlinkSync(internal,join(root,directory),'dir')
++ lock(root,{origin:'linked',group,from:'owned'})
++ assert.deepEqual(inventory(root),{sources:{core:'core',notes:directory},publications:{core:'core'}})
++}))
++
++test('recorded link cannot authorize a replacement plain directory',()=>fixture(({root,directory,group,checkout})=>{
++ rmSync(join(root,directory)); mkdirSync(join(root,directory))
++ writeFileSync(join(root,directory,'module.go'),'package notes\n')
++ lock(root,{origin:'linked',group,from:checkout})
++ assert.deepEqual(inventory(root),{sources:{core:'core',notes:directory},publications:{core:'core'}})
++}))
++
++test('removing or changing a link record withdraws publication authority',()=>fixture(({root,checkout,directory,group,parent})=>{
++ lock(root,{origin:'linked',group,from:checkout})
++ assert.equal(inventory(root).publications.notes,directory)
++ lock(root,{origin:'linked',group,from:parent})
++ assert.equal(inventory(root).publications.notes,undefined)
++ lock(root,{origin:'linked',group,from:checkout})
++ assert.equal(inventory(root).publications.notes,directory)
++ rmSync(join(root,'modules.lock.json'))
++ assert.equal(inventory(root).publications.notes,undefined)
++}))
++
++test('a recorded publication still refuses resource-directory symlinks',()=>fixture(({root,checkout,group,parent})=>{
++ lock(root,{origin:'linked',group,from:checkout})
++ rmSync(join(checkout,'resources'),{recursive:true})
++ symlinkSync(parent,join(checkout,'resources'),'dir')
++ assert.throws(()=>syncModules(root),/real directory|symbolic link/i)
++ assert.equal(readFileSync(join(root,'tsconfig.json'),'utf8'),'{}')
++}))
++
++test('Windows junction fallback does not authorize a linked publication',{skip:process.platform!=='win32'},()=>fixture(({root,checkout,directory,group})=>{
++ rmSync(join(root,directory)); symlinkSync(checkout,join(root,directory),'junction')
++ lock(root,{origin:'linked',group,from:checkout})
++ assert.deepEqual(inventory(root),{sources:{core:'core',notes:directory},publications:{core:'core'}})
++}))
++
++test('Windows link discriminator refuses missing commands, failures and unexpected types',()=>{
++ const path = 'C:\\checkout & literal\\notes'
++ for (const inspect of [()=>{throw Object.assign(new Error('missing'),{code:'ENOENT'})},()=>{throw new Error('failed')},()=>'',()=>'Junction',()=>'SymbolicLink\nJunction']) {
++  assert.equal(windowsPublicationLink(path,inspect),false)
++ }
++ assert.equal(windowsPublicationLink(path,actual=>{
++  assert.equal(actual,path)
++  return 'SymbolicLink'
++ }),true)
++})
+diff --git a/stubs/scripts/package-paths.mjs b/stubs/scripts/package-paths.mjs
+index 57ab2f0..94b0e5f 100644
+--- a/stubs/scripts/package-paths.mjs
++++ b/stubs/scripts/package-paths.mjs
+@@ -1,25 +1,112 @@
+-import { lstatSync, mkdirSync, readFileSync, writeFileSync, renameSync, rmSync, chmodSync } from 'node:fs'
+-import { dirname, join, resolve } from 'node:path'
++import { lstatSync, statSync, realpathSync, mkdirSync, readFileSync, writeFileSync, renameSync, rmSync, chmodSync } from 'node:fs'
++import { dirname, join, resolve, relative, isAbsolute, normalize, sep, win32 } from 'node:path'
+ import { randomUUID } from 'node:crypto'
++import { execFileSync } from 'node:child_process'
++import { fileURLToPath } from 'node:url'
+ 
+ export const packagePathsFile = 'bootstrap/package_paths.generated.go'
+ const header = '// Code generated by npm run modules:sync. DO NOT EDIT.\n'
+ const inventoryPrefix = '// Path inventory: '
+-const name = /^[a-z][a-z0-9_]{0,31}$/
++const nameRules = JSON.parse(readFileSync(new URL('./module-names.json', import.meta.url),'utf8'))
++const namePatterns = {key:new RegExp(nameRules.key), group:new RegExp(nameRules.group)}
++const validName = (role,value) => typeof value === 'string' && value.match(namePatterns[role])?.[0] === value &&
++ !Object.hasOwn(nameRules.reserved,value) && (role !== 'key' || !Object.hasOwn(nameRules.keyOnlyReserved,value))
+ const sorted = entries => Object.fromEntries(entries.sort(([a],[b])=>a<b?-1:a>b?1:0))
+ const record = value => value !== null && typeof value === 'object' && !Array.isArray(value)
++const calendarDate = value => typeof value === 'string' && /^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(value) &&
++ !value.startsWith('0000-') && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0,10) === value
++
++// JSON.parse accepts repeated object keys. Ownership must never depend on which
++// duplicate happened to occur last, including escaped spellings of a key.
++function uniqueJSON(text) {
++ const parsed = JSON.parse(text)
++ const tokens = text.match(/"(?:\\[\s\S]|[^"\\])*"|[{}\[\],:]|[^\s{}\[\],:]+/g)
++ let index = 0
++ const value = () => {
++  const token = tokens[index++]
++  if (token === '{') {
++   const keys = new Set()
++   while (tokens[index] !== '}') {
++    const key = JSON.parse(tokens[index++])
++    if (keys.has(key)) throw new Error('repeated lock field')
++    keys.add(key)
++    index++ // colon; JSON.parse already checked the grammar.
++    value()
++    if (tokens[index] !== ',') break
++    index++
++   }
++   index++
++  } else if (token === '[') {
++   while (tokens[index] !== ']') {
++    value()
++    if (tokens[index] !== ',') break
++    index++
++   }
++   index++
++  }
++ }
++ value()
++ return parsed
++}
++
++function linkedRecords(root) {
++ try {
++  const file = join(root,'modules.lock.json'), info = lstatSync(file)
++  if (!info.isFile() || info.nlink !== 1 || info.size > 1024*1024) return {}
++  const lock = uniqueJSON(readFileSync(file,'utf8'))
++  if (!record(lock) || lock.schema !== 1 || !record(lock.modules) || !record(lock.retired) ||
++      typeof lock.modulePath !== 'string' || !lock.modulePath.trim() || !record(lock.source) ||
++      typeof lock.source.url !== 'string' || !lock.source.url.trim() || typeof lock.source.ref !== 'string' || !lock.source.ref.trim() ||
++      Object.keys(lock.source).some(key=>!['url','ref','commit'].includes(key)) ||
++      (Object.hasOwn(lock.source,'commit') && (typeof lock.source.commit !== 'string' || !/^[0-9a-f]{40}([0-9a-f]{24})?$/.test(lock.source.commit))) ||
++      Object.keys(lock).some(key=>!['publication','schema','source','modulePath','modules','retired','purged','profile'].includes(key))) return {}
++  return lock.modules
++ } catch { return {} }
++}
++
++function readWindowsLinkType(directory) {
++ const executable = win32.join(process.env.SystemRoot || 'C:\\Windows','System32','WindowsPowerShell','v1.0','powershell.exe')
++ return execFileSync(executable,['-NoLogo','-NoProfile','-NonInteractive','-File',
++  fileURLToPath(new URL('./publication-link-type.ps1',import.meta.url)),'-LiteralPath',directory],
++  {encoding:'utf8',timeout:3000,maxBuffer:1024,windowsHide:true}).trim()
++}
++
++// libuv reports Windows junctions as symbolic links. A read-only native type
++// check keeps junction fallback and an unavailable discriminator fail-closed.
++export function windowsPublicationLink(directory, inspect = readWindowsLinkType) {
++ try { return inspect(directory) === 'SymbolicLink' } catch { return false }
++}
++
++function recordedPublication(root, directory, entry) {
++ if (!record(entry) || entry.origin !== 'linked' ||
++     (Object.hasOwn(entry,'group') && typeof entry.group !== 'string') ||
++     (entry.group ?? '') !== directory.split('/').slice(1,-1).join('/') ||
++     Object.keys(entry).some(field=>!['origin','group','from','installedAt'].includes(field)) ||
++     (Object.hasOwn(entry,'installedAt') && !calendarDate(entry.installedAt)) ||
++     typeof entry.from !== 'string' || !entry.from || entry.from.trim() !== entry.from ||
++     /[\u0000-\u001f\u007f-\u009f]/.test(entry.from) || /[\\/]$/.test(entry.from)) return false
++ const nativeFrom = process.platform === 'win32' ? entry.from.replaceAll('/','\\') : entry.from
++ if (normalize(nativeFrom) !== nativeFrom ||
++     (process.platform === 'win32' && (/^[A-Za-z]:[^\\]/.test(nativeFrom) || /^[A-Za-z]:$/.test(nativeFrom) || /^\\[^\\]/.test(nativeFrom)))) return false
++ const leaf = join(root,directory)
++ if (process.platform === 'win32' && !windowsPublicationLink(leaf)) return false
++ try {
++  const target = realpathSync(leaf), recorded = realpathSync(resolve(root,entry.from)), within = relative(root,target)
++  return target === recorded && statSync(target).isDirectory() && within !== '' &&
++   (within === '..' || within.startsWith(`..${sep}`) || isAbsolute(within))
++ } catch { return false }
++}
+ 
+ function validateInventory(inventory) {
+  if (!record(inventory) || Object.keys(inventory).sort().join(',') !== 'publications,sources') throw new Error('invalid inventory')
+  for (const part of ['sources','publications']) {
+   if (!record(inventory[part]) || inventory[part].core !== 'core') throw new Error('invalid inventory')
+   for (const [key,directory] of Object.entries(inventory[part])) {
+-   if (!name.test(key) || typeof directory !== 'string') throw new Error('invalid inventory')
++   if (typeof directory !== 'string') throw new Error('invalid inventory')
+    if (key === 'core' && directory === 'core') continue
+    const segments = directory.split('/')
+-   if (segments[0] !== 'modules' || ![2,3].includes(segments.length) || segments.at(-1) !== key ||
+-       segments.slice(1).some(segment=>!name.test(segment)) || segments[1] === 'examples' ||
+-       (segments.length === 3 && segments[1] === key)) throw new Error('invalid inventory')
++   if (!validName('key',key) || segments[0] !== 'modules' || ![2,3].includes(segments.length) || segments.at(-1) !== key ||
++       (segments.length === 3 && (!validName('group',segments[1]) || segments[1] === key))) throw new Error('invalid inventory')
+    if (part === 'publications' && inventory.sources[key] !== directory) throw new Error('invalid inventory')
+   }
+  }
+@@ -78,18 +165,33 @@ export function packagePathsOutput(root, directories) {
+  plainDirectory(join(root,'modules'))
+  const sources = {core:'core'}
+  const publications = {core:'core'}
++ const records = linkedRecords(root), linked = new Set()
+  for (const [key,directory] of Object.entries(directories)) {
+   sources[key] = directory
+   const segments = directory.split('/')
+   if (segments.length === 3) plainDirectory(join(root,'modules',segments[1]))
+   const info = lstatSync(join(root,directory))
+-  if (info.isSymbolicLink()) continue
++  if (info.isSymbolicLink()) {
++   if (!recordedPublication(root,directory,records[key])) continue
++   linked.add(directory)
++   publications[key] = directory
++   continue
++  }
+   if (!info.isDirectory()) throw new Error(`${directory} must be a real directory`)
++  if (records[key]?.origin === 'linked') continue
+   publications[key] = directory
+  }
+  for (const directory of Object.values(publications)) {
+-  plainDirectory(join(root,directory,'resources'))
+-  plainDirectory(join(root,directory,'resources/js'))
++  if (linked.has(directory)) {
++   // The recorded leaf alone may be a link; resource descendants may not.
++   for (const suffix of ['resources','resources/js']) {
++    const path = join(root,directory,suffix), info = lstatSync(path,{throwIfNoEntry:false})
++    if (info && !info.isDirectory()) throw new Error(`${path} must be a real directory without a symbolic link`)
++   }
++  } else {
++   plainDirectory(join(root,directory,'resources'))
++   plainDirectory(join(root,directory,'resources/js'))
++  }
+  }
+  return render({sources,publications})
+ }
+diff --git a/stubs/scripts/publication-link-type.ps1 b/stubs/scripts/publication-link-type.ps1
+new file mode 100644
+index 0000000..d695c6e
+--- /dev/null
++++ b/stubs/scripts/publication-link-type.ps1
+@@ -0,0 +1,5 @@
++param([Parameter(Mandatory = $true)][string]$LiteralPath)
++
++$ErrorActionPreference = 'Stop'
++$item = Get-Item -LiteralPath $LiteralPath -Force -ErrorAction Stop
++[Console]::Out.Write($item.LinkType)
+diff --git a/testbench/dependencies_test.go b/testbench/dependencies_test.go
+index 942ab8d..2180111 100644
+--- a/testbench/dependencies_test.go
++++ b/testbench/dependencies_test.go
+@@ -31,6 +31,7 @@ func dependencyFixture(t *testing.T, key, group string, dependencies ...string)
+ func TestBenchOrdersContractProviderWithoutNamedModuleDependency(t *testing.T) {
+ 	app := t.TempDir()
+ 	put(t, app, "go.mod", "module example.com/bench\n")
++	benchLinkedLockFixture(t, app)
+ 	put(t, app, "bootstrap/modules.go", bare)
+ 	provider := dependencyFixture(t, "zauth", "identity")
+ 	consumer := dependencyFixture(t, "tenancy", "platform")
+@@ -48,6 +49,7 @@ func TestBenchOrdersContractProviderWithoutNamedModuleDependency(t *testing.T) {
+ func TestAddPackagesOrdersCompactManifestDependencies(t *testing.T) {
+ 	app := t.TempDir()
+ 	put(t, app, "go.mod", "module example.com/bench\n")
++	benchLinkedLockFixture(t, app)
+ 	put(t, app, "bootstrap/modules.go", bare)
+ 	access := dependencyFixture(t, "access", "identity")
+ 	tenancy := dependencyFixture(t, "tenancy", "platform", "access")
+@@ -90,6 +92,7 @@ func TestAddPackagesOrdersCompactManifestDependencies(t *testing.T) {
+ func TestAddPackagesUsesInstalledDependenciesAndRepairsTheirOrder(t *testing.T) {
+ 	app := t.TempDir()
+ 	put(t, app, "go.mod", "module example.com/bench\n")
++	benchLinkedLockFixture(t, app)
+ 	access := dependencyFixture(t, "access", "identity")
+ 	tenancy := dependencyFixture(t, "tenancy", "platform", "access")
+ 	source := []byte(bare)
+@@ -121,6 +124,7 @@ func TestAddPackagesRejectsDependencyErrorsBeforeChanges(t *testing.T) {
+ 		t.Run(scenario, func(t *testing.T) {
+ 			app := t.TempDir()
+ 			put(t, app, "go.mod", "module example.com/bench\n")
++			benchLinkedLockFixture(t, app)
+ 			put(t, app, "bootstrap/modules.go", bare)
+ 			var dirs []string
+ 			switch scenario {
+diff --git a/testbench/fixtures_test.go b/testbench/fixtures_test.go
+index 391a305..4d83dba 100644
+--- a/testbench/fixtures_test.go
++++ b/testbench/fixtures_test.go
+@@ -15,6 +15,7 @@ func fixtureBench(t *testing.T) string {
+ 	t.Helper()
+ 	app := t.TempDir()
+ 	put(t, app, "go.mod", "module example.com/bench\n")
++	benchLinkedLockFixture(t, app)
+ 	put(t, app, "bootstrap/modules.go", bare)
+ 	put(t, app, standins.MarkerName, standins.MarkerValue)
+ 	return app
+@@ -70,6 +71,7 @@ func TestAutomaticFixturesAreReplacedByRealProviders(t *testing.T) {
+ func TestFixturesNeverAddedToAnUnmarkedApp(t *testing.T) {
+ 	app := t.TempDir()
+ 	put(t, app, "go.mod", "module example.com/bench\n")
++	benchLinkedLockFixture(t, app)
+ 	put(t, app, "bootstrap/modules.go", bare)
+ 	consumer := dependencyFixture(t, "invoices", "finance")
+ 	put(t, consumer, "module.json", `{"key":"invoices","defaultGroup":"finance","requires":{"bindings":["security.current_identity"]}}`)
+diff --git a/testbench/gates_test.go b/testbench/gates_test.go
+index d729238..e97c6b8 100644
+--- a/testbench/gates_test.go
++++ b/testbench/gates_test.go
+@@ -33,6 +33,7 @@ func gateFixture(t *testing.T) (string, localPackage) {
+ 	}
+ 	put(t, app, "bootstrap/modules.go", string(composition))
+ 	put(t, app, "go.mod", "module example.com/bench\nrequire "+p.mod+" v0.0.0\nreplace "+p.mod+" => "+fmt.Sprintf("%q", p.dir)+"\n")
++	benchLinkedLockFixture(t, app)
+ 	put(t, app, "tests/packages/access/keep.txt", "previous copied tests")
+ 	return app, p
+ }
+diff --git a/testbench/linked_lock.go b/testbench/linked_lock.go
+new file mode 100644
+index 0000000..bf00f4f
+--- /dev/null
++++ b/testbench/linked_lock.go
+@@ -0,0 +1,124 @@
++package testbench
++
++import (
++	"bytes"
++	"encoding/json"
++	"fmt"
++	"os"
++	"path/filepath"
++	"reflect"
++	"strings"
++
++	metadata "github.com/gorazana/core/console/moduletools/catalogue"
++)
++
++// The installer owns root provenance. Linking requires its existing strict
++// lock; it never invents a starter revision for an uninitialized bench.
++type benchLinkedLock struct {
++	filename string
++	mode     os.FileMode
++	lock     metadata.Lock
++	changed  bool
++}
++
++func readBenchLinkedLock(app, appModule string) (*benchLinkedLock, error) {
++	filename := filepath.Join(app, "modules.lock.json")
++	info, err := os.Lstat(filename)
++	if err != nil {
++		return nil, fmt.Errorf("modules.lock.json ownership is required; initialize the testbench or install core before linking packages: %w", err)
++	}
++	if !info.Mode().IsRegular() {
++		return nil, fmt.Errorf("modules.lock.json ownership must be a regular file without a symbolic link")
++	}
++	raw, err := os.ReadFile(filename)
++	if err != nil {
++		return nil, err
++	}
++	lock, err := metadata.DecodeLock(bytes.NewReader(raw))
++	if err != nil {
++		return nil, fmt.Errorf("modules.lock.json ownership is invalid: %w", err)
++	}
++	if lock.ModulePath != appModule {
++		return nil, fmt.Errorf("modules.lock.json ownership disagrees with the application go.mod")
++	}
++	return &benchLinkedLock{filename: filename, mode: info.Mode().Perm(), lock: lock}, nil
++}
++
++func (l *benchLinkedLock) check(app string, packages []localPackage) error {
++	root, err := filepath.EvalSymlinks(app)
++	if err != nil {
++		return err
++	}
++	for _, p := range packages {
++		relative, err := filepath.Rel(root, p.dir)
++		if err == nil && relative != ".." && !strings.HasPrefix(relative, ".."+string(filepath.Separator)) && !filepath.IsAbs(relative) {
++			return fmt.Errorf("linked package %s checkout must be outside the application", p.Key)
++		}
++		if err != nil && (filepath.VolumeName(root) == filepath.VolumeName(p.dir) || !filepath.IsAbs(p.dir)) {
++			return fmt.Errorf("linked package %s checkout: %w", p.Key, err)
++		}
++		if previous, exists := l.lock.Modules[p.Key]; exists && (previous.Origin != "linked" || previous.Group != p.Group) {
++			return fmt.Errorf("modules.lock.json already records %s with different ownership or placement", p.Key)
++		}
++	}
++	return nil
++}
++
++func (l *benchLinkedLock) record(app string, p localPackage) error {
++	leaf := filepath.Join(app, "modules", p.Group, p.Key)
++	info, err := os.Lstat(leaf)
++	if err != nil {
++		return err
++	}
++	previous, exists := l.lock.Modules[p.Key]
++	if info.Mode()&os.ModeSymlink == 0 {
++		// Go 1.26 reports a Windows junction as an irregular reparse point.
++		// Keep that fallback source-only; it is not symbolic-link ownership.
++		if exists {
++			delete(l.lock.Modules, p.Key)
++			l.changed = true
++		}
++		fmt.Printf("Package %s is read-only: its checkout needs a symbolic link and a matching modules.lock.json linked record for generated output\n", p.Key)
++		return nil
++	}
++	resolved, err := filepath.EvalSymlinks(leaf)
++	if err != nil || !sameDirectory(resolved, p.dir) {
++		return fmt.Errorf("linked package %s no longer resolves to its selected checkout", p.Key)
++	}
++	next := metadata.LockedModule{Origin: "linked", Group: p.Group, From: p.dir}
++	if exists {
++		from := previous.From
++		if !filepath.IsAbs(from) {
++			from = filepath.Join(app, from)
++		}
++		if sameDirectory(from, p.dir) {
++			next = previous
++		}
++	}
++	if !exists || !reflect.DeepEqual(previous, next) {
++		l.lock.Modules[p.Key] = next
++		l.changed = true
++	}
++	return nil
++}
++
++func (l *benchLinkedLock) write() error {
++	if !l.changed {
++		return nil
++	}
++	if err := l.lock.Validate(); err != nil {
++		return fmt.Errorf("modules.lock.json linked ownership: %w", err)
++	}
++	raw, err := json.MarshalIndent(l.lock, "", "  ")
++	if err != nil {
++		return err
++	}
++	info, err := os.Lstat(l.filename)
++	if err != nil {
++		return err
++	}
++	if !info.Mode().IsRegular() {
++		return fmt.Errorf("modules.lock.json ownership must remain a regular file without a symbolic link")
++	}
++	return writeAtomic(l.filename, append(raw, '\n'), l.mode)
++}
+diff --git a/testbench/linked_lock_test.go b/testbench/linked_lock_test.go
+new file mode 100644
+index 0000000..8ba1230
+--- /dev/null
++++ b/testbench/linked_lock_test.go
+@@ -0,0 +1,194 @@
++package testbench
++
++import (
++	"encoding/json"
++	"errors"
++	"os"
++	"os/exec"
++	"path/filepath"
++	"strings"
++	"testing"
++
++	metadata "github.com/gorazana/core/console/moduletools/catalogue"
++)
++
++func benchLinkedLockFixture(t *testing.T, app string) {
++	t.Helper()
++	module, err := modulePath(app)
++	if err != nil {
++		t.Fatal(err)
++	}
++	lock := metadata.Lock{Schema: metadata.LockSchemaVersion,
++		Source: metadata.LockSource{URL: "https://example.test/core.git", Ref: "v0.8.0"}, ModulePath: module,
++		Modules: map[string]metadata.LockedModule{}, Retired: map[string]metadata.RetiredModule{}}
++	raw, err := json.MarshalIndent(lock, "", "  ")
++	if err != nil {
++		t.Fatal(err)
++	}
++	put(t, app, "modules.lock.json", string(raw)+"\n")
++}
++
++func TestAddRecordsLinkedOwnershipBeforeGeneration(t *testing.T) {
++	for _, group := range []string{"", "records"} {
++		t.Run(group, func(t *testing.T) {
++			app := fixtureBench(t)
++			checkout := dependencyFixture(t, "notes", group)
++			prepared := false
++			if err := addPackages(app, []string{checkout}, func(cmd *exec.Cmd) error {
++				if strings.Join(cmd.Args, " ") == "npm run types" {
++					prepared = true
++					lock, err := metadata.DecodeLock(strings.NewReader(get(t, app, "modules.lock.json")))
++					if err != nil {
++						t.Fatal(err)
++					}
++					entry := lock.Modules["notes"]
++					if entry.Origin != "linked" || entry.Group != group || entry.From != checkout || entry.Version != "" || entry.Files != nil || entry.Source != (metadata.LockSource{}) {
++						t.Fatalf("generation did not receive exact linked ownership: %#v", entry)
++					}
++					if target, err := filepath.EvalSymlinks(filepath.Join(app, "modules", group, "notes")); err != nil || target != checkout {
++						t.Fatalf("recorded checkout was not linked before generation: %q, %v", target, err)
++					}
++				}
++				return nil
++			}); err != nil {
++				t.Fatal(err)
++			}
++			if !prepared {
++				t.Fatal("test did not reach module generation")
++			}
++			before := get(t, app, "modules.lock.json")
++			if err := addPackages(app, []string{checkout}, func(*exec.Cmd) error { return nil }); err != nil {
++				t.Fatal(err)
++			}
++			if get(t, app, "modules.lock.json") != before {
++				t.Fatal("repeating the same link rewrote ownership")
++			}
++		})
++	}
++}
++
++func TestAddLinkedOwnershipRollbackRestoresBytesModeAndOldLink(t *testing.T) {
++	for _, presentMap := range []bool{false, true} {
++		for _, failure := range []string{"npm run types", "go build"} {
++			t.Run(failure+"/map="+map[bool]string{false: "absent", true: "present"}[presentMap], func(t *testing.T) {
++				app := fixtureBench(t)
++				old := dependencyFixture(t, "notes", "records")
++				if err := addPackages(app, []string{old}, func(*exec.Cmd) error { return nil }); err != nil {
++					t.Fatal(err)
++				}
++				lockName := filepath.Join(app, "modules.lock.json")
++				before := get(t, app, "modules.lock.json")
++				if err := os.Chmod(lockName, 0o640); err != nil {
++					t.Fatal(err)
++				}
++				mapName := "bootstrap/package_paths.generated.go"
++				if presentMap {
++					put(t, app, mapName, "previous generated map\n")
++					if err := os.Chmod(filepath.Join(app, mapName), 0o600); err != nil {
++						t.Fatal(err)
++					}
++				}
++				next := dependencyFixture(t, "notes", "records")
++				err := addPackages(app, []string{next}, func(cmd *exec.Cmd) error {
++					if strings.HasPrefix(strings.Join(cmd.Args, " "), failure) {
++						lock, err := metadata.DecodeLock(strings.NewReader(get(t, app, "modules.lock.json")))
++						if err != nil || lock.Modules["notes"].From != next {
++							t.Fatalf("failure did not follow proposed link ownership: %#v, %v", lock.Modules, err)
++						}
++						put(t, app, mapName, "proposed generated map\n")
++						return errors.New("injected linked publication failure")
++					}
++					return nil
++				})
++				if err == nil {
++					t.Fatal("injected failure was swallowed")
++				}
++				if got := get(t, app, "modules.lock.json"); got != before {
++					t.Fatal("failed relink changed previous ownership bytes")
++				}
++				if info, err := os.Stat(lockName); err != nil || info.Mode().Perm() != 0o640 {
++					t.Fatalf("lock mode was not restored: %v, %v", info, err)
++				}
++				if target, err := filepath.EvalSymlinks(filepath.Join(app, "modules/records/notes")); err != nil || target != old {
++					t.Fatalf("previous checkout link was not restored: %q, %v", target, err)
++				}
++				if presentMap {
++					if get(t, app, mapName) != "previous generated map\n" {
++						t.Fatal("previous generated map bytes were not restored")
++					}
++					if info, err := os.Stat(filepath.Join(app, mapName)); err != nil || info.Mode().Perm() != 0o600 {
++						t.Fatalf("generated map mode was not restored: %v, %v", info, err)
++					}
++				} else if _, err := os.Lstat(filepath.Join(app, mapName)); !os.IsNotExist(err) {
++					t.Fatalf("rollback did not restore map absence: %v", err)
++				}
++			})
++		}
++	}
++}
++
++func TestAddNewLinkedOwnershipRollbackRestoresAbsence(t *testing.T) {
++	app := fixtureBench(t)
++	checkout := dependencyFixture(t, "notes", "records")
++	before := get(t, app, "modules.lock.json")
++	err := addPackages(app, []string{checkout}, func(cmd *exec.Cmd) error {
++		if strings.Join(cmd.Args, " ") == "npm run types" {
++			lock, err := metadata.DecodeLock(strings.NewReader(get(t, app, "modules.lock.json")))
++			if err != nil || lock.Modules["notes"].From != checkout {
++				t.Fatalf("failure did not follow new linked ownership: %#v, %v", lock.Modules, err)
++			}
++			put(t, app, "bootstrap/package_paths.generated.go", "proposed generated map\n")
++			return errors.New("injected new linked publication failure")
++		}
++		return nil
++	})
++	if err == nil {
++		t.Fatal("injected failure was swallowed")
++	}
++	if get(t, app, "modules.lock.json") != before {
++		t.Fatal("failed new link left an ownership record")
++	}
++	for _, name := range []string{"modules/records/notes", "modules/records", "bootstrap/package_paths.generated.go"} {
++		if _, err := os.Lstat(filepath.Join(app, name)); !os.IsNotExist(err) {
++			t.Fatalf("rollback did not restore absence of %s: %v", name, err)
++		}
++	}
++}
++
++func TestAddRejectsAbsentOrInvalidOwnershipLockBeforeChanges(t *testing.T) {
++	for _, kind := range []string{"absent", "invalid", "different application", "linked file"} {
++		t.Run(kind, func(t *testing.T) {
++			app := fixtureBench(t)
++			checkout := dependencyFixture(t, "notes", "records")
++			name := filepath.Join(app, "modules.lock.json")
++			switch kind {
++			case "absent":
++				if err := os.Remove(name); err != nil {
++					t.Fatal(err)
++				}
++			case "invalid":
++				put(t, app, "modules.lock.json", "{}")
++			case "different application":
++				put(t, app, "modules.lock.json", strings.Replace(get(t, app, "modules.lock.json"), "example.com/bench", "example.com/other", 1))
++			case "linked file":
++				outside := filepath.Join(t.TempDir(), "lock.json")
++				if err := os.Rename(name, outside); err != nil {
++					t.Fatal(err)
++				}
++				if err := os.Symlink(outside, name); err != nil {
++					t.Fatal(err)
++				}
++			}
++			err := addPackages(app, []string{checkout}, func(*exec.Cmd) error {
++				t.Fatal("invalid ownership ran a child command")
++				return nil
++			})
++			if err == nil || !strings.Contains(err.Error(), "modules.lock.json") {
++				t.Fatalf("missing ownership diagnostic: %v", err)
++			}
++			if _, err := os.Lstat(filepath.Join(app, "modules/records/notes")); !os.IsNotExist(err) {
++				t.Fatalf("invalid ownership created a checkout link: %v", err)
++			}
++		})
++	}
++}
+diff --git a/testbench/packages.go b/testbench/packages.go
+index 9d681e7..e166b49 100644
+--- a/testbench/packages.go
++++ b/testbench/packages.go
+@@ -17,6 +17,8 @@ import (
+ 	"github.com/gorazana/core/internal/apppackages"
+ 	"github.com/gorazana/core/internal/corecompat"
+ 	"github.com/gorazana/core/internal/modulelayout"
++	coremodule "github.com/gorazana/core/module"
++	"github.com/gorazana/core/module/manifest"
+ 	"github.com/gorazana/core/testbench/standins"
+ 	"golang.org/x/mod/modfile"
+ 	"golang.org/x/mod/module"
+@@ -78,7 +80,7 @@ func readPackage(dir string) (localPackage, error) {
+ 		if err := json.Unmarshal(value, &p.Core); err != nil || strings.TrimSpace(p.Core) == "" {
+ 			return p, fmt.Errorf("%s/module.json: core must be a non-empty version range", p.dir)
+ 		}
+-		if err := corecompat.Validate(p.Core); err != nil {
++		if _, err := coremodule.ParseRange(p.Core); err != nil {
+ 			return p, fmt.Errorf("%s/module.json: %w", p.dir, err)
+ 		}
+ 	}
+@@ -89,14 +91,16 @@ func readPackage(dir string) (localPackage, error) {
+ 	if err := metadata.ValidateTarget(p.Kind, p.Target); err != nil {
+ 		return p, fmt.Errorf("%s/module.json: %w", p.dir, err)
+ 	}
+-	if err = modulelayout.ValidateKey(p.Key); err != nil {
++	if err = manifest.CheckKey(p.Key); err != nil {
+ 		return p, fmt.Errorf("%s/module.json: %w", p.dir, err)
+ 	}
+-	if err = modulelayout.ValidateGroup(p.Group); err != nil {
+-		return p, fmt.Errorf("%s/module.json: %w", p.dir, err)
++	if p.Group != "" {
++		if err = manifest.CheckGroup(p.Group); err != nil {
++			return p, fmt.Errorf("%s/module.json: %w", p.dir, err)
++		}
+ 	}
+ 	for _, key := range p.Requires.Modules {
+-		if err = modulelayout.ValidateKey(key); err != nil {
++		if err = manifest.CheckKey(key); err != nil {
+ 			return p, fmt.Errorf("%s/module.json requires.modules: %w", p.dir, err)
+ 		}
+ 	}
+@@ -235,10 +239,21 @@ func addPackages(app string, dirs []string, execute executor) (err error) {
+ 		return err
+ 	}
+ 	defer func() { file.Close(); os.Remove(guard) }()
++	appModule, err := modulePath(app)
++	if err != nil {
++		return err
++	}
++	linkedLock, err := readBenchLinkedLock(app, appModule)
++	if err != nil {
++		return err
++	}
+ 	selected, ordered, err := selectPackages(app, dirs)
+ 	if err != nil {
+ 		return err
+ 	}
++	if err := linkedLock.check(app, selected); err != nil {
++		return err
++	}
+ 	for _, p := range ordered {
+ 		if p.Core != "" {
+ 			version, err := corecompat.AppVersion(app)
+@@ -267,10 +282,6 @@ func addPackages(app string, dirs []string, execute executor) (err error) {
+ 	if err != nil {
+ 		return err
+ 	}
+-	appModule, err := modulePath(app)
+-	if err != nil {
+-		return err
+-	}
+ 	targetPackages := make([]apppackages.TargetPackage, 0, len(ordered))
+ 	for _, p := range ordered {
+ 		if p.fixture {
+@@ -278,7 +289,7 @@ func addPackages(app string, dirs []string, execute executor) (err error) {
+ 		}
+ 		targetPackages = append(targetPackages, apppackages.TargetPackage{Key: p.Key, Dir: p.dir, Kind: p.Kind, Target: p.Target})
+ 	}
+-	finishFiles, err := apppackages.WatchBenchFiles(app, "go.mod", "go.sum", "bootstrap/modules.go", "bootstrap/package_paths.generated.go", standins.ConfigName, "tygo.yaml", "tsconfig.json", "core/resources", "public/build", "public/site.webmanifest", "vitest.setup.ts")
++	finishFiles, err := apppackages.WatchBenchFiles(app, "go.mod", "go.sum", "modules.lock.json", "bootstrap/modules.go", "bootstrap/package_paths.generated.go", standins.ConfigName, "tygo.yaml", "tsconfig.json", "core/resources", "public/build", "public/site.webmanifest", "vitest.setup.ts")
+ 	if err != nil {
+ 		return err
+ 	}
+@@ -306,6 +317,9 @@ func addPackages(app string, dirs []string, execute executor) (err error) {
+ 		if err = links.install(app, p); err != nil {
+ 			return err
+ 		}
++		if err = linkedLock.record(app, p); err != nil {
++			return err
++		}
+ 		version := "v0.0.0"
+ 		if _, major, ok := module.SplitPathVersion(p.mod); ok && major != "" {
+ 			version = strings.TrimLeft(major, "./") + ".0.0"
+@@ -313,7 +327,10 @@ func addPackages(app string, dirs []string, execute executor) (err error) {
+ 		if err = run(execute, app, "go", "mod", "edit", "-require="+p.mod+"@"+version, "-replace="+p.mod+"="+p.dir); err != nil {
+ 			return err
+ 		}
+-		fmt.Printf("Linked %s as modules/%s/%s\n", p.mod, p.Group, p.Key)
++		fmt.Printf("Linked %s as %s\n", p.mod, filepath.ToSlash(filepath.Join("modules", p.Group, p.Key)))
++	}
++	if err = linkedLock.write(); err != nil {
++		return err
+ 	}
+ 	if !bytes.Equal(src, updated) {
+ 		if err = writeModules(modules, updated); err != nil {
+diff --git a/testbench/target_test.go b/testbench/target_test.go
+index 956aab0..4c6bb57 100644
+--- a/testbench/target_test.go
++++ b/testbench/target_test.go
+@@ -13,6 +13,7 @@ func TestBenchTargetUsesAppModuleAndRestoresTargetsOnFailure(t *testing.T) {
+ 	for _, fail := range []bool{false, true} {
+ 		app := t.TempDir()
+ 		put(t, app, "go.mod", "module example.com/myapp\n")
++		benchLinkedLockFixture(t, app)
+ 		put(t, app, "bootstrap/modules.go", bare)
+ 		dir := dependencyFixture(t, "native", "platform")
+ 		put(t, dir, "module.json", `{"key":"native","defaultGroup":"platform","kind":"target","ui":{"react":[]},"target":{"files":[{"source":"main.stub","destination":"cmd/native/main.go","template":true}]}}`)
+diff --git a/testbench/ui_test.go b/testbench/ui_test.go
+index 3bcdcb1..8ca289a 100644
+--- a/testbench/ui_test.go
++++ b/testbench/ui_test.go
+@@ -13,6 +13,7 @@ func TestAddPackagesChecksEveryUIBeforeAnyLinkOrCommand(t *testing.T) {
+ 		t.Run(declaration, func(t *testing.T) {
+ 			app := t.TempDir()
+ 			put(t, app, "go.mod", "module example.com/bench\n")
++			benchLinkedLockFixture(t, app)
+ 			put(t, app, "bootstrap/modules.go", bare)
+ 			access := dependencyFixture(t, "access", "identity")
+ 			tenancy := dependencyFixture(t, "tenancy", "platform", "access")
+@@ -57,6 +58,7 @@ func TestAddPackagesAcceptsExplicitReactSupportAndNestedSpecialPage(t *testing.T
+ 	for _, special := range []bool{false, true} {
+ 		app := t.TempDir()
+ 		put(t, app, "go.mod", "module example.com/bench\n")
++		benchLinkedLockFixture(t, app)
+ 		put(t, app, "bootstrap/modules.go", bare)
+ 		dir := dependencyFixture(t, "access", "identity")
+ 		declaration := `{"react":[]}`

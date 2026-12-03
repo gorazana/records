@@ -1,0 +1,464 @@
+TAP version 13
+# (node:15) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: recorded flat link publishes its leaf with relative provenance
+ok 1 - recorded flat link publishes its leaf with relative provenance
+  ---
+  duration_ms: 8.672479
+  type: 'test'
+  ...
+# Subtest: recorded flat link publishes its leaf with absolute provenance
+ok 2 - recorded flat link publishes its leaf with absolute provenance
+  ---
+  duration_ms: 2.942715
+  type: 'test'
+  ...
+# Subtest: recorded grouped link publishes its leaf with relative provenance
+ok 3 - recorded grouped link publishes its leaf with relative provenance
+  ---
+  duration_ms: 3.345691
+  type: 'test'
+  ...
+# Subtest: recorded grouped link publishes its leaf with absolute provenance
+ok 4 - recorded grouped link publishes its leaf with absolute provenance
+  ---
+  duration_ms: 1.326044
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for missing lock
+ok 5 - linked source remains read-only for missing lock
+  ---
+  duration_ms: 1.642961
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for local origin
+ok 6 - linked source remains read-only for local origin
+  ---
+  duration_ms: 1.45009
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for missing from
+ok 7 - linked source remains read-only for missing from
+  ---
+  duration_ms: 1.535418
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for different checkout
+ok 8 - linked source remains read-only for different checkout
+  ---
+  duration_ms: 1.526665
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for different group
+ok 9 - linked source remains read-only for different group
+  ---
+  duration_ms: 1.947338
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for version
+ok 10 - linked source remains read-only for version
+  ---
+  duration_ms: 2.295381
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for files
+ok 11 - linked source remains read-only for files
+  ---
+  duration_ms: 1.199103
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for source
+ok 12 - linked source remains read-only for source
+  ---
+  duration_ms: 0.834885
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for unknown field
+ok 13 - linked source remains read-only for unknown field
+  ---
+  duration_ms: 0.904981
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for case variant
+ok 14 - linked source remains read-only for case variant
+  ---
+  duration_ms: 0.747865
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for duplicate origin
+ok 15 - linked source remains read-only for duplicate origin
+  ---
+  duration_ms: 0.847645
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for duplicate module
+ok 16 - linked source remains read-only for duplicate module
+  ---
+  duration_ms: 0.739552
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for duplicate root
+ok 17 - linked source remains read-only for duplicate root
+  ---
+  duration_ms: 0.830138
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for trailing document
+ok 18 - linked source remains read-only for trailing document
+  ---
+  duration_ms: 0.83801
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for symlink lock
+ok 19 - linked source remains read-only for symlink lock
+  ---
+  duration_ms: 0.794274
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for hardlink lock
+ok 20 - linked source remains read-only for hardlink lock
+  ---
+  duration_ms: 0.821855
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for padded from
+ok 21 - linked source remains read-only for padded from
+  ---
+  duration_ms: 0.663998
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for trailing separator
+ok 22 - linked source remains read-only for trailing separator
+  ---
+  duration_ms: 1.137491
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for null installed date
+ok 23 - linked source remains read-only for null installed date
+  ---
+  duration_ms: 0.772862
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for invalid installed date
+ok 24 - linked source remains read-only for invalid installed date
+  ---
+  duration_ms: 6.624871
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for unknown root source field
+ok 25 - linked source remains read-only for unknown root source field
+  ---
+  duration_ms: 0.865341
+  type: 'test'
+  ...
+# Subtest: a null group cannot stand in for an absent group in linked ownership
+ok 26 - a null group cannot stand in for an absent group in linked ownership
+  ---
+  duration_ms: 0.781775
+  type: 'test'
+  ...
+# Subtest: valid observed metadata preserves linked output ownership: {"names":[],"migrations":{"landlord":[],"tenant":[]}}
+not ok 27 - valid observed metadata preserves linked output ownership: {"names":[],"migrations":{"landlord":[],"tenant":[]}}
+  ---
+  duration_ms: 3.017657
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-bench22/stubs/scripts/package-paths-linked.test.mjs:95:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+        publications: {
+          core: 'core',
+    -     notes: 'modules/records/notes'
+        },
+        sources: {
+          core: 'core',
+          notes: 'modules/records/notes'
+        }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    sources:
+      core: 'core'
+      notes: 'modules/records/notes'
+    publications:
+      core: 'core'
+      notes: 'modules/records/notes'
+  actual:
+    sources:
+      core: 'core'
+      notes: 'modules/records/notes'
+    publications:
+      core: 'core'
+  operator: 'deepStrictEqual'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-bench22/stubs/scripts/package-paths-linked.test.mjs:97:10
+    fixture (file:///workspace/scratch/f71682a25aad/core-bench22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-bench22/stubs/scripts/package-paths-linked.test.mjs:95:100)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: valid observed metadata preserves linked output ownership: {"names":["notes.items","notes.list"],"migrations":{"landlord":["2026_notes_install"],"tenant":["2026_notes_install","2026_notes_tenant"]}}
+not ok 28 - valid observed metadata preserves linked output ownership: {"names":["notes.items","notes.list"],"migrations":{"landlord":["2026_notes_install"],"tenant":["2026_notes_install","2026_notes_tenant"]}}
+  ---
+  duration_ms: 1.505674
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-bench22/stubs/scripts/package-paths-linked.test.mjs:95:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+        publications: {
+          core: 'core',
+    -     notes: 'modules/records/notes'
+        },
+        sources: {
+          core: 'core',
+          notes: 'modules/records/notes'
+        }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    sources:
+      core: 'core'
+      notes: 'modules/records/notes'
+    publications:
+      core: 'core'
+      notes: 'modules/records/notes'
+  actual:
+    sources:
+      core: 'core'
+      notes: 'modules/records/notes'
+    publications:
+      core: 'core'
+  operator: 'deepStrictEqual'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-bench22/stubs/scripts/package-paths-linked.test.mjs:97:10
+    fixture (file:///workspace/scratch/f71682a25aad/core-bench22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-bench22/stubs/scripts/package-paths-linked.test.mjs:95:100)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: null observation
+ok 29 - invalid observed metadata denies linked output ownership: null observation
+  ---
+  duration_ms: 0.968135
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: array observation
+ok 30 - invalid observed metadata denies linked output ownership: array observation
+  ---
+  duration_ms: 0.783358
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: missing names
+ok 31 - invalid observed metadata denies linked output ownership: missing names
+  ---
+  duration_ms: 0.782317
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: missing migrations
+ok 32 - invalid observed metadata denies linked output ownership: missing migrations
+  ---
+  duration_ms: 0.955556
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: null names
+ok 33 - invalid observed metadata denies linked output ownership: null names
+  ---
+  duration_ms: 0.846552
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: scalar names
+ok 34 - invalid observed metadata denies linked output ownership: scalar names
+  ---
+  duration_ms: 1.062227
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: nonstring name
+ok 35 - invalid observed metadata denies linked output ownership: nonstring name
+  ---
+  duration_ms: 1.005953
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: empty name
+ok 36 - invalid observed metadata denies linked output ownership: empty name
+  ---
+  duration_ms: 0.670658
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: padded name
+ok 37 - invalid observed metadata denies linked output ownership: padded name
+  ---
+  duration_ms: 0.774625
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: control name
+ok 38 - invalid observed metadata denies linked output ownership: control name
+  ---
+  duration_ms: 0.613242
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: repeated name
+ok 39 - invalid observed metadata denies linked output ownership: repeated name
+  ---
+  duration_ms: 0.719241
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: case-variant names
+ok 40 - invalid observed metadata denies linked output ownership: case-variant names
+  ---
+  duration_ms: 0.643838
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: unknown observation field
+ok 41 - invalid observed metadata denies linked output ownership: unknown observation field
+  ---
+  duration_ms: 0.628144
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: null migrations
+ok 42 - invalid observed metadata denies linked output ownership: null migrations
+  ---
+  duration_ms: 0.766463
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: array migrations
+ok 43 - invalid observed metadata denies linked output ownership: array migrations
+  ---
+  duration_ms: 0.763889
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: missing landlord migrations
+ok 44 - invalid observed metadata denies linked output ownership: missing landlord migrations
+  ---
+  duration_ms: 0.702977
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: missing tenant migrations
+ok 45 - invalid observed metadata denies linked output ownership: missing tenant migrations
+  ---
+  duration_ms: 0.661043
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: case-variant migrations
+ok 46 - invalid observed metadata denies linked output ownership: case-variant migrations
+  ---
+  duration_ms: 0.726843
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: unknown migrations field
+ok 47 - invalid observed metadata denies linked output ownership: unknown migrations field
+  ---
+  duration_ms: 0.870549
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: null migration list
+ok 48 - invalid observed metadata denies linked output ownership: null migration list
+  ---
+  duration_ms: 1.563992
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: scalar migration list
+ok 49 - invalid observed metadata denies linked output ownership: scalar migration list
+  ---
+  duration_ms: 0.799612
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: nonstring migration
+ok 50 - invalid observed metadata denies linked output ownership: nonstring migration
+  ---
+  duration_ms: 0.59849
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: empty migration
+ok 51 - invalid observed metadata denies linked output ownership: empty migration
+  ---
+  duration_ms: 0.70503
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: padded migration
+ok 52 - invalid observed metadata denies linked output ownership: padded migration
+  ---
+  duration_ms: 0.546652
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: control migration
+ok 53 - invalid observed metadata denies linked output ownership: control migration
+  ---
+  duration_ms: 0.633763
+  type: 'test'
+  ...
+# Subtest: invalid observed metadata denies linked output ownership: repeated migration
+ok 54 - invalid observed metadata denies linked output ownership: repeated migration
+  ---
+  duration_ms: 0.871981
+  type: 'test'
+  ...
+# Subtest: repeated observed fields deny linked output ownership
+ok 55 - repeated observed fields deny linked output ownership
+  ---
+  duration_ms: 0.843218
+  type: 'test'
+  ...
+# Subtest: recorded link into the application remains read-only
+ok 56 - recorded link into the application remains read-only
+  ---
+  duration_ms: 0.836448
+  type: 'test'
+  ...
+# Subtest: recorded link cannot authorize a replacement plain directory
+ok 57 - recorded link cannot authorize a replacement plain directory
+  ---
+  duration_ms: 0.721154
+  type: 'test'
+  ...
+# Subtest: removing or changing a link record withdraws publication authority
+ok 58 - removing or changing a link record withdraws publication authority
+  ---
+  duration_ms: 2.116212
+  type: 'test'
+  ...
+# Subtest: a recorded publication still refuses resource-directory symlinks
+ok 59 - a recorded publication still refuses resource-directory symlinks
+  ---
+  duration_ms: 1.13096
+  type: 'test'
+  ...
+# Subtest: Windows junction fallback does not authorize a linked publication
+ok 60 - Windows junction fallback does not authorize a linked publication # SKIP
+  ---
+  duration_ms: 0.050205
+  type: 'test'
+  ...
+# Subtest: Windows link discriminator refuses missing commands, failures and unexpected types
+ok 61 - Windows link discriminator refuses missing commands, failures and unexpected types
+  ---
+  duration_ms: 0.162114
+  type: 'test'
+  ...
+1..61
+# tests 61
+# suites 0
+# pass 58
+# fail 2
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 223.883972

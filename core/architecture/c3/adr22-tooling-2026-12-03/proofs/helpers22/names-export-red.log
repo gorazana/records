@@ -1,0 +1,5 @@
+--- FAIL: TestNameRulesMatchNodeExport (0.00s)
+    main_test.go:23: Go and Node naming rules differ; run go generate ./cmd/internal/exportmodulenames
+FAIL
+FAIL	github.com/gorazana/core/cmd/internal/exportmodulenames	0.002s
+FAIL

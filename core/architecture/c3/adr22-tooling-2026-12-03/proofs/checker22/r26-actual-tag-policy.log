@@ -1,0 +1,5 @@
+=== RUN   TestMigrationActualCandidateTagCannotSupplyFreshEvidence
+    cohort_history_test.go:125: ADR-22 R26 rejects matching actual candidate tag: breaking release lacks a new release-bound upgrade rule and Breaking changelog entry: Kept: removed
+--- PASS: TestMigrationActualCandidateTagCannotSupplyFreshEvidence (0.07s)
+PASS
+ok  	github.com/gorazana/core/testing/archtest	0.075s

@@ -1,0 +1,9 @@
+{"Time":"2026-12-03T17:50:02.502337928Z","Action":"start","Package":"command-line-arguments"}
+{"Time":"2026-12-03T17:50:02.508298553Z","Action":"run","Package":"command-line-arguments","Test":"TestRoutesMissingLinkedPublicationNamesOwnershipRecord"}
+{"Time":"2026-12-03T17:50:02.508321937Z","Action":"output","Package":"command-line-arguments","Test":"TestRoutesMissingLinkedPublicationNamesOwnershipRecord","Output":"=== RUN   TestRoutesMissingLinkedPublicationNamesOwnershipRecord\n"}
+{"Time":"2026-12-03T17:50:02.508372713Z","Action":"output","Package":"command-line-arguments","Test":"TestRoutesMissingLinkedPublicationNamesOwnershipRecord","Output":"    routes_linked_record_test.go:33: unrecorded linked publication lacks its ownership diagnostic: routes named by \"notes\", but no writable publication directory is configured\n"}
+{"Time":"2026-12-03T17:50:02.508473154Z","Action":"output","Package":"command-line-arguments","Test":"TestRoutesMissingLinkedPublicationNamesOwnershipRecord","Output":"--- FAIL: TestRoutesMissingLinkedPublicationNamesOwnershipRecord (0.00s)\n"}
+{"Time":"2026-12-03T17:50:02.508475758Z","Action":"fail","Package":"command-line-arguments","Test":"TestRoutesMissingLinkedPublicationNamesOwnershipRecord","Elapsed":0}
+{"Time":"2026-12-03T17:50:02.508479253Z","Action":"output","Package":"command-line-arguments","Output":"FAIL\n"}
+{"Time":"2026-12-03T17:50:02.509120582Z","Action":"output","Package":"command-line-arguments","Output":"FAIL\tcommand-line-arguments\t0.006s\n"}
+{"Time":"2026-12-03T17:50:02.509136296Z","Action":"fail","Package":"command-line-arguments","Elapsed":0.007}

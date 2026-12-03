@@ -1,0 +1,25 @@
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"# github.com/gorazana/core/console/moduletools/catalogue\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/retired.go:25:41: undefined: module.RetiredModule\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/check_source.go:96:39: entry.Manifest.Icons undefined (type *manifest.Manifest has no field or method Icons)\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/command.go:234:20: undefined: module.ValidateKey\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/command.go:245:20: undefined: module.ValidateGroup\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/command.go:250:20: undefined: module.ValidateGroup\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/command.go:258:20: undefined: module.ValidateKey\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/command.go:337:53: entry.Manifest.Area undefined (type *manifest.Manifest has no field or method Area)\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/command.go:338:57: entry.Manifest.Requires.Modules undefined (type []manifest.Requirement has no field or method Modules)\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/command.go:348:53: entry.Manifest.Area undefined (type *manifest.Manifest has no field or method Area)\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/index.go:122:23: m.DefaultGroup undefined (type *manifest.Manifest has no field or method DefaultGroup)\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/index.go:122:23: too many errors\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-fail"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/purge","Action":"build-output","Output":"# github.com/gorazana/core/console/moduletools/purge\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/purge","Action":"build-output","Output":"console/moduletools/purge/purge.go:97:20: undefined: module.PurgeHandler\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/purge","Action":"build-output","Output":"console/moduletools/purge/purge.go:150:38: undefined: module.PurgeHandler\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/purge","Action":"build-output","Output":"console/moduletools/purge/purge.go:151:19: undefined: module.PurgeHandler\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/purge","Action":"build-output","Output":"console/moduletools/purge/purge.go:170:19: undefined: module.ValidateKey\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/purge","Action":"build-output","Output":"console/moduletools/purge/purge.go:174:14: undefined: module.Kernel\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/purge","Action":"build-output","Output":"console/moduletools/purge/purge.go:176:14: undefined: module.Base\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/purge","Action":"build-output","Output":"console/moduletools/purge/purge.go:386:38: undefined: module.PurgeHandler\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/purge","Action":"build-fail"}
+{"Time":"2026-12-03T17:47:27.616820424Z","Action":"start","Package":"github.com/gorazana/core/testbench"}
+{"Time":"2026-12-03T17:47:27.616912112Z","Action":"output","Package":"github.com/gorazana/core/testbench","Output":"FAIL\tgithub.com/gorazana/core/testbench [build failed]\n"}
+{"Time":"2026-12-03T17:47:27.616960634Z","Action":"fail","Package":"github.com/gorazana/core/testbench","Elapsed":0,"FailedBuild":"github.com/gorazana/core/console/moduletools/catalogue"}

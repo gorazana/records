@@ -1,0 +1,16 @@
+package target
+
+import (
+ "testing"
+ "github.com/gorazana/core/module"
+)
+
+func TestADR22ConfigBeforeBind(t *testing.T) {
+ registry := fixtureRegistry()
+ options := Options{Name:"fixture", Mode:"local"}
+ if err := options.Validate(registry); err != nil { t.Fatal(err) }
+ app := &targetApplication{cfg:testConfig(t),instances:map[any]any{},cached:map[any]any{}}
+ if err := options.ApplyConfiguration(app); err != nil { t.Fatalf("R21 configuration before Bind: %v", err) }
+ module.Bind(app,registry)
+ if !Has(app,LocalStore) { t.Fatal("configured selection unavailable after Bind") }
+}

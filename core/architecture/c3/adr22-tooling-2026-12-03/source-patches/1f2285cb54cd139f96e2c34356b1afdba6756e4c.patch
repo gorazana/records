@@ -1,0 +1,158 @@
+From 1f2285cb54cd139f96e2c34356b1afdba6756e4c Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Thu, 3 Dec 2026 18:24:51 +0000
+Subject: [PATCH] Use authoritative manifest names in catalogue consumers
+
+---
+ console/moduletools/catalogue/inventory.go            | 9 ++++-----
+ console/moduletools/catalogue/inventory_activation.go | 6 +++---
+ console/moduletools/catalogue/lock.go                 | 7 -------
+ console/moduletools/catalogue/profile.go              | 4 ----
+ console/moduletools/catalogue/profile_test.go         | 6 +++---
+ 5 files changed, 10 insertions(+), 22 deletions(-)
+
+diff --git a/console/moduletools/catalogue/inventory.go b/console/moduletools/catalogue/inventory.go
+index fdc6c27..93353d7 100644
+--- a/console/moduletools/catalogue/inventory.go
++++ b/console/moduletools/catalogue/inventory.go
+@@ -14,7 +14,6 @@ import (
+ 	"slices"
+ 	"strings"
+ 
+-	"github.com/gorazana/core/module"
+ 	"github.com/gorazana/core/module/manifest"
+ 	"golang.org/x/mod/modfile"
+ )
+@@ -136,9 +135,9 @@ func (inventory *Inventory) discover(base string, flat bool) []InventoryEntry {
+ 			found = append(found, inventory.inspectEntry(directory, name, ""))
+ 			continue
+ 		}
+-		// Match module.Directories: only installed example children are opt-in.
++		// Only installed example children are opt-in.
+ 		// A flat module named examples still violates the reserved-key rule.
+-		if base == "modules" && name == module.ExamplesGroup {
++		if base == "modules" && name == "examples" {
+ 			continue
+ 		}
+ 		children, err := readInventoryDirectory(inventory.Root, directory)
+@@ -209,11 +208,11 @@ func (inventory *Inventory) moduleMarker(directory, key string) bool {
+ 
+ func (inventory *Inventory) inspectEntry(directory, key, group string) InventoryEntry {
+ 	entry := InventoryEntry{Key: key, Group: group, Path: directory, ChangedFiles: []string{}, MissingFiles: []string{}}
+-	if err := module.ValidateKey(key); err != nil {
++	if err := manifest.CheckKey(key); err != nil {
+ 		inventory.add("inventory.name", key, directory, err.Error())
+ 	}
+ 	if group != "" {
+-		if err := module.ValidateGroup(group); err != nil {
++		if err := manifest.CheckGroup(group); err != nil {
+ 			inventory.add("inventory.name", key, directory, err.Error())
+ 		}
+ 	}
+diff --git a/console/moduletools/catalogue/inventory_activation.go b/console/moduletools/catalogue/inventory_activation.go
+index f30469f..20ea850 100644
+--- a/console/moduletools/catalogue/inventory_activation.go
++++ b/console/moduletools/catalogue/inventory_activation.go
+@@ -9,7 +9,7 @@ import (
+ 	"strconv"
+ 	"strings"
+ 
+-	"github.com/gorazana/core/module"
++	"github.com/gorazana/core/module/manifest"
+ )
+ 
+ func readInventoryActivation(root, modulePath string) ([]Activation, []Diagnostic, bool) {
+@@ -160,13 +160,13 @@ func readInventoryActivation(root, modulePath string) ([]Activation, []Diagnosti
+ 			continue
+ 		}
+ 		key := parts[len(parts)-1]
+-		if err := module.ValidateKey(key); err != nil {
++		if err := manifest.CheckKey(key); err != nil {
+ 			report("inventory.activation", key, err.Error())
+ 			complete = false
+ 			continue
+ 		}
+ 		if len(parts) == 2 {
+-			if err := module.ValidateGroup(parts[0]); err != nil {
++			if err := manifest.CheckGroup(parts[0]); err != nil {
+ 				report("inventory.activation", key, err.Error())
+ 				complete = false
+ 				continue
+diff --git a/console/moduletools/catalogue/lock.go b/console/moduletools/catalogue/lock.go
+index 4673bc0..3f87f27 100644
+--- a/console/moduletools/catalogue/lock.go
++++ b/console/moduletools/catalogue/lock.go
+@@ -15,7 +15,6 @@ import (
+ 	"unicode"
+ 
+ 	"github.com/gorazana/core/internal/corepublication"
+-	"github.com/gorazana/core/module"
+ 	"github.com/gorazana/core/module/manifest"
+ 	"golang.org/x/mod/semver"
+ )
+@@ -272,9 +271,6 @@ func (lock Lock) validateValues() error {
+ 		if err := manifest.CheckKey(key); err != nil {
+ 			return fmt.Errorf("%s: %w", location, err)
+ 		}
+-		if module.Base(key) {
+-			return fmt.Errorf("%s: %s is a base module, and base modules are never removed or retired", location, key)
+-		}
+ 		if _, installed := lock.Modules[key]; installed != item.Leftover {
+ 			if installed {
+ 				return fmt.Errorf("%s is also installed (only a leftover record may be)", location)
+@@ -317,9 +313,6 @@ func (lock Lock) validateValues() error {
+ 		if err := manifest.CheckKey(key); err != nil {
+ 			return fmt.Errorf("%s: %w", location, err)
+ 		}
+-		if module.Base(key) {
+-			return fmt.Errorf("%s: %s is a base module, and base modules are never purged", location, key)
+-		}
+ 		if !validLockDate(item.PurgedAt) {
+ 			return fmt.Errorf("%s.purgedAt must be a calendar date in YYYY-MM-DD form", location)
+ 		}
+diff --git a/console/moduletools/catalogue/profile.go b/console/moduletools/catalogue/profile.go
+index fc4b42c..0054759 100644
+--- a/console/moduletools/catalogue/profile.go
++++ b/console/moduletools/catalogue/profile.go
+@@ -14,7 +14,6 @@ import (
+ 	"strings"
+ 	"unicode"
+ 
+-	"github.com/gorazana/core/module"
+ 	"github.com/gorazana/core/module/manifest"
+ )
+ 
+@@ -222,9 +221,6 @@ func (p Profile) Validate() error {
+ 			return fmt.Errorf("module %q repeats", item.Key)
+ 		}
+ 		seen[item.Key] = true
+-		if module.Base(item.Key) {
+-			return fmt.Errorf("module %q is a base module: base modules are always installed, not suggested", item.Key)
+-		}
+ 		if !validMark(item.Mark) || !plainText(item.Reason) {
+ 			return fmt.Errorf("module %q needs a mark (required, recommended or optional) and a reason", item.Key)
+ 		}
+diff --git a/console/moduletools/catalogue/profile_test.go b/console/moduletools/catalogue/profile_test.go
+index fd7c1d6..d3d5fd3 100644
+--- a/console/moduletools/catalogue/profile_test.go
++++ b/console/moduletools/catalogue/profile_test.go
+@@ -82,8 +82,8 @@ func TestProfileResolvesVariantsLabelsAndPacks(t *testing.T) {
+ 
+ func TestProfileValidationRefusesBadDocuments(t *testing.T) {
+ 	for name, edit := range map[string]func(string) string{
+-		"base module": func(s string) string {
+-			return strings.Replace(s, `"key": "payroll", "mark"`, `"key": "access", "mark"`, 1)
++		"reserved Core key": func(s string) string {
++			return strings.Replace(s, `"key": "payroll", "mark"`, `"key": "core", "mark"`, 1)
+ 		},
+ 		"unknown mark":    func(s string) string { return strings.Replace(s, `"mark": "required"`, `"mark": "must"`, 1) },
+ 		"unknown variant": func(s string) string { return strings.Replace(s, `"variants": {"large"`, `"variants": {"huge"`, 1) },
+@@ -179,7 +179,7 @@ func TestFixtureProfilesAreValid(t *testing.T) {
+ 	// A second invalid file must be checked, not silently omitted by discovery.
+ 	raw := strings.NewReplacer(`"key": "sample"`, `"key": "zzbroken"`,
+ 		`sample.codes`, `zzbroken.codes`, `sample.demo`, `zzbroken.demo`,
+-		`"key": "payroll", "mark"`, `"key": "access", "mark"`).Replace(sampleProfile)
++		`"key": "payroll", "mark"`, `"key": "core", "mark"`).Replace(sampleProfile)
+ 	file := filepath.Join(root, filepath.FromSlash(ProfilesDirectory), "zzbroken.json")
+ 	if err := os.WriteFile(file, []byte(raw), 0o644); err != nil {
+ 		t.Fatal(err)

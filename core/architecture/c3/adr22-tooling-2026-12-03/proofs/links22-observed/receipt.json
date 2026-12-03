@@ -1,0 +1,45 @@
+{
+  "task": "R18 observed metadata preserves R25 linked publication ownership",
+  "parent": "61379652f6b3ca2761db1833e3da31f4d6818677",
+  "node": "v22.23.5",
+  "environment": "/workspace/scratch/f71682a25aad/c3-work/c3-env.sh",
+  "files": {
+    "stubs/scripts/package-paths.mjs": "3d25fbae0e85ce898988b4332ecfe714c106fc188953a0ee5a3f5d53d01bcc61",
+    "stubs/scripts/package-paths-linked.test.mjs": "d1156bc3e68d56d48bd58f0bfb878011317f374e0c3f8c4c69c9721d2015899b"
+  },
+  "checks": {
+    "red": {
+      "command": "node --test stubs/scripts/package-paths-linked.test.mjs",
+      "cwd": "/workspace/scratch/f71682a25aad/core-bench22",
+      "exit": 1,
+      "summary": {
+        "tests": 61,
+        "pass": 58,
+        "fail": 2,
+        "skipped": 1
+      },
+      "failures": [
+        "not ok 27 - valid observed metadata preserves linked output ownership: {\"names\":[],\"migrations\":{\"landlord\":[],\"tenant\":[]}}",
+        "not ok 28 - valid observed metadata preserves linked output ownership: {\"names\":[\"notes.items\",\"notes.list\"],\"migrations\":{\"landlord\":[\"2026_notes_install\"],\"tenant\":[\"2026_notes_install\",\"2026_notes_tenant\"]}}"
+      ]
+    },
+    "green": {
+      "command": "node --test stubs/scripts/module-discovery.test.mjs stubs/scripts/package-paths-linked.test.mjs",
+      "cwd": "/workspace/scratch/f71682a25aad/core-bench22",
+      "exit": 0,
+      "summary": {
+        "tests": 152,
+        "pass": 151,
+        "fail": 0,
+        "skipped": 1
+      },
+      "failures": []
+    }
+  },
+  "limit": "Linux execution; existing native Windows junction test skipped. Valid observed object retains original link-target provenance checks.",
+  "commit": "f1cae4c321968ed2f7b447011adc750b3afeec56",
+  "tree": "22f8a3a7b926433781a6c9dac23a8d5a33a86987",
+  "parents": [
+    "61379652f6b3ca2761db1833e3da31f4d6818677"
+  ]
+}

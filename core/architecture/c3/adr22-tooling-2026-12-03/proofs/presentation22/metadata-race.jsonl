@@ -1,0 +1,20 @@
+{"Time":"2026-12-03T17:51:39.022375439Z","Action":"start","Package":"github.com/gorazana/core/console/moduletools/catalogue"}
+{"Time":"2026-12-03T17:51:39.025623013Z","Action":"start","Package":"github.com/gorazana/core/console/moduletools/setup"}
+{"Time":"2026-12-03T17:51:39.037459599Z","Action":"run","Package":"github.com/gorazana/core/console/moduletools/setup","Test":"TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks"}
+{"Time":"2026-12-03T17:51:39.037524999Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/setup","Test":"TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks","Output":"=== RUN   TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks\n"}
+{"Time":"2026-12-03T17:51:39.037595891Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/setup","Test":"TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks","Output":"--- PASS: TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks (0.00s)\n"}
+{"Time":"2026-12-03T17:51:39.037626518Z","Action":"pass","Package":"github.com/gorazana/core/console/moduletools/setup","Test":"TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks","Elapsed":0}
+{"Time":"2026-12-03T17:51:39.037650585Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/setup","Output":"PASS\n"}
+{"Time":"2026-12-03T17:51:39.041200264Z","Action":"run","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListingShowsCurrentManifestMetadataAndProvenance"}
+{"Time":"2026-12-03T17:51:39.041215987Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListingShowsCurrentManifestMetadataAndProvenance","Output":"=== RUN   TestModuleListingShowsCurrentManifestMetadataAndProvenance\n"}
+{"Time":"2026-12-03T17:51:39.043362547Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListingShowsCurrentManifestMetadataAndProvenance","Output":"--- PASS: TestModuleListingShowsCurrentManifestMetadataAndProvenance (0.00s)\n"}
+{"Time":"2026-12-03T17:51:39.043380364Z","Action":"pass","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListingShowsCurrentManifestMetadataAndProvenance","Elapsed":0}
+{"Time":"2026-12-03T17:51:39.043386243Z","Action":"run","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListWriterKeepsProfileEvidenceAndWriterErrors"}
+{"Time":"2026-12-03T17:51:39.043389157Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListWriterKeepsProfileEvidenceAndWriterErrors","Output":"=== RUN   TestModuleListWriterKeepsProfileEvidenceAndWriterErrors\n"}
+{"Time":"2026-12-03T17:51:39.044106568Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListWriterKeepsProfileEvidenceAndWriterErrors","Output":"--- PASS: TestModuleListWriterKeepsProfileEvidenceAndWriterErrors (0.00s)\n"}
+{"Time":"2026-12-03T17:51:39.044116433Z","Action":"pass","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListWriterKeepsProfileEvidenceAndWriterErrors","Elapsed":0}
+{"Time":"2026-12-03T17:51:39.044123724Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Output":"PASS\n"}
+{"Time":"2026-12-03T17:51:40.042935677Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/setup","Output":"ok  \tgithub.com/gorazana/core/console/moduletools/setup\t1.016s\n"}
+{"Time":"2026-12-03T17:51:40.043855258Z","Action":"pass","Package":"github.com/gorazana/core/console/moduletools/setup","Elapsed":1.018}
+{"Time":"2026-12-03T17:51:40.046589652Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Output":"ok  \tgithub.com/gorazana/core/console/moduletools/catalogue\t1.024s\n"}
+{"Time":"2026-12-03T17:51:40.046696283Z","Action":"pass","Package":"github.com/gorazana/core/console/moduletools/catalogue","Elapsed":1.024}

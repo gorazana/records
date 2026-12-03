@@ -1,0 +1,68 @@
+[
+  {
+    "name": "final-node",
+    "cwd": "/workspace/scratch/f71682a25aad/core-links22",
+    "command": "node --test stubs/scripts/module-discovery.test.mjs stubs/scripts/package-paths-linked.test.mjs",
+    "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  {
+    "name": "final-directories",
+    "cwd": "/workspace/scratch/f71682a25aad/core-links22/internal/modulelayout",
+    "command": "go test -json directories.go directories_test.go -count=1",
+    "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  {
+    "name": "final-routes",
+    "cwd": "/workspace/scratch/f71682a25aad/core-links22/console",
+    "command": "go test -json routes_generate.go routes_generate_test.go routes_publication_test.go routes_linked_record_test.go -count=1",
+    "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  {
+    "name": "final-schema-path",
+    "cwd": "/workspace/scratch/f71682a25aad/core-links22/console/moduletools/catalogue",
+    "command": "go test -json lock_linked.go lock_linked_path_test.go lock_linked_schema_test.go -count=1",
+    "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  {
+    "name": "final-package-load",
+    "cwd": "/workspace/scratch/f71682a25aad/core-links22",
+    "command": "go test ./testbench ./console/moduletools/catalogue -run 'Test(Add.*LinkedOwnership|AddRejectsAbsentOrInvalidOwnership|LinkedLock)' -count=1",
+    "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  {
+    "name": "vet-directories",
+    "cwd": "/workspace/scratch/f71682a25aad/core-links22/internal/modulelayout",
+    "command": "go vet directories.go directories_test.go",
+    "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  {
+    "name": "staticcheck-directories",
+    "cwd": "/workspace/scratch/f71682a25aad/core-links22/internal/modulelayout",
+    "command": "staticcheck directories.go directories_test.go",
+    "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  {
+    "name": "vet-routes",
+    "cwd": "/workspace/scratch/f71682a25aad/core-links22/console",
+    "command": "go vet routes_generate.go routes_generate_test.go routes_publication_test.go routes_linked_record_test.go",
+    "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  {
+    "name": "staticcheck-routes",
+    "cwd": "/workspace/scratch/f71682a25aad/core-links22/console",
+    "command": "staticcheck routes_generate.go routes_generate_test.go routes_publication_test.go routes_linked_record_test.go",
+    "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  {
+    "name": "vet-schema-path",
+    "cwd": "/workspace/scratch/f71682a25aad/core-links22/console/moduletools/catalogue",
+    "command": "go vet lock_linked.go lock_linked_path_test.go lock_linked_schema_test.go",
+    "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  },
+  {
+    "name": "staticcheck-schema-path",
+    "cwd": "/workspace/scratch/f71682a25aad/core-links22/console/moduletools/catalogue",
+    "command": "staticcheck lock_linked.go lock_linked_path_test.go lock_linked_schema_test.go",
+    "environment": "source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh"
+  }
+]

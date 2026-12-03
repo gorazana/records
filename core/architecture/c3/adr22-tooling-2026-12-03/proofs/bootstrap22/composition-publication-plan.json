@@ -1,0 +1,66 @@
+{
+  "local_head": "6cd8be36beb7b73ad149c55b18b0f9d3203924f2",
+  "local_tree": "05f8c5d3af998446fee25ced4a7e689124a50719",
+  "published_parents": [
+    {
+      "sha": "8729182fae19faac1d8c098e82bc8910557981bb",
+      "label": "PR88"
+    },
+    {
+      "sha": "d13ce3f4e797333ca4a61d13fadb5767dafdf2a1",
+      "label": "refs/remotes/origin/b4/business-contracts"
+    },
+    {
+      "sha": "15e626561c3aac8cc5450958e0f44987a6d221f9",
+      "label": "refs/remotes/origin/b4/console-runtime"
+    },
+    {
+      "sha": "42c763fa68ef425f214c47c895835f53fc976f0e",
+      "label": "PR107"
+    },
+    {
+      "sha": "12f0615e77ca58598cac039fbd48eeb580e1209b",
+      "label": "refs/remotes/origin/b4/module-observation"
+    },
+    {
+      "sha": "52e84bbf7d924a94d2e1e4df671478ef9cc6588b",
+      "label": "PR106"
+    },
+    {
+      "sha": "34efa7a72bd2f0f15b549d013b9e0bffce303110",
+      "label": "refs/remotes/origin/b4/target-runtime"
+    },
+    {
+      "sha": "64615e49c7c0b5d3c23a651491ed14a1686e596f",
+      "label": "PR105"
+    },
+    {
+      "sha": "b4ee7621da8c61e3febed1ccf9b698adfd04d536",
+      "label": "refs/remotes/origin/c3/browser-module-callers"
+    },
+    {
+      "sha": "c1537ff3d28ea05acf650b49c927746c676a122a",
+      "label": "refs/remotes/origin/c3/catalogue-schema2"
+    },
+    {
+      "sha": "3241ea72b4f0b24df37b40757d54cd2186e990cb",
+      "label": "refs/remotes/origin/c3/final-module-standins"
+    },
+    {
+      "sha": "ba07823b3a3663f7bebabc10a721603fb5b7ba47",
+      "label": "refs/remotes/origin/c3/integration-upgrade"
+    },
+    {
+      "sha": "10e1ff849bfafc3a34d4a9bc13310c174aa0a93f",
+      "label": "refs/remotes/origin/c3/schema2-newpackage"
+    },
+    {
+      "sha": "e4b1f11961eb2f010d67ecfc610d80c367725f10",
+      "label": "PR82"
+    },
+    {
+      "sha": "7479e84654f75afa13cefc7b3974fefa026e4c2c",
+      "label": "refs/remotes/origin/c3/ui-step5-inputs"
+    }
+  ]
+}

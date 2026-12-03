@@ -1,0 +1,144 @@
+{
+  "repository": "/workspace/scratch/f71682a25aad/core-checker22",
+  "branch": "c3/adr22-checker",
+  "head": "d97b5fa55f51987e1749c5621de39d17c217ebc4",
+  "tree": "eb8446f7fdbffa47a1511ee2fd58ab1f6360f28c",
+  "parents": [
+    "df0b468bab990b321918a65adefdb940373a3423"
+  ],
+  "comparison_base": "7e24e48729375c979d4932ec865d3bbbdeee57f5",
+  "worktree_clean": true,
+  "authored_files": [
+    "testing/archtest/README.md",
+    "testing/archtest/helpers.go",
+    "testing/archtest/history.go",
+    "testing/archtest/policy_review_test.go",
+    "testing/archtest/release_history_test.go",
+    "testing/archtest/rules_catalogues_test.go",
+    "testing/archtest/rules_goravel.go",
+    "testing/archtest/rules_package.go",
+    "testing/archtest/rules_package_bindings_test.go",
+    "testing/archtest/rules_package_config_test.go",
+    "testing/archtest/rules_package_providers.go",
+    "testing/archtest/rules_ports.go",
+    "testing/archtest/rules_safety.go",
+    "testing/archtest/rules_surface.go",
+    "testing/archtest/surface.go"
+  ],
+  "protected_file_changes": [],
+  "commits": [
+    {
+      "commit": "469924171c10cba220f6f0b1cfca4f6464a32fae",
+      "tree": "de715fd4fc6ca2ca62ca249335c5e531adad7280",
+      "parents": [
+        "f6f4d9303cd9efe96b96ab3e6af6f2f88a01faea"
+      ],
+      "subject": "Allow only read-only engine catalogue SQL in C-6 (ADR-22 R22)"
+    },
+    {
+      "commit": "7a292364ccb7814243b85cc6e3040ffdae097c24",
+      "tree": "a04312b99049fab211815eacf693af7b4839605a",
+      "parents": [
+        "469924171c10cba220f6f0b1cfca4f6464a32fae"
+      ],
+      "subject": "Measure G-2 migration evidence against published releases (ADR-22 R26)"
+    },
+    {
+      "commit": "57f0203ca9cc4b70184260a1999ed190d7b7a3a4",
+      "tree": "951cfd8a267fff1f305e0a03f68ee06d8a9071ef",
+      "parents": [
+        "7a292364ccb7814243b85cc6e3040ffdae097c24"
+      ],
+      "subject": "Require owner-bound Configure parameters for package config writes (ADR-22 R19)"
+    },
+    {
+      "commit": "9f33b232f6d2ad43e2704ff66876699c727c3299",
+      "tree": "3e2f9e8894d34f1f38ee40b82ccf27277209bf84",
+      "parents": [
+        "57f0203ca9cc4b70184260a1999ed190d7b7a3a4"
+      ],
+      "subject": "Classify framework and private provider bindings in P-4 (ADR-22 R27.10)"
+    },
+    {
+      "commit": "df0b468bab990b321918a65adefdb940373a3423",
+      "tree": "4c257b7a67fec55b927ac514f6af001708579ce8",
+      "parents": [
+        "9f33b232f6d2ad43e2704ff66876699c727c3299"
+      ],
+      "subject": "Keep checker source within existing architecture layout limits"
+    },
+    {
+      "commit": "d97b5fa55f51987e1749c5621de39d17c217ebc4",
+      "tree": "eb8446f7fdbffa47a1511ee2fd58ab1f6360f28c",
+      "parents": [
+        "df0b468bab990b321918a65adefdb940373a3423"
+      ],
+      "subject": "Preserve C-6 checks across complete SQL statements and mixed table lists"
+    }
+  ],
+  "tools": {
+    "go": "go1.26.11 linux/amd64",
+    "goravel": "v1.18.0",
+    "staticcheck": "2026.2.2 (0.8.2)"
+  },
+  "validation": {
+    "initial_baseline_except_TestCore": {
+      "passed_results": 750,
+      "top_level_passes": 170,
+      "failed_results": 0,
+      "skipped_results": 0,
+      "package_result": "pass"
+    },
+    "checker_full": {
+      "passed_results": 885,
+      "top_level_passes": 185,
+      "failed_results": 0,
+      "skipped_results": 0,
+      "package_result": "pass"
+    },
+    "checker_race": {
+      "passed_results": 885,
+      "top_level_passes": 185,
+      "failed_results": 0,
+      "skipped_results": 0,
+      "package_result": "pass"
+    },
+    "vet": {
+      "command": "go vet ./testing/archtest/...",
+      "exit_code": 0,
+      "stdout_bytes": 0,
+      "stderr_bytes": 0
+    },
+    "staticcheck": {
+      "command": "staticcheck ./testing/archtest/...",
+      "exit_code": 0,
+      "stdout_bytes": 0,
+      "stderr_bytes": 0
+    },
+    "architecture": {
+      "command": "GORAZANA_ARCHTEST_BASE=7e24e48729375c979d4932ec865d3bbbdeee57f5 GITHUB_REF= go test -count=1 -json ./testing/archtest/...",
+      "existing_findings": 2366,
+      "baseline_records": 3124,
+      "new_records": 0,
+      "G_1": 0,
+      "G_2": 0,
+      "G_4": 0
+    }
+  },
+  "red_logs": [
+    "r22-red.log",
+    "r26-red.log",
+    "r19-red.log",
+    "r27-red.log",
+    "r22-boundaries-red.log",
+    "r22-quoted-alias-red.log",
+    "r22-constant-sql-red.log"
+  ],
+  "limitations": [
+    "Actual matching candidate release tag fails the R26 no-tag condition. TestMigrationActualCandidateTagCannotSupplyFreshEvidence preserves this exact literal behavior; the release-policy question is recorded by root in #98 comment7386632038.",
+    "Full suite and race cover testing/archtest on this isolated checker branch. Composed runtime/tooling and companion release gates remain root-owned.",
+    "The original R27 typed fixture initially failed to compile because the release base still has old module.New. It was corrected to the final Manifest/Providers declaration shape used by existing real-loader tests; no runtime substitute was added.",
+    "The ordinary main documentation merge contains previously accepted trailing whitespace in ADR-22 line143. Authored checker diff passes git diff --check."
+  ],
+  "publication": "No push, remote merge, tag or release was performed."
+}

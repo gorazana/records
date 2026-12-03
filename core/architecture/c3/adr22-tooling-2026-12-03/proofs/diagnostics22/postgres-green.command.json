@@ -1,0 +1,14 @@
+{
+  "cwd": "/workspace/scratch/f71682a25aad/core-diagnostics22",
+  "command": [
+    "go",
+    "test",
+    "-json",
+    "./console/moduletools/catalogue",
+    "-run",
+    "^TestSingleStoreSharedPostgres$",
+    "-count=1",
+    "-timeout",
+    "60s"
+  ]
+}

@@ -1,0 +1,4 @@
+FAIL	github.com/gorazana/core/testbench [build failed]
+FAIL	github.com/gorazana/core/console/moduletools/catalogue [build failed]
+FAIL	github.com/gorazana/core/console [build failed]
+FAIL

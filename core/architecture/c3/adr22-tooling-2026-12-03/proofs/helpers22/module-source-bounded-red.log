@@ -1,0 +1,8 @@
+--- FAIL: TestLookupModuleBoundsBothCommandOutputs (0.00s)
+    --- FAIL: TestLookupModuleBoundsBothCommandOutputs/env (0.00s)
+        module_test.go:222: oversized env output: selection=goenv.ModuleSource{Path:"", Version:"", Dir:"", ReplacementPath:"", ReplacementVersion:""}, calls=2, err=selected module lookup returned invalid metadata; Go output is omitted
+    --- FAIL: TestLookupModuleBoundsBothCommandOutputs/list (0.00s)
+        module_test.go:222: oversized list output: selection=goenv.ModuleSource{Path:"", Version:"", Dir:"", ReplacementPath:"", ReplacementVersion:""}, calls=2, err=selected module lookup returned invalid metadata; Go output is omitted
+FAIL
+FAIL	github.com/gorazana/core/internal/goenv	0.005s
+FAIL

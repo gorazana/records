@@ -1,0 +1,19 @@
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"# github.com/gorazana/core/console/moduletools/catalogue\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/retired.go:25:41: undefined: module.RetiredModule\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/index.go:124:32: m.Requires.Modules undefined (type []manifest.Requirement has no field or method Modules)\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/index.go:124:61: m.Enhances undefined (type *manifest.Manifest has no field or method Enhances)\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/inventory.go:141:42: undefined: module.ExamplesGroup\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/inventory.go:212:19: undefined: module.ValidateKey\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/inventory.go:216:20: undefined: module.ValidateGroup\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/inventory_activation.go:163:20: undefined: module.ValidateKey\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/inventory_activation.go:169:21: undefined: module.ValidateGroup\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/lock.go:220:20: undefined: module.ValidateKey\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/lock.go:236:21: undefined: module.ValidateGroup\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-output","Output":"console/moduletools/catalogue/lock.go:236:21: too many errors\n"}
+{"ImportPath":"github.com/gorazana/core/console/moduletools/catalogue","Action":"build-fail"}
+{"Time":"2026-12-03T17:54:25.922350728Z","Action":"start","Package":"github.com/gorazana/core/console/moduletools/catalogue"}
+{"Time":"2026-12-03T17:54:25.922427043Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Output":"FAIL\tgithub.com/gorazana/core/console/moduletools/catalogue [build failed]\n"}
+{"Time":"2026-12-03T17:54:25.922434364Z","Action":"fail","Package":"github.com/gorazana/core/console/moduletools/catalogue","Elapsed":0,"FailedBuild":"github.com/gorazana/core/console/moduletools/catalogue"}
+{"Time":"2026-12-03T17:54:25.922461104Z","Action":"start","Package":"github.com/gorazana/core/console/moduletools/setup"}
+{"Time":"2026-12-03T17:54:25.922516958Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/setup","Output":"FAIL\tgithub.com/gorazana/core/console/moduletools/setup [build failed]\n"}
+{"Time":"2026-12-03T17:54:25.922526743Z","Action":"fail","Package":"github.com/gorazana/core/console/moduletools/setup","Elapsed":0,"FailedBuild":"github.com/gorazana/core/console/moduletools/catalogue"}

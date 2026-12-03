@@ -1,0 +1,11 @@
+ok  	github.com/gorazana/core/internal/corecompat	0.006s
+ok  	github.com/gorazana/core/internal/upgradepkg	0.308s
+ok  	github.com/gorazana/core/cmd/internal/exportmodulenames	0.006s
+ok  	github.com/gorazana/core/internal/packageownership	0.020s
+ok  	github.com/gorazana/core/internal/goenv	0.022s
+--- FAIL: TestProfilesPinCurrentCore (0.00s)
+    --- FAIL: TestProfilesPinCurrentCore/education (0.00s)
+        profiles_test.go:24: profile core pin v0.7.0, candidate core v0.8.0; update the tested set for this release
+FAIL
+FAIL	github.com/gorazana/core/profiles	0.007s
+FAIL

@@ -1,0 +1,14 @@
+# github.com/gorazana/core/console/moduletools/catalogue [github.com/gorazana/core/console/moduletools/catalogue.test]
+console/moduletools/catalogue/retired.go:25:41: undefined: module.RetiredModule
+console/moduletools/catalogue/retired.go:34:23: undefined: module.RetiredModule
+console/moduletools/catalogue/retired.go:37:28: undefined: module.RetiredModule
+console/moduletools/catalogue/retired.go:39:23: undefined: module.RetiredNames
+console/moduletools/catalogue/retired.go:40:23: undefined: module.RetiredNames
+console/moduletools/catalogue/check_manifests_test.go:365:53: undefined: Manifest
+console/moduletools/catalogue/command_test.go:220:46: undefined: Manifest
+console/moduletools/catalogue/export_test.go:13:39: undefined: module.ModuleSnapshot
+console/moduletools/catalogue/index.go:124:32: m.Requires.Modules undefined (type []manifest.Requirement has no field or method Modules)
+console/moduletools/catalogue/index.go:124:61: m.Enhances undefined (type *manifest.Manifest has no field or method Enhances)
+console/moduletools/catalogue/retired.go:40:23: too many errors
+FAIL	github.com/gorazana/core/console/moduletools/catalogue [build failed]
+FAIL

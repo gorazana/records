@@ -1,0 +1,752 @@
+TAP version 13
+# (node:14) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: discovery and generation are sorted, idempotent and preserve compiler options
+ok 1 - discovery and generation are sorted, idempotent and preserve compiler options
+  ---
+  duration_ms: 14.870287
+  type: 'test'
+  ...
+# Subtest: tsconfig include keeps other entries and replaces module globs in place
+ok 2 - tsconfig include keeps other entries and replaces module globs in place
+  ---
+  duration_ms: 3.487789
+  type: 'test'
+  ...
+# Subtest: grouped modules resolve by key and examples are excluded
+ok 3 - grouped modules resolve by key and examples are excluded
+  ---
+  duration_ms: 3.386447
+  type: 'test'
+  ...
+# Subtest: starter generator imports follow module moves and removals
+ok 4 - starter generator imports follow module moves and removals
+  ---
+  duration_ms: 6.518714
+  type: 'test'
+  ...
+# Subtest: rejects reserved key
+ok 5 - rejects reserved key
+  ---
+  duration_ms: 1.145938
+  type: 'test'
+  ...
+# Subtest: rejects reserved grouped key
+ok 6 - rejects reserved grouped key
+  ---
+  duration_ms: 0.738377
+  type: 'test'
+  ...
+# Subtest: rejects reserved group
+ok 7 - rejects reserved group
+  ---
+  duration_ms: 0.637526
+  type: 'test'
+  ...
+# Subtest: rejects malformed key
+ok 8 - rejects malformed key
+  ---
+  duration_ms: 0.67356
+  type: 'test'
+  ...
+# Subtest: rejects one-character key
+ok 9 - rejects one-character key
+  ---
+  duration_ms: 1.150965
+  type: 'test'
+  ...
+# Subtest: rejects duplicate across groups
+ok 10 - rejects duplicate across groups
+  ---
+  duration_ms: 1.66051
+  type: 'test'
+  ...
+# Subtest: rejects duplicate flat and grouped
+ok 11 - rejects duplicate flat and grouped
+  ---
+  duration_ms: 1.114381
+  type: 'test'
+  ...
+# Subtest: rejects key equals group
+ok 12 - rejects key equals group
+  ---
+  duration_ms: 2.38772
+  type: 'test'
+  ...
+# Subtest: rejects key equals another group
+ok 13 - rejects key equals another group
+  ---
+  duration_ms: 0.892017
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "bad-name" as key and group
+ok 14 - catalogue naming rejects "bad-name" as key and group
+  ---
+  duration_ms: 1.109995
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "1name" as key and group
+ok 15 - catalogue naming rejects "1name" as key and group
+  ---
+  duration_ms: 0.909784
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "_name" as key and group
+ok 16 - catalogue naming rejects "_name" as key and group
+  ---
+  duration_ms: 0.896504
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "name\\n" as key and group
+ok 17 - catalogue naming rejects "name\\n" as key and group
+  ---
+  duration_ms: 0.827922
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "naïve" as key and group
+ok 18 - catalogue naming rejects "naïve" as key and group
+  ---
+  duration_ms: 1.051297
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" as key and group
+ok 19 - catalogue naming rejects "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" as key and group
+  ---
+  duration_ms: 1.202443
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "app" as key and group
+ok 20 - catalogue naming rejects "app" as key and group
+  ---
+  duration_ms: 0.848132
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "auth" as key and group
+ok 21 - catalogue naming rejects "auth" as key and group
+  ---
+  duration_ms: 0.916765
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "database" as key and group
+ok 22 - catalogue naming rejects "database" as key and group
+  ---
+  duration_ms: 0.783344
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "http" as key and group
+ok 23 - catalogue naming rejects "http" as key and group
+  ---
+  duration_ms: 0.925147
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "session" as key and group
+ok 24 - catalogue naming rejects "session" as key and group
+  ---
+  duration_ms: 0.750015
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "cache" as key and group
+ok 25 - catalogue naming rejects "cache" as key and group
+  ---
+  duration_ms: 0.685067
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "queue" as key and group
+ok 26 - catalogue naming rejects "queue" as key and group
+  ---
+  duration_ms: 0.559859
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "mail" as key and group
+ok 27 - catalogue naming rejects "mail" as key and group
+  ---
+  duration_ms: 0.528563
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "logging" as key and group
+ok 28 - catalogue naming rejects "logging" as key and group
+  ---
+  duration_ms: 0.509664
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "filesystems" as key and group
+ok 29 - catalogue naming rejects "filesystems" as key and group
+  ---
+  duration_ms: 0.5068
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "hashing" as key and group
+ok 30 - catalogue naming rejects "hashing" as key and group
+  ---
+  duration_ms: 0.535002
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "cors" as key and group
+ok 31 - catalogue naming rejects "cors" as key and group
+  ---
+  duration_ms: 0.54007
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "inertia" as key and group
+ok 32 - catalogue naming rejects "inertia" as key and group
+  ---
+  duration_ms: 0.597425
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "jwt" as key and group
+ok 33 - catalogue naming rejects "jwt" as key and group
+  ---
+  duration_ms: 0.494181
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "grpc" as key and group
+ok 34 - catalogue naming rejects "grpc" as key and group
+  ---
+  duration_ms: 0.635302
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "telemetry" as key and group
+ok 35 - catalogue naming rejects "telemetry" as key and group
+  ---
+  duration_ms: 0.889503
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "ai" as key and group
+ok 36 - catalogue naming rejects "ai" as key and group
+  ---
+  duration_ms: 3.107859
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "workspace" as key and group
+ok 37 - catalogue naming rejects "workspace" as key and group
+  ---
+  duration_ms: 1.063254
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "security" as key and group
+ok 38 - catalogue naming rejects "security" as key and group
+  ---
+  duration_ms: 0.842673
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "public" as key and group
+ok 39 - catalogue naming rejects "public" as key and group
+  ---
+  duration_ms: 0.554161
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "tenant" as key and group
+ok 40 - catalogue naming rejects "tenant" as key and group
+  ---
+  duration_ms: 0.723915
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "member" as key and group
+ok 41 - catalogue naming rejects "member" as key and group
+  ---
+  duration_ms: 0.870536
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "ui" as key and group
+ok 42 - catalogue naming rejects "ui" as key and group
+  ---
+  duration_ms: 0.876013
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "types" as key and group
+ok 43 - catalogue naming rejects "types" as key and group
+  ---
+  duration_ms: 0.766739
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "vitejs" as key and group
+ok 44 - catalogue naming rejects "vitejs" as key and group
+  ---
+  duration_ms: 0.681022
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "testing_library" as key and group
+ok 45 - catalogue naming rejects "testing_library" as key and group
+  ---
+  duration_ms: 0.664316
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "inertiajs" as key and group
+ok 46 - catalogue naming rejects "inertiajs" as key and group
+  ---
+  duration_ms: 0.683285
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "eslint" as key and group
+ok 47 - catalogue naming rejects "eslint" as key and group
+  ---
+  duration_ms: 0.719659
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "break" as key and group
+ok 48 - catalogue naming rejects "break" as key and group
+  ---
+  duration_ms: 0.688512
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "default" as key and group
+ok 49 - catalogue naming rejects "default" as key and group
+  ---
+  duration_ms: 0.680741
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "func" as key and group
+ok 50 - catalogue naming rejects "func" as key and group
+  ---
+  duration_ms: 0.707631
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "interface" as key and group
+ok 51 - catalogue naming rejects "interface" as key and group
+  ---
+  duration_ms: 0.702834
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "select" as key and group
+ok 52 - catalogue naming rejects "select" as key and group
+  ---
+  duration_ms: 0.659038
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "case" as key and group
+ok 53 - catalogue naming rejects "case" as key and group
+  ---
+  duration_ms: 0.952438
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "defer" as key and group
+ok 54 - catalogue naming rejects "defer" as key and group
+  ---
+  duration_ms: 0.736264
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "go" as key and group
+ok 55 - catalogue naming rejects "go" as key and group
+  ---
+  duration_ms: 0.674852
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "map" as key and group
+ok 56 - catalogue naming rejects "map" as key and group
+  ---
+  duration_ms: 0.614862
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "struct" as key and group
+ok 57 - catalogue naming rejects "struct" as key and group
+  ---
+  duration_ms: 0.678387
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "chan" as key and group
+ok 58 - catalogue naming rejects "chan" as key and group
+  ---
+  duration_ms: 0.760871
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "else" as key and group
+ok 59 - catalogue naming rejects "else" as key and group
+  ---
+  duration_ms: 0.583014
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "goto" as key and group
+ok 60 - catalogue naming rejects "goto" as key and group
+  ---
+  duration_ms: 0.682052
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "package" as key and group
+ok 61 - catalogue naming rejects "package" as key and group
+  ---
+  duration_ms: 1.155503
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "switch" as key and group
+ok 62 - catalogue naming rejects "switch" as key and group
+  ---
+  duration_ms: 1.156264
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "const" as key and group
+ok 63 - catalogue naming rejects "const" as key and group
+  ---
+  duration_ms: 1.163695
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "fallthrough" as key and group
+ok 64 - catalogue naming rejects "fallthrough" as key and group
+  ---
+  duration_ms: 0.841331
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "if" as key and group
+ok 65 - catalogue naming rejects "if" as key and group
+  ---
+  duration_ms: 0.707481
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "range" as key and group
+ok 66 - catalogue naming rejects "range" as key and group
+  ---
+  duration_ms: 0.708973
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "type" as key and group
+ok 67 - catalogue naming rejects "type" as key and group
+  ---
+  duration_ms: 0.922112
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "continue" as key and group
+ok 68 - catalogue naming rejects "continue" as key and group
+  ---
+  duration_ms: 0.850295
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "for" as key and group
+ok 69 - catalogue naming rejects "for" as key and group
+  ---
+  duration_ms: 0.736684
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "import" as key and group
+ok 70 - catalogue naming rejects "import" as key and group
+  ---
+  duration_ms: 0.882293
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "return" as key and group
+ok 71 - catalogue naming rejects "return" as key and group
+  ---
+  duration_ms: 1.318126
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "var" as key and group
+ok 72 - catalogue naming rejects "var" as key and group
+  ---
+  duration_ms: 0.986199
+  type: 'test'
+  ...
+# Subtest: platform is reserved only as a key
+ok 73 - platform is reserved only as a key
+  ---
+  duration_ms: 0.821081
+  type: 'test'
+  ...
+# Subtest: catalogue exceptions, maximum length and underscores are accepted
+ok 74 - catalogue exceptions, maximum length and underscores are accepted
+  ---
+  duration_ms: 1.530394
+  type: 'test'
+  ...
+# Subtest: linked packages use checkout imports and application-relative asset paths
+ok 75 - linked packages use checkout imports and application-relative asset paths
+  ---
+  duration_ms: 7.259355
+  type: 'test'
+  ...
+# Subtest: bootstrap maps distinguish resource sources from writable application publications
+ok 76 - bootstrap maps distinguish resource sources from writable application publications
+  ---
+  duration_ms: 3.130954
+  type: 'test'
+  ...
+# Subtest: a linked source is not implicitly a writable publication
+ok 77 - a linked source is not implicitly a writable publication
+  ---
+  duration_ms: 3.29454
+  type: 'test'
+  ...
+# Subtest: bootstrap maps follow local generation, group moves and removals
+ok 78 - bootstrap maps follow local generation, group moves and removals
+  ---
+  duration_ms: 2.570564
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer preserves custom file before other outputs change
+ok 79 - bootstrap map writer preserves custom file before other outputs change
+  ---
+  duration_ms: 1.421482
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer preserves edited generated code before other outputs change
+ok 80 - bootstrap map writer preserves edited generated code before other outputs change
+  ---
+  duration_ms: 1.271867
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer preserves edited inventory before other outputs change
+ok 81 - bootstrap map writer preserves edited inventory before other outputs change
+  ---
+  duration_ms: 1.591155
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer preserves trailing code before other outputs change
+ok 82 - bootstrap map writer preserves trailing code before other outputs change
+  ---
+  duration_ms: 1.0672
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer rejects bootstrap link before changing outputs
+ok 83 - bootstrap map writer rejects bootstrap link before changing outputs
+  ---
+  duration_ms: 0.836594
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer rejects output link before changing outputs
+ok 84 - bootstrap map writer rejects output link before changing outputs
+  ---
+  duration_ms: 0.620841
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer rejects output hardlink before changing outputs
+ok 85 - bootstrap map writer rejects output hardlink before changing outputs
+  ---
+  duration_ms: 0.602784
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer rejects output directory before changing outputs
+ok 86 - bootstrap map writer rejects output directory before changing outputs
+  ---
+  duration_ms: 0.440561
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer rejects core link before changing outputs
+ok 87 - bootstrap map writer rejects core link before changing outputs
+  ---
+  duration_ms: 0.472839
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer rejects modules link before changing outputs
+ok 88 - bootstrap map writer rejects modules link before changing outputs
+  ---
+  duration_ms: 0.443335
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer rejects resource link before changing outputs
+ok 89 - bootstrap map writer rejects resource link before changing outputs
+  ---
+  duration_ms: 0.662674
+  type: 'test'
+  ...
+# Subtest: bootstrap map replacement keeps the existing mode even under a restrictive umask
+ok 90 - bootstrap map replacement keeps the existing mode even under a restrictive umask
+  ---
+  duration_ms: 1.479649
+  type: 'test'
+  ...
+# Subtest: bootstrap map writer refuses a linked ancestor of the output root before writes
+ok 91 - bootstrap map writer refuses a linked ancestor of the output root before writes
+  ---
+  duration_ms: 0.894692
+  type: 'test'
+  ...
+# (node:15) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: recorded flat link publishes its leaf with relative provenance
+ok 92 - recorded flat link publishes its leaf with relative provenance
+  ---
+  duration_ms: 13.13921
+  type: 'test'
+  ...
+# Subtest: recorded flat link publishes its leaf with absolute provenance
+ok 93 - recorded flat link publishes its leaf with absolute provenance
+  ---
+  duration_ms: 5.052055
+  type: 'test'
+  ...
+# Subtest: recorded grouped link publishes its leaf with relative provenance
+ok 94 - recorded grouped link publishes its leaf with relative provenance
+  ---
+  duration_ms: 3.391074
+  type: 'test'
+  ...
+# Subtest: recorded grouped link publishes its leaf with absolute provenance
+ok 95 - recorded grouped link publishes its leaf with absolute provenance
+  ---
+  duration_ms: 2.904765
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for missing lock
+ok 96 - linked source remains read-only for missing lock
+  ---
+  duration_ms: 1.622784
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for local origin
+ok 97 - linked source remains read-only for local origin
+  ---
+  duration_ms: 1.436033
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for missing from
+ok 98 - linked source remains read-only for missing from
+  ---
+  duration_ms: 1.910895
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for different checkout
+ok 99 - linked source remains read-only for different checkout
+  ---
+  duration_ms: 2.216573
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for different group
+ok 100 - linked source remains read-only for different group
+  ---
+  duration_ms: 2.811655
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for version
+ok 101 - linked source remains read-only for version
+  ---
+  duration_ms: 2.953538
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for files
+ok 102 - linked source remains read-only for files
+  ---
+  duration_ms: 2.346639
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for source
+ok 103 - linked source remains read-only for source
+  ---
+  duration_ms: 2.788551
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for unknown field
+ok 104 - linked source remains read-only for unknown field
+  ---
+  duration_ms: 1.476494
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for case variant
+ok 105 - linked source remains read-only for case variant
+  ---
+  duration_ms: 1.158407
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for duplicate origin
+ok 106 - linked source remains read-only for duplicate origin
+  ---
+  duration_ms: 1.309523
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for duplicate module
+ok 107 - linked source remains read-only for duplicate module
+  ---
+  duration_ms: 1.394991
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for duplicate root
+ok 108 - linked source remains read-only for duplicate root
+  ---
+  duration_ms: 1.319088
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for trailing document
+ok 109 - linked source remains read-only for trailing document
+  ---
+  duration_ms: 1.203084
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for symlink lock
+ok 110 - linked source remains read-only for symlink lock
+  ---
+  duration_ms: 1.277075
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for hardlink lock
+ok 111 - linked source remains read-only for hardlink lock
+  ---
+  duration_ms: 1.384206
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for padded from
+ok 112 - linked source remains read-only for padded from
+  ---
+  duration_ms: 1.147631
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for trailing separator
+ok 113 - linked source remains read-only for trailing separator
+  ---
+  duration_ms: 1.185738
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for null installed date
+ok 114 - linked source remains read-only for null installed date
+  ---
+  duration_ms: 1.328362
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for invalid installed date
+ok 115 - linked source remains read-only for invalid installed date
+  ---
+  duration_ms: 11.858882
+  type: 'test'
+  ...
+# Subtest: linked source remains read-only for unknown root source field
+ok 116 - linked source remains read-only for unknown root source field
+  ---
+  duration_ms: 1.996804
+  type: 'test'
+  ...
+# Subtest: a null group cannot stand in for an absent group in linked ownership
+ok 117 - a null group cannot stand in for an absent group in linked ownership
+  ---
+  duration_ms: 1.288723
+  type: 'test'
+  ...
+# Subtest: recorded link into the application remains read-only
+ok 118 - recorded link into the application remains read-only
+  ---
+  duration_ms: 0.995673
+  type: 'test'
+  ...
+# Subtest: recorded link cannot authorize a replacement plain directory
+ok 119 - recorded link cannot authorize a replacement plain directory
+  ---
+  duration_ms: 0.895573
+  type: 'test'
+  ...
+# Subtest: removing or changing a link record withdraws publication authority
+ok 120 - removing or changing a link record withdraws publication authority
+  ---
+  duration_ms: 2.550354
+  type: 'test'
+  ...
+# Subtest: a recorded publication still refuses resource-directory symlinks
+ok 121 - a recorded publication still refuses resource-directory symlinks
+  ---
+  duration_ms: 1.599899
+  type: 'test'
+  ...
+# Subtest: Windows junction fallback does not authorize a linked publication
+ok 122 - Windows junction fallback does not authorize a linked publication # SKIP
+  ---
+  duration_ms: 0.078798
+  type: 'test'
+  ...
+# Subtest: Windows link discriminator refuses missing commands, failures and unexpected types
+ok 123 - Windows link discriminator refuses missing commands, failures and unexpected types
+  ---
+  duration_ms: 0.227942
+  type: 'test'
+  ...
+1..123
+# tests 123
+# suites 0
+# pass 122
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 318.162127

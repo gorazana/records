@@ -1,0 +1,95 @@
+{
+  "console/moduletools/catalogue/command.go": [
+    "commandOptions",
+    "moduleListing",
+    "listResult",
+    "listModules",
+    "writeModuleList",
+    "writeDiagnostics"
+  ],
+  "console/moduletools/catalogue/inventory.go": [
+    "InventoryEntry",
+    "Activation",
+    "Inventory",
+    "inventoryIODiagnostic"
+  ],
+  "console/moduletools/catalogue/check_manifests.go": [
+    "Diagnostic",
+    "ManifestCheckOptions",
+    "compareInventoryDiagnostics",
+    "sortDiagnostics"
+  ],
+  "console/moduletools/catalogue/lock.go": [
+    "Lock",
+    "LockPublication",
+    "LockProfile",
+    "PurgedModule",
+    "LockSource",
+    "LockedModule",
+    "ScopedNames",
+    "RetiredModule"
+  ],
+  "console/moduletools/catalogue/profile.go": [
+    "ProfilesDirectory",
+    "ProfileSchemaVersion",
+    "MarkRequired",
+    "EveryVariant",
+    "Profile",
+    "ProfileVariant",
+    "TenantLabel",
+    "ProfileModule",
+    "LabelValue",
+    "ProfilePack",
+    "Suggestion",
+    "(Profile).Suggestions"
+  ],
+  "internal/corepublication/publication.go": [
+    "Baseline"
+  ],
+  "console/moduletools/setup/modules.go": [
+    "ModuleOffer",
+    "ModuleCatalogue",
+    "Selection",
+    "(ModuleCatalogue).profile",
+    "(*Selection).Mark"
+  ],
+  "console/moduletools/setup/wizard.go": [
+    "Option"
+  ],
+  "console/moduletools/setup/wizard_modules.go": [
+    "moduleChoices"
+  ],
+  "console/moduletools/catalogue/presentation_test.go": [
+    "*"
+  ],
+  "console/moduletools/setup/presentation_test.go": [
+    "*"
+  ],
+  "console/moduletools/catalogue/check_source.go": [
+    "*"
+  ],
+  "console/moduletools/catalogue/vocabulary.go": [
+    "*"
+  ],
+  "console/moduletools/catalogue/hash.go": [
+    "*"
+  ],
+  "console/moduletools/catalogue/manifest.go": [
+    "*"
+  ],
+  "console/moduletools/catalogue/vocabulary_test.go": [
+    "*"
+  ],
+  "console/moduletools/catalogue/check_source_test.go": [
+    "TestSourceChecksReportEvidenceWithoutCompilingModuleBodies",
+    "TestSourceCandidateImportsCannotReachOtherCatalogueModules",
+    "TestSourceChecksRequireDeclaredLicencesAndRefuseSymlinks",
+    "TestSourceOptionsRejectNullPackageMetadata"
+  ],
+  "console/moduletools/catalogue/command_test.go": [
+    "commandFiles"
+  ],
+  "console/moduletools/catalogue/inventory_test.go": [
+    "writeInventoryFile"
+  ]
+}

@@ -1,0 +1,21 @@
+a81b1df9f1126967210967283a037557549eb2eb
+478ed53b7335dad3e5cba358b2f7a97efb4cc175
+ed4c8934ecdec721e6be2184b4850897034c2562
+fix(catalogue): apply ADR-22 presentation and vocabulary scope
+ console/moduletools/catalogue/check_source.go      |  25 +--
+ console/moduletools/catalogue/check_source_test.go |  66 +++-----
+ console/moduletools/catalogue/command.go           |  85 +++++-----
+ console/moduletools/catalogue/index.go             |  13 +-
+ console/moduletools/catalogue/presentation_test.go | 138 ++++++++++++++++
+ console/moduletools/catalogue/profile.go           |  27 ++--
+ console/moduletools/catalogue/profile_test.go      |  13 +-
+ .../moduletools/catalogue/vocabulary-policy.json   | 176 ---------------------
+ console/moduletools/catalogue/vocabulary.go        |   9 +-
+ console/moduletools/catalogue/vocabulary_test.go   | 100 +++++++++---
+ console/moduletools/setup/modules.go               |   2 +-
+ console/moduletools/setup/modules_test.go          |  14 +-
+ console/moduletools/setup/presentation_test.go     |  35 ++++
+ console/moduletools/setup/system_modules.go        |   2 +-
+ console/moduletools/setup/wizard_modules.go        |  35 ++--
+ console/starter_init_test.go                       |   6 +-
+ 16 files changed, 381 insertions(+), 365 deletions(-)

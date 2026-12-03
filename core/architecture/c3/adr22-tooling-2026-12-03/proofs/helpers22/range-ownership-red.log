@@ -1,0 +1,13 @@
+--- FAIL: TestSetCoreRangeUsesSharedGrammarForHistoricalManifests (0.00s)
+    --- FAIL: TestSetCoreRangeUsesSharedGrammarForHistoricalManifests/rejected/>=0.8_<0.9 (0.00s)
+        manifest_range_test.go:58: historical range writer accepted ">=0.8\v<0.9"
+    --- FAIL: TestSetCoreRangeUsesSharedGrammarForHistoricalManifests/rejected/>=0.8_<0.9#01 (0.00s)
+        manifest_range_test.go:58: historical range writer accepted ">=0.8\u00a0<0.9"
+FAIL
+FAIL	github.com/gorazana/core/internal/upgradepkg	0.274s
+--- FAIL: TestReadRejectsInvalidOwnershipValues (0.00s)
+    --- FAIL: TestReadRejectsInvalidOwnershipValues/one_character_key (0.00s)
+        ownership_test.go:178: invalid ownership accepted
+FAIL
+FAIL	github.com/gorazana/core/internal/packageownership	0.033s
+FAIL

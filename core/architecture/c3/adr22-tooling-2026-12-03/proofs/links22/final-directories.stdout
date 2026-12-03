@@ -1,0 +1,308 @@
+{"Time":"2026-12-03T18:06:27.872586799Z","Action":"start","Package":"command-line-arguments"}
+{"Time":"2026-12-03T18:06:27.878791341Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesFlatAndGrouped"}
+{"Time":"2026-12-03T18:06:27.878810831Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesFlatAndGrouped","Output":"=== RUN   TestDirectoriesFlatAndGrouped\n"}
+{"Time":"2026-12-03T18:06:27.879174836Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesFlatAndGrouped","Output":"--- PASS: TestDirectoriesFlatAndGrouped (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.879183249Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesFlatAndGrouped","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.879186724Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesWithoutModulesFolder"}
+{"Time":"2026-12-03T18:06:27.879188447Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesWithoutModulesFolder","Output":"=== RUN   TestDirectoriesWithoutModulesFolder\n"}
+{"Time":"2026-12-03T18:06:27.87921708Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesWithoutModulesFolder","Output":"--- PASS: TestDirectoriesWithoutModulesFolder (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.879219183Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesWithoutModulesFolder","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.879220885Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey"}
+{"Time":"2026-12-03T18:06:27.87922425Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey","Output":"=== RUN   TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey\n"}
+{"Time":"2026-12-03T18:06:27.879416178Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey","Output":"--- PASS: TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.879419794Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesDiscoverFlatLinkAndRejectDuplicateGroupedKey","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.879422247Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts"}
+{"Time":"2026-12-03T18:06:27.87942376Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts","Output":"=== RUN   TestDirectoriesRefusesAmbiguousLayouts\n"}
+{"Time":"2026-12-03T18:06:27.879452843Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/duplicate_across_groups"}
+{"Time":"2026-12-03T18:06:27.879454426Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/duplicate_across_groups","Output":"=== RUN   TestDirectoriesRefusesAmbiguousLayouts/duplicate_across_groups\n"}
+{"Time":"2026-12-03T18:06:27.879648667Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/duplicate_across_groups","Output":"--- PASS: TestDirectoriesRefusesAmbiguousLayouts/duplicate_across_groups (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.879653504Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/duplicate_across_groups","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.879656078Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/key_equals_group"}
+{"Time":"2026-12-03T18:06:27.879657861Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/key_equals_group","Output":"=== RUN   TestDirectoriesRefusesAmbiguousLayouts/key_equals_group\n"}
+{"Time":"2026-12-03T18:06:27.879812863Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/key_equals_group","Output":"--- PASS: TestDirectoriesRefusesAmbiguousLayouts/key_equals_group (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.879822998Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/key_equals_group","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.87986433Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/one-character_key"}
+{"Time":"2026-12-03T18:06:27.879866003Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/one-character_key","Output":"=== RUN   TestDirectoriesRefusesAmbiguousLayouts/one-character_key\n"}
+{"Time":"2026-12-03T18:06:27.879995928Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/one-character_key","Output":"--- PASS: TestDirectoriesRefusesAmbiguousLayouts/one-character_key (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.880001125Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/one-character_key","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.880021366Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/duplicate_flat_and_group"}
+{"Time":"2026-12-03T18:06:27.880023118Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/duplicate_flat_and_group","Output":"=== RUN   TestDirectoriesRefusesAmbiguousLayouts/duplicate_flat_and_group\n"}
+{"Time":"2026-12-03T18:06:27.880263919Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/duplicate_flat_and_group","Output":"--- PASS: TestDirectoriesRefusesAmbiguousLayouts/duplicate_flat_and_group (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.880267354Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/duplicate_flat_and_group","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.880269388Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/key_equals_another_group"}
+{"Time":"2026-12-03T18:06:27.88027108Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/key_equals_another_group","Output":"=== RUN   TestDirectoriesRefusesAmbiguousLayouts/key_equals_another_group\n"}
+{"Time":"2026-12-03T18:06:27.880461916Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/key_equals_another_group","Output":"--- PASS: TestDirectoriesRefusesAmbiguousLayouts/key_equals_another_group (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.880465592Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/key_equals_another_group","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.880467865Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_key"}
+{"Time":"2026-12-03T18:06:27.880469297Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_key","Output":"=== RUN   TestDirectoriesRefusesAmbiguousLayouts/reserved_key\n"}
+{"Time":"2026-12-03T18:06:27.880627995Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_key","Output":"--- PASS: TestDirectoriesRefusesAmbiguousLayouts/reserved_key (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.88063117Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_key","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.880661766Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_target_key"}
+{"Time":"2026-12-03T18:06:27.880663418Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_target_key","Output":"=== RUN   TestDirectoriesRefusesAmbiguousLayouts/reserved_target_key\n"}
+{"Time":"2026-12-03T18:06:27.880772282Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_target_key","Output":"--- PASS: TestDirectoriesRefusesAmbiguousLayouts/reserved_target_key (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.880777579Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_target_key","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.880812772Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_group"}
+{"Time":"2026-12-03T18:06:27.880814355Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_group","Output":"=== RUN   TestDirectoriesRefusesAmbiguousLayouts/reserved_group\n"}
+{"Time":"2026-12-03T18:06:27.880993303Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_group","Output":"--- PASS: TestDirectoriesRefusesAmbiguousLayouts/reserved_group (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.88099782Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/reserved_group","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.881014945Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/examples_key"}
+{"Time":"2026-12-03T18:06:27.881016558Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/examples_key","Output":"=== RUN   TestDirectoriesRefusesAmbiguousLayouts/examples_key\n"}
+{"Time":"2026-12-03T18:06:27.88119801Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/examples_key","Output":"--- PASS: TestDirectoriesRefusesAmbiguousLayouts/examples_key (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.881204139Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts/examples_key","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.881206723Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts","Output":"--- PASS: TestDirectoriesRefusesAmbiguousLayouts (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.881209327Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesRefusesAmbiguousLayouts","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.88121116Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules"}
+{"Time":"2026-12-03T18:06:27.881212792Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules\n"}
+{"Time":"2026-12-03T18:06:27.881214515Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/Bad"}
+{"Time":"2026-12-03T18:06:27.881215877Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/Bad","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/Bad\n"}
+{"Time":"2026-12-03T18:06:27.881347484Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/Bad","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/Bad (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.881350248Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/Bad","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.881352592Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/bad-name"}
+{"Time":"2026-12-03T18:06:27.881354084Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/bad-name","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/bad-name\n"}
+{"Time":"2026-12-03T18:06:27.881614945Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/bad-name","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/bad-name (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.881619462Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/bad-name","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.881621615Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/1name"}
+{"Time":"2026-12-03T18:06:27.881626442Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/1name","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/1name\n"}
+{"Time":"2026-12-03T18:06:27.88180504Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/1name","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/1name (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.881808736Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/1name","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.881812141Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/_name"}
+{"Time":"2026-12-03T18:06:27.881813933Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/_name","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/_name\n"}
+{"Time":"2026-12-03T18:06:27.882014404Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/_name","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/_name (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.882017459Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/_name","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.882019191Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/name_"}
+{"Time":"2026-12-03T18:06:27.882020693Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/name_","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/name_\n"}
+{"Time":"2026-12-03T18:06:27.882163848Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/name_","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/name_ (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.882167233Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/name_","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.882169226Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/naïve"}
+{"Time":"2026-12-03T18:06:27.882171319Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/naïve","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/naïve\n"}
+{"Time":"2026-12-03T18:06:27.882365911Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/naïve","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/naïve (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.882369116Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/naïve","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.882401444Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"Time":"2026-12-03T18:06:27.882403387Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n"}
+{"Time":"2026-12-03T18:06:27.882680002Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.882685931Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.882688164Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/app"}
+{"Time":"2026-12-03T18:06:27.882689716Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/app","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/app\n"}
+{"Time":"2026-12-03T18:06:27.88291877Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/app","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/app (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.88292537Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/app","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.882927763Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/auth"}
+{"Time":"2026-12-03T18:06:27.882929476Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/auth","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/auth\n"}
+{"Time":"2026-12-03T18:06:27.883095645Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/auth","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/auth (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.883100282Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/auth","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.883135605Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/database"}
+{"Time":"2026-12-03T18:06:27.883137177Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/database","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/database\n"}
+{"Time":"2026-12-03T18:06:27.883382836Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/database","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/database (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.883386962Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/database","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.883389035Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/http"}
+{"Time":"2026-12-03T18:06:27.883390658Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/http","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/http\n"}
+{"Time":"2026-12-03T18:06:27.883502585Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/http","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/http (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.88350552Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/http","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.883519981Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/session"}
+{"Time":"2026-12-03T18:06:27.883521784Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/session","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/session\n"}
+{"Time":"2026-12-03T18:06:27.883777748Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/session","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/session (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.883783136Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/session","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.88378599Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/cache"}
+{"Time":"2026-12-03T18:06:27.883787433Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/cache","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/cache\n"}
+{"Time":"2026-12-03T18:06:27.884003376Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/cache","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/cache (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.884006972Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/cache","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.884008734Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/queue"}
+{"Time":"2026-12-03T18:06:27.884013492Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/queue","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/queue\n"}
+{"Time":"2026-12-03T18:06:27.884181523Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/queue","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/queue (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.884184708Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/queue","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.884187923Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/mail"}
+{"Time":"2026-12-03T18:06:27.884189636Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/mail","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/mail\n"}
+{"Time":"2026-12-03T18:06:27.884365249Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/mail","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/mail (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.884369225Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/mail","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.884371058Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/logging"}
+{"Time":"2026-12-03T18:06:27.88437229Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/logging","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/logging\n"}
+{"Time":"2026-12-03T18:06:27.884555705Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/logging","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/logging (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.884559841Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/logging","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.884561734Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/filesystems"}
+{"Time":"2026-12-03T18:06:27.884563186Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/filesystems","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/filesystems\n"}
+{"Time":"2026-12-03T18:06:27.884724177Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/filesystems","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/filesystems (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.884727452Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/filesystems","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.884729505Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/hashing"}
+{"Time":"2026-12-03T18:06:27.884731148Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/hashing","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/hashing\n"}
+{"Time":"2026-12-03T18:06:27.884971438Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/hashing","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/hashing (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.884976205Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/hashing","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.884978028Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/cors"}
+{"Time":"2026-12-03T18:06:27.884979801Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/cors","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/cors\n"}
+{"Time":"2026-12-03T18:06:27.88517302Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/cors","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/cors (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.885182635Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/cors","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.885184838Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/inertia"}
+{"Time":"2026-12-03T18:06:27.88518646Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/inertia","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/inertia\n"}
+{"Time":"2026-12-03T18:06:27.885309615Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/inertia","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/inertia (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.88531313Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/inertia","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.885314913Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/jwt"}
+{"Time":"2026-12-03T18:06:27.885316345Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/jwt","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/jwt\n"}
+{"Time":"2026-12-03T18:06:27.885472239Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/jwt","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/jwt (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.885475944Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/jwt","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.885477757Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/grpc"}
+{"Time":"2026-12-03T18:06:27.885479279Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/grpc","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/grpc\n"}
+{"Time":"2026-12-03T18:06:27.885689244Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/grpc","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/grpc (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.885693551Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/grpc","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.885695434Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/telemetry"}
+{"Time":"2026-12-03T18:06:27.885697046Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/telemetry","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/telemetry\n"}
+{"Time":"2026-12-03T18:06:27.885870055Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/telemetry","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/telemetry (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.885873691Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/telemetry","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.885876585Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/ai"}
+{"Time":"2026-12-03T18:06:27.885878218Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/ai","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/ai\n"}
+{"Time":"2026-12-03T18:06:27.88605317Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/ai","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/ai (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.886057717Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/ai","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.88605993Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/workspace"}
+{"Time":"2026-12-03T18:06:27.886064076Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/workspace","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/workspace\n"}
+{"Time":"2026-12-03T18:06:27.886185078Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/workspace","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/workspace (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.886188243Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/workspace","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.886210686Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/security"}
+{"Time":"2026-12-03T18:06:27.886212189Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/security","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/security\n"}
+{"Time":"2026-12-03T18:06:27.886455113Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/security","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/security (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.886458207Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/security","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.886461793Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/public"}
+{"Time":"2026-12-03T18:06:27.886463505Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/public","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/public\n"}
+{"Time":"2026-12-03T18:06:27.886617997Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/public","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/public (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.886621082Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/public","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.886623105Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/tenant"}
+{"Time":"2026-12-03T18:06:27.886624617Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/tenant","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/tenant\n"}
+{"Time":"2026-12-03T18:06:27.886879189Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/tenant","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/tenant (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.886883265Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/tenant","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.886885328Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/member"}
+{"Time":"2026-12-03T18:06:27.88688687Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/member","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/member\n"}
+{"Time":"2026-12-03T18:06:27.887154652Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/member","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/member (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.887157736Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/member","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.887177296Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/ui"}
+{"Time":"2026-12-03T18:06:27.887178938Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/ui","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/ui\n"}
+{"Time":"2026-12-03T18:06:27.887376154Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/ui","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/ui (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.887381872Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/ui","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.887391938Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/types"}
+{"Time":"2026-12-03T18:06:27.88739342Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/types","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/types\n"}
+{"Time":"2026-12-03T18:06:27.88751383Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/types","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/types (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.887516865Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/types","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.887518638Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/vitejs"}
+{"Time":"2026-12-03T18:06:27.88752015Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/vitejs","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/vitejs\n"}
+{"Time":"2026-12-03T18:06:27.887730886Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/vitejs","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/vitejs (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.887735363Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/vitejs","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.887737225Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/testing_library"}
+{"Time":"2026-12-03T18:06:27.887738788Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/testing_library","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/testing_library\n"}
+{"Time":"2026-12-03T18:06:27.887981422Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/testing_library","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/testing_library (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.887985488Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/testing_library","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.887987681Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/inertiajs"}
+{"Time":"2026-12-03T18:06:27.887989133Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/inertiajs","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/inertiajs\n"}
+{"Time":"2026-12-03T18:06:27.888249393Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/inertiajs","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/inertiajs (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.888252899Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/inertiajs","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.888256013Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/eslint"}
+{"Time":"2026-12-03T18:06:27.888257726Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/eslint","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/eslint\n"}
+{"Time":"2026-12-03T18:06:27.888488312Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/eslint","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/eslint (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.888492217Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/eslint","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.88849402Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/break"}
+{"Time":"2026-12-03T18:06:27.888498627Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/break","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/break\n"}
+{"Time":"2026-12-03T18:06:27.888672808Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/break","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/break (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.888676574Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/break","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.888678407Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/default"}
+{"Time":"2026-12-03T18:06:27.888679809Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/default","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/default\n"}
+{"Time":"2026-12-03T18:06:27.888816774Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/default","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/default (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.88882065Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/default","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.888822533Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/func"}
+{"Time":"2026-12-03T18:06:27.888823925Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/func","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/func\n"}
+{"Time":"2026-12-03T18:06:27.889086228Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/func","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/func (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.889089844Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/func","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.889091726Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/interface"}
+{"Time":"2026-12-03T18:06:27.889093068Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/interface","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/interface\n"}
+{"Time":"2026-12-03T18:06:27.889221251Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/interface","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/interface (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.889224295Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/interface","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.889226679Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/select"}
+{"Time":"2026-12-03T18:06:27.889228782Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/select","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/select\n"}
+{"Time":"2026-12-03T18:06:27.889464355Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/select","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/select (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.889468341Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/select","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.889469984Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/case"}
+{"Time":"2026-12-03T18:06:27.889471396Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/case","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/case\n"}
+{"Time":"2026-12-03T18:06:27.889656914Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/case","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/case (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.889663664Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/case","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.889666198Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/defer"}
+{"Time":"2026-12-03T18:06:27.88966782Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/defer","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/defer\n"}
+{"Time":"2026-12-03T18:06:27.889843704Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/defer","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/defer (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.889846668Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/defer","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.889848541Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/go"}
+{"Time":"2026-12-03T18:06:27.889850244Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/go","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/go\n"}
+{"Time":"2026-12-03T18:06:27.890038636Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/go","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/go (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.890041921Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/go","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.890043634Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/map"}
+{"Time":"2026-12-03T18:06:27.890045026Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/map","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/map\n"}
+{"Time":"2026-12-03T18:06:27.890287029Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/map","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/map (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.890290895Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/map","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.890292888Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/struct"}
+{"Time":"2026-12-03T18:06:27.89029463Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/struct","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/struct\n"}
+{"Time":"2026-12-03T18:06:27.890491145Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/struct","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/struct (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.890495191Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/struct","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.890498386Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/chan"}
+{"Time":"2026-12-03T18:06:27.890503984Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/chan","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/chan\n"}
+{"Time":"2026-12-03T18:06:27.890746558Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/chan","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/chan (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.890752076Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/chan","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.890753779Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/else"}
+{"Time":"2026-12-03T18:06:27.890755371Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/else","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/else\n"}
+{"Time":"2026-12-03T18:06:27.890940439Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/else","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/else (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.890944635Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/else","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.890947059Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/goto"}
+{"Time":"2026-12-03T18:06:27.890948541Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/goto","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/goto\n"}
+{"Time":"2026-12-03T18:06:27.891152787Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/goto","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/goto (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.891156392Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/goto","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.891157935Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/package"}
+{"Time":"2026-12-03T18:06:27.891159297Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/package","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/package\n"}
+{"Time":"2026-12-03T18:06:27.891351555Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/package","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/package (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.891355241Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/package","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.891357244Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/switch"}
+{"Time":"2026-12-03T18:06:27.891359257Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/switch","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/switch\n"}
+{"Time":"2026-12-03T18:06:27.891599066Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/switch","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/switch (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.891602892Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/switch","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.891604715Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/const"}
+{"Time":"2026-12-03T18:06:27.891606417Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/const","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/const\n"}
+{"Time":"2026-12-03T18:06:27.89172198Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/const","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/const (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.891724945Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/const","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.891726828Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/fallthrough"}
+{"Time":"2026-12-03T18:06:27.8917283Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/fallthrough","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/fallthrough\n"}
+{"Time":"2026-12-03T18:06:27.891884845Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/fallthrough","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/fallthrough (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.891890113Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/fallthrough","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.891892336Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/if"}
+{"Time":"2026-12-03T18:06:27.891893848Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/if","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/if\n"}
+{"Time":"2026-12-03T18:06:27.892020178Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/if","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/if (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.892023683Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/if","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.892025816Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/range"}
+{"Time":"2026-12-03T18:06:27.892027338Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/range","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/range\n"}
+{"Time":"2026-12-03T18:06:27.892219757Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/range","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/range (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.892222721Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/range","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.892224494Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/type"}
+{"Time":"2026-12-03T18:06:27.892226046Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/type","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/type\n"}
+{"Time":"2026-12-03T18:06:27.892368299Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/type","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/type (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.892370943Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/type","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.892372676Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/continue"}
+{"Time":"2026-12-03T18:06:27.892374288Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/continue","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/continue\n"}
+{"Time":"2026-12-03T18:06:27.892640117Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/continue","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/continue (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.892647108Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/continue","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.892650633Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/for"}
+{"Time":"2026-12-03T18:06:27.892652365Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/for","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/for\n"}
+{"Time":"2026-12-03T18:06:27.892705385Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/for","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/for (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.892708229Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/for","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.892710473Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/import"}
+{"Time":"2026-12-03T18:06:27.892712225Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/import","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/import\n"}
+{"Time":"2026-12-03T18:06:27.89287571Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/import","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/import (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.892879316Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/import","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.892896171Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/return"}
+{"Time":"2026-12-03T18:06:27.892897703Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/return","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/return\n"}
+{"Time":"2026-12-03T18:06:27.893022971Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/return","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/return (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.893025545Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/return","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.893027388Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/var"}
+{"Time":"2026-12-03T18:06:27.89302899Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/var","Output":"=== RUN   TestDirectoriesUseCatalogueNameRules/var\n"}
+{"Time":"2026-12-03T18:06:27.893171203Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/var","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules/var (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.893174198Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules/var","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.893230562Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules","Output":"--- PASS: TestDirectoriesUseCatalogueNameRules (0.01s)\n"}
+{"Time":"2026-12-03T18:06:27.893233447Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesUseCatalogueNameRules","Elapsed":0.01}
+{"Time":"2026-12-03T18:06:27.893236792Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesAllowCatalogueExceptionsAndBoundaries"}
+{"Time":"2026-12-03T18:06:27.893238584Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesAllowCatalogueExceptionsAndBoundaries","Output":"=== RUN   TestDirectoriesAllowCatalogueExceptionsAndBoundaries\n"}
+{"Time":"2026-12-03T18:06:27.89351571Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesAllowCatalogueExceptionsAndBoundaries","Output":"--- PASS: TestDirectoriesAllowCatalogueExceptionsAndBoundaries (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.893519956Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesAllowCatalogueExceptionsAndBoundaries","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.893522861Z","Action":"run","Package":"command-line-arguments","Test":"TestDirectoriesFollowsLinkedPackagesButNotLinkedGroups"}
+{"Time":"2026-12-03T18:06:27.893545665Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesFollowsLinkedPackagesButNotLinkedGroups","Output":"=== RUN   TestDirectoriesFollowsLinkedPackagesButNotLinkedGroups\n"}
+{"Time":"2026-12-03T18:06:27.893785995Z","Action":"output","Package":"command-line-arguments","Test":"TestDirectoriesFollowsLinkedPackagesButNotLinkedGroups","Output":"--- PASS: TestDirectoriesFollowsLinkedPackagesButNotLinkedGroups (0.00s)\n"}
+{"Time":"2026-12-03T18:06:27.893790482Z","Action":"pass","Package":"command-line-arguments","Test":"TestDirectoriesFollowsLinkedPackagesButNotLinkedGroups","Elapsed":0}
+{"Time":"2026-12-03T18:06:27.893792625Z","Action":"output","Package":"command-line-arguments","Output":"PASS\n"}
+{"Time":"2026-12-03T18:06:27.894170522Z","Action":"output","Package":"command-line-arguments","Output":"ok  \tcommand-line-arguments\t0.021s\n"}
+{"Time":"2026-12-03T18:06:27.894208348Z","Action":"pass","Package":"command-line-arguments","Elapsed":0.022}

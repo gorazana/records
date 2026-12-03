@@ -1,0 +1,1661 @@
+TAP version 13
+# (node:14) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: discovery and generation are sorted, idempotent and preserve compiler options
+not ok 1 - discovery and generation are sorted, idempotent and preserve compiler options
+  ---
+  duration_ms: 7.002983
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:22:1'
+  failureType: 'testCodeFailure'
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    discoverModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:62:21)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:32:20)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+  ...
+# Subtest: tsconfig include keeps other entries and replaces module globs in place
+not ok 2 - tsconfig include keeps other entries and replaces module globs in place
+  ---
+  duration_ms: 1.467832
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:51:1'
+  failureType: 'testCodeFailure'
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:55:2
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:51:84)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: grouped modules resolve by key and examples are excluded
+not ok 3 - grouped modules resolve by key and examples are excluded
+  ---
+  duration_ms: 2.16309
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:60:1'
+  failureType: 'testCodeFailure'
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:67:19
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:60:69)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+  ...
+# Subtest: starter generator imports follow module moves and removals
+not ok 4 - starter generator imports follow module moves and removals
+  ---
+  duration_ms: 2.28944
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:78:1'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:91:2
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:78:71)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+  ...
+# Subtest: rejects reserved key
+ok 5 - rejects reserved key
+  ---
+  duration_ms: 1.898301
+  type: 'test'
+  ...
+# Subtest: rejects reserved grouped key
+ok 6 - rejects reserved grouped key
+  ---
+  duration_ms: 1.004915
+  type: 'test'
+  ...
+# Subtest: rejects reserved group
+ok 7 - rejects reserved group
+  ---
+  duration_ms: 2.168959
+  type: 'test'
+  ...
+# Subtest: rejects malformed key
+ok 8 - rejects malformed key
+  ---
+  duration_ms: 0.595797
+  type: 'test'
+  ...
+# Subtest: rejects one-character key
+ok 9 - rejects one-character key
+  ---
+  duration_ms: 1.043973
+  type: 'test'
+  ...
+# Subtest: rejects duplicate across groups
+ok 10 - rejects duplicate across groups
+  ---
+  duration_ms: 1.173689
+  type: 'test'
+  ...
+# Subtest: rejects duplicate flat and grouped
+ok 11 - rejects duplicate flat and grouped
+  ---
+  duration_ms: 0.708167
+  type: 'test'
+  ...
+# Subtest: rejects key equals group
+ok 12 - rejects key equals group
+  ---
+  duration_ms: 0.51108
+  type: 'test'
+  ...
+# Subtest: rejects key equals another group
+ok 13 - rejects key equals another group
+  ---
+  duration_ms: 0.706435
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "bad-name" as key and group
+ok 14 - catalogue naming rejects "bad-name" as key and group
+  ---
+  duration_ms: 1.153028
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "1name" as key and group
+ok 15 - catalogue naming rejects "1name" as key and group
+  ---
+  duration_ms: 1.430575
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "_name" as key and group
+ok 16 - catalogue naming rejects "_name" as key and group
+  ---
+  duration_ms: 1.295082
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "name\\n" as key and group
+ok 17 - catalogue naming rejects "name\\n" as key and group
+  ---
+  duration_ms: 1.224786
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "naïve" as key and group
+ok 18 - catalogue naming rejects "naïve" as key and group
+  ---
+  duration_ms: 1.321702
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" as key and group
+ok 19 - catalogue naming rejects "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" as key and group
+  ---
+  duration_ms: 1.37999
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "app" as key and group
+ok 20 - catalogue naming rejects "app" as key and group
+  ---
+  duration_ms: 1.46648
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "auth" as key and group
+ok 21 - catalogue naming rejects "auth" as key and group
+  ---
+  duration_ms: 1.382334
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "database" as key and group
+ok 22 - catalogue naming rejects "database" as key and group
+  ---
+  duration_ms: 1.282142
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "http" as key and group
+ok 23 - catalogue naming rejects "http" as key and group
+  ---
+  duration_ms: 1.397877
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "session" as key and group
+ok 24 - catalogue naming rejects "session" as key and group
+  ---
+  duration_ms: 1.47953
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "cache" as key and group
+ok 25 - catalogue naming rejects "cache" as key and group
+  ---
+  duration_ms: 2.59482
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "queue" as key and group
+ok 26 - catalogue naming rejects "queue" as key and group
+  ---
+  duration_ms: 0.785864
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "mail" as key and group
+ok 27 - catalogue naming rejects "mail" as key and group
+  ---
+  duration_ms: 0.817522
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "logging" as key and group
+ok 28 - catalogue naming rejects "logging" as key and group
+  ---
+  duration_ms: 0.727145
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "filesystems" as key and group
+ok 29 - catalogue naming rejects "filesystems" as key and group
+  ---
+  duration_ms: 0.808308
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "hashing" as key and group
+ok 30 - catalogue naming rejects "hashing" as key and group
+  ---
+  duration_ms: 0.791913
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "cors" as key and group
+ok 31 - catalogue naming rejects "cors" as key and group
+  ---
+  duration_ms: 0.825674
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "inertia" as key and group
+ok 32 - catalogue naming rejects "inertia" as key and group
+  ---
+  duration_ms: 0.8963
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "jwt" as key and group
+ok 33 - catalogue naming rejects "jwt" as key and group
+  ---
+  duration_ms: 0.914528
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "grpc" as key and group
+ok 34 - catalogue naming rejects "grpc" as key and group
+  ---
+  duration_ms: 1.032626
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "telemetry" as key and group
+ok 35 - catalogue naming rejects "telemetry" as key and group
+  ---
+  duration_ms: 0.844923
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "ai" as key and group
+ok 36 - catalogue naming rejects "ai" as key and group
+  ---
+  duration_ms: 0.860137
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "workspace" as key and group
+ok 37 - catalogue naming rejects "workspace" as key and group
+  ---
+  duration_ms: 0.861127
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "security" as key and group
+ok 38 - catalogue naming rejects "security" as key and group
+  ---
+  duration_ms: 0.803651
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "public" as key and group
+ok 39 - catalogue naming rejects "public" as key and group
+  ---
+  duration_ms: 0.755909
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "tenant" as key and group
+ok 40 - catalogue naming rejects "tenant" as key and group
+  ---
+  duration_ms: 0.748908
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "member" as key and group
+ok 41 - catalogue naming rejects "member" as key and group
+  ---
+  duration_ms: 0.733846
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "ui" as key and group
+ok 42 - catalogue naming rejects "ui" as key and group
+  ---
+  duration_ms: 0.7696
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "types" as key and group
+ok 43 - catalogue naming rejects "types" as key and group
+  ---
+  duration_ms: 0.847447
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "vitejs" as key and group
+ok 44 - catalogue naming rejects "vitejs" as key and group
+  ---
+  duration_ms: 0.774417
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "testing_library" as key and group
+ok 45 - catalogue naming rejects "testing_library" as key and group
+  ---
+  duration_ms: 0.868679
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "inertiajs" as key and group
+ok 46 - catalogue naming rejects "inertiajs" as key and group
+  ---
+  duration_ms: 0.66974
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "eslint" as key and group
+ok 47 - catalogue naming rejects "eslint" as key and group
+  ---
+  duration_ms: 2.741912
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "break" as key and group
+ok 48 - catalogue naming rejects "break" as key and group
+  ---
+  duration_ms: 0.754998
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "default" as key and group
+ok 49 - catalogue naming rejects "default" as key and group
+  ---
+  duration_ms: 0.762198
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "func" as key and group
+ok 50 - catalogue naming rejects "func" as key and group
+  ---
+  duration_ms: 0.800827
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "interface" as key and group
+ok 51 - catalogue naming rejects "interface" as key and group
+  ---
+  duration_ms: 0.913477
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "select" as key and group
+ok 52 - catalogue naming rejects "select" as key and group
+  ---
+  duration_ms: 0.714066
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "case" as key and group
+ok 53 - catalogue naming rejects "case" as key and group
+  ---
+  duration_ms: 0.712844
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "defer" as key and group
+ok 54 - catalogue naming rejects "defer" as key and group
+  ---
+  duration_ms: 0.697611
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "go" as key and group
+ok 55 - catalogue naming rejects "go" as key and group
+  ---
+  duration_ms: 0.661206
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "map" as key and group
+ok 56 - catalogue naming rejects "map" as key and group
+  ---
+  duration_ms: 0.747967
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "struct" as key and group
+ok 57 - catalogue naming rejects "struct" as key and group
+  ---
+  duration_ms: 0.687346
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "chan" as key and group
+ok 58 - catalogue naming rejects "chan" as key and group
+  ---
+  duration_ms: 0.615798
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "else" as key and group
+ok 59 - catalogue naming rejects "else" as key and group
+  ---
+  duration_ms: 0.579853
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "goto" as key and group
+ok 60 - catalogue naming rejects "goto" as key and group
+  ---
+  duration_ms: 0.600706
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "package" as key and group
+ok 61 - catalogue naming rejects "package" as key and group
+  ---
+  duration_ms: 0.458621
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "switch" as key and group
+ok 62 - catalogue naming rejects "switch" as key and group
+  ---
+  duration_ms: 0.460303
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "const" as key and group
+ok 63 - catalogue naming rejects "const" as key and group
+  ---
+  duration_ms: 0.449938
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "fallthrough" as key and group
+ok 64 - catalogue naming rejects "fallthrough" as key and group
+  ---
+  duration_ms: 0.485702
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "if" as key and group
+ok 65 - catalogue naming rejects "if" as key and group
+  ---
+  duration_ms: 0.456508
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "range" as key and group
+ok 66 - catalogue naming rejects "range" as key and group
+  ---
+  duration_ms: 0.445241
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "type" as key and group
+ok 67 - catalogue naming rejects "type" as key and group
+  ---
+  duration_ms: 0.416908
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "continue" as key and group
+ok 68 - catalogue naming rejects "continue" as key and group
+  ---
+  duration_ms: 0.44502
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "for" as key and group
+ok 69 - catalogue naming rejects "for" as key and group
+  ---
+  duration_ms: 0.438941
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "import" as key and group
+ok 70 - catalogue naming rejects "import" as key and group
+  ---
+  duration_ms: 0.429637
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "return" as key and group
+ok 71 - catalogue naming rejects "return" as key and group
+  ---
+  duration_ms: 0.600074
+  type: 'test'
+  ...
+# Subtest: catalogue naming rejects "var" as key and group
+ok 72 - catalogue naming rejects "var" as key and group
+  ---
+  duration_ms: 0.454976
+  type: 'test'
+  ...
+# Subtest: platform is reserved only as a key
+not ok 73 - platform is reserved only as a key
+  ---
+  duration_ms: 0.838594
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:135:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /reserved/i. Input:
+    
+    'Error: group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:137:20
+    getActual (node:assert:609:5)
+    Function.throws (node:assert:757:24)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:137:9
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:135:47)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+  operator: 'throws'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:137:9
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:135:47)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: catalogue exceptions, maximum length and underscores are accepted
+not ok 74 - catalogue exceptions, maximum length and underscores are accepted
+  ---
+  duration_ms: 0.638873
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:139:1'
+  failureType: 'testCodeFailure'
+  error: 'group "a" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:143:19
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:139:78)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+  ...
+# Subtest: linked packages use checkout imports and application-relative asset paths
+not ok 75 - linked packages use checkout imports and application-relative asset paths
+  ---
+  duration_ms: 0.920698
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:149:1'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:165:19
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:149:101
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:149:86)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: bootstrap maps distinguish resource sources from writable application publications
+not ok 76 - bootstrap maps distinguish resource sources from writable application publications
+  ---
+  duration_ms: 0.492151
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:199:1'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:202:2
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:199:95)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+  ...
+# Subtest: a linked source is not implicitly a writable publication
+not ok 77 - a linked source is not implicitly a writable publication
+  ---
+  duration_ms: 0.533724
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:215:1'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:219:2
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:215:84
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:215:69)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+  ...
+# Subtest: bootstrap maps follow local generation, group moves and removals
+not ok 78 - bootstrap maps follow local generation, group moves and removals
+  ---
+  duration_ms: 2.53508
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:227:1'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:232:2
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:227:77)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+  ...
+# Subtest: bootstrap map writer preserves custom file before other outputs change
+not ok 79 - bootstrap map writer preserves custom file before other outputs change
+  ---
+  duration_ms: 0.360062
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:244:2'
+  failureType: 'testCodeFailure'
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:246:3
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:244:82)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: bootstrap map writer preserves edited generated code before other outputs change
+not ok 80 - bootstrap map writer preserves edited generated code before other outputs change
+  ---
+  duration_ms: 0.277107
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:244:2'
+  failureType: 'testCodeFailure'
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:246:3
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:244:82)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: bootstrap map writer preserves edited inventory before other outputs change
+not ok 81 - bootstrap map writer preserves edited inventory before other outputs change
+  ---
+  duration_ms: 0.27884
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:244:2'
+  failureType: 'testCodeFailure'
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:246:3
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:244:82)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: bootstrap map writer preserves trailing code before other outputs change
+not ok 82 - bootstrap map writer preserves trailing code before other outputs change
+  ---
+  duration_ms: 0.316908
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:244:2'
+  failureType: 'testCodeFailure'
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:246:3
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:244:82)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: bootstrap map writer rejects bootstrap link before changing outputs
+not ok 83 - bootstrap map writer rejects bootstrap link before changing outputs
+  ---
+  duration_ms: 0.796029
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /real directory|regular file|symlink|symbolic/i. Input:
+    
+    'Error: key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:21
+    getActual (node:assert:609:5)
+    Function.throws (node:assert:757:24)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+  operator: 'throws'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:74)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+  ...
+# Subtest: bootstrap map writer rejects output link before changing outputs
+not ok 84 - bootstrap map writer rejects output link before changing outputs
+  ---
+  duration_ms: 0.444259
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /real directory|regular file|symlink|symbolic/i. Input:
+    
+    'Error: key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:21
+    getActual (node:assert:609:5)
+    Function.throws (node:assert:757:24)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+  operator: 'throws'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:74)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+  ...
+# Subtest: bootstrap map writer rejects output hardlink before changing outputs
+not ok 85 - bootstrap map writer rejects output hardlink before changing outputs
+  ---
+  duration_ms: 0.486773
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /real directory|regular file|symlink|symbolic/i. Input:
+    
+    'Error: key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:21
+    getActual (node:assert:609:5)
+    Function.throws (node:assert:757:24)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+  operator: 'throws'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:74)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+  ...
+# Subtest: bootstrap map writer rejects output directory before changing outputs
+not ok 86 - bootstrap map writer rejects output directory before changing outputs
+  ---
+  duration_ms: 0.445
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /real directory|regular file|symlink|symbolic/i. Input:
+    
+    'Error: key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:21
+    getActual (node:assert:609:5)
+    Function.throws (node:assert:757:24)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+  operator: 'throws'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:74)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+  ...
+# Subtest: bootstrap map writer rejects core link before changing outputs
+not ok 87 - bootstrap map writer rejects core link before changing outputs
+  ---
+  duration_ms: 0.375806
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /real directory|regular file|symlink|symbolic/i. Input:
+    
+    'Error: key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:21
+    getActual (node:assert:609:5)
+    Function.throws (node:assert:757:24)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+  operator: 'throws'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:74)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+  ...
+# Subtest: bootstrap map writer rejects modules link before changing outputs
+not ok 88 - bootstrap map writer rejects modules link before changing outputs
+  ---
+  duration_ms: 0.398391
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /real directory|regular file|symlink|symbolic/i. Input:
+    
+    'Error: key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:21
+    getActual (node:assert:609:5)
+    Function.throws (node:assert:757:24)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+  operator: 'throws'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:74)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+  ...
+# Subtest: bootstrap map writer rejects resource link before changing outputs
+not ok 89 - bootstrap map writer rejects resource link before changing outputs
+  ---
+  duration_ms: 0.472772
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /real directory|regular file|symlink|symbolic/i. Input:
+    
+    'Error: key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:21
+    getActual (node:assert:609:5)
+    Function.throws (node:assert:757:24)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+  operator: 'throws'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:283:10
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:89
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:264:74)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+  ...
+# Subtest: bootstrap map replacement keeps the existing mode even under a restrictive umask
+not ok 90 - bootstrap map replacement keeps the existing mode even under a restrictive umask
+  ---
+  duration_ms: 0.496418
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:290:1'
+  failureType: 'testCodeFailure'
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:292:2
+    withRoot (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:19:8)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:290:93)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: bootstrap map writer refuses a linked ancestor of the output root before writes
+not ok 91 - bootstrap map writer refuses a linked ancestor of the output root before writes
+  ---
+  duration_ms: 0.653976
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:301:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /real directory|regular file|symlink|symbolic/i. Input:
+    
+    'Error: key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'key "alpha" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:312:21
+    getActual (node:assert:609:5)
+    Function.throws (node:assert:757:24)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:312:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.test.mjs:312:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# (node:15) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: recorded flat link publishes its leaf with relative provenance
+not ok 92 - recorded flat link publishes its leaf with relative provenance
+  ---
+  duration_ms: 4.823539
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:39:2'
+  failureType: 'testCodeFailure'
+  error: 'key "notes" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:41:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:39:130)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: recorded flat link publishes its leaf with absolute provenance
+not ok 93 - recorded flat link publishes its leaf with absolute provenance
+  ---
+  duration_ms: 2.066894
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:39:2'
+  failureType: 'testCodeFailure'
+  error: 'key "notes" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    add (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:44:3)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:49:37)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:41:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:39:130)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+  ...
+# Subtest: recorded grouped link publishes its leaf with relative provenance
+not ok 94 - recorded grouped link publishes its leaf with relative provenance
+  ---
+  duration_ms: 1.902096
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:39:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:41:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:39:130)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+  ...
+# Subtest: recorded grouped link publishes its leaf with absolute provenance
+not ok 95 - recorded grouped link publishes its leaf with absolute provenance
+  ---
+  duration_ms: 1.442213
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:39:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:41:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:39:130)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+  ...
+# Subtest: linked source remains read-only for missing lock
+not ok 96 - linked source remains read-only for missing lock
+  ---
+  duration_ms: 2.03055
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for local origin
+not ok 97 - linked source remains read-only for local origin
+  ---
+  duration_ms: 1.286969
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for missing from
+not ok 98 - linked source remains read-only for missing from
+  ---
+  duration_ms: 1.258316
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for different checkout
+not ok 99 - linked source remains read-only for different checkout
+  ---
+  duration_ms: 1.151996
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for different group
+not ok 100 - linked source remains read-only for different group
+  ---
+  duration_ms: 1.827143
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for version
+not ok 101 - linked source remains read-only for version
+  ---
+  duration_ms: 1.455023
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for files
+not ok 102 - linked source remains read-only for files
+  ---
+  duration_ms: 1.172857
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for source
+not ok 103 - linked source remains read-only for source
+  ---
+  duration_ms: 1.120608
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for unknown field
+not ok 104 - linked source remains read-only for unknown field
+  ---
+  duration_ms: 0.987178
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for case variant
+not ok 105 - linked source remains read-only for case variant
+  ---
+  duration_ms: 2.34863
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for duplicate origin
+not ok 106 - linked source remains read-only for duplicate origin
+  ---
+  duration_ms: 0.699044
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for duplicate module
+not ok 107 - linked source remains read-only for duplicate module
+  ---
+  duration_ms: 0.576219
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for duplicate root
+not ok 108 - linked source remains read-only for duplicate root
+  ---
+  duration_ms: 0.702539
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for trailing document
+not ok 109 - linked source remains read-only for trailing document
+  ---
+  duration_ms: 0.739654
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for symlink lock
+not ok 110 - linked source remains read-only for symlink lock
+  ---
+  duration_ms: 0.722429
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for hardlink lock
+not ok 111 - linked source remains read-only for hardlink lock
+  ---
+  duration_ms: 0.740626
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for padded from
+not ok 112 - linked source remains read-only for padded from
+  ---
+  duration_ms: 0.630731
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: linked source remains read-only for trailing separator
+not ok 113 - linked source remains read-only for trailing separator
+  ---
+  duration_ms: 0.644541
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:2'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:79:20
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:49:61)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: recorded link into the application remains read-only
+not ok 114 - recorded link into the application remains read-only
+  ---
+  duration_ms: 1.135311
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:83:1'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:89:19
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:83:65)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: recorded link cannot authorize a replacement plain directory
+not ok 115 - recorded link cannot authorize a replacement plain directory
+  ---
+  duration_ms: 1.338617
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:92:1'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:96:19
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:92:73)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: removing or changing a link record withdraws publication authority
+not ok 116 - removing or changing a link record withdraws publication authority
+  ---
+  duration_ms: 1.127008
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:99:1'
+  failureType: 'testCodeFailure'
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    inventory (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:33:2)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:101:15
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:99:79)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  ...
+# Subtest: a recorded publication still refuses resource-directory symlinks
+not ok 117 - a recorded publication still refuses resource-directory symlinks
+  ---
+  duration_ms: 2.874983
+  type: 'test'
+  location: '/workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:110:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /real directory|symbolic link/i. Input:
+    
+    'Error: group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'group "records" is invalid: use lowercase letters, digits and "_", begin with a letter, at most 32'
+  stack: |-
+    validateName (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:17:41)
+    moduleDirectories (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:53:45)
+    syncModules (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/module-discovery.mjs:84:15)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:114:20
+    getActual (node:assert:609:5)
+    Function.throws (node:assert:757:24)
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:114:9
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:110:77)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+  operator: 'throws'
+  stack: |-
+    file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:114:9
+    fixture (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:21:3)
+    TestContext.<anonymous> (file:///workspace/scratch/f71682a25aad/core-links22/stubs/scripts/package-paths-linked.test.mjs:110:77)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Windows junction fallback does not authorize a linked publication
+ok 118 - Windows junction fallback does not authorize a linked publication # SKIP
+  ---
+  duration_ms: 0.250217
+  type: 'test'
+  ...
+# Subtest: Windows link discriminator refuses missing commands, failures and unexpected types
+ok 119 - Windows link discriminator refuses missing commands, failures and unexpected types
+  ---
+  duration_ms: 0.463969
+  type: 'test'
+  ...
+1..119
+# tests 119
+# suites 0
+# pass 69
+# fail 49
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 247.904308

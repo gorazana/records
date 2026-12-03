@@ -1,0 +1,20 @@
+{"Time":"2026-12-03T17:49:35.894497677Z","Action":"start","Package":"github.com/gorazana/core/console/moduletools/catalogue"}
+{"Time":"2026-12-03T17:49:35.894675964Z","Action":"start","Package":"github.com/gorazana/core/console/moduletools/setup"}
+{"Time":"2026-12-03T17:49:35.897339156Z","Action":"run","Package":"github.com/gorazana/core/console/moduletools/setup","Test":"TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks"}
+{"Time":"2026-12-03T17:49:35.89736816Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/setup","Test":"TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks","Output":"=== RUN   TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks\n"}
+{"Time":"2026-12-03T17:49:35.897392326Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/setup","Test":"TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks","Output":"--- PASS: TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks (0.00s)\n"}
+{"Time":"2026-12-03T17:49:35.897394729Z","Action":"pass","Package":"github.com/gorazana/core/console/moduletools/setup","Test":"TestModuleChoicesShowMetadataInKeyOrderAndKeepVariantMarks","Elapsed":0}
+{"Time":"2026-12-03T17:49:35.897399036Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/setup","Output":"PASS\n"}
+{"Time":"2026-12-03T17:49:35.897417914Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/setup","Output":"ok  \tgithub.com/gorazana/core/console/moduletools/setup\t0.002s\n"}
+{"Time":"2026-12-03T17:49:35.897425736Z","Action":"pass","Package":"github.com/gorazana/core/console/moduletools/setup","Elapsed":0.003}
+{"Time":"2026-12-03T17:49:35.897839384Z","Action":"run","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListingShowsCurrentManifestMetadataAndProvenance"}
+{"Time":"2026-12-03T17:49:35.897844372Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListingShowsCurrentManifestMetadataAndProvenance","Output":"=== RUN   TestModuleListingShowsCurrentManifestMetadataAndProvenance\n"}
+{"Time":"2026-12-03T17:49:35.897854487Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListingShowsCurrentManifestMetadataAndProvenance","Output":"--- PASS: TestModuleListingShowsCurrentManifestMetadataAndProvenance (0.00s)\n"}
+{"Time":"2026-12-03T17:49:35.89785632Z","Action":"pass","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListingShowsCurrentManifestMetadataAndProvenance","Elapsed":0}
+{"Time":"2026-12-03T17:49:35.897859615Z","Action":"run","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListWriterKeepsProfileEvidenceAndWriterErrors"}
+{"Time":"2026-12-03T17:49:35.897861037Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListWriterKeepsProfileEvidenceAndWriterErrors","Output":"=== RUN   TestModuleListWriterKeepsProfileEvidenceAndWriterErrors\n"}
+{"Time":"2026-12-03T17:49:35.897863521Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListWriterKeepsProfileEvidenceAndWriterErrors","Output":"--- PASS: TestModuleListWriterKeepsProfileEvidenceAndWriterErrors (0.00s)\n"}
+{"Time":"2026-12-03T17:49:35.897865674Z","Action":"pass","Package":"github.com/gorazana/core/console/moduletools/catalogue","Test":"TestModuleListWriterKeepsProfileEvidenceAndWriterErrors","Elapsed":0}
+{"Time":"2026-12-03T17:49:35.897867276Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Output":"PASS\n"}
+{"Time":"2026-12-03T17:49:35.898100375Z","Action":"output","Package":"github.com/gorazana/core/console/moduletools/catalogue","Output":"ok  \tgithub.com/gorazana/core/console/moduletools/catalogue\t0.003s\n"}
+{"Time":"2026-12-03T17:49:35.89812366Z","Action":"pass","Package":"github.com/gorazana/core/console/moduletools/catalogue","Elapsed":0.004}

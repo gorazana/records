@@ -1,0 +1,11 @@
+{
+  "test_file": "console/moduletools/catalogue/doctor_default_shared_postgres_test.go",
+  "test_sha256": "f6e88993c540eef2d60d41472a3260f8b3a221f07d5932d4c484171084ce582c",
+  "red_base": "896a1cfa3f4b67b026f70b5aaffe630d28369f39",
+  "red_exit": 1,
+  "green_exit": 0,
+  "test_source_unchanged_between_red_and_green": true,
+  "subtests": 5,
+  "real_postgres_server_acceptance": false,
+  "scope": "Real SingleStoreInspector and pinned pgx client against isolated local pgproto3 TCP server; actual configuration, parameter bindings, read-only transaction, observation mapping, and sanitized partial/failure evidence."
+}
