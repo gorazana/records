@@ -1,0 +1,85 @@
+=== RUN   TestReadRejectsAmbiguousJSON
+=== RUN   TestReadRejectsAmbiguousJSON/files_escaped_duplicate
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/files_escaped_duplicate (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/field_case/name
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/field_case/name (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/root_case_alias
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/root_case_alias (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/field_case/version
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/field_case/version (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/field_case/files
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/field_case/files (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/package_escaped_duplicate
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/package_escaped_duplicate (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/targetFiles_duplicate
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/targetFiles_duplicate (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/field_case/modulePath
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/field_case/modulePath (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/field_case/group
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/field_case/group (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/field_case/sourceFiles
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/field_case/sourceFiles (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/root_duplicate
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/root_duplicate (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/root_wrong_case
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/root_wrong_case (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/record_wrong_case
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/record_wrong_case (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/sourceFiles_duplicate
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/sourceFiles_duplicate (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/field_case/targetFiles
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/field_case/targetFiles (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/package_duplicate
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/package_duplicate (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/root_escaped_duplicate
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/root_escaped_duplicate (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/record_duplicate
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/record_duplicate (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/record_case_alias
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/record_case_alias (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/record_escaped_duplicate
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/record_escaped_duplicate (0.00s)
+=== RUN   TestReadRejectsAmbiguousJSON/files_duplicate
+    read_strict_test.go:49: ambiguous ownership JSON accepted
+--- FAIL: TestReadRejectsAmbiguousJSON/files_duplicate (0.00s)
+--- FAIL: TestReadRejectsAmbiguousJSON (0.00s)
+=== RUN   TestReadRejectsMetadataSymlinks
+=== RUN   TestReadRejectsMetadataSymlinks/root
+    read_strict_test.go:93: linked ownership metadata accepted
+--- FAIL: TestReadRejectsMetadataSymlinks/root (0.00s)
+=== RUN   TestReadRejectsMetadataSymlinks/metadata_directory
+    read_strict_test.go:93: linked ownership metadata accepted
+--- FAIL: TestReadRejectsMetadataSymlinks/metadata_directory (0.00s)
+=== RUN   TestReadRejectsMetadataSymlinks/metadata_file
+    read_strict_test.go:93: linked ownership metadata accepted
+--- FAIL: TestReadRejectsMetadataSymlinks/metadata_file (0.00s)
+=== RUN   TestReadRejectsMetadataSymlinks/dangling_directory
+    read_strict_test.go:93: linked ownership metadata accepted
+--- FAIL: TestReadRejectsMetadataSymlinks/dangling_directory (0.00s)
+=== RUN   TestReadRejectsMetadataSymlinks/dangling_file
+    read_strict_test.go:93: linked ownership metadata accepted
+--- FAIL: TestReadRejectsMetadataSymlinks/dangling_file (0.00s)
+=== RUN   TestReadRejectsMetadataSymlinks/in-root_file
+    read_strict_test.go:93: linked ownership metadata accepted
+--- FAIL: TestReadRejectsMetadataSymlinks/in-root_file (0.00s)
+--- FAIL: TestReadRejectsMetadataSymlinks (0.00s)

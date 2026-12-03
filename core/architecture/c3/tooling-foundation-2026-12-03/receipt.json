@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "recorded_date": "2026-12-03",
+  "concern": "C3 tooling layout and strict package provenance foundation",
+  "core_pull_request": {
+    "number": 76,
+    "url": "https://github.com/gorazana/core/pull/76",
+    "target_branch": "release/v0.8",
+    "merged_at_utc": "2026-12-03T10:09:34Z"
+  },
+  "identities": {
+    "source": {
+      "commit": "2708b14ba555f6189824d0aca3b98f1c19bb74d3",
+      "tree": "39baecc06b49e0c43dc52b404b45746dc96ec4ca",
+      "parents": [
+        "7774026798562ac020ecbbd69929feced01dd441"
+      ],
+      "url": "https://github.com/gorazana/core/commit/2708b14ba555f6189824d0aca3b98f1c19bb74d3"
+    },
+    "merge": {
+      "commit": "a8d2c95af8b54c4a21b18d0ab3affe6dbedbd411",
+      "tree": "b9a2ee238940d2613af4d21ba95a1f56a4f90d95",
+      "parents": [
+        "a6db537135bade8058d9b357693b60d45e4f5c65",
+        "2708b14ba555f6189824d0aca3b98f1c19bb74d3"
+      ],
+      "url": "https://github.com/gorazana/core/commit/a8d2c95af8b54c4a21b18d0ab3affe6dbedbd411"
+    }
+  },
+  "original_parent": "7774026798562ac020ecbbd69929feced01dd441",
+  "records_base_main": "aa5292be90aeed189e3923b986267a4cccb02624",
+  "identity_caveat": "The source tree differs from the combined normal-merge tree. Hosted checks belong to exact source 2708b14. The broad 845-pass local integration run predates final generator placement; the final 219-pass package tests and focused checks are separate, overlapping evidence.",
+  "source_files": [
+    {
+      "path": "cmd/internal/exportmodulenames/doc.go",
+      "bytes": 98,
+      "sha256": "c8238834f37e21673ff513bfbb3de028f474ae049f45d3cd58c60014a79e457e"
+    },
+    {
+      "path": "cmd/internal/exportmodulenames/main.go",
+      "bytes": 509,
+      "sha256": "f905004a88b9da8d9f9645761af47f4110408be4b711a29e3c21e582d0429ed0"
+    },
+    {
+      "path": "internal/apppackages/manager.go",
+      "bytes": 26433,
+      "sha256": "ffb8ba6ce89b02d7c04d21b2c19562c5447364e56910d00abac8b2e93af0e4a8"
+    },
+    {
+      "path": "internal/apppackages/manager_review_test.go",
+      "bytes": 6113,
+      "sha256": "bfde03236700aa3f4313f2def99256435352a95d5a3cb7e7268f5ac5fed6e269"
+    },
+    {
+      "path": "internal/apppackages/manager_test.go",
+      "bytes": 21509,
+      "sha256": "13dee4f099a6695f1d2218d832c37c73cb59f0c0ed89a78863cac094222cca99"
+    },
+    {
+      "path": "internal/apppackages/package_manifest_test.go",
+      "bytes": 8076,
+      "sha256": "389ac7c91cd4a4d10a40c073bd4efe160d6371a5dd974e62480d84a1d85cb739"
+    },
+    {
+      "path": "internal/apppackages/references.go",
+      "bytes": 3236,
+      "sha256": "9b393cf8375b67020790efd299f5a16c0fe8690dd619a36d54e05f5319d8de79"
+    },
+    {
+      "path": "internal/apppackages/state.go",
+      "bytes": 4913,
+      "sha256": "b7e89c2f38a19c6c8fdff952973954d81ae65612aab6be9181025d1ae5fc3628"
+    },
+    {
+      "path": "internal/apppackages/target_files.go",
+      "bytes": 10198,
+      "sha256": "490031258ecc611cef85bdc3809ea7156df00e3f70c740f6526e959379680af3"
+    },
+    {
+      "path": "internal/apppackages/target_files_test.go",
+      "bytes": 10855,
+      "sha256": "aaeb2339d5fec27c3cd07c5e8f529b92119e8b6935e19975945ce054a2ecff01"
+    },
+    {
+      "path": "internal/apppackages/target_references.go",
+      "bytes": 8575,
+      "sha256": "ac4fca20c2f6cd1658ff41cbba1eba0e8d63c7b9b542c3c9a4bec6a6f282a19c"
+    },
+    {
+      "path": "internal/modulelayout/directories.go",
+      "bytes": 3546,
+      "sha256": "bf0918ca7c4f57720830539410c08ca162f7156d0959fa086814263fe66ca30e"
+    },
+    {
+      "path": "internal/modulelayout/directories_test.go",
+      "bytes": 5565,
+      "sha256": "51ea084e19b464928036fa3ecf53f2f35ddbd9025c14dace4ecc027988e612f8"
+    },
+    {
+      "path": "internal/modulelayout/doc.go",
+      "bytes": 127,
+      "sha256": "9efd3058144760b9d1a3158829d306f081018d940fb1e3c141c7d7a518d523a6"
+    },
+    {
+      "path": "internal/modulelayout/names.go",
+      "bytes": 3692,
+      "sha256": "05a8ead1683b9699b5b9ec86ed0ec5f08db9cc1becfecd206cb36ba74b9a01d0"
+    },
+    {
+      "path": "internal/modulelayout/names_test.go",
+      "bytes": 1321,
+      "sha256": "b5b56cc3602085671c5e5b435645ecd2970d090ff3086b5d0ce236724c96b1a2"
+    },
+    {
+      "path": "internal/modulelayout/target.go",
+      "bytes": 1491,
+      "sha256": "66c45b340e4c834ce0b7ca0a053efdc3c3eb07319e1a03043cdfc747ae950a20"
+    },
+    {
+      "path": "internal/modulelayout/target_test.go",
+      "bytes": 1889,
+      "sha256": "dc2bdf6e97eb01e44b1259847dba629145697448059bbc203d2677e1b9c5ae20"
+    },
+    {
+      "path": "internal/packageownership/decode.go",
+      "bytes": 2578,
+      "sha256": "17bcabf8ebfc5621fd561fc3e6b41e85e5cdc88b4d674455cd660693b9c6ec78"
+    },
+    {
+      "path": "internal/packageownership/doc.go",
+      "bytes": 137,
+      "sha256": "6fe834e82161d1ba3cf4a27a657724c7d354c0c2142019b7a0e1fc253c9ec2da"
+    },
+    {
+      "path": "internal/packageownership/ownership.go",
+      "bytes": 3556,
+      "sha256": "ea943ee77f75407f32a01db10b53d591e95aa689226f8eda978f47e1f97090ac"
+    },
+    {
+      "path": "internal/packageownership/ownership_test.go",
+      "bytes": 8622,
+      "sha256": "f2ff4fa5da9084ab83af4436fcbfcb0a9069d8f758d2dee7a4e284942b6bd75e"
+    },
+    {
+      "path": "internal/packageownership/read.go",
+      "bytes": 2078,
+      "sha256": "2b16909bbd5d9ea1683e3352b33c6c9ca04c85a8e1ccda1dafa5f784cf245ba9"
+    },
+    {
+      "path": "internal/packageownership/read_strict_test.go",
+      "bytes": 5167,
+      "sha256": "59357d022ff8c29da87c6ee69f3eeaff81cb6e721ef640cfffe8cdbb13e77e20"
+    },
+    {
+      "path": "stubs/scripts/module-discovery.mjs",
+      "bytes": 7924,
+      "sha256": "6fc95bae5f6e0d82fa658f904cf2f84a852153b65a93c1b9155aaad6be427941"
+    },
+    {
+      "path": "testbench/dependencies.go",
+      "bytes": 3979,
+      "sha256": "b530793e22dc3eb7eb7d8756ed26c02129afacae449b6c0dfb92292b2aa08389"
+    },
+    {
+      "path": "testbench/packages.go",
+      "bytes": 12509,
+      "sha256": "e432dec4e1a81ad16240bd8e2ec28c6472a93bc699c3f7e309f2c7fc46e2b2aa"
+    }
+  ],
+  "behavior": {
+    "layout": "internal/modulelayout owns key/group naming, grouped and flat directory discovery, duplicate rejection, linked package-leaf semantics, and target destination/overlap validation",
+    "ownership": "internal/packageownership exposes internal tooling State and Record, retaining modulePath, version, name, group, files, sourceFiles, targetFiles",
+    "strict_reader": "duplicate and escaped duplicate JSON keys, wrong-case and unknown fields, trailing documents/data, symlinked root/metadata paths and nonregular metadata are rejected; os.Root anchors reads and opened identities are checked",
+    "preservation": "source/published SHA-256 baselines, module identities, group!=key validation, target ownership and optional targetFiles representations remain",
+    "consumers": "internal/apppackages and testbench use the internal packages directly; the generator resides under cmd/internal/exportmodulenames; Node naming JSON bytes stay identical",
+    "boundary": "old public module helper removal belongs to the coordinated B4 registry cut; this source adds no public compatibility forwarding API"
+  },
+  "unchanged_protected_paths": [
+    "testing/archtest",
+    "module",
+    "console",
+    "http",
+    "go.mod",
+    "go.sum",
+    ".github/workflows"
+  ],
+  "local_verification": "local-verification.json",
+  "hosted_verification": "hosted.json",
+  "limitations": [
+    "the 845 local integration events precede final generator relocation and are not an exact final-tree rerun",
+    "219 final focused pass events are included by identity in the 845 total and are not additive",
+    "focused local race covers the new packages and generator, not the entire installer/testbench/CLI integration scope",
+    "four opt-in Native test skips remain explicit locally; two earlier or one final no-test-file package events are recorded separately",
+    "four hosted conditional job skips provide no Windows, strict manual release acceptance, release or tag proof",
+    "combined merge tree, runtime catalogue routing, full schema2 consumer conversion and held D2 questions are outside this receipt"
+  ],
+  "records_change_scope": "new dated evidence directory and root index link only; existing evidence remains unchanged"
+}
