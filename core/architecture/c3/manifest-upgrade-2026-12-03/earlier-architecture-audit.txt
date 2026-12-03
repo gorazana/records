@@ -1,0 +1,60 @@
+=== RUN   TestCore
+    core_test.go:15: architecture A-1: 144 finding(s), 0 advisory
+    core_test.go:15: architecture A-2: 0 finding(s), 0 advisory
+    core_test.go:15: architecture A-3: 8 finding(s), 0 advisory
+    core_test.go:15: architecture A-4: 0 finding(s), 0 advisory
+    core_test.go:15: architecture A-5: 36 finding(s), 0 advisory
+    core_test.go:15: architecture A-6: 22 finding(s), 0 advisory
+    core_test.go:15: architecture A-7: 8 finding(s), 0 advisory
+    core_test.go:15: architecture A-8: 0 finding(s), 0 advisory
+    core_test.go:15: architecture B-1: 549 finding(s), 0 advisory
+    core_test.go:15: architecture B-2: 139 finding(s), 0 advisory
+    core_test.go:15: architecture B-3: 43 finding(s), 0 advisory
+    core_test.go:15: architecture B-4: 5 finding(s), 0 advisory
+    core_test.go:15: architecture B-5: 4 finding(s), 0 advisory
+    core_test.go:15: architecture B-6: 53 finding(s), 0 advisory
+    core_test.go:15: architecture B-7: 201 finding(s), 0 advisory
+    core_test.go:15: architecture C-1: 12 finding(s), 0 advisory
+    core_test.go:15: architecture C-2: 46 finding(s), 0 advisory
+    core_test.go:15: architecture C-3: 15 finding(s), 0 advisory
+    core_test.go:15: architecture C-4: 4 finding(s), 0 advisory
+    core_test.go:15: architecture C-5: 19 finding(s), 0 advisory
+    core_test.go:15: architecture C-6: 38 finding(s), 0 advisory
+    core_test.go:15: architecture C-7: 52 finding(s), 0 advisory
+    core_test.go:15: architecture D-1: 130 finding(s), 0 advisory
+    core_test.go:15: architecture D-2: 2 finding(s), 0 advisory
+    core_test.go:15: architecture D-3: 3 finding(s), 0 advisory
+    core_test.go:15: architecture D-4: 443 finding(s), 0 advisory
+    core_test.go:15: architecture D-5: 29 finding(s), 0 advisory
+    core_test.go:15: architecture D-6: 6 finding(s), 0 advisory
+    core_test.go:15: architecture D-7: 1 finding(s), 0 advisory
+    core_test.go:15: architecture D-8: 0 finding(s), 0 advisory
+    core_test.go:15: architecture D-9: 44 finding(s), 0 advisory
+    core_test.go:15: architecture E-1: 31 finding(s), 0 advisory
+    core_test.go:15: architecture E-2: 3 finding(s), 0 advisory
+    core_test.go:15: architecture E-3: 2 finding(s), 0 advisory
+    core_test.go:15: architecture E-4: 16 finding(s), 0 advisory
+    core_test.go:15: architecture E-5: 6 finding(s), 0 advisory
+    core_test.go:15: architecture F-1: 0 finding(s), 0 advisory
+    core_test.go:15: architecture F-2: 30 finding(s), 0 advisory
+    core_test.go:15: architecture F-3: 2 finding(s), 0 advisory
+    core_test.go:15: architecture F-4: 0 finding(s), 0 advisory
+    core_test.go:15: architecture F-5: 83 finding(s), 0 advisory
+    core_test.go:15: architecture F-6: 14 finding(s), 0 advisory
+    core_test.go:15: architecture F-7: 10 finding(s), 0 advisory
+    core_test.go:15: architecture F-8: 1 finding(s), 0 advisory
+    core_test.go:15: architecture G-1: 0 finding(s), 0 advisory
+    core_test.go:15: architecture G-2: 0 finding(s), 0 advisory
+    core_test.go:15: architecture G-3: 0 finding(s), 0 advisory
+    core_test.go:15: architecture G-4: 0 finding(s), 0 advisory
+    core_test.go:15: architecture G-5: 0 finding(s), 0 advisory
+    core_test.go:15: architecture H-1: 6 finding(s), 0 advisory
+    core_test.go:15: architecture H-2: 6 finding(s), 0 advisory
+    core_test.go:15: architecture H-3: 26 finding(s), 0 advisory
+    core_test.go:15: architecture H-4: 66 finding(s), 0 advisory
+    core_test.go:15: architecture H-5: 3 finding(s), 0 advisory
+    core_test.go:15: architecture H-6: 10 finding(s), 10 advisory
+    core_test.go:15: architecture: 2371 findings, 3124 baseline records, 0 new records (including advisory)
+--- PASS: TestCore (15.58s)
+PASS
+ok  	github.com/gorazana/core/testing/archtest	19.086s

@@ -1,0 +1,1 @@
+ok  	github.com/gorazana/core/cmd/gorazana	1.739s

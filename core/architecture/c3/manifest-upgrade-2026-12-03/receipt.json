@@ -1,0 +1,332 @@
+{
+  "schema": 1,
+  "recorded_date": "2026-12-03",
+  "concern": "C3 accepted historical schema-2 manifest upgrader",
+  "core_pull_request": {
+    "number": 69,
+    "url": "https://github.com/gorazana/core/pull/69",
+    "target_branch": "release/v0.8",
+    "merged_at_utc": "2026-12-03T10:37:08Z"
+  },
+  "identities": {
+    "source": {
+      "commit": "4c6a1943c5f7e40bd6eedf67560926b75d8a2f6f",
+      "tree": "082101e5f8b7851765d51c47505279cc0ddc18dd",
+      "parents": [
+        "afc63038caa0e7d9ddd4ce705b6b276ed51ac626",
+        "a8d2c95af8b54c4a21b18d0ab3affe6dbedbd411"
+      ],
+      "url": "https://github.com/gorazana/core/commit/4c6a1943c5f7e40bd6eedf67560926b75d8a2f6f"
+    },
+    "local_producer": {
+      "commit": "138743e37d4a4fafaf96a2d4e8031e8a7eaefd9d",
+      "tree": "082101e5f8b7851765d51c47505279cc0ddc18dd",
+      "parents": [
+        "2b326e1c8a67482bb83befadec00d959f2d1fd8e",
+        "a8d2c95af8b54c4a21b18d0ab3affe6dbedbd411"
+      ],
+      "publication": "Local producer only; tree-identical to published source 4c6a1943c5f7e40bd6eedf67560926b75d8a2f6f."
+    },
+    "merge": {
+      "commit": "674d852bd5ca023bb3821f0b5c7f954ac5a970c5",
+      "tree": "ce5e419667653b074b1b213eea5dcd927cac41e4",
+      "parents": [
+        "44f4ac5f990d25cb2e7e3caffea99545c0b6d23b",
+        "4c6a1943c5f7e40bd6eedf67560926b75d8a2f6f"
+      ],
+      "url": "https://github.com/gorazana/core/commit/674d852bd5ca023bb3821f0b5c7f954ac5a970c5"
+    },
+    "earlier_verification_source": {
+      "commit": "8f2f8fa046f01564569a9f80c765d3e36460bd38",
+      "tree": "f68603bd1846de239268e62b8fbcfbff0e362923",
+      "parents": [
+        "e96d9f00884d497404d49c128d42599d728b76bd"
+      ],
+      "url": "https://github.com/gorazana/core/commit/8f2f8fa046f01564569a9f80c765d3e36460bd38"
+    }
+  },
+  "source_diff_comparison_base": "a8d2c95af8b54c4a21b18d0ab3affe6dbedbd411",
+  "records_base_main": "2788d6de52ef4eb5fcaca8fb516feb98c5002b97",
+  "identity_caveat": "The final local producer and published source have identical trees but different commit IDs and parents. Exact-source hosted checks belong to 4c6a194. The normal merge has a different tree because its first parent includes the 44f4ac5 UI refresh; neither source checks nor local source-equivalent checks are represented as a merged-tree rerun.",
+  "merge_only_changed_paths": [
+    ".github/workflows/cli.yml",
+    "internal/appui/contract/react-install.base.json",
+    "internal/appui/contract_test.go",
+    "internal/appui/host_test.go",
+    "internal/appui/install_test.go",
+    "internal/appui/manifest.go",
+    "internal/appui/manifest_test.go",
+    "internal/appui/testdata/README.md",
+    "internal/appui/testdata/react-go/README.md",
+    "internal/appui/testdata/react-go/fixture/go.mod",
+    "internal/appui/testdata/react-go/fixture/module.go",
+    "internal/appui/testdata/react-go/kit/go.mod",
+    "internal/appui/testdata/react/application-lock.json",
+    "internal/appui/testdata/react/dist/install.json",
+    "internal/appui/testdata/react/dist/renderers/generated/manifest.json",
+    "internal/appui/testdata/react/install/manifest.base.json",
+    "internal/appui/testdata/react/install/templates/app.tsx",
+    "internal/appui/testdata/react/install/templates/client-manifest.go.tmpl",
+    "internal/appui/testdata/react/install/templates/ui.go.tmpl",
+    "internal/appui/testdata/react/install/validation.mjs",
+    "internal/appui/testdata/react/install/vite.mjs",
+    "internal/appui/testdata/react/package.json"
+  ],
+  "source_files": [
+    {
+      "path": "CHANGELOG.md",
+      "status": "modified",
+      "blob_sha": "e9b309956117e77762a9c710d9c61193228e58a0",
+      "mode": "100644",
+      "bytes": 14039,
+      "sha256": "3383a0e26d899154b47879b09e73ce4473f8f74511770c7f11e20ff74a9e8fc6",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "cmd/gorazana/testdata/upgrades/schema1/module.json",
+      "status": "added",
+      "blob_sha": "001f0134b1ba50e9b3b60103daa53458334bb2a3",
+      "mode": "100644",
+      "bytes": 1237,
+      "sha256": "7198c9f10804d08169d9a3d91478ce574932dca5a7058f99ceda8b4757dbe141",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "cmd/gorazana/upgradepackage.go",
+      "status": "modified",
+      "blob_sha": "3356d453c910c93bf61ed2063a10f07c782fd198",
+      "mode": "100644",
+      "bytes": 13536,
+      "sha256": "408cd196ab1a015b88059872e7c7464bcf09da6051771c3ffb70d43528701b4f",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "cmd/gorazana/upgradepackage_manifest.go",
+      "status": "added",
+      "blob_sha": "0b18729c7de8603a09f96c1d6178fac06fbe6cc6",
+      "mode": "100644",
+      "bytes": 8719,
+      "sha256": "2006fd2da663c2692b22b65a0dc2f1609a1a01ef96d8409fedc916e158ff3f79",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "cmd/gorazana/upgradepackage_manifest_authority_test.go",
+      "status": "added",
+      "blob_sha": "7bb61aba41fe18d8ea89c631bffd2346d197775c",
+      "mode": "100644",
+      "bytes": 8585,
+      "sha256": "29c45cc5630fdcd758104a05cf26b4b47bfae48fe8ddea63bc6a2a9caf7f5d10",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "cmd/gorazana/upgradepackage_manifest_go_test.go",
+      "status": "added",
+      "blob_sha": "fdd214d624d3a11eb53a40b896cc287c6aa3be61",
+      "mode": "100644",
+      "bytes": 12895,
+      "sha256": "da12c6c9326dffc47525fc52c78417950218f3ea2848123d4ef86cee67fc5bc1",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "cmd/gorazana/upgradepackage_manifest_test.go",
+      "status": "added",
+      "blob_sha": "dbe707cf26688d2a2f22f0d8617f58806ab4889a",
+      "mode": "100644",
+      "bytes": 7115,
+      "sha256": "059af45f437571d5833bd65e126df2a29450766bfbe057d2f556d062cd668283",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "cmd/gorazana/upgradepackage_minor_test.go",
+      "status": "modified",
+      "blob_sha": "316534c0fd41a961c89aad5cc736ee1cc60415af",
+      "mode": "100644",
+      "bytes": 15663,
+      "sha256": "986b1fe65394faa8676c2d7381af2f2e99d46793994d45c3d91be3ba56fd83d1",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "cmd/gorazana/upgradepackage_test.go",
+      "status": "modified",
+      "blob_sha": "e3d1190bac9dc006f362da024eb0d6e1a58e14f2",
+      "mode": "100644",
+      "bytes": 8304,
+      "sha256": "16e9406e1d82bf1406ba8a3115af0891be31af804d9ae7f16865d146c8da80eb",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "docs/guide/upgrade-v0.8.0.md",
+      "status": "modified",
+      "blob_sha": "345a399d02ca93c025d65f13362f54f47c722c36",
+      "mode": "100644",
+      "bytes": 13628,
+      "sha256": "85551a3686a43954dbfc5bfe827577e77417d7b7fbd5d96327853ce3ab4cafc9",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/apppackages/package_manifest.go",
+      "status": "modified",
+      "blob_sha": "faf85517786618e1e72b20e4fabff6740fb72b00",
+      "mode": "100644",
+      "bytes": 4032,
+      "sha256": "663a6e8c317ed1d42a16f118d0df88431e2bc4fe4d4f4f65e67d887909fad7eb",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/apppackages/package_manifest_test.go",
+      "status": "modified",
+      "blob_sha": "184fb86bfdc6eae6379876c4ed8705344b44852e",
+      "mode": "100644",
+      "bytes": 7427,
+      "sha256": "2f3d7b5f58033c5937f8f7310d6a1ab1b3c047ef246e853512a47ff6fd274ccb",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/upgradepkg/manifest.go",
+      "status": "added",
+      "blob_sha": "31ffae52bc19d55547e41b0b96167547ed9ce1bd",
+      "mode": "100644",
+      "bytes": 6779,
+      "sha256": "b239239fa5d05345d2aa94adcd8b849b6291f907df94874c454decd3d9766172",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/upgradepkg/manifest_acceptance_test.go",
+      "status": "added",
+      "blob_sha": "c2dd494797a75f72221995b7916cc76f01990abc",
+      "mode": "100644",
+      "bytes": 25858,
+      "sha256": "4781be826c6916b4d8c7301620bd70af0f392e9ed2b246126a212300a7fd5af3",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/upgradepkg/manifest_capabilities.go",
+      "status": "added",
+      "blob_sha": "f4c4e0813fa59ccd78631fca04e1931363d15811",
+      "mode": "100644",
+      "bytes": 8106,
+      "sha256": "28fc63a4153f2e20ff5c340cff34f558f9b8eaf919e05229be6829e32ceafeed",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/upgradepkg/manifest_capabilities_test.go",
+      "status": "added",
+      "blob_sha": "a360f787abf261f8ecb6d4df3eba4098674754de",
+      "mode": "100644",
+      "bytes": 7348,
+      "sha256": "d3ebce3c515bc7777e744e333f20b1c1a5fa317a31c01715d092420faafa8f98",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/upgradepkg/manifest_history.go",
+      "status": "added",
+      "blob_sha": "f015fc9b24c7af950ed07416ad1edde733248a69",
+      "mode": "100644",
+      "bytes": 6891,
+      "sha256": "3c94766188e79aedf940c55f149840bd12639b40c6be2eb3b956c848d81b6c02",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/upgradepkg/manifest_json.go",
+      "status": "added",
+      "blob_sha": "b44316c32645630145aefb7ac7126a39b0d03bc6",
+      "mode": "100644",
+      "bytes": 5862,
+      "sha256": "aaf23486c14c95adc3b57fa2378197660d4470d8ca1f0effef81efe6d091375b",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/upgradepkg/manifest_range.go",
+      "status": "added",
+      "blob_sha": "021c1b5f8c58ede62fc2a89e3059a2871a20c8b1",
+      "mode": "100644",
+      "bytes": 2027,
+      "sha256": "72277b27b38d0bbf444a97c43b9ae7345cb79e650a4bb454b366692cbb2356f4",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/upgradepkg/manifest_range_test.go",
+      "status": "added",
+      "blob_sha": "94938f657fc39eb12a29abb53d45d38730311537",
+      "mode": "100644",
+      "bytes": 920,
+      "sha256": "bf10f01490d3f8fb1af9c5a8bc770b8b916fc9d135d82fdce43057fe851ffae4",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/upgradepkg/manifest_test.go",
+      "status": "added",
+      "blob_sha": "b98dc6afa86694aba913b7cc42c5ddc94934c99d",
+      "mode": "100644",
+      "bytes": 11170,
+      "sha256": "f494332cefbe1dec8f8eb95ad52649cc3ca5a80db38d7072b5763547e7e2dfb1",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/upgradepkg/rules.go",
+      "status": "modified",
+      "blob_sha": "6738fefff3888f53937df5642967fcc90e86f53b",
+      "mode": "100644",
+      "bytes": 9794,
+      "sha256": "4e28ca7f0ecab26b81f4ce92afe9f7f0c790620dffefb6a05286baf96131b575",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "internal/upgradepkg/testdata/schema1/published.json",
+      "status": "added",
+      "blob_sha": "e48446db686be71729236ac8124c8b259099cd23",
+      "mode": "100644",
+      "bytes": 10758,
+      "sha256": "c49405d29831aa047b5a2b9ab814a2346359f1c69be86c078aae6b2f7e9e98ce",
+      "same_bytes_in_merge": true
+    },
+    {
+      "path": "module/manifest/capabilities.json",
+      "status": "added",
+      "blob_sha": "6a65771740ec1ae308b07837ba623e69318143a9",
+      "mode": "100644",
+      "bytes": 5298,
+      "sha256": "5c5c1cf059cf97cd8538c3eeb163f91901482ee6e7f46decf3b84b473afbbce1",
+      "same_bytes_in_merge": true
+    }
+  ],
+  "behavior": {
+    "planner": "Pure PlanManifest in internal/upgradepkg isolates historical schema-1 conversion from the strict schema-2 decoder.",
+    "stages": "Before v0.8, retain valid schema 1 and change only Core range; at v0.8, fully validate schema 2 before edits; already-schema2 range-only updates preserve versions and other bytes.",
+    "authorities": "Own-key contract policy first, target-release Core table for reserved owners next, independently identified installed schema-2 providers next; package releases never supply interface majors.",
+    "published_table": {
+      "schema": 1,
+      "release": "v0.8.0",
+      "live": 30,
+      "removed": 18,
+      "future_renames": false
+    },
+    "manual_blockers": "Unknown schemas, unresolved/removed capabilities and owner-controlled conflict/target/sync metadata yield located instructions, no edits and no completed-stage receipt.",
+    "strictness": "Duplicate/escaped duplicate keys, wrong-case/unknown fields, trailing data, supplied package identity, source/provider symlinks and nonregular metadata remain checked.",
+    "byte_preservation": "Raw scalar defaults, source go.mod/go.sum, stage rollback and pin retention remain covered; historical SetCoreRange moved into upgradepkg without a runtime forwarder.",
+    "metadata_io": "CLI resolves authorities using private alternate go.mod/go.sum copies; the planner does not read the filesystem."
+  },
+  "preserved_sha256": {
+    "internal/upgradepkg/rules/v0.7.0.json": "93360f208e5c6a20ba2f15183bdf0686e9ba1054a8a20095342b3c1ed1fa9b80",
+    "module/manifest/capabilities.json": "5c5c1cf059cf97cd8538c3eeb163f91901482ee6e7f46decf3b84b473afbbce1"
+  },
+  "unchanged_protected_paths": [
+    "testing/archtest",
+    "go.mod",
+    "go.sum",
+    ".github/workflows",
+    "console",
+    "http"
+  ],
+  "local_verification": "local-verification.json",
+  "hosted_verification": "hosted.json",
+  "limitations": [
+    "The 939-pass normal capture covers three named packages, not the whole repository.",
+    "The earlier 895-pass race and 543-pass architecture captures belong to 8f2f8fa, not the final source; their counts are not additive to 939.",
+    "Four opt-in local Native prerequisite skips remain explicit.",
+    "The four hosted conditional skips establish no Windows, release-only acceptance, tag or release proof.",
+    "The combined merge tree is distinct from checked source and has no new rerun claimed here.",
+    "Typed APIVersion continuation with #63, strict runtime consumers, scaffolding/bootstrap, diagnostics and target/companion cuts remain separate concerns; no complete step-5 or runtime legacy-reader removal claim."
+  ],
+  "records_change_scope": "New dated evidence directory and one root index link; previous evidence directories unchanged."
+}
