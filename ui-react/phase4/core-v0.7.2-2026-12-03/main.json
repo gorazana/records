@@ -1,0 +1,2616 @@
+{
+  "schema": 1,
+  "scope": "released-core-application-acceptance",
+  "stage": "main",
+  "result": "PASS",
+  "acceptanceSource": {
+    "commit": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+    "tree": "ad729064e795faa3b1a200c60b3112d3edc583ea",
+    "url": "https://github.com/gorazana/ui-react/commit/5db838be3d68dee3cf6bb63d7ed4d39785677100"
+  },
+  "coreGateRecord": "https://github.com/gorazana/records/blob/aa5292be90aeed189e3923b986267a4cccb02624/core/releases/v0.7.2-2026-12-03/README.md",
+  "standard": {
+    "workflow": {
+      "path": ".github/workflows/ci.yml",
+      "gitBlob": "8ba12c8b5b021d66448b3f912c0dae4208e0d2f2",
+      "url": "https://github.com/gorazana/ui-react/blob/5db838be3d68dee3cf6bb63d7ed4d39785677100/.github/workflows/ci.yml",
+      "installationCheckout": "Published PR head or push SHA; synthetic PR merge commits are not used as Go module revisions."
+    },
+    "runs": [
+      {
+        "run": {
+          "id": 47085892378,
+          "name": "ui-react verification",
+          "head_sha": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+          "head_branch": "main",
+          "event": "push",
+          "run_attempt": 1,
+          "path": ".github/workflows/ci.yml",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/gorazana/ui-react/actions/runs/47085892378",
+          "created_at": "2026-12-03T10:25:27Z",
+          "updated_at": "2026-12-03T10:36:22Z"
+        },
+        "result": "PASS",
+        "jobs": [
+          {
+            "name": "kit",
+            "id": 144181706500,
+            "url": "https://github.com/gorazana/ui-react/actions/runs/47085892378/job/144181706500",
+            "status": "completed",
+            "conclusion": "success",
+            "checkoutCommit": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+            "checkoutTree": "ad729064e795faa3b1a200c60b3112d3edc583ea",
+            "decodedLogSHA256": "a6c08bd580be8fdac6243c88eedf1955ab75e539e7d10e3e9e7bbcaeda6f1183",
+            "evidenceLines": [
+              "2026-12-03T10:27:24.6505500Z 5db838be3d68dee3cf6bb63d7ed4d39785677100",
+              "2026-12-03T10:29:17.6355981Z  Test Files  109 passed (109)",
+              "2026-12-03T10:29:17.6358051Z       Tests  869 passed (869)",
+              "2026-12-03T10:29:44.9996360Z PASS: packed @gorazana/ui-react@0.2.0, 355 files, 681718 bytes; strict ES2020 consumer and SSR",
+              "2026-12-03T10:36:16.5089093Z   360 passed (6.2m)"
+            ],
+            "results": {
+              "unitTestFiles": 109,
+              "unitTests": 869,
+              "galleryBrowserTests": 360,
+              "packageConsumer": {
+                "name": "@gorazana/ui-react",
+                "build": "0.2.0",
+                "files": 355,
+                "bytes": 681718,
+                "strictES2020Consumer": "PASS",
+                "SSR": "PASS"
+              }
+            }
+          },
+          {
+            "name": "renderers",
+            "id": 144181706564,
+            "url": "https://github.com/gorazana/ui-react/actions/runs/47085892378/job/144181706564",
+            "status": "completed",
+            "conclusion": "success",
+            "checkoutCommit": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+            "checkoutTree": "ad729064e795faa3b1a200c60b3112d3edc583ea",
+            "decodedLogSHA256": "c63b88eabf616b91aa98ef380b99dc20c7a5a283e694f334df1c7639897af310",
+            "evidenceLines": [
+              "2026-12-03T10:28:12.2743640Z 5db838be3d68dee3cf6bb63d7ed4d39785677100",
+              "2026-12-03T10:32:23.7820048Z   72 passed (3.4m)",
+              "2026-12-03T10:32:23.9644833Z {\"source\":\"renderer-dist\",\"manifestEntry\":\"list.html\",\"networkVerified\":false,\"chunks\":[{\"file\":\"assets/list-CBvw6nt0.js\",\"bytes\":46,\"gzipBytes\":66,\"eager\":true},{\"file\":\"assets/mount-lBPDtz7I.js\",\"bytes\":583872,\"gzipBytes\":172289,\"eager\":true}],\"gzipBytes\":172355,\"limit\":180000}"
+            ],
+            "results": {
+              "browserTests": 72,
+              "initialListBudget": {
+                "source": "renderer-dist",
+                "manifestEntry": "list.html",
+                "networkVerified": false,
+                "chunks": [
+                  {
+                    "file": "assets/list-CBvw6nt0.js",
+                    "bytes": 46,
+                    "gzipBytes": 66,
+                    "eager": true
+                  },
+                  {
+                    "file": "assets/mount-lBPDtz7I.js",
+                    "bytes": 583872,
+                    "gzipBytes": 172289,
+                    "eager": true
+                  }
+                ],
+                "gzipBytes": 172355,
+                "limit": 180000
+              }
+            }
+          },
+          {
+            "name": "installation",
+            "id": 144181705939,
+            "url": "https://github.com/gorazana/ui-react/actions/runs/47085892378/job/144181705939",
+            "status": "completed",
+            "conclusion": "success",
+            "checkoutCommit": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+            "checkoutTree": "ad729064e795faa3b1a200c60b3112d3edc583ea",
+            "decodedLogSHA256": "9dfb21b31ee8d4c36ba09a89eecfad5f34860feaed28f5816ea191d4f017980f",
+            "evidenceLines": [
+              "2026-12-03T10:27:11.3872598Z 5db838be3d68dee3cf6bb63d7ed4d39785677100",
+              "2026-12-03T10:27:15.5032451Z   echo 'Public Core and UI kit repositories are readable without a token.'",
+              "2026-12-03T10:27:16.0047168Z Public Core and UI kit repositories are readable without a token.",
+              "2026-12-03T10:27:16.3194034Z go version go1.26.11 linux/amd64",
+              "2026-12-03T10:27:49.0780881Z Verified 13 pages and 40 renderer types.",
+              "2026-12-03T10:29:16.3226863Z ok  \tgithub.com/gorazana/ui-react/fixtures/described-module\t0.016s"
+            ],
+            "results": {
+              "rootGoTests": "PASS",
+              "goVet": "PASS",
+              "generatedContractCheck": "PASS",
+              "pages": 13,
+              "rendererTypes": 40,
+              "publishedFixtureGoTest": "PASS",
+              "publicGitInstallation": "PASS"
+            }
+          }
+        ],
+        "installationProof": {
+          "candidate": {
+            "kitCommit": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+            "eventCommit": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+            "runId": "47085892378"
+          },
+          "authentication": {
+            "gitAccess": "pass",
+            "mode": "anonymous",
+            "privateGitAccess": "not-required"
+          },
+          "gitInstall": {
+            "result": "pass",
+            "scope": "published Git remote fetched and installed by npm with a fresh cache, then compiled by Vite and Go",
+            "repository": "https://github.com/gorazana/ui-react.git",
+            "revision": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+            "node": "v22.23.5",
+            "npm": "10.9.9",
+            "go": "go1.26.11",
+            "goConsumer": {
+              "module": "example.com/gorazana-kit-consumer",
+              "commands": [
+                "go mod tidy",
+                "go build ./..."
+              ]
+            },
+            "package": "@gorazana/ui-react",
+            "version": "0.2.0",
+            "contractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+            "entry": "core/resources/js/app.tsx",
+            "workspaceChunks": 7,
+            "checks": [
+              "Git prepare from source",
+              "Go 1.26.11 toolchain",
+              "installed npm tree passes Go tidy and build",
+              "exact revision in npm lock",
+              "installed manifest",
+              "strict public registry and virtual loader composition",
+              "Core app entry and CSS",
+              "lazy workspace chunks"
+            ]
+          },
+          "goFixtureModule": {
+            "Path": "github.com/gorazana/ui-react",
+            "Version": "v0.0.0-20261203102521-5db838be3d68",
+            "Time": "2026-12-03T10:25:21Z",
+            "GoVersion": "1.26.11",
+            "Sum": "h1:jOofbitF2ngSF0PLrwHWBQZjA6dpjKAMkqYbS4m4mmI=",
+            "GoModSum": "h1:7IdQrR3WRDAHwlEcX94VaYDJpv56K3I/oJeKbU4XUY0="
+          },
+          "goFixtureResult": "PASS",
+          "goFixtureScope": "Fixture resolved published main with go get at exact KIT_COMMIT, then passed go test against that module.",
+          "artifactMembersSHA256": {
+            "authentication.json": {
+              "bytes": 74,
+              "sha256": "682ab5cab486308c85f5ef6bef28bd07992010e5a55677d00437575ac555829b"
+            },
+            "candidate.json": {
+              "bytes": 136,
+              "sha256": "2e1a25fdcd09bf2f3eb30ce1b204956b067b7ca8f07c9569f28d523aec303e46"
+            },
+            "git-install.json": {
+              "bytes": 975,
+              "sha256": "86e8319e70034a416316b39d24b1e8a5bbe884fbea74b48cfecc072058f7f15b"
+            },
+            "go-kit.json": {
+              "bytes": 497,
+              "sha256": "2999139a7f5281b3d2c8ae186bfc4e28803dcf38aff2977f55e2bc7159601b19"
+            }
+          }
+        },
+        "artifacts": [
+          {
+            "id": 15709271133,
+            "name": "ui-react-renderer-verification",
+            "size_in_bytes": 2550972,
+            "digest": "sha256:db7639d28fb1783644dacf2c087d172a374de7bb7f8655b8df3f75d77585c0c0",
+            "created_at": "2026-12-03T10:32:25Z",
+            "expires_at": "2026-12-17T10:32:24Z",
+            "url": "https://github.com/gorazana/ui-react/actions/runs/47085892378/artifacts/15709271133",
+            "digestSource": "GitHub artifact metadata",
+            "downloadedAndVerified": false
+          },
+          {
+            "id": 15709232510,
+            "name": "ui-react-verification",
+            "size_in_bytes": 15544040,
+            "digest": "sha256:77ac1aa00a87ff22dd992372c354f6d4852a8fe472b1f0b24bd04c11a52ae2d0",
+            "created_at": "2026-12-03T10:36:19Z",
+            "expires_at": "2026-12-17T10:36:17Z",
+            "url": "https://github.com/gorazana/ui-react/actions/runs/47085892378/artifacts/15709232510",
+            "digestSource": "GitHub artifact metadata",
+            "downloadedAndVerified": false
+          },
+          {
+            "id": 15708713722,
+            "name": "ui-react-installation-verification",
+            "size_in_bytes": 1486,
+            "digest": "sha256:264f4ad087b24feff553d6af1267d17d235267468df57fc8d5a1884c26b7cc2c",
+            "created_at": "2026-12-03T10:30:35Z",
+            "expires_at": "2026-12-17T10:30:34Z",
+            "url": "https://github.com/gorazana/ui-react/actions/runs/47085892378/artifacts/15708713722",
+            "digestSource": "GitHub artifact metadata",
+            "downloadedAndVerified": true,
+            "members": {
+              "authentication.json": {
+                "bytes": 74,
+                "sha256": "682ab5cab486308c85f5ef6bef28bd07992010e5a55677d00437575ac555829b"
+              },
+              "candidate.json": {
+                "bytes": 136,
+                "sha256": "2e1a25fdcd09bf2f3eb30ce1b204956b067b7ca8f07c9569f28d523aec303e46"
+              },
+              "git-install.json": {
+                "bytes": 975,
+                "sha256": "86e8319e70034a416316b39d24b1e8a5bbe884fbea74b48cfecc072058f7f15b"
+              },
+              "go-kit.json": {
+                "bytes": 497,
+                "sha256": "2999139a7f5281b3d2c8ae186bfc4e28803dcf38aff2977f55e2bc7159601b19"
+              }
+            },
+            "verifiedZipSHA256": "264f4ad087b24feff553d6af1267d17d235267468df57fc8d5a1884c26b7cc2c"
+          }
+        ]
+      }
+    ]
+  },
+  "application": {
+    "run": {
+      "id": 47085892424,
+      "url": "https://github.com/gorazana/ui-react/actions/runs/47085892424",
+      "head_sha": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+      "tree": "ad729064e795faa3b1a200c60b3112d3edc583ea",
+      "branch": "main",
+      "event": "push",
+      "attempt": 1,
+      "path": ".github/workflows/phase4.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T10:25:27Z",
+      "updated_at": "2026-12-03T10:39:00Z"
+    },
+    "sourceEvidence": {
+      "mainCommit": "https://github.com/gorazana/ui-react/commit/5db838be3d68dee3cf6bb63d7ed4d39785677100",
+      "lifecycle": "https://github.com/gorazana/ui-react/blob/5db838be3d68dee3cf6bb63d7ed4d39785677100/scripts/phase4/lifecycle.mjs",
+      "browser": "https://github.com/gorazana/ui-react/blob/5db838be3d68dee3cf6bb63d7ed4d39785677100/scripts/phase4/browser.mjs",
+      "revisions": "https://github.com/gorazana/ui-react/blob/5db838be3d68dee3cf6bb63d7ed4d39785677100/scripts/phase4/revisions.json"
+    },
+    "revisions": {
+      "core": {
+        "commit": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+        "release": "v0.7.2"
+      },
+      "kit": {
+        "commit": "b216d7202cede706406aff8d38e17519a9f546e6",
+        "build": "0.2.0"
+      },
+      "defender": {
+        "commit": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b"
+      }
+    },
+    "artifactDeclaredScope": "merged-release-acceptance",
+    "managers": {
+      "npm": {
+        "result": "pass",
+        "tools": {
+          "go": "go version go1.26.11 linux/amd64",
+          "node": "v22.23.5",
+          "npm": "10.9.9",
+          "pnpm": "10.11.0"
+        },
+        "cli": "Gorazana CLI v0.7.2 (core v0.7.2, Goravel 1.18.0)",
+        "coreResolution": {
+          "Path": "github.com/gorazana/core",
+          "Version": "v0.7.2",
+          "Time": "2026-12-03T09:20:24Z",
+          "GoVersion": "1.26.11",
+          "Origin": {
+            "VCS": "git",
+            "URL": "https://github.com/gorazana/core",
+            "Hash": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+            "Ref": "refs/tags/v0.7.2"
+          }
+        },
+        "stages": {
+          "existing": {
+            "core": "v0.7.2",
+            "goravel": "v1.18.0",
+            "kit": {
+              "version": "v0.0.0-20261203085247-b216d7202ced",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/ui-react",
+                "Hash": "b216d7202cede706406aff8d38e17519a9f546e6"
+              }
+            },
+            "kitResolution": "git+ssh://git@github.com/gorazana/ui-react.git#b216d7202cede706406aff8d38e17519a9f546e6",
+            "packageManager": "npm@10.9.9"
+          },
+          "installed": {
+            "core": "v0.7.2",
+            "goravel": "v1.18.0",
+            "kit": {
+              "version": "v0.0.0-20261203085247-b216d7202ced",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/ui-react",
+                "Hash": "b216d7202cede706406aff8d38e17519a9f546e6"
+              }
+            },
+            "kitResolution": "git+ssh://git@github.com/gorazana/ui-react.git#b216d7202cede706406aff8d38e17519a9f546e6",
+            "packageManager": "npm@10.9.9",
+            "defender": {
+              "version": "v0.4.0",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/defender",
+                "Hash": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b",
+                "Ref": "refs/tags/v0.4.0"
+              }
+            },
+            "fixture": {
+              "version": "v0.0.0-20261203085247-b216d7202ced",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/ui-react",
+                "Subdir": "fixtures/described-module",
+                "Hash": "b216d7202cede706406aff8d38e17519a9f546e6"
+              }
+            }
+          },
+          "removed": {
+            "core": "v0.7.2",
+            "goravel": "v1.18.0",
+            "kit": {
+              "version": "v0.0.0-20261203085247-b216d7202ced",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/ui-react",
+                "Hash": "b216d7202cede706406aff8d38e17519a9f546e6"
+              }
+            },
+            "kitResolution": "git+ssh://git@github.com/gorazana/ui-react.git#b216d7202cede706406aff8d38e17519a9f546e6",
+            "packageManager": "npm@10.9.9",
+            "defender": {
+              "version": "v0.4.0",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/defender",
+                "Hash": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b",
+                "Ref": "refs/tags/v0.4.0"
+              }
+            }
+          }
+        },
+        "commandCount": 38,
+        "commandExitCodes": {
+          "0": 38
+        },
+        "idempotency": [
+          {
+            "name": "existing-app idempotency",
+            "files": 548,
+            "recordedHashEntries": 548,
+            "snapshotSHA256": "9eda39883ca2a9452d46dd9b140d712669850e083606c69f29fc8d6b8f14e4c3"
+          },
+          {
+            "name": "new-app idempotency",
+            "files": 548,
+            "recordedHashEntries": 548,
+            "snapshotSHA256": "60dabda9d5b1a66a7110dd345cd1d1e4ccb9603b7c911e9fff6f2768f123eac3"
+          },
+          {
+            "name": "installed-fixture idempotency",
+            "files": 882,
+            "recordedHashEntries": 882,
+            "snapshotSHA256": "a2088632b3fc8f82616349ac1a9e6b5db6e9012c81c6237de86e98ddaa890614"
+          },
+          {
+            "name": "removed-fixture idempotency",
+            "files": 872,
+            "recordedHashEntries": 872,
+            "snapshotSHA256": "e515fe3876a4a8f39e5e145385ed2cb3136b470d2d0ab1c85bd8bed2d22a0b1e"
+          }
+        ],
+        "summarySHA256": {
+          "summary.json": "86fa9f9f68d6ccd4d1a5adc1c22d40ce99e9c79097afd918445c503be032660b",
+          "installed/summary.json": "af7d7bd61b15ce7a442ecc0397303c699995c61238efc1a57cffc4df4330c5b5",
+          "removed/summary.json": "41551f63c8a290f25b223225782979a4806f185fe4e60ec339e904aae1ed7dc0"
+        },
+        "jobLogSHA256": "da9c588a48141640c032835f0bd4aad99b4da1adfef5af256f817c5ea0a3aa58",
+        "observedAssertions": {
+          "allCommandsExitZero": true,
+          "allIdempotencySnapshotsRecordedCompletely": true,
+          "allBrowserScenariosPass": true,
+          "installedScenarioNames": true,
+          "removedScenarioNames": true,
+          "expectedInstalledCaptureStates": true,
+          "allCapturedTitlesMatchServer": true,
+          "oneTitleElementPerInstalledCapture": true,
+          "allQuerySchemasStable": true,
+          "allScenariosStrictCSP": true,
+          "allScenarioProblemArraysEmpty": true,
+          "anonymousPageDataSchemaDenied": true,
+          "defenderLoginPassesInstalledAndRemoved": true,
+          "freshRemovedServerCommand": true,
+          "allRemovedPageDataSchema404": true
+        },
+        "axeIncompleteReasons": [
+          {
+            "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+            "nodeOccurrences": 16
+          },
+          {
+            "reason": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+            "nodeOccurrences": 2
+          }
+        ],
+        "job": {
+          "id": 144181706184,
+          "name": "application (npm)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/gorazana/ui-react/actions/runs/47085892424/job/144181706184"
+        },
+        "artifact": {
+          "id": 15709821909,
+          "name": "phase4-application-npm",
+          "size_in_bytes": 1135522,
+          "digest": "sha256:49ff2742b66a0fef30587b5c55500ff92cdc11f036a6ebb96bc05a9d8e22b85b",
+          "expired": false,
+          "created_at": "2026-12-03T10:38:48Z",
+          "expires_at": "2026-12-17T10:38:47Z",
+          "verifiedZipSHA256": "49ff2742b66a0fef30587b5c55500ff92cdc11f036a6ebb96bc05a9d8e22b85b",
+          "memberCount": 81,
+          "members": {
+            "01-acceptance-source.log": {
+              "bytes": 41,
+              "sha256": "9f535f1255f707852aab798b7b5e23586dd5e98174d0186544451b56dc206720"
+            },
+            "02-go-version.log": {
+              "bytes": 33,
+              "sha256": "3008ffc50874cac169bf0446997798346d244c5c1ff94af771a02191f465a4b1"
+            },
+            "03-npm-version.log": {
+              "bytes": 7,
+              "sha256": "d49bd31f65cb736f4045946e1c8365657cfed300dc0e4f173af5e93ab4500e1a"
+            },
+            "04-pnpm-version.log": {
+              "bytes": 8,
+              "sha256": "029d525e1c271e57d2537627f7699f2a0c64d53900bafd3d7c530961c0306dbb"
+            },
+            "05-resolve-core.log": {
+              "bytes": 371,
+              "sha256": "f9af227c918e1b19e10be664a57b44b7d4c4cccda0c9ff22c39f828949489446"
+            },
+            "06-install-cli.log": {
+              "bytes": 6785,
+              "sha256": "898a0d3f3efe8940092f63c94915a1ac5c3065d74d8005098ee1cad91a6d271b"
+            },
+            "07-cli-version.log": {
+              "bytes": 50,
+              "sha256": "8800002d0506ceef02e3a570ad37fb3d27fbd6784455215930b34574c0feb5b5"
+            },
+            "08-create-existing-app.log": {
+              "bytes": 383,
+              "sha256": "90f503f0eee179b69dd623921e6ff529cc4ae777f48c8d00cda0e8e310b6493e"
+            },
+            "09-select-existing-ui.log": {
+              "bytes": 170,
+              "sha256": "9f4a5a756b1c3b7d0a6ad02261e62403682220e12bf8c18011c26a297624afd0"
+            },
+            "10-existing-app-ui-use.log": {
+              "bytes": 175,
+              "sha256": "8426956b1abc488ffa88fd7ec1ae6bd06f5283e3956f1401813b98fe8f6a1638"
+            },
+            "11-existing-core-module.log": {
+              "bytes": 401,
+              "sha256": "9441ce6fc200a49475dba1e52909f95c17bb762f57d23185936908e154dcaf1d"
+            },
+            "12-existing-goravel-module.log": {
+              "bytes": 415,
+              "sha256": "a7b667106c14958cfe4d87dda0b4198fd738431a81963aa8e625d65dd5e981bd"
+            },
+            "13-existing-kit-module.log": {
+              "bytes": 497,
+              "sha256": "a8cb774e0d95fac459e5fd0056d724a11f4003154adab6772f49c86eaf0be20c"
+            },
+            "14-existing-kit-origin.log": {
+              "bytes": 818,
+              "sha256": "585b423dfe67c320916f6c86a120ca2564346a4612fde5eff87b39650a88ab8d"
+            },
+            "15-create-ui-app.log": {
+              "bytes": 344,
+              "sha256": "2309e3fa3534cfd5b2deff4fe9556f1fff0518cd325509532f5375d0a95ad4d5"
+            },
+            "16-new-app-ui-use.log": {
+              "bytes": 176,
+              "sha256": "8dbddce2be92d3d55c540002c5ac6c9dd85fae1201240a9611d4371020b09b3d"
+            },
+            "17-add-defender.log": {
+              "bytes": 411,
+              "sha256": "7ca6880a3e37c613056f98e7bacedb94009060befe86f7bfbb00a974de9fa743"
+            },
+            "18-add-described-fixture.log": {
+              "bytes": 412,
+              "sha256": "b9f3dc769d549f70c5c720de5342e429d689760524d304e146a9fc32f15d9cfe"
+            },
+            "19-installed-fixture-ui-use.log": {
+              "bytes": 176,
+              "sha256": "2897f5085128fc33f67ac5f043b4f93bed23c089ab0b3f091eaf3f44b43e3002"
+            },
+            "20-installed-core-module.log": {
+              "bytes": 401,
+              "sha256": "9441ce6fc200a49475dba1e52909f95c17bb762f57d23185936908e154dcaf1d"
+            },
+            "21-installed-goravel-module.log": {
+              "bytes": 415,
+              "sha256": "a7b667106c14958cfe4d87dda0b4198fd738431a81963aa8e625d65dd5e981bd"
+            },
+            "22-installed-kit-module.log": {
+              "bytes": 497,
+              "sha256": "a8cb774e0d95fac459e5fd0056d724a11f4003154adab6772f49c86eaf0be20c"
+            },
+            "23-installed-kit-origin.log": {
+              "bytes": 818,
+              "sha256": "585b423dfe67c320916f6c86a120ca2564346a4612fde5eff87b39650a88ab8d"
+            },
+            "24-defender-module.log": {
+              "bytes": 413,
+              "sha256": "37be9db677d55e1857f8c3fce6d446c87f5f92de1191a450381c2a0b13d8ac34"
+            },
+            "25-defender-origin.log": {
+              "bytes": 707,
+              "sha256": "b9be4f92f9514aa3abfea41f64b34c4d807b9e957d98f9595c1c5dc5a2bbc387"
+            },
+            "26-fixture-module.log": {
+              "bytes": 575,
+              "sha256": "fb16340ba1ff8de80fda6e9d375d10f39a380b02d446e23d0ab85ffad29cda57"
+            },
+            "27-fixture-origin.log": {
+              "bytes": 989,
+              "sha256": "a5173d0a0e4dfd808c2e4a5c387a0a199d540ccee9fd92c217c893dea5aba232"
+            },
+            "28-browser-installed.log": {
+              "bytes": 124,
+              "sha256": "27663ca723f0be3cccec85e8e3828c80a59c419e022c9a32d50183bac33a38d7"
+            },
+            "29-remove-described-fixture.log": {
+              "bytes": 381,
+              "sha256": "cca283d4c089aa38bdd31e158b38ff96b48eab5c52a5941fc945f809034b6f5d"
+            },
+            "30-removed-fixture-ui-use.log": {
+              "bytes": 176,
+              "sha256": "6e2562fe69fb297547c945f969469d5893adf78be03cf6d82028ce1375f2bebe"
+            },
+            "31-build-after-removal.log": {
+              "bytes": 9453,
+              "sha256": "c0c55420f4c73e915682c1374b52efddc203b9f0a328b541e93e5d5f39011c0e"
+            },
+            "32-removed-core-module.log": {
+              "bytes": 401,
+              "sha256": "9441ce6fc200a49475dba1e52909f95c17bb762f57d23185936908e154dcaf1d"
+            },
+            "33-removed-goravel-module.log": {
+              "bytes": 415,
+              "sha256": "a7b667106c14958cfe4d87dda0b4198fd738431a81963aa8e625d65dd5e981bd"
+            },
+            "34-removed-kit-module.log": {
+              "bytes": 497,
+              "sha256": "a8cb774e0d95fac459e5fd0056d724a11f4003154adab6772f49c86eaf0be20c"
+            },
+            "35-removed-kit-origin.log": {
+              "bytes": 818,
+              "sha256": "585b423dfe67c320916f6c86a120ca2564346a4612fde5eff87b39650a88ab8d"
+            },
+            "36-remaining-defender-module.log": {
+              "bytes": 413,
+              "sha256": "37be9db677d55e1857f8c3fce6d446c87f5f92de1191a450381c2a0b13d8ac34"
+            },
+            "37-remaining-defender-origin.log": {
+              "bytes": 707,
+              "sha256": "b9be4f92f9514aa3abfea41f64b34c4d807b9e957d98f9595c1c5dc5a2bbc387"
+            },
+            "38-browser-removed.log": {
+              "bytes": 120,
+              "sha256": "0d2105c9b769e9094c6609eebe37cfefd051daf72251f89db8a84bae37724b36"
+            },
+            "installed/desktop-dark-empty-axe.json": {
+              "bytes": 1528,
+              "sha256": "3460f5ddf74a64e397b29138d42c9c4f30f13ae91f690cfedd55cdacc2f17cd1"
+            },
+            "installed/desktop-dark-empty.png": {
+              "bytes": 30326,
+              "sha256": "cf4fbe6efc81bac5860cc82a27adaa567f63899ebda42703cd5606bff0a7dfa5"
+            },
+            "installed/desktop-dark-initial-axe.json": {
+              "bytes": 1972,
+              "sha256": "192dc3cb390819e3bdb5d473a60f5d691ce7454196de72e33df5d3bb20f3cc23"
+            },
+            "installed/desktop-dark-initial.png": {
+              "bytes": 31780,
+              "sha256": "9cde25a65668d0527a20765c82f71f07712f3cb3f311b9dc7dba65ebf80cd64f"
+            },
+            "installed/desktop-dark-page-2-axe.json": {
+              "bytes": 1972,
+              "sha256": "efef913c88ad28beee49796c3d3c1bfc180b7946e0b5e5a9e3da13f0973d7025"
+            },
+            "installed/desktop-dark-page-2.png": {
+              "bytes": 30326,
+              "sha256": "82385c4c60d8d5f1b8bc1442a9cd117a9b539df75bbf75bccf92684246617ba2"
+            },
+            "installed/desktop-dark-search-axe.json": {
+              "bytes": 1654,
+              "sha256": "13143e7f86b5ccff687a28b77f5df33012948e68b434cc5e051b7dbba6321ee3"
+            },
+            "installed/desktop-dark-search.png": {
+              "bytes": 28463,
+              "sha256": "4a6394e13f1e2457b3db0ea727d5eb615c9824546596db20cd99f78db348cfe3"
+            },
+            "installed/desktop-light-empty-axe.json": {
+              "bytes": 1528,
+              "sha256": "3460f5ddf74a64e397b29138d42c9c4f30f13ae91f690cfedd55cdacc2f17cd1"
+            },
+            "installed/desktop-light-empty.png": {
+              "bytes": 70517,
+              "sha256": "a15dffa7c30c15f4d924ff62ba585a4c6d40d1504bc07d12f4c00622e1de4bb4"
+            },
+            "installed/desktop-light-initial-axe.json": {
+              "bytes": 1742,
+              "sha256": "1483c17edb4c0670ef0e3c68821ac4b95a4fc832f036704cff21340849e95f52"
+            },
+            "installed/desktop-light-initial.png": {
+              "bytes": 72056,
+              "sha256": "66450c77ff0acc5aef16a3e89f60243bb7ce3fc82869f52d6727ead3cf30c6c6"
+            },
+            "installed/desktop-light-page-2-axe.json": {
+              "bytes": 1742,
+              "sha256": "1483c17edb4c0670ef0e3c68821ac4b95a4fc832f036704cff21340849e95f52"
+            },
+            "installed/desktop-light-page-2.png": {
+              "bytes": 70797,
+              "sha256": "3ded43da5893c0c84c041771dbac975ead5333ffc44629f35e225f9213eebb98"
+            },
+            "installed/desktop-light-search-axe.json": {
+              "bytes": 1654,
+              "sha256": "13143e7f86b5ccff687a28b77f5df33012948e68b434cc5e051b7dbba6321ee3"
+            },
+            "installed/desktop-light-search.png": {
+              "bytes": 68965,
+              "sha256": "7a5ed6dc1eb21b97d151e986b1295ae60cc6f0338940d4d9b600a583c7037064"
+            },
+            "installed/phone-dark-empty-axe.json": {
+              "bytes": 1528,
+              "sha256": "3460f5ddf74a64e397b29138d42c9c4f30f13ae91f690cfedd55cdacc2f17cd1"
+            },
+            "installed/phone-dark-empty.png": {
+              "bytes": 25331,
+              "sha256": "14c6aa63fef47c18a4acf0d7a37d056219e399ef980e7e9e4df547327c109110"
+            },
+            "installed/phone-dark-initial-axe.json": {
+              "bytes": 1714,
+              "sha256": "109e47f2914f2131f752f00641c6bcc0baa0fab27ab2ef70198286e1b4df64d1"
+            },
+            "installed/phone-dark-initial.png": {
+              "bytes": 29450,
+              "sha256": "076bdd2e164dfb71f740f7b09fd44bd3ab1ea90660a343778b9e3459eaea6b72"
+            },
+            "installed/phone-dark-page-2-axe.json": {
+              "bytes": 1714,
+              "sha256": "109e47f2914f2131f752f00641c6bcc0baa0fab27ab2ef70198286e1b4df64d1"
+            },
+            "installed/phone-dark-page-2.png": {
+              "bytes": 28936,
+              "sha256": "18092f0185f935cd8e0571e6f8aa6691f3bb02d40ad1667d146c95b26702d801"
+            },
+            "installed/phone-dark-search-axe.json": {
+              "bytes": 1689,
+              "sha256": "de9bda267f29b08f246b6d3e84178470e2fdf1e7ce49b32cba67fd1667a9be2e"
+            },
+            "installed/phone-dark-search.png": {
+              "bytes": 25548,
+              "sha256": "a22f97595c03fbc89f55a17f9a3d6d658ecb9eac16cb817ea08b4b21f2b83385"
+            },
+            "installed/phone-light-empty-axe.json": {
+              "bytes": 1528,
+              "sha256": "3460f5ddf74a64e397b29138d42c9c4f30f13ae91f690cfedd55cdacc2f17cd1"
+            },
+            "installed/phone-light-empty.png": {
+              "bytes": 52738,
+              "sha256": "9383473421b1d04b2a89d8d99a4d69fd65284cd6f6d6db37414812797e55a4f9"
+            },
+            "installed/phone-light-initial-axe.json": {
+              "bytes": 1714,
+              "sha256": "109e47f2914f2131f752f00641c6bcc0baa0fab27ab2ef70198286e1b4df64d1"
+            },
+            "installed/phone-light-initial.png": {
+              "bytes": 56897,
+              "sha256": "1d539fa5db2f227e7dacf519d28b3ad5f72032950ffdf4b658fb8999f456d21a"
+            },
+            "installed/phone-light-page-2-axe.json": {
+              "bytes": 1714,
+              "sha256": "109e47f2914f2131f752f00641c6bcc0baa0fab27ab2ef70198286e1b4df64d1"
+            },
+            "installed/phone-light-page-2.png": {
+              "bytes": 56336,
+              "sha256": "01dd8f779c40f3c08f3384cb8829f788ce71d17608e8f6b5233dbc38f378d043"
+            },
+            "installed/phone-light-search-axe.json": {
+              "bytes": 1689,
+              "sha256": "de9bda267f29b08f246b6d3e84178470e2fdf1e7ce49b32cba67fd1667a9be2e"
+            },
+            "installed/phone-light-search.png": {
+              "bytes": 52475,
+              "sha256": "905ba16a0cec23530e2e46e7ad8749d5a98ac40eec49d50a27412e1554c3b63a"
+            },
+            "installed/server-fixture.go": {
+              "bytes": 1825,
+              "sha256": "37e45096b0c8bc1f581e8d45a35127eddc0040b1096bc9cb183693ac8a219020"
+            },
+            "installed/server.log": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "installed/summary.json": {
+              "bytes": 31793,
+              "sha256": "af7d7bd61b15ce7a442ecc0397303c699995c61238efc1a57cffc4df4330c5b5"
+            },
+            "removed/desktop-dark-removed.png": {
+              "bytes": 61420,
+              "sha256": "451b0310769825641dad4aa40d49f82d2732226a73579bbc97182d15d28e004a"
+            },
+            "removed/desktop-light-removed.png": {
+              "bytes": 132199,
+              "sha256": "344e0a74ab5b189cf3ba00547b18142f76565c16342de822e464ca6b4dd928e6"
+            },
+            "removed/phone-dark-removed.png": {
+              "bytes": 37314,
+              "sha256": "647af4139e6b5e7508f1c31bb767215cf67a91d953517587504ec20c7ead5e04"
+            },
+            "removed/phone-light-removed.png": {
+              "bytes": 56807,
+              "sha256": "cfba86022741a648a81011ccc1b5e2bd94dd175ae934eaa5007bf362c393cb09"
+            },
+            "removed/server-fixture.go": {
+              "bytes": 1825,
+              "sha256": "37e45096b0c8bc1f581e8d45a35127eddc0040b1096bc9cb183693ac8a219020"
+            },
+            "removed/server.log": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "removed/summary.json": {
+              "bytes": 3856,
+              "sha256": "41551f63c8a290f25b223225782979a4806f185fe4e60ec339e904aae1ed7dc0"
+            },
+            "summary.json": {
+              "bytes": 449894,
+              "sha256": "86fa9f9f68d6ccd4d1a5adc1c22d40ce99e9c79097afd918445c503be032660b"
+            }
+          },
+          "url": "https://github.com/gorazana/ui-react/actions/runs/47085892424/artifacts/15709821909"
+        },
+        "identityChecks": {
+          "count": 36,
+          "allPass": true
+        },
+        "browser": {
+          "installed": {
+            "result": "pass",
+            "identities": {
+              "appModule": "described",
+              "node": "v22.23.5",
+              "go": "go1.26.11",
+              "packageManager": "npm@10.9.9",
+              "uiPackageManager": "npm",
+              "core": {
+                "version": "v0.7.2",
+                "publication": "v0.7.2",
+                "ref": "v0.7.2"
+              },
+              "goravel": "v1.18.0",
+              "react": "19.3.1",
+              "inertia": "3.11.0",
+              "kit": {
+                "identity": {
+                  "id": "react",
+                  "kitId": "gorazana.react",
+                  "buildId": "0.2.0",
+                  "version": "0.2.0",
+                  "clientContractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741"
+                },
+                "npmCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+                "goCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+                "goVersion": "v0.0.0-20261203085247-b216d7202ced"
+              },
+              "defender": {
+                "version": "0.4.0",
+                "group": "identity",
+                "ref": "v0.4.0",
+                "goVersion": "v0.4.0"
+              },
+              "fixture": {
+                "version": "0.1.0",
+                "group": "proofs",
+                "ref": "v0.0.0-20261203085247-b216d7202ced",
+                "goVersion": "v0.0.0-20261203085247-b216d7202ced"
+              },
+              "replacedModules": [],
+              "embeddedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+              "installedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+            },
+            "login": {
+              "result": "pass",
+              "problems": {
+                "page": [],
+                "console": [],
+                "http": [],
+                "csp": []
+              },
+              "method": "POST /login",
+              "status": 303,
+              "destination": "/dashboard"
+            },
+            "anonymous": [
+              {
+                "path": "/described_fixture/records",
+                "status": 403
+              },
+              {
+                "path": "/described_fixture/records?format=data",
+                "status": 403
+              },
+              {
+                "path": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+                "status": 403
+              }
+            ],
+            "counts": {
+              "scenarios": 4,
+              "passedScenarios": 4,
+              "captures": 16,
+              "recordedQueries": 16,
+              "recordedQuery200": 16,
+              "schema200": 4,
+              "authorizedAPI200": 4,
+              "expectedRemoval404": 0,
+              "screenshots": 16,
+              "axeScans": 16,
+              "axeViolations": 0,
+              "axeViolationNodes": 0,
+              "axeIncompleteRecords": 16,
+              "axeIncompleteNodeOccurrences": 18,
+              "problemCounts": {
+                "page": 0,
+                "console": 0,
+                "http": 0,
+                "csp": 0
+              }
+            },
+            "observedTitles": {
+              "Described fixture records \u00b7 Starter": 16
+            },
+            "titleElementCounts": {
+              "1": 16
+            },
+            "allCapturedTitlesMatchServer": true,
+            "scenarios": [
+              {
+                "name": "desktop-light",
+                "result": "pass",
+                "component": "kit/DescribedPage",
+                "schema": {
+                  "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+                  "status": 200,
+                  "page": "described_fixture.records.list"
+                },
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "serverTitle": "Described fixture records \u00b7 Starter",
+                "authorizedAPIStatus": 200,
+                "removed": null,
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [
+                  "initial",
+                  "page-2",
+                  "search",
+                  "empty"
+                ],
+                "allCapturedTitlesMatchServer": true,
+                "allCapturedTitleElementCountsOne": true,
+                "allCapturedStatesHaveNoHorizontalOverflow": true,
+                "queryCount": 4,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "desktop-dark",
+                "result": "pass",
+                "component": "kit/DescribedPage",
+                "schema": {
+                  "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+                  "status": 200,
+                  "page": "described_fixture.records.list"
+                },
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "serverTitle": "Described fixture records \u00b7 Starter",
+                "authorizedAPIStatus": 200,
+                "removed": null,
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [
+                  "initial",
+                  "page-2",
+                  "search",
+                  "empty"
+                ],
+                "allCapturedTitlesMatchServer": true,
+                "allCapturedTitleElementCountsOne": true,
+                "allCapturedStatesHaveNoHorizontalOverflow": true,
+                "queryCount": 4,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "phone-light",
+                "result": "pass",
+                "component": "kit/DescribedPage",
+                "schema": {
+                  "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+                  "status": 200,
+                  "page": "described_fixture.records.list"
+                },
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "serverTitle": "Described fixture records \u00b7 Starter",
+                "authorizedAPIStatus": 200,
+                "removed": null,
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [
+                  "initial",
+                  "page-2",
+                  "search",
+                  "empty"
+                ],
+                "allCapturedTitlesMatchServer": true,
+                "allCapturedTitleElementCountsOne": true,
+                "allCapturedStatesHaveNoHorizontalOverflow": true,
+                "queryCount": 4,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "phone-dark",
+                "result": "pass",
+                "component": "kit/DescribedPage",
+                "schema": {
+                  "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+                  "status": 200,
+                  "page": "described_fixture.records.list"
+                },
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "serverTitle": "Described fixture records \u00b7 Starter",
+                "authorizedAPIStatus": 200,
+                "removed": null,
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [
+                  "initial",
+                  "page-2",
+                  "search",
+                  "empty"
+                ],
+                "allCapturedTitlesMatchServer": true,
+                "allCapturedTitleElementCountsOne": true,
+                "allCapturedStatesHaveNoHorizontalOverflow": true,
+                "queryCount": 4,
+                "queriesMatchRecordedContract": true
+              }
+            ],
+            "csp": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'",
+            "queryContract": [
+              {
+                "url": "/described_fixture/records?q=&page=2&format=data",
+                "status": 200,
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "schemaMatchesInitial": true,
+                "query": {
+                  "search": ""
+                },
+                "pagination": {
+                  "mode": "page_number",
+                  "limit": 2,
+                  "page": 2,
+                  "total": 3
+                },
+                "sort": [],
+                "visibleColumns": [
+                  "name",
+                  "category"
+                ],
+                "rowKeys": [
+                  "sasha"
+                ]
+              },
+              {
+                "url": "/described_fixture/records?q=Operations&page=1&format=data",
+                "status": 200,
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "schemaMatchesInitial": true,
+                "query": {
+                  "search": "Operations"
+                },
+                "pagination": {
+                  "mode": "page_number",
+                  "limit": 2,
+                  "page": 1,
+                  "total": 2
+                },
+                "sort": [],
+                "visibleColumns": [
+                  "name",
+                  "category"
+                ],
+                "rowKeys": [
+                  "flora",
+                  "sasha"
+                ]
+              },
+              {
+                "url": "/described_fixture/records?q=No+fixture+matches+this&page=1&format=data",
+                "status": 200,
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "schemaMatchesInitial": true,
+                "query": {
+                  "search": "No fixture matches this"
+                },
+                "pagination": {
+                  "mode": "page_number",
+                  "limit": 2,
+                  "page": 1,
+                  "total": 0
+                },
+                "sort": [],
+                "visibleColumns": [
+                  "name",
+                  "category"
+                ],
+                "rowKeys": []
+              },
+              {
+                "url": "/described_fixture/records?q=&page=1&format=data",
+                "status": 200,
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "schemaMatchesInitial": true,
+                "query": {
+                  "search": ""
+                },
+                "pagination": {
+                  "mode": "page_number",
+                  "limit": 2,
+                  "page": 1,
+                  "total": 3
+                },
+                "sort": [],
+                "visibleColumns": [
+                  "name",
+                  "category"
+                ],
+                "rowKeys": [
+                  "flora",
+                  "idris"
+                ]
+              }
+            ]
+          },
+          "removed": {
+            "result": "pass",
+            "identities": {
+              "appModule": "described",
+              "node": "v22.23.5",
+              "go": "go1.26.11",
+              "packageManager": "npm@10.9.9",
+              "uiPackageManager": "npm",
+              "core": {
+                "version": "v0.7.2",
+                "publication": "v0.7.2",
+                "ref": "v0.7.2"
+              },
+              "goravel": "v1.18.0",
+              "react": "19.3.1",
+              "inertia": "3.11.0",
+              "kit": {
+                "identity": {
+                  "id": "react",
+                  "kitId": "gorazana.react",
+                  "buildId": "0.2.0",
+                  "version": "0.2.0",
+                  "clientContractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741"
+                },
+                "npmCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+                "goCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+                "goVersion": "v0.0.0-20261203085247-b216d7202ced"
+              },
+              "defender": {
+                "version": "0.4.0",
+                "group": "identity",
+                "ref": "v0.4.0",
+                "goVersion": "v0.4.0"
+              },
+              "fixture": {},
+              "replacedModules": [],
+              "embeddedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+              "installedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+            },
+            "login": {
+              "result": "pass",
+              "problems": {
+                "page": [],
+                "console": [],
+                "http": [],
+                "csp": []
+              },
+              "method": "POST /login",
+              "status": 303,
+              "destination": "/dashboard"
+            },
+            "anonymous": null,
+            "counts": {
+              "scenarios": 4,
+              "passedScenarios": 4,
+              "captures": 0,
+              "recordedQueries": 0,
+              "recordedQuery200": 0,
+              "schema200": 0,
+              "authorizedAPI200": 0,
+              "expectedRemoval404": 12,
+              "screenshots": 4,
+              "axeScans": 0,
+              "axeViolations": 0,
+              "axeViolationNodes": 0,
+              "axeIncompleteRecords": 0,
+              "axeIncompleteNodeOccurrences": 0,
+              "problemCounts": {
+                "page": 0,
+                "console": 0,
+                "http": 0,
+                "csp": 0
+              }
+            },
+            "observedTitles": {},
+            "titleElementCounts": {},
+            "allCapturedTitlesMatchServer": null,
+            "scenarios": [
+              {
+                "name": "desktop-light",
+                "result": "pass",
+                "component": null,
+                "schema": null,
+                "schemaRef": null,
+                "serverTitle": null,
+                "authorizedAPIStatus": null,
+                "removed": {
+                  "page": 404,
+                  "data": 404,
+                  "schema": 404
+                },
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [],
+                "allCapturedTitlesMatchServer": null,
+                "allCapturedTitleElementCountsOne": null,
+                "allCapturedStatesHaveNoHorizontalOverflow": null,
+                "queryCount": 0,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "desktop-dark",
+                "result": "pass",
+                "component": null,
+                "schema": null,
+                "schemaRef": null,
+                "serverTitle": null,
+                "authorizedAPIStatus": null,
+                "removed": {
+                  "page": 404,
+                  "data": 404,
+                  "schema": 404
+                },
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [],
+                "allCapturedTitlesMatchServer": null,
+                "allCapturedTitleElementCountsOne": null,
+                "allCapturedStatesHaveNoHorizontalOverflow": null,
+                "queryCount": 0,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "phone-light",
+                "result": "pass",
+                "component": null,
+                "schema": null,
+                "schemaRef": null,
+                "serverTitle": null,
+                "authorizedAPIStatus": null,
+                "removed": {
+                  "page": 404,
+                  "data": 404,
+                  "schema": 404
+                },
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [],
+                "allCapturedTitlesMatchServer": null,
+                "allCapturedTitleElementCountsOne": null,
+                "allCapturedStatesHaveNoHorizontalOverflow": null,
+                "queryCount": 0,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "phone-dark",
+                "result": "pass",
+                "component": null,
+                "schema": null,
+                "schemaRef": null,
+                "serverTitle": null,
+                "authorizedAPIStatus": null,
+                "removed": {
+                  "page": 404,
+                  "data": 404,
+                  "schema": 404
+                },
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [],
+                "allCapturedTitlesMatchServer": null,
+                "allCapturedTitleElementCountsOne": null,
+                "allCapturedStatesHaveNoHorizontalOverflow": null,
+                "queryCount": 0,
+                "queriesMatchRecordedContract": true
+              }
+            ],
+            "csp": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'",
+            "queryContract": []
+          }
+        },
+        "removalProof": {
+          "commands": [
+            {
+              "label": "remove-described-fixture",
+              "status": 0,
+              "log": "29-remove-described-fixture.log"
+            },
+            {
+              "label": "removed-fixture-ui-use",
+              "status": 0,
+              "log": "30-removed-fixture-ui-use.log"
+            },
+            {
+              "label": "build-after-removal",
+              "status": 0,
+              "log": "31-build-after-removal.log"
+            },
+            {
+              "label": "browser-removed",
+              "status": 0,
+              "log": "38-browser-removed.log"
+            }
+          ],
+          "removedFixtureIdentity": {},
+          "retainedDefender": {
+            "version": "v0.4.0",
+            "origin": {
+              "VCS": "git",
+              "URL": "https://github.com/gorazana/defender",
+              "Hash": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b",
+              "Ref": "refs/tags/v0.4.0"
+            }
+          },
+          "serverBuild": {
+            "bytes": 103585877,
+            "sha256": "0ad5a2f1c20b1b3b32c6a926e26186815f1e9a86e4403b4412607d1bf9cd0a7c"
+          },
+          "removedStatuses": {
+            "desktop-light": {
+              "page": 404,
+              "data": 404,
+              "schema": 404
+            },
+            "desktop-dark": {
+              "page": 404,
+              "data": 404,
+              "schema": 404
+            },
+            "phone-light": {
+              "page": 404,
+              "data": 404,
+              "schema": 404
+            },
+            "phone-dark": {
+              "page": 404,
+              "data": 404,
+              "schema": 404
+            }
+          },
+          "lifecycleSourceAssertions": {
+            "activeModuleAbsentFrom": [
+              "modules.lock.json modules.described_fixture",
+              ".gorazana/packages.json packages.described_fixture"
+            ],
+            "fixtureImportsAbsentFrom": [
+              "bootstrap/modules.go",
+              "ui/generated/registry.ts",
+              "internal/uiassets/wire/wire_gen.go",
+              "go.mod"
+            ],
+            "evidenceBasis": "The exact committed lifecycle checks these assertions before result=pass; the compact summary does not duplicate generated app files.",
+            "passed": true
+          },
+          "freshServer": {
+            "kind": "fresh Go test process",
+            "test": "^TestPhase4BrowserServer$",
+            "count": 1,
+            "bootstrap": "described/bootstrap",
+            "exit": {
+              "code": null,
+              "signal": "SIGTERM"
+            },
+            "source": "https://github.com/gorazana/ui-react/blob/5db838be3d68dee3cf6bb63d7ed4d39785677100/scripts/phase4/browser.mjs"
+          }
+        }
+      },
+      "pnpm": {
+        "result": "pass",
+        "tools": {
+          "go": "go version go1.26.11 linux/amd64",
+          "node": "v22.23.5",
+          "npm": "10.9.9",
+          "pnpm": "10.11.0"
+        },
+        "cli": "Gorazana CLI v0.7.2 (core v0.7.2, Goravel 1.18.0)",
+        "coreResolution": {
+          "Path": "github.com/gorazana/core",
+          "Version": "v0.7.2",
+          "Time": "2026-12-03T09:20:24Z",
+          "GoVersion": "1.26.11",
+          "Origin": {
+            "VCS": "git",
+            "URL": "https://github.com/gorazana/core",
+            "Hash": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+            "Ref": "refs/tags/v0.7.2"
+          }
+        },
+        "stages": {
+          "existing": {
+            "core": "v0.7.2",
+            "goravel": "v1.18.0",
+            "kit": {
+              "version": "v0.0.0-20261203085247-b216d7202ced",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/ui-react",
+                "Hash": "b216d7202cede706406aff8d38e17519a9f546e6"
+              }
+            },
+            "kitResolution": "https://codeload.github.com/gorazana/ui-react/tar.gz/b216d7202cede706406aff8d38e17519a9f546e6",
+            "packageManager": "pnpm@10.11.0"
+          },
+          "installed": {
+            "core": "v0.7.2",
+            "goravel": "v1.18.0",
+            "kit": {
+              "version": "v0.0.0-20261203085247-b216d7202ced",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/ui-react",
+                "Hash": "b216d7202cede706406aff8d38e17519a9f546e6"
+              }
+            },
+            "kitResolution": "https://codeload.github.com/gorazana/ui-react/tar.gz/b216d7202cede706406aff8d38e17519a9f546e6",
+            "packageManager": "pnpm@10.11.0",
+            "defender": {
+              "version": "v0.4.0",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/defender",
+                "Hash": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b",
+                "Ref": "refs/tags/v0.4.0"
+              }
+            },
+            "fixture": {
+              "version": "v0.0.0-20261203085247-b216d7202ced",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/ui-react",
+                "Subdir": "fixtures/described-module",
+                "Hash": "b216d7202cede706406aff8d38e17519a9f546e6"
+              }
+            }
+          },
+          "removed": {
+            "core": "v0.7.2",
+            "goravel": "v1.18.0",
+            "kit": {
+              "version": "v0.0.0-20261203085247-b216d7202ced",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/ui-react",
+                "Hash": "b216d7202cede706406aff8d38e17519a9f546e6"
+              }
+            },
+            "kitResolution": "https://codeload.github.com/gorazana/ui-react/tar.gz/b216d7202cede706406aff8d38e17519a9f546e6",
+            "packageManager": "pnpm@10.11.0",
+            "defender": {
+              "version": "v0.4.0",
+              "origin": {
+                "VCS": "git",
+                "URL": "https://github.com/gorazana/defender",
+                "Hash": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b",
+                "Ref": "refs/tags/v0.4.0"
+              }
+            }
+          }
+        },
+        "commandCount": 41,
+        "commandExitCodes": {
+          "0": 41
+        },
+        "idempotency": [
+          {
+            "name": "existing-app idempotency",
+            "files": 548,
+            "recordedHashEntries": 548,
+            "snapshotSHA256": "472853334fdb6a70a2a2224acb4c80f487c619cdaa866faa9ac6464827c88712"
+          },
+          {
+            "name": "new-app idempotency",
+            "files": 548,
+            "recordedHashEntries": 548,
+            "snapshotSHA256": "7f1686988db8c87c3e8c74cd6f2de1e6a4f3abb793af396cedfc0b6ab5c2eb57"
+          },
+          {
+            "name": "installed-fixture idempotency",
+            "files": 882,
+            "recordedHashEntries": 882,
+            "snapshotSHA256": "6c65c53a0582bb1bddddf997a02e839a52ad62657dad8f77e039655076a5d3ad"
+          },
+          {
+            "name": "removed-fixture idempotency",
+            "files": 872,
+            "recordedHashEntries": 872,
+            "snapshotSHA256": "94a7170eba972513e538687895297e1d1dd9d939c4ad7de29a2bdab24ef29b9b"
+          }
+        ],
+        "summarySHA256": {
+          "summary.json": "210696b46727e8301998ad9ee5a4cad8509539fca759b58682716699d7707977",
+          "installed/summary.json": "bcd4ef83be3a931cbce15cf22e1c6aad683c5745e8c4f7f79f1268c720c0cf31",
+          "removed/summary.json": "ae4883c4bd7b073595c69ea2b15d7c9fd87e29e97dff9a47059cbf48e50e6617"
+        },
+        "jobLogSHA256": "bf77b9874f50fc65557c347ac0395192977c3e03d9544a18448a45444e3d5a55",
+        "observedAssertions": {
+          "allCommandsExitZero": true,
+          "allIdempotencySnapshotsRecordedCompletely": true,
+          "allBrowserScenariosPass": true,
+          "installedScenarioNames": true,
+          "removedScenarioNames": true,
+          "expectedInstalledCaptureStates": true,
+          "allCapturedTitlesMatchServer": true,
+          "oneTitleElementPerInstalledCapture": true,
+          "allQuerySchemasStable": true,
+          "allScenariosStrictCSP": true,
+          "allScenarioProblemArraysEmpty": true,
+          "anonymousPageDataSchemaDenied": true,
+          "defenderLoginPassesInstalledAndRemoved": true,
+          "freshRemovedServerCommand": true,
+          "allRemovedPageDataSchema404": true
+        },
+        "axeIncompleteReasons": [
+          {
+            "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+            "nodeOccurrences": 16
+          },
+          {
+            "reason": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+            "nodeOccurrences": 2
+          }
+        ],
+        "job": {
+          "id": 144181706953,
+          "name": "application (pnpm)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/gorazana/ui-react/actions/runs/47085892424/job/144181706953"
+        },
+        "artifact": {
+          "id": 15710026127,
+          "name": "phase4-application-pnpm",
+          "size_in_bytes": 1135119,
+          "digest": "sha256:9cef10f6d68237ea32bf377d03c850b971cfa262a83490b8cd89fc8a2540af53",
+          "expired": false,
+          "created_at": "2026-12-03T10:38:28Z",
+          "expires_at": "2026-12-17T10:38:26Z",
+          "verifiedZipSHA256": "9cef10f6d68237ea32bf377d03c850b971cfa262a83490b8cd89fc8a2540af53",
+          "memberCount": 84,
+          "members": {
+            "01-acceptance-source.log": {
+              "bytes": 41,
+              "sha256": "9f535f1255f707852aab798b7b5e23586dd5e98174d0186544451b56dc206720"
+            },
+            "02-go-version.log": {
+              "bytes": 33,
+              "sha256": "3008ffc50874cac169bf0446997798346d244c5c1ff94af771a02191f465a4b1"
+            },
+            "03-npm-version.log": {
+              "bytes": 7,
+              "sha256": "d49bd31f65cb736f4045946e1c8365657cfed300dc0e4f173af5e93ab4500e1a"
+            },
+            "04-pnpm-version.log": {
+              "bytes": 8,
+              "sha256": "029d525e1c271e57d2537627f7699f2a0c64d53900bafd3d7c530961c0306dbb"
+            },
+            "05-resolve-core.log": {
+              "bytes": 371,
+              "sha256": "f9af227c918e1b19e10be664a57b44b7d4c4cccda0c9ff22c39f828949489446"
+            },
+            "06-install-cli.log": {
+              "bytes": 6785,
+              "sha256": "67c2a3d57bfaef14051e399f391dacc369bf6effcaf5181f8f99eb59902022e6"
+            },
+            "07-cli-version.log": {
+              "bytes": 50,
+              "sha256": "8800002d0506ceef02e3a570ad37fb3d27fbd6784455215930b34574c0feb5b5"
+            },
+            "08-create-existing-app.log": {
+              "bytes": 413,
+              "sha256": "fbaf6d8b31741e5f51ff782cccfd063359ae26ab6d6209303037d71bece3c762"
+            },
+            "09-select-existing-ui.log": {
+              "bytes": 172,
+              "sha256": "0aee255f34115fa3e7c1a9a212e25289321d588c7beaaec2b4d83c1d3107e9ee"
+            },
+            "10-existing-app-ui-use.log": {
+              "bytes": 176,
+              "sha256": "5bbca5d00c6e872d6822289e2d5bc899d87aedc3c1c414dfe134d06cc652043c"
+            },
+            "11-existing-core-module.log": {
+              "bytes": 401,
+              "sha256": "9441ce6fc200a49475dba1e52909f95c17bb762f57d23185936908e154dcaf1d"
+            },
+            "12-existing-goravel-module.log": {
+              "bytes": 415,
+              "sha256": "a7b667106c14958cfe4d87dda0b4198fd738431a81963aa8e625d65dd5e981bd"
+            },
+            "13-existing-kit-module.log": {
+              "bytes": 497,
+              "sha256": "a8cb774e0d95fac459e5fd0056d724a11f4003154adab6772f49c86eaf0be20c"
+            },
+            "14-existing-kit-origin.log": {
+              "bytes": 818,
+              "sha256": "585b423dfe67c320916f6c86a120ca2564346a4612fde5eff87b39650a88ab8d"
+            },
+            "15-existing-pnpm-resolution.log": {
+              "bytes": 594,
+              "sha256": "ed935484bf8cdf23f6c5192bcf7b4c382a4daa470e7853865925823d10cd9a79"
+            },
+            "16-create-ui-app.log": {
+              "bytes": 373,
+              "sha256": "033de7836786e903b0633c82c96321921f069cd65a3b9f80f94ba251d7681bc9"
+            },
+            "17-new-app-ui-use.log": {
+              "bytes": 177,
+              "sha256": "59c394de59f64a48571378b64c4de1e0dd37958b35f7ee6c1e4d7843d2d1e0a3"
+            },
+            "18-add-defender.log": {
+              "bytes": 411,
+              "sha256": "304dc08e2e01e935442c9cdc2ab692a1d06908b5e03107fea79a460e8badb3a4"
+            },
+            "19-add-described-fixture.log": {
+              "bytes": 412,
+              "sha256": "b3003c8125ed740e0a05cf7118504137db4979cd89e52b10b127ee49828c7ccb"
+            },
+            "20-installed-fixture-ui-use.log": {
+              "bytes": 177,
+              "sha256": "b31b2b90e57431c22ee218d9457910f686a9b2baac57fcf3cbbf12a5c55b3017"
+            },
+            "21-installed-core-module.log": {
+              "bytes": 401,
+              "sha256": "9441ce6fc200a49475dba1e52909f95c17bb762f57d23185936908e154dcaf1d"
+            },
+            "22-installed-goravel-module.log": {
+              "bytes": 415,
+              "sha256": "a7b667106c14958cfe4d87dda0b4198fd738431a81963aa8e625d65dd5e981bd"
+            },
+            "23-installed-kit-module.log": {
+              "bytes": 497,
+              "sha256": "a8cb774e0d95fac459e5fd0056d724a11f4003154adab6772f49c86eaf0be20c"
+            },
+            "24-installed-kit-origin.log": {
+              "bytes": 818,
+              "sha256": "585b423dfe67c320916f6c86a120ca2564346a4612fde5eff87b39650a88ab8d"
+            },
+            "25-installed-pnpm-resolution.log": {
+              "bytes": 596,
+              "sha256": "fdff93373a356fa3d4360e29bf55b1649d0d5e1d885074b817ffa6866e9c38db"
+            },
+            "26-defender-module.log": {
+              "bytes": 413,
+              "sha256": "37be9db677d55e1857f8c3fce6d446c87f5f92de1191a450381c2a0b13d8ac34"
+            },
+            "27-defender-origin.log": {
+              "bytes": 707,
+              "sha256": "b9be4f92f9514aa3abfea41f64b34c4d807b9e957d98f9595c1c5dc5a2bbc387"
+            },
+            "28-fixture-module.log": {
+              "bytes": 575,
+              "sha256": "fb16340ba1ff8de80fda6e9d375d10f39a380b02d446e23d0ab85ffad29cda57"
+            },
+            "29-fixture-origin.log": {
+              "bytes": 989,
+              "sha256": "a5173d0a0e4dfd808c2e4a5c387a0a199d540ccee9fd92c217c893dea5aba232"
+            },
+            "30-browser-installed.log": {
+              "bytes": 125,
+              "sha256": "349bd35a4a2a1042498738c18a8b6fcdc6b01ed540ef168bad26c4eb7579fb90"
+            },
+            "31-remove-described-fixture.log": {
+              "bytes": 381,
+              "sha256": "e02c7d3d62ed9a01cd65898b6d465521b583958dc0d4fed1c53c5ae9bad0dcb1"
+            },
+            "32-removed-fixture-ui-use.log": {
+              "bytes": 177,
+              "sha256": "bc773d88974bea79d712574c450e09306c2ad684e1a8194d1d179b61755dc8d9"
+            },
+            "33-build-after-removal.log": {
+              "bytes": 9457,
+              "sha256": "cb177987a04db6371e8b29796235098ea3bb19b2c27ba62450a660fc6ae17db5"
+            },
+            "34-removed-core-module.log": {
+              "bytes": 401,
+              "sha256": "9441ce6fc200a49475dba1e52909f95c17bb762f57d23185936908e154dcaf1d"
+            },
+            "35-removed-goravel-module.log": {
+              "bytes": 415,
+              "sha256": "a7b667106c14958cfe4d87dda0b4198fd738431a81963aa8e625d65dd5e981bd"
+            },
+            "36-removed-kit-module.log": {
+              "bytes": 497,
+              "sha256": "a8cb774e0d95fac459e5fd0056d724a11f4003154adab6772f49c86eaf0be20c"
+            },
+            "37-removed-kit-origin.log": {
+              "bytes": 818,
+              "sha256": "585b423dfe67c320916f6c86a120ca2564346a4612fde5eff87b39650a88ab8d"
+            },
+            "38-removed-pnpm-resolution.log": {
+              "bytes": 596,
+              "sha256": "fdff93373a356fa3d4360e29bf55b1649d0d5e1d885074b817ffa6866e9c38db"
+            },
+            "39-remaining-defender-module.log": {
+              "bytes": 413,
+              "sha256": "37be9db677d55e1857f8c3fce6d446c87f5f92de1191a450381c2a0b13d8ac34"
+            },
+            "40-remaining-defender-origin.log": {
+              "bytes": 707,
+              "sha256": "b9be4f92f9514aa3abfea41f64b34c4d807b9e957d98f9595c1c5dc5a2bbc387"
+            },
+            "41-browser-removed.log": {
+              "bytes": 121,
+              "sha256": "b4c6bf597943f5f919f437bd1809ea319cacd39bce89bcb88c2919082f550cea"
+            },
+            "installed/desktop-dark-empty-axe.json": {
+              "bytes": 1528,
+              "sha256": "3460f5ddf74a64e397b29138d42c9c4f30f13ae91f690cfedd55cdacc2f17cd1"
+            },
+            "installed/desktop-dark-empty.png": {
+              "bytes": 30326,
+              "sha256": "cf4fbe6efc81bac5860cc82a27adaa567f63899ebda42703cd5606bff0a7dfa5"
+            },
+            "installed/desktop-dark-initial-axe.json": {
+              "bytes": 1972,
+              "sha256": "192dc3cb390819e3bdb5d473a60f5d691ce7454196de72e33df5d3bb20f3cc23"
+            },
+            "installed/desktop-dark-initial.png": {
+              "bytes": 31780,
+              "sha256": "9cde25a65668d0527a20765c82f71f07712f3cb3f311b9dc7dba65ebf80cd64f"
+            },
+            "installed/desktop-dark-page-2-axe.json": {
+              "bytes": 1972,
+              "sha256": "efef913c88ad28beee49796c3d3c1bfc180b7946e0b5e5a9e3da13f0973d7025"
+            },
+            "installed/desktop-dark-page-2.png": {
+              "bytes": 30326,
+              "sha256": "82385c4c60d8d5f1b8bc1442a9cd117a9b539df75bbf75bccf92684246617ba2"
+            },
+            "installed/desktop-dark-search-axe.json": {
+              "bytes": 1654,
+              "sha256": "13143e7f86b5ccff687a28b77f5df33012948e68b434cc5e051b7dbba6321ee3"
+            },
+            "installed/desktop-dark-search.png": {
+              "bytes": 28463,
+              "sha256": "4a6394e13f1e2457b3db0ea727d5eb615c9824546596db20cd99f78db348cfe3"
+            },
+            "installed/desktop-light-empty-axe.json": {
+              "bytes": 1528,
+              "sha256": "3460f5ddf74a64e397b29138d42c9c4f30f13ae91f690cfedd55cdacc2f17cd1"
+            },
+            "installed/desktop-light-empty.png": {
+              "bytes": 70517,
+              "sha256": "a15dffa7c30c15f4d924ff62ba585a4c6d40d1504bc07d12f4c00622e1de4bb4"
+            },
+            "installed/desktop-light-initial-axe.json": {
+              "bytes": 1742,
+              "sha256": "1483c17edb4c0670ef0e3c68821ac4b95a4fc832f036704cff21340849e95f52"
+            },
+            "installed/desktop-light-initial.png": {
+              "bytes": 72056,
+              "sha256": "66450c77ff0acc5aef16a3e89f60243bb7ce3fc82869f52d6727ead3cf30c6c6"
+            },
+            "installed/desktop-light-page-2-axe.json": {
+              "bytes": 1742,
+              "sha256": "1483c17edb4c0670ef0e3c68821ac4b95a4fc832f036704cff21340849e95f52"
+            },
+            "installed/desktop-light-page-2.png": {
+              "bytes": 70797,
+              "sha256": "3ded43da5893c0c84c041771dbac975ead5333ffc44629f35e225f9213eebb98"
+            },
+            "installed/desktop-light-search-axe.json": {
+              "bytes": 1654,
+              "sha256": "13143e7f86b5ccff687a28b77f5df33012948e68b434cc5e051b7dbba6321ee3"
+            },
+            "installed/desktop-light-search.png": {
+              "bytes": 68965,
+              "sha256": "7a5ed6dc1eb21b97d151e986b1295ae60cc6f0338940d4d9b600a583c7037064"
+            },
+            "installed/phone-dark-empty-axe.json": {
+              "bytes": 1528,
+              "sha256": "3460f5ddf74a64e397b29138d42c9c4f30f13ae91f690cfedd55cdacc2f17cd1"
+            },
+            "installed/phone-dark-empty.png": {
+              "bytes": 25331,
+              "sha256": "14c6aa63fef47c18a4acf0d7a37d056219e399ef980e7e9e4df547327c109110"
+            },
+            "installed/phone-dark-initial-axe.json": {
+              "bytes": 1714,
+              "sha256": "109e47f2914f2131f752f00641c6bcc0baa0fab27ab2ef70198286e1b4df64d1"
+            },
+            "installed/phone-dark-initial.png": {
+              "bytes": 29450,
+              "sha256": "076bdd2e164dfb71f740f7b09fd44bd3ab1ea90660a343778b9e3459eaea6b72"
+            },
+            "installed/phone-dark-page-2-axe.json": {
+              "bytes": 1714,
+              "sha256": "109e47f2914f2131f752f00641c6bcc0baa0fab27ab2ef70198286e1b4df64d1"
+            },
+            "installed/phone-dark-page-2.png": {
+              "bytes": 28936,
+              "sha256": "18092f0185f935cd8e0571e6f8aa6691f3bb02d40ad1667d146c95b26702d801"
+            },
+            "installed/phone-dark-search-axe.json": {
+              "bytes": 1689,
+              "sha256": "de9bda267f29b08f246b6d3e84178470e2fdf1e7ce49b32cba67fd1667a9be2e"
+            },
+            "installed/phone-dark-search.png": {
+              "bytes": 25548,
+              "sha256": "a22f97595c03fbc89f55a17f9a3d6d658ecb9eac16cb817ea08b4b21f2b83385"
+            },
+            "installed/phone-light-empty-axe.json": {
+              "bytes": 1528,
+              "sha256": "3460f5ddf74a64e397b29138d42c9c4f30f13ae91f690cfedd55cdacc2f17cd1"
+            },
+            "installed/phone-light-empty.png": {
+              "bytes": 52738,
+              "sha256": "9383473421b1d04b2a89d8d99a4d69fd65284cd6f6d6db37414812797e55a4f9"
+            },
+            "installed/phone-light-initial-axe.json": {
+              "bytes": 1714,
+              "sha256": "109e47f2914f2131f752f00641c6bcc0baa0fab27ab2ef70198286e1b4df64d1"
+            },
+            "installed/phone-light-initial.png": {
+              "bytes": 56897,
+              "sha256": "1d539fa5db2f227e7dacf519d28b3ad5f72032950ffdf4b658fb8999f456d21a"
+            },
+            "installed/phone-light-page-2-axe.json": {
+              "bytes": 1714,
+              "sha256": "109e47f2914f2131f752f00641c6bcc0baa0fab27ab2ef70198286e1b4df64d1"
+            },
+            "installed/phone-light-page-2.png": {
+              "bytes": 56336,
+              "sha256": "01dd8f779c40f3c08f3384cb8829f788ce71d17608e8f6b5233dbc38f378d043"
+            },
+            "installed/phone-light-search-axe.json": {
+              "bytes": 1689,
+              "sha256": "de9bda267f29b08f246b6d3e84178470e2fdf1e7ce49b32cba67fd1667a9be2e"
+            },
+            "installed/phone-light-search.png": {
+              "bytes": 52475,
+              "sha256": "905ba16a0cec23530e2e46e7ad8749d5a98ac40eec49d50a27412e1554c3b63a"
+            },
+            "installed/server-fixture.go": {
+              "bytes": 1825,
+              "sha256": "37e45096b0c8bc1f581e8d45a35127eddc0040b1096bc9cb183693ac8a219020"
+            },
+            "installed/server.log": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "installed/summary.json": {
+              "bytes": 31796,
+              "sha256": "bcd4ef83be3a931cbce15cf22e1c6aad683c5745e8c4f7f79f1268c720c0cf31"
+            },
+            "removed/desktop-dark-removed.png": {
+              "bytes": 60400,
+              "sha256": "147c6714ab10928bbc5f88babb89a21db8ac878dfa6fc252163b4e2c0f959642"
+            },
+            "removed/desktop-light-removed.png": {
+              "bytes": 132199,
+              "sha256": "344e0a74ab5b189cf3ba00547b18142f76565c16342de822e464ca6b4dd928e6"
+            },
+            "removed/phone-dark-removed.png": {
+              "bytes": 37407,
+              "sha256": "68b10719e30664daef3d0ebf6db103c44c64a9eea4ebc0775f4d92fe674f2805"
+            },
+            "removed/phone-light-removed.png": {
+              "bytes": 55451,
+              "sha256": "3f92e18a37772c5872e0c59bcf01ad84254f4afb7210b57de494fab1b214fc05"
+            },
+            "removed/server-fixture.go": {
+              "bytes": 1825,
+              "sha256": "37e45096b0c8bc1f581e8d45a35127eddc0040b1096bc9cb183693ac8a219020"
+            },
+            "removed/server.log": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "removed/summary.json": {
+              "bytes": 3859,
+              "sha256": "ae4883c4bd7b073595c69ea2b15d7c9fd87e29e97dff9a47059cbf48e50e6617"
+            },
+            "summary.json": {
+              "bytes": 450838,
+              "sha256": "210696b46727e8301998ad9ee5a4cad8509539fca759b58682716699d7707977"
+            }
+          },
+          "url": "https://github.com/gorazana/ui-react/actions/runs/47085892424/artifacts/15710026127"
+        },
+        "identityChecks": {
+          "count": 36,
+          "allPass": true
+        },
+        "browser": {
+          "installed": {
+            "result": "pass",
+            "identities": {
+              "appModule": "described",
+              "node": "v22.23.5",
+              "go": "go1.26.11",
+              "packageManager": "pnpm@10.11.0",
+              "uiPackageManager": "pnpm",
+              "core": {
+                "version": "v0.7.2",
+                "publication": "v0.7.2",
+                "ref": "v0.7.2"
+              },
+              "goravel": "v1.18.0",
+              "react": "19.3.1",
+              "inertia": "3.11.0",
+              "kit": {
+                "identity": {
+                  "id": "react",
+                  "kitId": "gorazana.react",
+                  "buildId": "0.2.0",
+                  "version": "0.2.0",
+                  "clientContractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741"
+                },
+                "npmCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+                "goCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+                "goVersion": "v0.0.0-20261203085247-b216d7202ced"
+              },
+              "defender": {
+                "version": "0.4.0",
+                "group": "identity",
+                "ref": "v0.4.0",
+                "goVersion": "v0.4.0"
+              },
+              "fixture": {
+                "version": "0.1.0",
+                "group": "proofs",
+                "ref": "v0.0.0-20261203085247-b216d7202ced",
+                "goVersion": "v0.0.0-20261203085247-b216d7202ced"
+              },
+              "replacedModules": [],
+              "embeddedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+              "installedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+            },
+            "login": {
+              "result": "pass",
+              "problems": {
+                "page": [],
+                "console": [],
+                "http": [],
+                "csp": []
+              },
+              "method": "POST /login",
+              "status": 303,
+              "destination": "/dashboard"
+            },
+            "anonymous": [
+              {
+                "path": "/described_fixture/records",
+                "status": 403
+              },
+              {
+                "path": "/described_fixture/records?format=data",
+                "status": 403
+              },
+              {
+                "path": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+                "status": 403
+              }
+            ],
+            "counts": {
+              "scenarios": 4,
+              "passedScenarios": 4,
+              "captures": 16,
+              "recordedQueries": 16,
+              "recordedQuery200": 16,
+              "schema200": 4,
+              "authorizedAPI200": 4,
+              "expectedRemoval404": 0,
+              "screenshots": 16,
+              "axeScans": 16,
+              "axeViolations": 0,
+              "axeViolationNodes": 0,
+              "axeIncompleteRecords": 16,
+              "axeIncompleteNodeOccurrences": 18,
+              "problemCounts": {
+                "page": 0,
+                "console": 0,
+                "http": 0,
+                "csp": 0
+              }
+            },
+            "observedTitles": {
+              "Described fixture records \u00b7 Starter": 16
+            },
+            "titleElementCounts": {
+              "1": 16
+            },
+            "allCapturedTitlesMatchServer": true,
+            "scenarios": [
+              {
+                "name": "desktop-light",
+                "result": "pass",
+                "component": "kit/DescribedPage",
+                "schema": {
+                  "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+                  "status": 200,
+                  "page": "described_fixture.records.list"
+                },
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "serverTitle": "Described fixture records \u00b7 Starter",
+                "authorizedAPIStatus": 200,
+                "removed": null,
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [
+                  "initial",
+                  "page-2",
+                  "search",
+                  "empty"
+                ],
+                "allCapturedTitlesMatchServer": true,
+                "allCapturedTitleElementCountsOne": true,
+                "allCapturedStatesHaveNoHorizontalOverflow": true,
+                "queryCount": 4,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "desktop-dark",
+                "result": "pass",
+                "component": "kit/DescribedPage",
+                "schema": {
+                  "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+                  "status": 200,
+                  "page": "described_fixture.records.list"
+                },
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "serverTitle": "Described fixture records \u00b7 Starter",
+                "authorizedAPIStatus": 200,
+                "removed": null,
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [
+                  "initial",
+                  "page-2",
+                  "search",
+                  "empty"
+                ],
+                "allCapturedTitlesMatchServer": true,
+                "allCapturedTitleElementCountsOne": true,
+                "allCapturedStatesHaveNoHorizontalOverflow": true,
+                "queryCount": 4,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "phone-light",
+                "result": "pass",
+                "component": "kit/DescribedPage",
+                "schema": {
+                  "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+                  "status": 200,
+                  "page": "described_fixture.records.list"
+                },
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "serverTitle": "Described fixture records \u00b7 Starter",
+                "authorizedAPIStatus": 200,
+                "removed": null,
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [
+                  "initial",
+                  "page-2",
+                  "search",
+                  "empty"
+                ],
+                "allCapturedTitlesMatchServer": true,
+                "allCapturedTitleElementCountsOne": true,
+                "allCapturedStatesHaveNoHorizontalOverflow": true,
+                "queryCount": 4,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "phone-dark",
+                "result": "pass",
+                "component": "kit/DescribedPage",
+                "schema": {
+                  "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+                  "status": 200,
+                  "page": "described_fixture.records.list"
+                },
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "serverTitle": "Described fixture records \u00b7 Starter",
+                "authorizedAPIStatus": 200,
+                "removed": null,
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [
+                  "initial",
+                  "page-2",
+                  "search",
+                  "empty"
+                ],
+                "allCapturedTitlesMatchServer": true,
+                "allCapturedTitleElementCountsOne": true,
+                "allCapturedStatesHaveNoHorizontalOverflow": true,
+                "queryCount": 4,
+                "queriesMatchRecordedContract": true
+              }
+            ],
+            "csp": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'",
+            "queryContract": [
+              {
+                "url": "/described_fixture/records?q=&page=2&format=data",
+                "status": 200,
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "schemaMatchesInitial": true,
+                "query": {
+                  "search": ""
+                },
+                "pagination": {
+                  "mode": "page_number",
+                  "limit": 2,
+                  "page": 2,
+                  "total": 3
+                },
+                "sort": [],
+                "visibleColumns": [
+                  "name",
+                  "category"
+                ],
+                "rowKeys": [
+                  "sasha"
+                ]
+              },
+              {
+                "url": "/described_fixture/records?q=Operations&page=1&format=data",
+                "status": 200,
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "schemaMatchesInitial": true,
+                "query": {
+                  "search": "Operations"
+                },
+                "pagination": {
+                  "mode": "page_number",
+                  "limit": 2,
+                  "page": 1,
+                  "total": 2
+                },
+                "sort": [],
+                "visibleColumns": [
+                  "name",
+                  "category"
+                ],
+                "rowKeys": [
+                  "flora",
+                  "sasha"
+                ]
+              },
+              {
+                "url": "/described_fixture/records?q=No+fixture+matches+this&page=1&format=data",
+                "status": 200,
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "schemaMatchesInitial": true,
+                "query": {
+                  "search": "No fixture matches this"
+                },
+                "pagination": {
+                  "mode": "page_number",
+                  "limit": 2,
+                  "page": 1,
+                  "total": 0
+                },
+                "sort": [],
+                "visibleColumns": [
+                  "name",
+                  "category"
+                ],
+                "rowKeys": []
+              },
+              {
+                "url": "/described_fixture/records?q=&page=1&format=data",
+                "status": 200,
+                "schemaRef": {
+                  "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+                  "version": 2
+                },
+                "schemaMatchesInitial": true,
+                "query": {
+                  "search": ""
+                },
+                "pagination": {
+                  "mode": "page_number",
+                  "limit": 2,
+                  "page": 1,
+                  "total": 3
+                },
+                "sort": [],
+                "visibleColumns": [
+                  "name",
+                  "category"
+                ],
+                "rowKeys": [
+                  "flora",
+                  "idris"
+                ]
+              }
+            ]
+          },
+          "removed": {
+            "result": "pass",
+            "identities": {
+              "appModule": "described",
+              "node": "v22.23.5",
+              "go": "go1.26.11",
+              "packageManager": "pnpm@10.11.0",
+              "uiPackageManager": "pnpm",
+              "core": {
+                "version": "v0.7.2",
+                "publication": "v0.7.2",
+                "ref": "v0.7.2"
+              },
+              "goravel": "v1.18.0",
+              "react": "19.3.1",
+              "inertia": "3.11.0",
+              "kit": {
+                "identity": {
+                  "id": "react",
+                  "kitId": "gorazana.react",
+                  "buildId": "0.2.0",
+                  "version": "0.2.0",
+                  "clientContractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741"
+                },
+                "npmCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+                "goCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+                "goVersion": "v0.0.0-20261203085247-b216d7202ced"
+              },
+              "defender": {
+                "version": "0.4.0",
+                "group": "identity",
+                "ref": "v0.4.0",
+                "goVersion": "v0.4.0"
+              },
+              "fixture": {},
+              "replacedModules": [],
+              "embeddedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+              "installedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+            },
+            "login": {
+              "result": "pass",
+              "problems": {
+                "page": [],
+                "console": [],
+                "http": [],
+                "csp": []
+              },
+              "method": "POST /login",
+              "status": 303,
+              "destination": "/dashboard"
+            },
+            "anonymous": null,
+            "counts": {
+              "scenarios": 4,
+              "passedScenarios": 4,
+              "captures": 0,
+              "recordedQueries": 0,
+              "recordedQuery200": 0,
+              "schema200": 0,
+              "authorizedAPI200": 0,
+              "expectedRemoval404": 12,
+              "screenshots": 4,
+              "axeScans": 0,
+              "axeViolations": 0,
+              "axeViolationNodes": 0,
+              "axeIncompleteRecords": 0,
+              "axeIncompleteNodeOccurrences": 0,
+              "problemCounts": {
+                "page": 0,
+                "console": 0,
+                "http": 0,
+                "csp": 0
+              }
+            },
+            "observedTitles": {},
+            "titleElementCounts": {},
+            "allCapturedTitlesMatchServer": null,
+            "scenarios": [
+              {
+                "name": "desktop-light",
+                "result": "pass",
+                "component": null,
+                "schema": null,
+                "schemaRef": null,
+                "serverTitle": null,
+                "authorizedAPIStatus": null,
+                "removed": {
+                  "page": 404,
+                  "data": 404,
+                  "schema": 404
+                },
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [],
+                "allCapturedTitlesMatchServer": null,
+                "allCapturedTitleElementCountsOne": null,
+                "allCapturedStatesHaveNoHorizontalOverflow": null,
+                "queryCount": 0,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "desktop-dark",
+                "result": "pass",
+                "component": null,
+                "schema": null,
+                "schemaRef": null,
+                "serverTitle": null,
+                "authorizedAPIStatus": null,
+                "removed": {
+                  "page": 404,
+                  "data": 404,
+                  "schema": 404
+                },
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [],
+                "allCapturedTitlesMatchServer": null,
+                "allCapturedTitleElementCountsOne": null,
+                "allCapturedStatesHaveNoHorizontalOverflow": null,
+                "queryCount": 0,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "phone-light",
+                "result": "pass",
+                "component": null,
+                "schema": null,
+                "schemaRef": null,
+                "serverTitle": null,
+                "authorizedAPIStatus": null,
+                "removed": {
+                  "page": 404,
+                  "data": 404,
+                  "schema": 404
+                },
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [],
+                "allCapturedTitlesMatchServer": null,
+                "allCapturedTitleElementCountsOne": null,
+                "allCapturedStatesHaveNoHorizontalOverflow": null,
+                "queryCount": 0,
+                "queriesMatchRecordedContract": true
+              },
+              {
+                "name": "phone-dark",
+                "result": "pass",
+                "component": null,
+                "schema": null,
+                "schemaRef": null,
+                "serverTitle": null,
+                "authorizedAPIStatus": null,
+                "removed": {
+                  "page": 404,
+                  "data": 404,
+                  "schema": 404
+                },
+                "strictCSPMatches": true,
+                "problems": {
+                  "page": [],
+                  "console": [],
+                  "http": [],
+                  "csp": []
+                },
+                "captureStates": [],
+                "allCapturedTitlesMatchServer": null,
+                "allCapturedTitleElementCountsOne": null,
+                "allCapturedStatesHaveNoHorizontalOverflow": null,
+                "queryCount": 0,
+                "queriesMatchRecordedContract": true
+              }
+            ],
+            "csp": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'",
+            "queryContract": []
+          }
+        },
+        "removalProof": {
+          "commands": [
+            {
+              "label": "remove-described-fixture",
+              "status": 0,
+              "log": "31-remove-described-fixture.log"
+            },
+            {
+              "label": "removed-fixture-ui-use",
+              "status": 0,
+              "log": "32-removed-fixture-ui-use.log"
+            },
+            {
+              "label": "build-after-removal",
+              "status": 0,
+              "log": "33-build-after-removal.log"
+            },
+            {
+              "label": "browser-removed",
+              "status": 0,
+              "log": "41-browser-removed.log"
+            }
+          ],
+          "removedFixtureIdentity": {},
+          "retainedDefender": {
+            "version": "v0.4.0",
+            "origin": {
+              "VCS": "git",
+              "URL": "https://github.com/gorazana/defender",
+              "Hash": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b",
+              "Ref": "refs/tags/v0.4.0"
+            }
+          },
+          "serverBuild": {
+            "bytes": 103585877,
+            "sha256": "0ad5a2f1c20b1b3b32c6a926e26186815f1e9a86e4403b4412607d1bf9cd0a7c"
+          },
+          "removedStatuses": {
+            "desktop-light": {
+              "page": 404,
+              "data": 404,
+              "schema": 404
+            },
+            "desktop-dark": {
+              "page": 404,
+              "data": 404,
+              "schema": 404
+            },
+            "phone-light": {
+              "page": 404,
+              "data": 404,
+              "schema": 404
+            },
+            "phone-dark": {
+              "page": 404,
+              "data": 404,
+              "schema": 404
+            }
+          },
+          "lifecycleSourceAssertions": {
+            "activeModuleAbsentFrom": [
+              "modules.lock.json modules.described_fixture",
+              ".gorazana/packages.json packages.described_fixture"
+            ],
+            "fixtureImportsAbsentFrom": [
+              "bootstrap/modules.go",
+              "ui/generated/registry.ts",
+              "internal/uiassets/wire/wire_gen.go",
+              "go.mod"
+            ],
+            "evidenceBasis": "The exact committed lifecycle checks these assertions before result=pass; the compact summary does not duplicate generated app files.",
+            "passed": true
+          },
+          "freshServer": {
+            "kind": "fresh Go test process",
+            "test": "^TestPhase4BrowserServer$",
+            "count": 1,
+            "bootstrap": "described/bootstrap",
+            "exit": {
+              "code": null,
+              "signal": "SIGTERM"
+            },
+            "source": "https://github.com/gorazana/ui-react/blob/5db838be3d68dee3cf6bb63d7ed4d39785677100/scripts/phase4/browser.mjs"
+          }
+        }
+      }
+    },
+    "aggregateCounts": {
+      "installed": {
+        "scenarios": 8,
+        "passedScenarios": 8,
+        "captures": 32,
+        "recordedQueries": 32,
+        "recordedQuery200": 32,
+        "schema200": 8,
+        "authorizedAPI200": 8,
+        "expectedRemoval404": 0,
+        "screenshots": 32,
+        "axeScans": 32,
+        "axeViolations": 0,
+        "axeViolationNodes": 0,
+        "axeIncompleteRecords": 32,
+        "axeIncompleteNodeOccurrences": 36
+      },
+      "removed": {
+        "scenarios": 8,
+        "passedScenarios": 8,
+        "captures": 0,
+        "recordedQueries": 0,
+        "recordedQuery200": 0,
+        "schema200": 0,
+        "authorizedAPI200": 0,
+        "expectedRemoval404": 24,
+        "screenshots": 8,
+        "axeScans": 0,
+        "axeViolations": 0,
+        "axeViolationNodes": 0,
+        "axeIncompleteRecords": 0,
+        "axeIncompleteNodeOccurrences": 0
+      }
+    }
+  },
+  "limitations": [
+    "The standard workflow verifies its checkout commit. The generated application separately installs released Core v0.7.2 and its pinned kit/fixture b216d7202cede706406aff8d38e17519a9f546e6, build 0.2.0.",
+    "Zero axe violations coexist with 16 color-contrast incomplete records and 18 node occurrences per manager. This is not completed manual contrast certification.",
+    "The renderer initial-list budget is a distribution measurement with networkVerified=false; it is not an installed-application network-byte measurement.",
+    "This record preserves this exact run. The UI v0.1.0 tag and publication state are recorded separately in release.json.",
+    "Archive hashes and member hashes preserve identity after hosted artifact expiry. Raw archives, session state and credentials are not copied into this repository."
+  ],
+  "candidateTreeEqual": true
+}
