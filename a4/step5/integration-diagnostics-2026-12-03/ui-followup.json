@@ -1,0 +1,1287 @@
+{
+  "schema_version": 1,
+  "evidence_scope": "a4-step5-integration-diagnostics",
+  "status": "FAIL",
+  "observed_at_utc": "2026-12-03T11:37:40.830Z",
+  "repository": "gorazana/ui-react",
+  "source": {
+    "sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+    "tree": "9ccc2ebe49fb5349ddbc47768b6922f7afd76049",
+    "parents": [
+      "19ebe1e602eae7bd7668a6541a9989454bdd5bd0"
+    ],
+    "url": "https://github.com/gorazana/ui-react/tree/e2122ccec4b2510a9660dc8097f05ba18ce1b2d3"
+  },
+  "pull_request": {
+    "number": 3,
+    "url": "https://github.com/gorazana/ui-react/pull/3",
+    "base": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+    "head": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+    "synthetic_merge": "6856433b9a0d7517afb243a63c838a8137419ba9",
+    "synthetic_merge_tree": "9ccc2ebe49fb5349ddbc47768b6922f7afd76049",
+    "synthetic_merge_parents": [
+      "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+      "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3"
+    ],
+    "source_tree_equals_merge_tree": true
+  },
+  "input_provenance": {
+    "audit_json": {
+      "bytes": 70183,
+      "sha256": "6848ab7032ebb00a5d725d02794eb7b911ba9cdb7ccc661d246117452315827c"
+    },
+    "audit_markdown": {
+      "bytes": 5787,
+      "sha256": "5b7b3893a31cf4d499b48345f410dcc5e7f1220f650c7f99920b7d4ee197f7b1"
+    },
+    "normalization": "Compact extraction from the final source audit; runtime paths, command arguments and raw logs are omitted. Original audit hashes identify the full inputs."
+  },
+  "runs": [
+    {
+      "id": 47096401168,
+      "name": "ui-react verification",
+      "event": "push",
+      "path": ".github/workflows/ci.yml",
+      "head_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+      "run_attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/gorazana/ui-react/actions/runs/47096401168",
+      "created_at": "2026-12-03T11:29:19Z",
+      "updated_at": "2026-12-03T11:36:44Z",
+      "job_counts": {
+        "success": 2,
+        "failure": 1
+      },
+      "jobs": [
+        {
+          "id": 144218414587,
+          "name": "renderers",
+          "head_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:29:22Z",
+          "completed_at": "2026-12-03T11:33:21Z",
+          "html_url": "https://github.com/gorazana/ui-react/actions/runs/47096401168/job/144218414587",
+          "checkout_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "checkout_kind": "source",
+          "verification_steps": [
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Install browser",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Verify every described kind and workspace, strict CSP, axe and million-row budgets",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Verify the complete initial list JavaScript closure",
+              "conclusion": "success"
+            }
+          ],
+          "job_log_digest": {
+            "bytes": 61138,
+            "sha256": "5f8f7d5380624388bfcae573df979c8fcd55839bd0da36263155cacf99642579"
+          },
+          "observed_checks": {
+            "browser_cases_passed": 72,
+            "initial_list_javascript_closure_step": "success",
+            "numeric_budget_value": "Not extracted from these audits; no prior-head numeric result reused."
+          }
+        },
+        {
+          "id": 144218414969,
+          "name": "kit",
+          "head_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:29:22Z",
+          "completed_at": "2026-12-03T11:36:43Z",
+          "html_url": "https://github.com/gorazana/ui-react/actions/runs/47096401168/job/144218414969",
+          "checkout_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "checkout_kind": "source",
+          "verification_steps": [
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Build and verify canonical tokens and declarations",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Verify component behavior and scoped response lifetime",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Verify complete source, gallery and package export mapping",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Verify the packed package in an isolated consumer",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "Install browser",
+              "conclusion": "success"
+            },
+            {
+              "number": 10,
+              "name": "Verify every gallery primitive under production CSP and axe",
+              "conclusion": "success"
+            }
+          ],
+          "job_log_digest": {
+            "bytes": 156715,
+            "sha256": "311697cf2b3746a17176d0a39f487bd79770be8ff1bad5f8da041361a4b8400f"
+          },
+          "observed_checks": {
+            "unit_tests_passed": 883,
+            "unit_test_files_passed": 109,
+            "component_browser_cases_passed": 360,
+            "packed_consumer_verified": true
+          }
+        },
+        {
+          "id": 144218415062,
+          "name": "installation",
+          "head_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T11:29:22Z",
+          "completed_at": "2026-12-03T11:30:22Z",
+          "html_url": "https://github.com/gorazana/ui-react/actions/runs/47096401168/job/144218415062",
+          "checkout_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "checkout_kind": "source",
+          "verification_steps": [
+            {
+              "number": 3,
+              "name": "Record candidate identity",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Verify public dependency access with optional private-token fallback",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run npm ci --no-audit --no-fund",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Verify typed Go catalogue and generated contract drift",
+              "conclusion": "failure"
+            },
+            {
+              "number": 9,
+              "name": "Verify the described module against this published kit revision",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 10,
+              "name": "Verify published Git installation and prepared package composition",
+              "conclusion": "skipped"
+            }
+          ],
+          "job_log_digest": {
+            "bytes": 73341,
+            "sha256": "de7dcf97dd2de31870c24e50d9bf26cdb183b1a932bd7cc3097ab7c39c12d846"
+          },
+          "observed_checks": {
+            "go_tests_executed": 0,
+            "setup_failed_packages": [
+              "github.com/gorazana/ui-react/cmd/generate-contract",
+              "github.com/gorazana/ui-react/internal/rendererfixture"
+            ],
+            "packages_without_tests": [
+              "github.com/gorazana/ui-react/contract",
+              "github.com/gorazana/ui-react/src/brand/styles",
+              "github.com/gorazana/ui-react/src/lang"
+            ],
+            "retained_core": "v0.7.0",
+            "missing_package": "github.com/gorazana/core/contracts/security",
+            "missing_go_sum_entries": true,
+            "diagnostic_source_files": [
+              "internal/rendererfixture/module.go",
+              "internal/rendererfixture/application.go"
+            ],
+            "unreached_verification": [
+              "go vet ./...",
+              "go run ./cmd/generate-contract --check",
+              "nested described-fixture verification",
+              "public Git/prepared-package installation"
+            ]
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15714725327,
+          "name": "ui-react-verification",
+          "bytes": 15527728,
+          "api_digest": "sha256:88d8f288da3cdc9062c03310b6f309671bca9e3c0a8e3eccdf87787be1fa9818",
+          "expired_at_observation": false,
+          "created_at": "2026-12-03T11:36:40Z",
+          "api_url": "https://api.github.com/repos/gorazana/ui-react/actions/artifacts/15714725327",
+          "byte_verified": false,
+          "verification_details": "API metadata only; archive bytes were not independently checked."
+        },
+        {
+          "id": 15714150751,
+          "name": "ui-react-renderer-verification",
+          "bytes": 2552495,
+          "api_digest": "sha256:ef391a1efbd294d594531ca298fe176d2b1f9642135616010c9c294d9b8987d9",
+          "expired_at_observation": false,
+          "created_at": "2026-12-03T11:33:18Z",
+          "api_url": "https://api.github.com/repos/gorazana/ui-react/actions/artifacts/15714150751",
+          "byte_verified": false,
+          "verification_details": "API metadata only; archive bytes were not independently checked."
+        },
+        {
+          "id": 15713258279,
+          "name": "ui-react-installation-verification",
+          "bytes": 423,
+          "api_digest": "sha256:4286c3d44a102f6e844297f56992e177a520aa59ed9811fe266fcfd318d1f975",
+          "expired_at_observation": false,
+          "created_at": "2026-12-03T11:30:19Z",
+          "api_url": "https://api.github.com/repos/gorazana/ui-react/actions/artifacts/15713258279",
+          "byte_verified": false,
+          "verification_details": "API metadata only; archive bytes were not independently checked."
+        }
+      ]
+    },
+    {
+      "id": 47096410696,
+      "name": "ui-react verification",
+      "event": "pull_request",
+      "path": ".github/workflows/ci.yml",
+      "head_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+      "run_attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/gorazana/ui-react/actions/runs/47096410696",
+      "created_at": "2026-12-03T11:29:22Z",
+      "updated_at": "2026-12-03T11:36:41Z",
+      "job_counts": {
+        "failure": 1,
+        "success": 2
+      },
+      "jobs": [
+        {
+          "id": 144218446249,
+          "name": "installation",
+          "head_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T11:29:24Z",
+          "completed_at": "2026-12-03T11:30:07Z",
+          "html_url": "https://github.com/gorazana/ui-react/actions/runs/47096410696/job/144218446249",
+          "checkout_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "checkout_kind": "source",
+          "verification_steps": [
+            {
+              "number": 3,
+              "name": "Record candidate identity",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Verify public dependency access with optional private-token fallback",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run npm ci --no-audit --no-fund",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Verify typed Go catalogue and generated contract drift",
+              "conclusion": "failure"
+            },
+            {
+              "number": 9,
+              "name": "Verify the described module against this published kit revision",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 10,
+              "name": "Verify published Git installation and prepared package composition",
+              "conclusion": "skipped"
+            }
+          ],
+          "job_log_digest": {
+            "bytes": 73098,
+            "sha256": "14d2f4079ced68f65ce5680a6a377cf88002031bf3ad9d811807c9ecbd94407f"
+          },
+          "observed_checks": {
+            "go_tests_executed": 0,
+            "setup_failed_packages": [
+              "github.com/gorazana/ui-react/cmd/generate-contract",
+              "github.com/gorazana/ui-react/internal/rendererfixture"
+            ],
+            "packages_without_tests": [
+              "github.com/gorazana/ui-react/contract",
+              "github.com/gorazana/ui-react/src/brand/styles",
+              "github.com/gorazana/ui-react/src/lang"
+            ],
+            "retained_core": "v0.7.0",
+            "missing_package": "github.com/gorazana/core/contracts/security",
+            "missing_go_sum_entries": true,
+            "diagnostic_source_files": [
+              "internal/rendererfixture/module.go",
+              "internal/rendererfixture/application.go"
+            ],
+            "unreached_verification": [
+              "go vet ./...",
+              "go run ./cmd/generate-contract --check",
+              "nested described-fixture verification",
+              "public Git/prepared-package installation"
+            ]
+          }
+        },
+        {
+          "id": 144218446960,
+          "name": "renderers",
+          "head_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:29:26Z",
+          "completed_at": "2026-12-03T11:33:50Z",
+          "html_url": "https://github.com/gorazana/ui-react/actions/runs/47096410696/job/144218446960",
+          "checkout_sha": "6856433b9a0d7517afb243a63c838a8137419ba9",
+          "checkout_kind": "synthetic_merge",
+          "verification_steps": [
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Install browser",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Verify every described kind and workspace, strict CSP, axe and million-row budgets",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Verify the complete initial list JavaScript closure",
+              "conclusion": "success"
+            }
+          ],
+          "job_log_digest": {
+            "bytes": 62531,
+            "sha256": "8b80e3cfe9efbf07b13e0755f8a5940d6b7c7944d03a3c8296360b5274a0908a"
+          },
+          "observed_checks": {
+            "browser_cases_passed": 72,
+            "initial_list_javascript_closure_step": "success",
+            "numeric_budget_value": "Not extracted from these audits; no prior-head numeric result reused."
+          }
+        },
+        {
+          "id": 144218447056,
+          "name": "kit",
+          "head_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T11:29:25Z",
+          "completed_at": "2026-12-03T11:36:40Z",
+          "html_url": "https://github.com/gorazana/ui-react/actions/runs/47096410696/job/144218447056",
+          "checkout_sha": "6856433b9a0d7517afb243a63c838a8137419ba9",
+          "checkout_kind": "synthetic_merge",
+          "verification_steps": [
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Build and verify canonical tokens and declarations",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Verify component behavior and scoped response lifetime",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Verify complete source, gallery and package export mapping",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Verify the packed package in an isolated consumer",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "Install browser",
+              "conclusion": "success"
+            },
+            {
+              "number": 10,
+              "name": "Verify every gallery primitive under production CSP and axe",
+              "conclusion": "success"
+            }
+          ],
+          "job_log_digest": {
+            "bytes": 157092,
+            "sha256": "7f59d096c2f316f01eaf9f0b809cdc29e7ddd41e0f5da233760e38b5a27b8824"
+          },
+          "observed_checks": {
+            "unit_tests_passed": 883,
+            "unit_test_files_passed": 109,
+            "component_browser_cases_passed": 360,
+            "packed_consumer_verified": true
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15713568499,
+          "name": "ui-react-verification",
+          "bytes": 15674309,
+          "api_digest": "sha256:a8998afe1855fde603061a0b55be1546beef59cd9d4509ffb2b2e625fa6eefa5",
+          "expired_at_observation": false,
+          "created_at": "2026-12-03T11:36:38Z",
+          "api_url": "https://api.github.com/repos/gorazana/ui-react/actions/artifacts/15713568499",
+          "byte_verified": false,
+          "verification_details": "API metadata only; archive bytes were not independently checked."
+        },
+        {
+          "id": 15711689791,
+          "name": "ui-react-renderer-verification",
+          "bytes": 2680093,
+          "api_digest": "sha256:a500b91593edb6637ccb0790955d353588b3b73dd92407ca5b9c6404c4005dcd",
+          "expired_at_observation": false,
+          "created_at": "2026-12-03T11:33:47Z",
+          "api_url": "https://api.github.com/repos/gorazana/ui-react/actions/artifacts/15711689791",
+          "byte_verified": false,
+          "verification_details": "API metadata only; archive bytes were not independently checked."
+        },
+        {
+          "id": 15711614292,
+          "name": "ui-react-installation-verification",
+          "bytes": 449,
+          "api_digest": "sha256:f1754034d9086f4f0ab28d449850f9303bbcd1896eadc816c4f0674dc073444d",
+          "expired_at_observation": false,
+          "created_at": "2026-12-03T11:30:05Z",
+          "api_url": "https://api.github.com/repos/gorazana/ui-react/actions/artifacts/15711614292",
+          "byte_verified": false,
+          "verification_details": "API metadata only; archive bytes were not independently checked."
+        }
+      ]
+    },
+    {
+      "id": 47096401205,
+      "name": "Phase 4 generated application acceptance",
+      "event": "push",
+      "path": ".github/workflows/phase4.yml",
+      "head_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+      "run_attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/gorazana/ui-react/actions/runs/47096401205",
+      "created_at": "2026-12-03T11:29:19Z",
+      "updated_at": "2026-12-03T11:35:27Z",
+      "job_counts": {
+        "failure": 2
+      },
+      "jobs": [
+        {
+          "id": 144218415389,
+          "name": "application (pnpm)",
+          "head_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T11:29:22Z",
+          "completed_at": "2026-12-03T11:34:33Z",
+          "html_url": "https://github.com/gorazana/ui-react/actions/runs/47096401205/job/144218415389",
+          "checkout_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "checkout_kind": "source",
+          "verification_steps": [
+            {
+              "number": 5,
+              "name": "Prepare the acceptance tools",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Verify real CLI creation, authenticated rendering and package lifecycle",
+              "conclusion": "failure"
+            }
+          ],
+          "job_log_digest": {
+            "bytes": 56930,
+            "sha256": "72333b248194b64999e2a116773690d4e5378aaf90131d3e7e412dbc5fc1d7d7"
+          }
+        },
+        {
+          "id": 144218415919,
+          "name": "application (npm)",
+          "head_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T11:29:22Z",
+          "completed_at": "2026-12-03T11:35:26Z",
+          "html_url": "https://github.com/gorazana/ui-react/actions/runs/47096401205/job/144218415919",
+          "checkout_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+          "checkout_kind": "source",
+          "verification_steps": [
+            {
+              "number": 5,
+              "name": "Prepare the acceptance tools",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Verify real CLI creation, authenticated rendering and package lifecycle",
+              "conclusion": "failure"
+            }
+          ],
+          "job_log_digest": {
+            "bytes": 56898,
+            "sha256": "d31c0457cddf366e2c2f464552de6a35070fc6be176429994c0c79b5c9c1c7ac"
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15714032072,
+          "name": "phase4-application-pnpm",
+          "bytes": 110866,
+          "api_digest": "sha256:7e53986ca15ac67debbb7fcef11bbaa1bed80b1c52d6007a7e47e7828fa86681",
+          "expired_at_observation": false,
+          "created_at": "2026-12-03T11:34:30Z",
+          "api_url": "https://api.github.com/repos/gorazana/ui-react/actions/artifacts/15714032072",
+          "byte_verified": true,
+          "verification_details": "See the matching application artifact below."
+        },
+        {
+          "id": 15713478368,
+          "name": "phase4-application-npm",
+          "bytes": 109900,
+          "api_digest": "sha256:a6ffa69aca98b636bc88738402069b0e81751f9399fc7e568df8274e9b8a3b81",
+          "expired_at_observation": false,
+          "created_at": "2026-12-03T11:35:23Z",
+          "api_url": "https://api.github.com/repos/gorazana/ui-react/actions/artifacts/15713478368",
+          "byte_verified": true,
+          "verification_details": "See the matching application artifact below."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "manager": "npm",
+      "run_id": 47096401205,
+      "job_id": 144218415919,
+      "source_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+      "result": "fail",
+      "tools": {
+        "go": "go version go1.26.11 linux/amd64",
+        "node": "v22.23.5",
+        "npm": "10.9.9",
+        "pnpm": "10.11.0"
+      },
+      "cli": "Gorazana CLI v0.7.2 (core v0.7.2, Goravel 1.18.0)",
+      "identities": {
+        "appModule": "described",
+        "node": "v22.23.5",
+        "go": "go1.26.11",
+        "packageManager": "npm@10.9.9",
+        "uiPackageManager": "npm",
+        "core": {
+          "version": "v0.7.2",
+          "publication": "v0.7.2",
+          "ref": "v0.7.2"
+        },
+        "goravel": "v1.18.0",
+        "react": "19.3.1",
+        "inertia": "3.11.0",
+        "kit": {
+          "identity": {
+            "id": "react",
+            "kitId": "gorazana.react",
+            "buildId": "0.2.0",
+            "version": "0.2.0",
+            "clientContractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741"
+          },
+          "npmCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+          "goCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+          "goVersion": "v0.0.0-20261203085247-b216d7202ced"
+        },
+        "defender": {
+          "version": "0.4.0",
+          "group": "identity",
+          "ref": "v0.4.0",
+          "goVersion": "v0.4.0"
+        },
+        "fixture": {
+          "version": "0.1.0",
+          "group": "proofs",
+          "ref": "v0.0.0-20261203085247-b216d7202ced",
+          "goVersion": "v0.0.0-20261203085247-b216d7202ced"
+        },
+        "replacedModules": [],
+        "embeddedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+        "installedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+      },
+      "commands_attempted": 28,
+      "commands_exit_zero": 27,
+      "commands_failed": 1,
+      "idempotency_comparisons": [
+        {
+          "name": "existing-app idempotency",
+          "files": 548
+        },
+        {
+          "name": "new-app idempotency",
+          "files": 548
+        },
+        {
+          "name": "installed-fixture idempotency",
+          "files": 882
+        }
+      ],
+      "retained_dependency_revisions": {
+        "core": {
+          "commit": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+          "release": "v0.7.2"
+        },
+        "kit": {
+          "commit": "b216d7202cede706406aff8d38e17519a9f546e6",
+          "build": "0.2.0"
+        },
+        "defender": {
+          "commit": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b"
+        }
+      },
+      "ordered_commands": [
+        {
+          "label": "acceptance-source",
+          "executable": "git",
+          "exit_code": 0,
+          "log_artifact_member": "01-acceptance-source.log"
+        },
+        {
+          "label": "go-version",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "02-go-version.log"
+        },
+        {
+          "label": "npm-version",
+          "executable": "npm",
+          "exit_code": 0,
+          "log_artifact_member": "03-npm-version.log"
+        },
+        {
+          "label": "pnpm-version",
+          "executable": "pnpm",
+          "exit_code": 0,
+          "log_artifact_member": "04-pnpm-version.log"
+        },
+        {
+          "label": "resolve-core",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "05-resolve-core.log"
+        },
+        {
+          "label": "install-cli",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "06-install-cli.log"
+        },
+        {
+          "label": "cli-version",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "07-cli-version.log"
+        },
+        {
+          "label": "create-existing-app",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "08-create-existing-app.log"
+        },
+        {
+          "label": "select-existing-ui",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "09-select-existing-ui.log"
+        },
+        {
+          "label": "existing-app-ui-use",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "10-existing-app-ui-use.log"
+        },
+        {
+          "label": "existing-core-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "11-existing-core-module.log"
+        },
+        {
+          "label": "existing-goravel-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "12-existing-goravel-module.log"
+        },
+        {
+          "label": "existing-kit-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "13-existing-kit-module.log"
+        },
+        {
+          "label": "existing-kit-origin",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "14-existing-kit-origin.log"
+        },
+        {
+          "label": "create-ui-app",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "15-create-ui-app.log"
+        },
+        {
+          "label": "new-app-ui-use",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "16-new-app-ui-use.log"
+        },
+        {
+          "label": "add-defender",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "17-add-defender.log"
+        },
+        {
+          "label": "add-described-fixture",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "18-add-described-fixture.log"
+        },
+        {
+          "label": "installed-fixture-ui-use",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "19-installed-fixture-ui-use.log"
+        },
+        {
+          "label": "installed-core-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "20-installed-core-module.log"
+        },
+        {
+          "label": "installed-goravel-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "21-installed-goravel-module.log"
+        },
+        {
+          "label": "installed-kit-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "22-installed-kit-module.log"
+        },
+        {
+          "label": "installed-kit-origin",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "23-installed-kit-origin.log"
+        },
+        {
+          "label": "defender-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "24-defender-module.log"
+        },
+        {
+          "label": "defender-origin",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "25-defender-origin.log"
+        },
+        {
+          "label": "fixture-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "26-fixture-module.log"
+        },
+        {
+          "label": "fixture-origin",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "27-fixture-origin.log"
+        },
+        {
+          "label": "browser-installed",
+          "executable": "node",
+          "exit_code": 1,
+          "log_artifact_member": "28-browser-installed.log"
+        }
+      ],
+      "browser": {
+        "result": "fail",
+        "scenarios_count": 0,
+        "screenshots": 0,
+        "data_queries": 0,
+        "authorized_api_checks": 0,
+        "server_exit": {
+          "code": 1,
+          "signal": null
+        },
+        "failure_stage": "Go package setup before HTTP readiness",
+        "unreached": [
+          "sign-in",
+          "title/axe/CSP/renderer states",
+          "data/schema queries",
+          "authorized API checks",
+          "removal",
+          "post-removal rebuild/restart",
+          "expected 404 assertions"
+        ],
+        "states": 0,
+        "failure_diagnostic": {
+          "source_file": "server_test.go",
+          "line": 10,
+          "column": 2,
+          "message": "no required module provides package github.com/gorazana/core/contracts/security"
+        },
+        "template_call_limit": "Present in the captured server source; compilation stopped before execution.",
+        "captured_template_app_bound_calls": [
+          {
+            "line": 23,
+            "source": "if !featuretest.ModuleInstalled(app, \"access\") {"
+          },
+          {
+            "line": 28,
+            "source": "if !featuretest.ModuleInstalled(app, \"described_fixture\") {"
+          },
+          {
+            "line": 44,
+            "source": "if featuretest.ModuleInstalled(app, \"described_fixture\") {"
+          }
+        ]
+      },
+      "artifact": {
+        "id": 15713478368,
+        "name": "phase4-application-npm",
+        "size": 109900,
+        "sha256": "a6ffa69aca98b636bc88738402069b0e81751f9399fc7e568df8274e9b8a3b81",
+        "digest_matches_api": true,
+        "zip_crc_verified": true,
+        "digest_matches_upload_log": true,
+        "file_count": 32,
+        "verification": "Downloaded ZIP byte length and SHA-256 matched API metadata; every member CRC was verified by the source audit.",
+        "bytes_and_sha256_rechecked_for_record": true,
+        "selected_evidence_members": [
+          {
+            "kind": "lifecycle_summary",
+            "artifact_member": "summary.json",
+            "bytes": 283437,
+            "sha256": "75229bb0767de376ce2c3897e267355ce7a6587107a48de2bb427d49a64960a3"
+          },
+          {
+            "kind": "browser_summary",
+            "artifact_member": "installed/summary.json",
+            "bytes": 2182,
+            "sha256": "1c9993fb171395b18fa8448db6bd302b64bb795116ac974fd2f3d24297a26320"
+          },
+          {
+            "kind": "server_log",
+            "artifact_member": "installed/server.log",
+            "bytes": 281,
+            "sha256": "21644a8c5dcc03e7382e7202f538275638e18099eccdccd122a8023346a61b7e"
+          }
+        ]
+      }
+    },
+    {
+      "manager": "pnpm",
+      "run_id": 47096401205,
+      "job_id": 144218415389,
+      "source_sha": "e2122ccec4b2510a9660dc8097f05ba18ce1b2d3",
+      "result": "fail",
+      "tools": {
+        "go": "go version go1.26.11 linux/amd64",
+        "node": "v22.23.5",
+        "npm": "10.9.9",
+        "pnpm": "10.11.0"
+      },
+      "cli": "Gorazana CLI v0.7.2 (core v0.7.2, Goravel 1.18.0)",
+      "identities": {
+        "appModule": "described",
+        "node": "v22.23.5",
+        "go": "go1.26.11",
+        "packageManager": "pnpm@10.11.0",
+        "uiPackageManager": "pnpm",
+        "core": {
+          "version": "v0.7.2",
+          "publication": "v0.7.2",
+          "ref": "v0.7.2"
+        },
+        "goravel": "v1.18.0",
+        "react": "19.3.1",
+        "inertia": "3.11.0",
+        "kit": {
+          "identity": {
+            "id": "react",
+            "kitId": "gorazana.react",
+            "buildId": "0.2.0",
+            "version": "0.2.0",
+            "clientContractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741"
+          },
+          "npmCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+          "goCommit": "b216d7202cede706406aff8d38e17519a9f546e6",
+          "goVersion": "v0.0.0-20261203085247-b216d7202ced"
+        },
+        "defender": {
+          "version": "0.4.0",
+          "group": "identity",
+          "ref": "v0.4.0",
+          "goVersion": "v0.4.0"
+        },
+        "fixture": {
+          "version": "0.1.0",
+          "group": "proofs",
+          "ref": "v0.0.0-20261203085247-b216d7202ced",
+          "goVersion": "v0.0.0-20261203085247-b216d7202ced"
+        },
+        "replacedModules": [],
+        "embeddedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+        "installedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+      },
+      "commands_attempted": 30,
+      "commands_exit_zero": 29,
+      "commands_failed": 1,
+      "idempotency_comparisons": [
+        {
+          "name": "existing-app idempotency",
+          "files": 548
+        },
+        {
+          "name": "new-app idempotency",
+          "files": 548
+        },
+        {
+          "name": "installed-fixture idempotency",
+          "files": 882
+        }
+      ],
+      "retained_dependency_revisions": {
+        "core": {
+          "commit": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+          "release": "v0.7.2"
+        },
+        "kit": {
+          "commit": "b216d7202cede706406aff8d38e17519a9f546e6",
+          "build": "0.2.0"
+        },
+        "defender": {
+          "commit": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b"
+        }
+      },
+      "ordered_commands": [
+        {
+          "label": "acceptance-source",
+          "executable": "git",
+          "exit_code": 0,
+          "log_artifact_member": "01-acceptance-source.log"
+        },
+        {
+          "label": "go-version",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "02-go-version.log"
+        },
+        {
+          "label": "npm-version",
+          "executable": "npm",
+          "exit_code": 0,
+          "log_artifact_member": "03-npm-version.log"
+        },
+        {
+          "label": "pnpm-version",
+          "executable": "pnpm",
+          "exit_code": 0,
+          "log_artifact_member": "04-pnpm-version.log"
+        },
+        {
+          "label": "resolve-core",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "05-resolve-core.log"
+        },
+        {
+          "label": "install-cli",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "06-install-cli.log"
+        },
+        {
+          "label": "cli-version",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "07-cli-version.log"
+        },
+        {
+          "label": "create-existing-app",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "08-create-existing-app.log"
+        },
+        {
+          "label": "select-existing-ui",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "09-select-existing-ui.log"
+        },
+        {
+          "label": "existing-app-ui-use",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "10-existing-app-ui-use.log"
+        },
+        {
+          "label": "existing-core-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "11-existing-core-module.log"
+        },
+        {
+          "label": "existing-goravel-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "12-existing-goravel-module.log"
+        },
+        {
+          "label": "existing-kit-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "13-existing-kit-module.log"
+        },
+        {
+          "label": "existing-kit-origin",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "14-existing-kit-origin.log"
+        },
+        {
+          "label": "existing-pnpm-resolution",
+          "executable": "pnpm",
+          "exit_code": 0,
+          "log_artifact_member": "15-existing-pnpm-resolution.log"
+        },
+        {
+          "label": "create-ui-app",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "16-create-ui-app.log"
+        },
+        {
+          "label": "new-app-ui-use",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "17-new-app-ui-use.log"
+        },
+        {
+          "label": "add-defender",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "18-add-defender.log"
+        },
+        {
+          "label": "add-described-fixture",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "19-add-described-fixture.log"
+        },
+        {
+          "label": "installed-fixture-ui-use",
+          "executable": "gorazana",
+          "exit_code": 0,
+          "log_artifact_member": "20-installed-fixture-ui-use.log"
+        },
+        {
+          "label": "installed-core-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "21-installed-core-module.log"
+        },
+        {
+          "label": "installed-goravel-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "22-installed-goravel-module.log"
+        },
+        {
+          "label": "installed-kit-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "23-installed-kit-module.log"
+        },
+        {
+          "label": "installed-kit-origin",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "24-installed-kit-origin.log"
+        },
+        {
+          "label": "installed-pnpm-resolution",
+          "executable": "pnpm",
+          "exit_code": 0,
+          "log_artifact_member": "25-installed-pnpm-resolution.log"
+        },
+        {
+          "label": "defender-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "26-defender-module.log"
+        },
+        {
+          "label": "defender-origin",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "27-defender-origin.log"
+        },
+        {
+          "label": "fixture-module",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "28-fixture-module.log"
+        },
+        {
+          "label": "fixture-origin",
+          "executable": "go",
+          "exit_code": 0,
+          "log_artifact_member": "29-fixture-origin.log"
+        },
+        {
+          "label": "browser-installed",
+          "executable": "node",
+          "exit_code": 1,
+          "log_artifact_member": "30-browser-installed.log"
+        }
+      ],
+      "browser": {
+        "result": "fail",
+        "scenarios_count": 0,
+        "screenshots": 0,
+        "data_queries": 0,
+        "authorized_api_checks": 0,
+        "server_exit": {
+          "code": 1,
+          "signal": null
+        },
+        "failure_stage": "Go package setup before HTTP readiness",
+        "unreached": [
+          "sign-in",
+          "title/axe/CSP/renderer states",
+          "data/schema queries",
+          "authorized API checks",
+          "removal",
+          "post-removal rebuild/restart",
+          "expected 404 assertions"
+        ],
+        "states": 0,
+        "failure_diagnostic": {
+          "source_file": "server_test.go",
+          "line": 10,
+          "column": 2,
+          "message": "no required module provides package github.com/gorazana/core/contracts/security"
+        },
+        "template_call_limit": "Present in the captured server source; compilation stopped before execution.",
+        "captured_template_app_bound_calls": [
+          {
+            "line": 23,
+            "source": "if !featuretest.ModuleInstalled(app, \"access\") {"
+          },
+          {
+            "line": 28,
+            "source": "if !featuretest.ModuleInstalled(app, \"described_fixture\") {"
+          },
+          {
+            "line": 44,
+            "source": "if featuretest.ModuleInstalled(app, \"described_fixture\") {"
+          }
+        ]
+      },
+      "artifact": {
+        "id": 15714032072,
+        "name": "phase4-application-pnpm",
+        "size": 110866,
+        "sha256": "7e53986ca15ac67debbb7fcef11bbaa1bed80b1c52d6007a7e47e7828fa86681",
+        "digest_matches_api": true,
+        "zip_crc_verified": true,
+        "digest_matches_upload_log": true,
+        "file_count": 34,
+        "verification": "Downloaded ZIP byte length and SHA-256 matched API metadata; every member CRC was verified by the source audit.",
+        "bytes_and_sha256_rechecked_for_record": true,
+        "selected_evidence_members": [
+          {
+            "kind": "lifecycle_summary",
+            "artifact_member": "summary.json",
+            "bytes": 284067,
+            "sha256": "0dd2edf1744b8a55479931ffba3f5a92b543fa6d7083ee780f1c99004487e588"
+          },
+          {
+            "kind": "browser_summary",
+            "artifact_member": "installed/summary.json",
+            "bytes": 2185,
+            "sha256": "3c6829c55429ac60db619fd4f99300ba47fc4c9f0d79dc2e9a991c551b456cb9"
+          },
+          {
+            "kind": "server_log",
+            "artifact_member": "installed/server.log",
+            "bytes": 281,
+            "sha256": "3de4417383683dffb7ea6e54f539317f064d5622db1775cf42034a18c4a82fae"
+          }
+        ]
+      }
+    }
+  ],
+  "job_counts": {
+    "success": 4,
+    "failure": 4
+  },
+  "all_jobs_completed": true,
+  "limits": [
+    "This is a final snapshot of these specific hosted runs, not Step-5 completion or a release gate pass.",
+    "All three runs failed. Kit and renderer successes do not establish Go installation or application acceptance.",
+    "The application harness source is the source commit above. Installed Core/CLI remain v0.7.2 and kit/fixture remain b216d7202cede706406aff8d38e17519a9f546e6; a composed Core v0.8 target was not exercised.",
+    "Both application servers fail package setup before readiness; zero browser states are not a passing browser result.",
+    "Standard artifact digests are API metadata only. Application ZIP byte verification and member CRC verification are separate, explicitly identified evidence.",
+    "Ordered command records preserve labels, exit codes and artifact member names; runtime absolute executable paths and argument arrays are omitted.",
+    "Source audit scope labels inherited from the earlier release harness are not an acceptance claim for this integration snapshot."
+  ]
+}
