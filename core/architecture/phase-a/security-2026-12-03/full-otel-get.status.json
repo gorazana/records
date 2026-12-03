@@ -1,0 +1,56 @@
+{
+  "command": [
+    "go",
+    "get",
+    "-modfile=${EVIDENCE_DIR}/full-otel.mod",
+    "go.opentelemetry.io/otel@v1.47.0",
+    "go.opentelemetry.io/otel/sdk@v1.47.0",
+    "go.opentelemetry.io/otel/sdk/metric@v1.47.0",
+    "go.opentelemetry.io/otel/metric@v1.47.0",
+    "go.opentelemetry.io/otel/trace@v1.47.0",
+    "go.opentelemetry.io/otel/log@v1.47.0",
+    "go.opentelemetry.io/otel/sdk/log@v1.47.0",
+    "go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc@v1.47.0",
+    "go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp@v1.47.0",
+    "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.47.0",
+    "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.47.0",
+    "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.47.0",
+    "go.opentelemetry.io/otel/exporters/stdout/stdoutmetric@v1.47.0",
+    "go.opentelemetry.io/otel/exporters/stdout/stdouttrace@v1.47.0",
+    "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc@v0.23.0",
+    "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp@v0.23.0",
+    "go.opentelemetry.io/otel/exporters/stdout/stdoutlog@v0.23.0"
+  ],
+  "working_directory": "${CORE_CHECKOUT}",
+  "exit_code": 0,
+  "started_at": "2026-12-03T08:14:55.572309+00:00",
+  "finished_at": "2026-12-03T08:15:14.834971+00:00",
+  "duration_seconds": 19.259,
+  "core_commit_at_start": "b4e0f9184d61c16f4230e10aceffd40baeadd4eb",
+  "core_commit_at_end": "b4e0f9184d61c16f4230e10aceffd40baeadd4eb",
+  "core_module_hashes_before": {
+    "go.mod": "2af8f1b601ba5f126d760109738775650b4c72027d9f468f86423fb94c8c7640",
+    "go.sum": "5c18b052f9892354e7039512ec4bda9402a31a810506f19efcdd436b0bd83cad"
+  },
+  "core_module_hashes_after": {
+    "go.mod": "2af8f1b601ba5f126d760109738775650b4c72027d9f468f86423fb94c8c7640",
+    "go.sum": "5c18b052f9892354e7039512ec4bda9402a31a810506f19efcdd436b0bd83cad"
+  },
+  "removed_environment_keys": [
+    "OTEL_RESOURCE_ATTRIBUTES",
+    "OTEL_TRACES_SAMPLER",
+    "OTEL_TRACES_SAMPLER_ARG"
+  ],
+  "streams": {
+    "log": {
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "task_paths_normalized": false
+    },
+    "stderr": {
+      "raw_sha256": "d78c8e9f81a804050eefcd86f412479db19cb7f8f741e22e4a97a9a8c02c1707",
+      "published_sha256": "d78c8e9f81a804050eefcd86f412479db19cb7f8f741e22e4a97a9a8c02c1707",
+      "task_paths_normalized": false
+    }
+  }
+}

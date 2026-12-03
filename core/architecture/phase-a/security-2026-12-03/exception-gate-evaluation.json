@@ -1,0 +1,42 @@
+{
+  "evaluated_at": "2026-12-03T08:18:06.846823+00:00",
+  "source_scan_finished_date": "2026-12-03",
+  "scanner_exit": 0,
+  "policy_sha256": "6c7966ffd837b9ff6ecef4eb0cad388bbb59e53ad8d48bfe12718ba7a215a051",
+  "checker_sha256": "a22ba0aff8c089e864f362eba664e66a33bc38b11dddc5f1ab648dff165e0c74",
+  "scan_sha256": "ab95d984b367b9878f2e8cc63e539b76925fa026dacede01d8e933305b4dd20e",
+  "allowed_scopes": [
+    {
+      "id": "GO-2026-6508",
+      "module": "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc",
+      "version": "v0.20.0"
+    },
+    {
+      "id": "GO-2026-6615",
+      "module": "go.opentelemetry.io/otel/sdk/log",
+      "version": "v0.20.0"
+    },
+    {
+      "id": "GO-2026-6974",
+      "module": "go.opentelemetry.io/otel/sdk",
+      "version": "v1.46.0"
+    },
+    {
+      "id": "GO-2026-6974",
+      "module": "go.opentelemetry.io/otel/sdk/log",
+      "version": "v0.20.0"
+    },
+    {
+      "id": "GO-2026-6974",
+      "module": "go.opentelemetry.io/otel/trace",
+      "version": "v1.46.0"
+    },
+    {
+      "id": "GO-2026-6975",
+      "module": "go.opentelemetry.io/otel",
+      "version": "v1.46.0"
+    }
+  ],
+  "result": "PASS",
+  "note": "Evaluated the one captured JSON stream with its actual scanner exit; did not run a second scan."
+}

@@ -1,0 +1,27 @@
+{
+  "module": "github.com/goravel/framework",
+  "version": "v1.18.0",
+  "files": [
+    {
+      "path": "telemetry/instrumentation/log/mapper.go",
+      "git_blob_sha1": "9649aa4be2d08cf4315cefec8768bae153fd04e6",
+      "sha256": "79622702f944bc66f872aaa24297e6129210edc744f10ac6b1a11bbf69fcdc48",
+      "url": "https://github.com/goravel/framework/blob/v1.18.0/telemetry/instrumentation/log/mapper.go",
+      "matches_preflight_github_blob": true
+    },
+    {
+      "path": "telemetry/instrumentation/log/handler.go",
+      "git_blob_sha1": "8e6e8a864f6dc21a4a4a31e09b405b951cfdadb2",
+      "sha256": "46aeeb61dcb25ba5c849b33893f7b803be5c9ebc9f42a7040debbccda25eb332",
+      "url": "https://github.com/goravel/framework/blob/v1.18.0/telemetry/instrumentation/log/handler.go",
+      "matches_preflight_github_blob": true
+    },
+    {
+      "path": "telemetry/log.go",
+      "git_blob_sha1": "a535971c22c8ebe49e9ed8dfb5aa6e9c0fe1695c",
+      "sha256": "526eae59e9409dd23d797747179093ab81931a0f8770ffe4a230f2b6fd22fcfd",
+      "url": "https://github.com/goravel/framework/blob/v1.18.0/telemetry/log.go",
+      "matches_preflight_github_blob": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "command": [
+    "go",
+    "build",
+    "-modfile=${EVIDENCE_DIR}/full-otel.mod",
+    "github.com/goravel/framework/telemetry/instrumentation/log"
+  ],
+  "working_directory": "${CORE_CHECKOUT}",
+  "exit_code": 1,
+  "started_at": "2026-12-03T08:15:20.173183+00:00",
+  "finished_at": "2026-12-03T08:15:23.955527+00:00",
+  "duration_seconds": 3.782,
+  "core_commit_at_start": "b4e0f9184d61c16f4230e10aceffd40baeadd4eb",
+  "core_commit_at_end": "b4e0f9184d61c16f4230e10aceffd40baeadd4eb",
+  "core_module_hashes_before": {
+    "go.mod": "2af8f1b601ba5f126d760109738775650b4c72027d9f468f86423fb94c8c7640",
+    "go.sum": "5c18b052f9892354e7039512ec4bda9402a31a810506f19efcdd436b0bd83cad"
+  },
+  "core_module_hashes_after": {
+    "go.mod": "2af8f1b601ba5f126d760109738775650b4c72027d9f468f86423fb94c8c7640",
+    "go.sum": "5c18b052f9892354e7039512ec4bda9402a31a810506f19efcdd436b0bd83cad"
+  },
+  "removed_environment_keys": [
+    "OTEL_RESOURCE_ATTRIBUTES",
+    "OTEL_TRACES_SAMPLER",
+    "OTEL_TRACES_SAMPLER_ARG"
+  ],
+  "streams": {
+    "log": {
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "task_paths_normalized": false
+    },
+    "stderr": {
+      "raw_sha256": "8061c23c5147e1618cf60098e80ddad1c1d11386ea69867cbe3b596c8532b341",
+      "published_sha256": "8061c23c5147e1618cf60098e80ddad1c1d11386ea69867cbe3b596c8532b341",
+      "task_paths_normalized": false
+    }
+  }
+}

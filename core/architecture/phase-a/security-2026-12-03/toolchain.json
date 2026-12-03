@@ -1,0 +1,12 @@
+{
+  "go_version": "go1.26.11",
+  "node_version": "v22.23.5",
+  "govulncheck_module_build_info": [
+    [
+      "golang.org/x/vuln",
+      "v1.10.0",
+      "h1:W/Im35AGknunDiqBysVe9VoMfaeTJE7lptrD+1s//aE="
+    ]
+  ],
+  "govulncheck_binary_sha256": "50e73d93bb46802fb89a20f1813add970d8529d33c744bc4b0411efb33e44212"
+}
