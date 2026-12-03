@@ -127,3 +127,34 @@ Native contained-file checksums were independently verified against SHA256SUMS:
 
 - `artifacts.json`: 265 bytes; SHA-256 `2b293f64e3762805a6c7edb6ea191eb71d8247e71a186f43aa1ba88b47359b2e`.
 - `cli-native-linux-amd64-local.deb`: 24839216 bytes; SHA-256 `d39b6e555e4e03d54ba62e09afc32669b6ec10bbe47de052a067ad4bf026cd44`.
+
+## Post-tag verification
+
+**PASS: all 18 verification and proof jobs at the immutable v0.7.2 tag.**
+The later tag-push runs use the same Core commit and tree as the pre-tag gate
+above. [tag-verification.json](tag-verification.json) retains their exact run,
+job, checkout, platform, count and artifact identities.
+
+| Tag workflow | Run | Verification result |
+| --- | --- | --- |
+| Core | [47081219566](https://github.com/gorazana/core/actions/runs/47081219566) | 11 of 11 PASS |
+| CLI | [47081219569](https://github.com/gorazana/core/actions/runs/47081219569) | 6 of 6 PASS |
+| Anonymous public installation | [47081219621](https://github.com/gorazana/core/actions/runs/47081219621) | 1 of 1 PASS |
+
+The Core reusable-CLI job and minor-release helper are conditionally skipped
+and excluded from these 18 passes. The separate CLI workflow supplies all
+six CLI results. Test-event counts overlap across jobs and are not a unique
+test total.
+
+The [anonymous installation job 144165368787](https://github.com/gorazana/core/actions/runs/47081219621/job/144165368787)
+explicitly removes GitHub credentials and private-module bypass settings,
+resolves public Core v0.7.2, installs `cmd/gorazana@v0.7.2`, checks the binary's
+module provenance, and passes Defender sign-in plus authenticated `/api/me`
+without Tenancy. It provides actual-tag installation evidence in addition to
+the earlier public module-origin check. No unit-test count is inferred from
+that end-to-end proof.
+
+All ten tag-artifact digests in the JSON are **GitHub metadata digests**. These
+tag archives were not independently rehashed for this record. The two
+independently rehashed pre-tag archives remain identified in the earlier
+Artifacts section.

@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "scope": "ui-release-publication",
+  "release": "v0.1.0",
+  "result": "PUBLISHED",
+  "publicationKind": "immutable Git tag",
+  "checkedAt": "2026-12-03 10:46:59 UTC",
+  "tag": {
+    "ref": "refs/tags/v0.1.0",
+    "type": "commit",
+    "target": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+    "tree": "ad729064e795faa3b1a200c60b3112d3edc583ea",
+    "url": "https://github.com/gorazana/ui-react/tree/v0.1.0",
+    "independentlyVerifiedRef": true
+  },
+  "creationGuards": {
+    "evidenceBasis": "Release owner reports the guarded creation completed with exit 0 after these exact checks. The resulting ref and public module origin were then independently verified.",
+    "requiredMainRuns": [
+      47085892378,
+      47085892424
+    ],
+    "requiredMainJobs": 5,
+    "allRequiredMainJobsSuccess": true,
+    "mainStillExactTargetBeforeCreate": true,
+    "tagAbsentImmediatelyBeforeCreate": true,
+    "existingTagMoved": false
+  },
+  "publicGoOrigin": {
+    "toolchain": "go1.26.11",
+    "result": "PASS",
+    "Path": "github.com/gorazana/ui-react",
+    "Version": "v0.1.0",
+    "Sum": "h1:n9Yo3kigmHTLWXyKass8HgwNUqKSc0CKnB9eG7t6yrY=",
+    "GoModSum": "h1:7IdQrR3WRDAHwlEcX94VaYDJpv56K3I/oJeKbU4XUY0=",
+    "Origin": {
+      "VCS": "git",
+      "URL": "https://github.com/gorazana/ui-react",
+      "Hash": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+      "Ref": "refs/tags/v0.1.0"
+    }
+  },
+  "gateEvidence": {
+    "candidate": "candidate.json",
+    "main": "main.json",
+    "requiredCandidateJobs": 5,
+    "additionalPRStandardJobs": 3,
+    "requiredMainJobs": 5,
+    "result": "PASS"
+  },
+  "coreGateRecord": "https://github.com/gorazana/records/blob/aa5292be90aeed189e3923b986267a4cccb02624/core/releases/v0.7.2-2026-12-03/README.md",
+  "runtimeBuild": {
+    "kitBuild": "0.2.0",
+    "kitAndFixtureRevision": "b216d7202cede706406aff8d38e17519a9f546e6",
+    "coreVersion": "v0.7.2",
+    "coreRevision": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+    "qualification": "The repository release tag is v0.1.0. The accepted embedded kit build identity remains 0.2.0."
+  },
+  "postTagVerification": {
+    "result": "PENDING",
+    "asOf": "2026-12-03 10:46:59 UTC",
+    "qualification": "These automatic tag-push runs are a distinct follow-up; pre-tag main success is not substituted for their results.",
+    "runs": [
+      {
+        "kind": "standard",
+        "id": 47089181078,
+        "url": "https://github.com/gorazana/ui-react/actions/runs/47089181078",
+        "source": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+        "ref": "refs/tags/v0.1.0",
+        "result": "PENDING"
+      },
+      {
+        "kind": "application",
+        "id": 47089181231,
+        "url": "https://github.com/gorazana/ui-react/actions/runs/47089181231",
+        "source": "5db838be3d68dee3cf6bb63d7ed4d39785677100",
+        "ref": "refs/tags/v0.1.0",
+        "result": "PENDING"
+      }
+    ]
+  }
+}
