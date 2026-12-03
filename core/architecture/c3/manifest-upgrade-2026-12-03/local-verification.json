@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "toolchain": {
+    "go": "go1.26.11 linux/amd64",
+    "staticcheck_reported_for_earlier_source": "2026.2.2 (0.8.2)",
+    "execution_controls": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOMAXPROCS": "2",
+      "GOFLAGS": "-p=2"
+    },
+    "boundary": "Selected non-secret tool controls only; no raw environment or credentials."
+  },
+  "final_source_normal": {
+    "source_log": "upgrade-manifest-cohort-normal.jsonl",
+    "source_bytes": 906329,
+    "source_sha256": "da489de2d883f06e88cd4533625f9ccab18894b61247cbcf8ea4760d3a9d76b0",
+    "archive": "local-cohort-normal.results.jsonl",
+    "extraction": "All pass/fail/skip JSON events, including package result events; no stdout, stderr or environment dump.",
+    "test_events": {
+      "pass": 939,
+      "skip": 4
+    },
+    "by_package": {
+      "github.com/gorazana/core/internal/upgradepkg": {
+        "pass": 368
+      },
+      "github.com/gorazana/core/internal/apppackages": {
+        "pass": 174
+      },
+      "github.com/gorazana/core/cmd/gorazana": {
+        "pass": 397,
+        "skip": 4
+      }
+    },
+    "package_results": [
+      {
+        "Time": "2026-12-03T10:11:58.087608666Z",
+        "Action": "pass",
+        "Package": "github.com/gorazana/core/internal/upgradepkg",
+        "Elapsed": 0.347
+      },
+      {
+        "Time": "2026-12-03T10:12:00.713326986Z",
+        "Action": "pass",
+        "Package": "github.com/gorazana/core/internal/apppackages",
+        "Elapsed": 0.656
+      },
+      {
+        "Time": "2026-12-03T10:12:17.65095164Z",
+        "Action": "pass",
+        "Package": "github.com/gorazana/core/cmd/gorazana",
+        "Elapsed": 16.338
+      }
+    ],
+    "start_utc": "2026-12-03T10:11:57.740386383Z",
+    "end_utc": "2026-12-03T10:12:17.65095164Z",
+    "source": {
+      "commit": "4c6a1943c5f7e40bd6eedf67560926b75d8a2f6f",
+      "tree": "082101e5f8b7851765d51c47505279cc0ddc18dd",
+      "parents": [
+        "afc63038caa0e7d9ddd4ce705b6b276ed51ac626",
+        "a8d2c95af8b54c4a21b18d0ab3affe6dbedbd411"
+      ],
+      "url": "https://github.com/gorazana/core/commit/4c6a1943c5f7e40bd6eedf67560926b75d8a2f6f"
+    },
+    "local_producer": {
+      "commit": "138743e37d4a4fafaf96a2d4e8031e8a7eaefd9d",
+      "tree": "082101e5f8b7851765d51c47505279cc0ddc18dd",
+      "parents": [
+        "2b326e1c8a67482bb83befadec00d959f2d1fd8e",
+        "a8d2c95af8b54c4a21b18d0ab3affe6dbedbd411"
+      ],
+      "publication": "Local producer only; tree-identical to published source 4c6a1943c5f7e40bd6eedf67560926b75d8a2f6f."
+    },
+    "source_association": "Root attributed this capture to local producer 138743; repository objects independently prove its tree identical to published source 4c6a194.",
+    "reproduce": "go test -count=1 -json ./internal/upgradepkg ./internal/apppackages ./cmd/gorazana",
+    "command_capture": "The raw JSON log does not embed its shell command or Git commit; the command shown reproduces its three-package scope."
+  },
+  "earlier_source_race": {
+    "source_log": "upgrade-manifest-final-race.jsonl",
+    "source_bytes": 865524,
+    "source_sha256": "2be0cab13a87073ed48452dd42d0199881f967b5f52ebdf2967aafdf526eceb8",
+    "archive": "earlier-race.results.jsonl",
+    "extraction": "All pass/fail/skip JSON events, including package result events; no stdout, stderr or environment dump.",
+    "test_events": {
+      "pass": 895,
+      "skip": 4
+    },
+    "by_package": {
+      "github.com/gorazana/core/internal/upgradepkg": {
+        "pass": 329
+      },
+      "github.com/gorazana/core/internal/apppackages": {
+        "pass": 174
+      },
+      "github.com/gorazana/core/cmd/gorazana": {
+        "pass": 392,
+        "skip": 4
+      }
+    },
+    "package_results": [
+      {
+        "Time": "2026-12-03T09:18:30.229775836Z",
+        "Action": "pass",
+        "Package": "github.com/gorazana/core/internal/upgradepkg",
+        "Elapsed": 1.721
+      },
+      {
+        "Time": "2026-12-03T09:18:35.135972401Z",
+        "Action": "pass",
+        "Package": "github.com/gorazana/core/internal/apppackages",
+        "Elapsed": 3.511
+      },
+      {
+        "Time": "2026-12-03T09:18:53.776141988Z",
+        "Action": "pass",
+        "Package": "github.com/gorazana/core/cmd/gorazana",
+        "Elapsed": 19.221
+      }
+    ],
+    "start_utc": "2026-12-03T09:18:28.508705265Z",
+    "end_utc": "2026-12-03T09:18:53.776141988Z",
+    "source": {
+      "commit": "8f2f8fa046f01564569a9f80c765d3e36460bd38",
+      "tree": "f68603bd1846de239268e62b8fbcfbff0e362923",
+      "parents": [
+        "e96d9f00884d497404d49c128d42599d728b76bd"
+      ],
+      "url": "https://github.com/gorazana/core/commit/8f2f8fa046f01564569a9f80c765d3e36460bd38"
+    },
+    "source_association": "The PR verification section explicitly attributes this 895-pass race result to source 8f2f8fa. It is not a final-source race rerun.",
+    "reproduce": "go test -race -count=1 -json ./internal/upgradepkg ./internal/apppackages ./cmd/gorazana"
+  },
+  "earlier_source_architecture": {
+    "source": {
+      "commit": "8f2f8fa046f01564569a9f80c765d3e36460bd38",
+      "tree": "f68603bd1846de239268e62b8fbcfbff0e362923",
+      "parents": [
+        "e96d9f00884d497404d49c128d42599d728b76bd"
+      ],
+      "url": "https://github.com/gorazana/core/commit/8f2f8fa046f01564569a9f80c765d3e36460bd38"
+    },
+    "source_log": "upgrade-manifest-final-arch.jsonl",
+    "source_bytes": 499022,
+    "source_sha256": "00687f5264821543266c416dea791e8899d13e6660cc6174f23775a7eb1dc766",
+    "archive": "earlier-architecture-audit.txt",
+    "extraction": "Only TestCore output and package-level output.",
+    "test_events": {
+      "pass": 543
+    },
+    "findings": 2371,
+    "baseline_records": 3124,
+    "new_records": 0,
+    "reproduce": "go test -count=1 -json ./testing/archtest/..."
+  },
+  "overlap": {
+    "earlier_race_pass_identities": 895,
+    "final_normal_pass_identities": 939,
+    "earlier_race_identities_subset_of_final_normal": true,
+    "counts_are_not_additive": true
+  },
+  "native_prerequisites": {
+    "skipped_tests": [
+      "TestNativeManagerRealBuild",
+      "TestNativeManagerRealBuildFailureCleansAdapter",
+      "TestNativeManagerRealDevCleansAdapterOnCancel",
+      "TestNativePackagingRealTaskCancellation"
+    ],
+    "reason": "Pinned Wails v3.0.0 CLI unavailable for these opt-in local executions.",
+    "archive": "native-prerequisite-skips.txt"
+  },
+  "real_go_integration": {
+    "tests": [
+      {
+        "Time": "2026-12-03T10:12:11.116759065Z",
+        "Action": "pass",
+        "Package": "github.com/gorazana/core/cmd/gorazana",
+        "Test": "TestPackageManifestAuthoritiesRealGo/cached_provider",
+        "Elapsed": 0.19
+      },
+      {
+        "Time": "2026-12-03T10:12:11.306327828Z",
+        "Action": "pass",
+        "Package": "github.com/gorazana/core/cmd/gorazana",
+        "Test": "TestPackageManifestAuthoritiesRealGo/relative_replacement",
+        "Elapsed": 0.19
+      },
+      {
+        "Time": "2026-12-03T10:12:11.306337271Z",
+        "Action": "pass",
+        "Package": "github.com/gorazana/core/cmd/gorazana",
+        "Test": "TestPackageManifestAuthoritiesRealGo",
+        "Elapsed": 0.38
+      }
+    ],
+    "scope": "Actual Go subprocesses with temporary file-only GOPROXY modules and isolated caches, for cached provider and relative replacement. These are synthetic local modules, not a live external module-service test.",
+    "commands_under_test": [
+      "go mod download -json -modfile=<temporary>/stage.mod github.com/gorazana/core@v0.8.0",
+      "go list -m -json -mod=mod -modfile=<temporary>/stage.mod all"
+    ],
+    "properties": [
+      "Exact target-release table source",
+      "Installed provider identity checked independently",
+      "Interface version differs from package version",
+      "Source go.mod and go.sum bytes preserved",
+      "Private metadata writes and temporary cleanup verified"
+    ]
+  },
+  "red_and_review": {
+    "cli_red": {
+      "source_log": "upgrade-manifest-cli-red.log",
+      "source_sha256": "8789307f6a97c98f56431d68f566a4c9c74b944a8d10f046b9fbe7b14999e272",
+      "archive": "cli-red.txt",
+      "extraction": "Failure headers, indented failure details, and final FAIL lines; synthetic tool-output noise removed."
+    },
+    "review_red": {
+      "source_log": "upgrade-manifest-review-red.log",
+      "source_sha256": "235586fc53536a4e6c70580c06ddec94e0bf6523406d2ff490516f315041333b",
+      "archive": "review-red.txt",
+      "scope": "Owner-only conversion unnecessarily attempted authority lookup; lookup errors lost located diagnostics. Tests deliberately remove the Go command to observe these paths."
+    },
+    "review_green": {
+      "source_log": "upgrade-manifest-review-green.log",
+      "source_sha256": "94e4d67da7a8d295d2426ac919865800f56943a15af7401cc7658c4836e39151",
+      "archive": "review-green.txt"
+    },
+    "review_attribution": "PR verification reports independent planner/CLI/security review and canonical-duplicate/diagnostic-loss corrections. This is local review evidence, not a formal GitHub approval."
+  },
+  "earlier_source_reported_checks": {
+    "source": "8f2f8fa046f01564569a9f80c765d3e36460bd38",
+    "reported_in": "https://github.com/gorazana/core/pull/69",
+    "vet": "PASS reported",
+    "staticcheck": "PASS reported",
+    "format_and_diff": "PASS reported",
+    "capture_limit": "These earlier local statements are retained as attributed PR reports; this receipt does not invent separate logs or an exact-final-source rerun."
+  },
+  "empty_stderr": {
+    "upgrade-manifest-cohort-normal.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "upgrade-manifest-final-race.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "upgrade-manifest-final-arch.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

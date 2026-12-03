@@ -1,0 +1,10 @@
+--- FAIL: TestUpgradePackageManifestConvertsOnlyAtV080 (0.19s)
+    upgradepackage_manifest_test.go:36: final manifest: {Schema:0 Key: Package: Version: Core: Title: Summary: Kind: Protected:false Provides:[] Requires:[] Conflicts:[] Storage:{Scoped:[] Installation:[]} Env:[] UI:{Pages:false Special:map[]} Sync:{Events:[]} Licences:[]}, manifest.schema must be the integer 2
+--- FAIL: TestUpgradePackageManifestUnknownVersionPreservesCompletedStage (0.20s)
+    upgradepackage_manifest_test.go:69: missing located manual diagnostic: <nil>
+--- FAIL: TestUpgradePackageManifestPlanningFailureLeavesEveryInput (0.51s)
+    --- FAIL: TestUpgradePackageManifestPlanningFailureLeavesEveryInput/unknown_capability (0.18s)
+        upgradepackage_manifest_test.go:134: invalid conversion succeeded
+FAIL
+FAIL	github.com/gorazana/core/cmd/gorazana	0.913s
+FAIL

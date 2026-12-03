@@ -1,0 +1,7 @@
+--- FAIL: TestUpgradeManifestOwnerMigrationDoesNotResolveAuthority (0.00s)
+    upgradepackage_manifest_authority_test.go:147: owner-only migration invoked capability lookup: plan={Edits:[] Diagnostics:[] Notes:[]} err=resolve capability table for v0.8.0: exec: "go": executable file not found in $PATH
+--- FAIL: TestUpgradeManifestAuthorityFailureKeepsLocatedDiagnosticAndCause (0.00s)
+    upgradepackage_manifest_authority_test.go:171: lost located manual instruction or original lookup cause: plan={Edits:[] Diagnostics:[] Notes:[]} err=resolve capability table for v0.8.0: exec: "go": executable file not found in $PATH
+FAIL
+FAIL	github.com/gorazana/core/cmd/gorazana	0.019s
+FAIL
