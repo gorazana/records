@@ -4,6 +4,12 @@ Historical process records, verification evidence, phase proofs and lead notices
 for Gorazana. Production source and current architecture decisions remain in
 [gorazana/core](https://github.com/gorazana/core).
 
+## Release verification
+
+| Record | Entry point |
+| --- | --- |
+| Core v0.7.2, 3 December 2026 — PASS | [Exact-main 17-job gate, immutable release origin and test counts](core/releases/v0.7.2-2026-12-03/README.md) |
+
 ## Architecture verification
 
 | Record | Entry point |
