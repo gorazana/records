@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "archived_at_utc": "2026-12-03 09:22:47 UTC",
+  "repository": "gorazana/core",
+  "pull_request": {
+    "url": "https://github.com/gorazana/core/pull/61",
+    "number": 61,
+    "title": "docs(security): renew exact exceptions with 3 December evidence",
+    "state": "closed",
+    "merged": true,
+    "base": "main",
+    "base_sha": "f16207350342420eb46e08629abc1b6acb7f0af7",
+    "head": "c3/security-review-20261203",
+    "head_sha": "aaac9d9696992d0da4fea98ec732247b2bdd17d9",
+    "merge_commit_sha": "c55c8e72ba6a454674d0e0098d97c75706544ff5",
+    "merged_at": "2026-12-03T08:59:24Z",
+    "changed_files": 1
+  },
+  "policy": {
+    "source_tree": "8ed84509dc9c849989ef0f8521380f8104e39013",
+    "document_sha256": "46eed5f59906b0f41f408de79c66c96c1e28d10410a664ad90780687d5615c70",
+    "scope_unchanged": true,
+    "exceptions": [
+      {
+        "id": "GO-2026-6508",
+        "module": "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc",
+        "version": "v0.20.0",
+        "expires": "2026-12-17"
+      },
+      {
+        "id": "GO-2026-6615",
+        "module": "go.opentelemetry.io/otel/sdk/log",
+        "version": "v0.20.0",
+        "expires": "2026-12-17"
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/sdk",
+        "version": "v1.46.0",
+        "expires": "2026-12-17"
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/sdk/log",
+        "version": "v0.20.0",
+        "expires": "2026-12-17"
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/trace",
+        "version": "v1.46.0",
+        "expires": "2026-12-17"
+      },
+      {
+        "id": "GO-2026-6975",
+        "module": "go.opentelemetry.io/otel",
+        "version": "v1.46.0",
+        "expires": "2026-12-17"
+      }
+    ],
+    "path": "docs/security/vuln-exceptions.md",
+    "expiry_utc": "2026-12-17 00:00:00 UTC",
+    "scope_count": 6
+  },
+  "workflow_runs": [
+    {
+      "id": 47068275620,
+      "name": "core verification",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 214,
+      "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47068275620/jobs",
+      "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47068275620/logs",
+      "workflow_id": 435052710,
+      "event": "pull_request",
+      "jobs": [
+        {
+          "id": 144120809366,
+          "name": "staticcheck",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120809366"
+        },
+        {
+          "id": 144120809724,
+          "name": "govulncheck",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120809724",
+          "verification_steps": [
+            {
+              "name": "Verify vulnerability exception enforcement",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Run govulncheck with exact expiring exceptions",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Preserve the complete vulnerability report",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            }
+          ]
+        },
+        {
+          "id": 144120809830,
+          "name": "Linux packages (defender-signin)",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120809830"
+        },
+        {
+          "id": 144120809889,
+          "name": "go",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120809889"
+        },
+        {
+          "id": 144120809930,
+          "name": "architecture",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120809930"
+        },
+        {
+          "id": 144120809961,
+          "name": "Linux packages (profiles)",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120809961"
+        },
+        {
+          "id": 144120809979,
+          "name": "ui_contract",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120809979"
+        },
+        {
+          "id": 144120810024,
+          "name": "Linux packages (lifecycle)",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120810024"
+        },
+        {
+          "id": 144120810143,
+          "name": "Linux packages (fakeauth-tenancy)",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120810143"
+        },
+        {
+          "id": 144120810265,
+          "name": "Linux packages (generated)",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120810265"
+        },
+        {
+          "id": 144120812176,
+          "name": "windows",
+          "status": "completed",
+          "conclusion": "skipped",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120812176"
+        },
+        {
+          "id": 144120812448,
+          "name": "cli_acceptance",
+          "status": "completed",
+          "conclusion": "skipped",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144120812448"
+        },
+        {
+          "id": 144131087780,
+          "name": "tag_minor_release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "run_id": 47068275620,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068275620/job/144131087780"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15702036861,
+          "name": "core-source-and-go-results",
+          "size_in_bytes": 3274031,
+          "url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15702036861",
+          "archive_download_url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15702036861/zip",
+          "expired": false,
+          "created_at": "2026-12-03T08:57:25Z",
+          "expires_at": "2026-12-10T08:57:24Z",
+          "updated_at": "2026-12-03T08:57:25Z",
+          "digest": "sha256:64f2bf89387d0dac00263367b87d94c228a661252037ec404116560b72ac1f91",
+          "workflow_run": {
+            "id": 47068275620,
+            "repository_id": 1476930450,
+            "head_repository_id": 1476930450,
+            "head_branch": "c3/security-review-20261203",
+            "head_sha": "aaac9d9696992d0da4fea98ec732247b2bdd17d9"
+          }
+        },
+        {
+          "id": 15701880789,
+          "name": "core-vulnerability-report",
+          "size_in_bytes": 98316,
+          "url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15701880789",
+          "archive_download_url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15701880789/zip",
+          "expired": false,
+          "created_at": "2026-12-03T08:43:46Z",
+          "expires_at": "2026-12-10T08:43:45Z",
+          "updated_at": "2026-12-03T08:43:46Z",
+          "digest": "sha256:973e1dc35abe5b426bffbef09c9122480005ff99d28280625365bafb80b43ce4",
+          "workflow_run": {
+            "id": 47068275620,
+            "repository_id": 1476930450,
+            "head_repository_id": 1476930450,
+            "head_branch": "c3/security-review-20261203",
+            "head_sha": "aaac9d9696992d0da4fea98ec732247b2bdd17d9"
+          }
+        },
+        {
+          "id": 15701571776,
+          "name": "real-package-verification-logs",
+          "size_in_bytes": 8517,
+          "url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15701571776",
+          "archive_download_url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15701571776/zip",
+          "expired": false,
+          "created_at": "2026-12-03T08:52:34Z",
+          "expires_at": "2026-12-10T08:52:33Z",
+          "updated_at": "2026-12-03T08:52:34Z",
+          "digest": "sha256:548ce96792744feafb9604b99b9e74f1096068b699acb66e99731b3bc2ee4bce",
+          "workflow_run": {
+            "id": 47068275620,
+            "repository_id": 1476930450,
+            "head_repository_id": 1476930450,
+            "head_branch": "c3/security-review-20261203",
+            "head_sha": "aaac9d9696992d0da4fea98ec732247b2bdd17d9"
+          }
+        }
+      ],
+      "html_url": "https://github.com/gorazana/core/actions/runs/47068275620",
+      "head_sha_query": "aaac9d9696992d0da4fea98ec732247b2bdd17d9"
+    },
+    {
+      "id": 47068218094,
+      "name": "CLI verification",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 226,
+      "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47068218094/jobs",
+      "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47068218094/logs",
+      "workflow_id": 436011767,
+      "event": "push",
+      "jobs": [
+        {
+          "id": 144120609753,
+          "name": "native",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068218094,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068218094/job/144120609753"
+        },
+        {
+          "id": 144120610446,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068218094,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068218094/job/144120610446"
+        },
+        {
+          "id": 144120610447,
+          "name": "cli (ubuntu-24.04, npm)",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47068218094,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068218094/job/144120610447"
+        },
+        {
+          "id": 144120612674,
+          "name": "Windows Native task cancellation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "run_id": 47068218094,
+          "html_url": "https://github.com/gorazana/core/actions/runs/47068218094/job/144120612674"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15701722876,
+          "name": "cli-help-ubuntu-24.04-pnpm",
+          "size_in_bytes": 914,
+          "url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15701722876",
+          "archive_download_url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15701722876/zip",
+          "expired": false,
+          "created_at": "2026-12-03T08:50:31Z",
+          "expires_at": "2027-03-03T08:37:38Z",
+          "updated_at": "2026-12-03T08:50:31Z",
+          "digest": "sha256:866fabc87b9d5398fe7f34c397f4911d2f0d2a330de7f5d061a72522bf77a8cb",
+          "workflow_run": {
+            "id": 47068218094,
+            "repository_id": 1476930450,
+            "head_repository_id": 1476930450,
+            "head_branch": "c3/security-review-20261203",
+            "head_sha": "aaac9d9696992d0da4fea98ec732247b2bdd17d9"
+          }
+        },
+        {
+          "id": 15701652234,
+          "name": "native-linux",
+          "size_in_bytes": 24727637,
+          "url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15701652234",
+          "archive_download_url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15701652234/zip",
+          "expired": false,
+          "created_at": "2026-12-03T08:47:00Z",
+          "expires_at": "2027-03-03T08:37:38Z",
+          "updated_at": "2026-12-03T08:47:00Z",
+          "digest": "sha256:8497fae811b28b45fe2575d05ec6a6c5933056ad04c5ab5bce85d74dd9953858",
+          "workflow_run": {
+            "id": 47068218094,
+            "repository_id": 1476930450,
+            "head_repository_id": 1476930450,
+            "head_branch": "c3/security-review-20261203",
+            "head_sha": "aaac9d9696992d0da4fea98ec732247b2bdd17d9"
+          }
+        },
+        {
+          "id": 15700259411,
+          "name": "cli-help-ubuntu-24.04-npm",
+          "size_in_bytes": 914,
+          "url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15700259411",
+          "archive_download_url": "https://api.github.com/repos/gorazana/core/actions/artifacts/15700259411/zip",
+          "expired": false,
+          "created_at": "2026-12-03T08:54:35Z",
+          "expires_at": "2027-03-03T08:37:38Z",
+          "updated_at": "2026-12-03T08:54:35Z",
+          "digest": "sha256:e26bf35b115506bf4dce5789e3b5ef078e4c0a66c49f0a3518953da93029ebcc",
+          "workflow_run": {
+            "id": 47068218094,
+            "repository_id": 1476930450,
+            "head_repository_id": 1476930450,
+            "head_branch": "c3/security-review-20261203",
+            "head_sha": "aaac9d9696992d0da4fea98ec732247b2bdd17d9"
+          }
+        }
+      ],
+      "html_url": "https://github.com/gorazana/core/actions/runs/47068218094",
+      "head_sha_query": "aaac9d9696992d0da4fea98ec732247b2bdd17d9"
+    }
+  ],
+  "job_counts": {
+    "success": 13,
+    "skipped": 4,
+    "failed_or_pending": 0
+  },
+  "metadata_scope": "Selected GitHub connector PR fields, exact-head workflow queries, latest-attempt job conclusions, the govulncheck verification steps, and first-page artifact inventories. Artifact metadata links both runs to the exact source head; artifact archive contents were not downloaded for this compact receipt.",
+  "accepted_local_checks": {
+    "source": "https://github.com/gorazana/core/pull/61",
+    "existing_gate_unit_tests_passed": 15,
+    "policy_dates": {
+      "2026-12-03": "PASS",
+      "2026-12-16": "PASS",
+      "2026-12-17": "PASS: expected expiry rejection at 00:00 UTC"
+    },
+    "actual_captured_scanner_exit": 0,
+    "scanner_source": "b4e0f9184d61c16f4230e10aceffd40baeadd4eb",
+    "evidence_commit": "0406308f4b6878ffa2ee01b3a3f42233cb3580f9",
+    "evidence_path": "core/architecture/phase-a/security-2026-12-03",
+    "rerun_for_this_receipt": false
+  },
+  "release_acceptance_claim": false
+}
