@@ -1,0 +1,172 @@
+{
+  "repository": "gorazana/core",
+  "source_commit": "b4e0f9184d61c16f4230e10aceffd40baeadd4eb",
+  "source_tree": "e0fe03e5dceb1a21faeb1c97f4c9bf9abeb2d168",
+  "base_commit": "6b4ad3bece28e33fd450d421e1f89931ee112b30",
+  "go": "go1.26.11",
+  "node": "v22.23.5",
+  "staticcheck": "v0.8.2",
+  "suites": {
+    "checker-all": {
+      "command": "go test -count=1 -json ./testing/archtest/...",
+      "exit_code": 0,
+      "test_events": {
+        "pass": 535,
+        "fail": 0,
+        "skip": 0
+      },
+      "skips": [],
+      "results_file": "checker-all.results.jsonl",
+      "package_events": {
+        "pass": 1
+      }
+    },
+    "checker-race": {
+      "command": "go test -json -count=1 -race ./...",
+      "exit_code": 0,
+      "test_events": {
+        "pass": 3865,
+        "fail": 0,
+        "skip": 8
+      },
+      "skips": [
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuild"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuildFailureCleansAdapter"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealDevCleansAdapterOnCancel"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativePackagingRealTaskCancellation"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/scaffold",
+          "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestWizardEndToEnd"
+        },
+        {
+          "package": "github.com/gorazana/core/database",
+          "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation"
+        }
+      ],
+      "results_file": "checker-race.results.jsonl",
+      "package_events": {
+        "skip": 29,
+        "pass": 71
+      }
+    }
+  },
+  "raw_log_sha256": {
+    "checker-all.jsonl": "e78e6f8e3ca824633aa357ac1fb42695a70940c25c774faf709c4dc55531956a",
+    "checker-race.jsonl": "1b53f7f1fecfaac13e1b3cdea280d81ad5d4dce0f6958b026e1ac8bf0b31a5c6"
+  },
+  "full_vet": {
+    "command": "go vet ./...",
+    "exit_code": 0
+  },
+  "full_staticcheck": {
+    "command": "staticcheck ./...",
+    "version": "v0.8.2",
+    "exit_code": 0
+  },
+  "independent_review": {
+    "result": "no actionable findings",
+    "focused_check": "go test ./testing/archtest -run '^(TestSecretFields|TestFolderRuleRootPackage|TestNameRulesUnitsBindingOwner|TestNoLegacy)' -count=1",
+    "exit_code": 0,
+    "whitespace_check": {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  },
+  "hosted_runs": [
+    {
+      "id": 47064439900,
+      "name": "core verification",
+      "event": "pull_request",
+      "url": "https://github.com/gorazana/core/actions/runs/47064439900",
+      "source_commit": "b4e0f9184d61c16f4230e10aceffd40baeadd4eb",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_total": 13,
+      "jobs_success": 10,
+      "jobs_failed": 0,
+      "jobs_skipped": 3,
+      "skipped_jobs": [
+        {
+          "id": 144107707558,
+          "name": "cli_acceptance"
+        },
+        {
+          "id": 144107758770,
+          "name": "windows"
+        },
+        {
+          "id": 144111535446,
+          "name": "tag_minor_release"
+        }
+      ],
+      "jobs_file": "hosted-core-jobs.json",
+      "observed_at_utc": "2026-12-03T08:27:06Z"
+    },
+    {
+      "id": 47064357380,
+      "name": "CLI verification",
+      "event": "push",
+      "url": "https://github.com/gorazana/core/actions/runs/47064357380",
+      "source_commit": "b4e0f9184d61c16f4230e10aceffd40baeadd4eb",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs_total": 4,
+      "jobs_success": 3,
+      "jobs_failed": 0,
+      "jobs_skipped": 1,
+      "skipped_jobs": [
+        {
+          "id": 144107428578,
+          "name": "Windows Native task cancellation"
+        }
+      ],
+      "jobs_file": "hosted-cli-jobs.json",
+      "observed_at_utc": "2026-12-03T08:27:06Z"
+    }
+  ],
+  "schema_version": 1,
+  "status": "Checker concern merged; all 13 applicable hosted jobs passed; no Windows or release proof claimed.",
+  "merged_main": {
+    "commit": "f16207350342420eb46e08629abc1b6acb7f0af7",
+    "tree": "e0fe03e5dceb1a21faeb1c97f4c9bf9abeb2d168",
+    "merged_at_utc": "2026-12-03T08:24:15Z",
+    "source_tree_identical": true,
+    "pr": "https://github.com/gorazana/core/pull/55",
+    "metadata_file": "core-pr.json"
+  },
+  "raw_logs_archived": false,
+  "raw_logs_note": "Hashes identify the complete original local logs. The archive retains their pass/fail/skip result events; verbose successful output is omitted.",
+  "hosted_summary": {
+    "total_jobs": 17,
+    "applicable_jobs_passed": 13,
+    "failed_jobs": 0,
+    "unfinished_jobs": 0,
+    "conditional_job_skips": 4,
+    "windows_proof": false,
+    "strict_manual_acceptance_proof": false,
+    "release_proof": false
+  },
+  "finalized_at_utc": "2026-12-03T08:27:06Z",
+  "archive_manifest": "manifest.json",
+  "archive_checksums": "checksums.sha256"
+}

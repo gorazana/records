@@ -1,0 +1,109 @@
+=== RUN   TestFolderRuleRootPackageFiles
+=== RUN   TestFolderRuleRootPackageFiles/core_and_documentation
+    rules_folders_test.go:102: core.go and doc.go must be allowed at the root: [doc.go]
+=== RUN   TestFolderRuleRootPackageFiles/extra_source
+    rules_folders_test.go:105: expected only extra.go to violate F-1, got [doc.go extra.go]
+=== RUN   TestFolderRuleRootPackageFiles/platform_source
+    rules_folders_test.go:105: expected only core_linux.go to violate F-1, got [core_linux.go doc.go]
+=== RUN   TestFolderRuleRootPackageFiles/test_source
+    rules_folders_test.go:105: expected only core_test.go to violate F-1, got [core_test.go doc.go]
+--- FAIL: TestFolderRuleRootPackageFiles (0.00s)
+    --- FAIL: TestFolderRuleRootPackageFiles/core_and_documentation (0.00s)
+    --- FAIL: TestFolderRuleRootPackageFiles/extra_source (0.00s)
+    --- FAIL: TestFolderRuleRootPackageFiles/platform_source (0.00s)
+    --- FAIL: TestFolderRuleRootPackageFiles/test_source (0.00s)
+=== RUN   TestFolderRuleRootPackageDocumentation
+=== RUN   TestFolderRuleRootPackageDocumentation/missing_doc
+=== RUN   TestFolderRuleRootPackageDocumentation/comment_in_core_file
+=== RUN   TestFolderRuleRootPackageDocumentation/missing_comment
+=== RUN   TestFolderRuleRootPackageDocumentation/wrong_name
+=== RUN   TestFolderRuleRootPackageDocumentation/missing_layer
+=== RUN   TestFolderRuleRootPackageDocumentation/wrong_layer
+=== RUN   TestFolderRuleRootPackageDocumentation/good
+--- PASS: TestFolderRuleRootPackageDocumentation (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/missing_doc (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/comment_in_core_file (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/missing_comment (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/wrong_name (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/missing_layer (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/wrong_layer (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/good (0.00s)
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/return
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/void
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/variadic
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/generic
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/callee_method
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/same_package
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/zero_arguments
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/changed_argument
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/extra_argument
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/dropped_argument
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/reordered_arguments
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/additional_behavior
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/private_caller
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/private_callee
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/recursive_call
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/function_parameter
+--- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation (0.01s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/return (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/void (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/variadic (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/generic (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/callee_method (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/same_package (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/zero_arguments (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/changed_argument (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/extra_argument (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/dropped_argument (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/reordered_arguments (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/additional_behavior (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/private_caller (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/private_callee (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/recursive_call (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/function_parameter (0.00s)
+=== RUN   TestNoLegacyAllowsMethodCallers
+=== RUN   TestNoLegacyAllowsMethodCallers/value_receiver
+=== RUN   TestNoLegacyAllowsMethodCallers/pointer_receiver
+=== RUN   TestNoLegacyAllowsMethodCallers/provider_boot
+=== RUN   TestNoLegacyAllowsMethodCallers/lifecycle_hook
+=== RUN   TestNoLegacyAllowsMethodCallers/method_callee
+=== RUN   TestNoLegacyAllowsMethodCallers/generic_receiver
+--- PASS: TestNoLegacyAllowsMethodCallers (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/value_receiver (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/pointer_receiver (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/provider_boot (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/lifecycle_hook (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/method_callee (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/generic_receiver (0.00s)
+=== RUN   TestNameRulesUnitsBindingOwner
+=== RUN   TestNameRulesUnitsBindingOwner/units_owner
+    rules_names_test.go:109: unexpected B-3: {Rule:B-3 Path:contracts/units/directory.go Symbol:DirectoryBinding Detail:binding has no reserved owner prefix: units.directory Line:2 Warning:false}
+=== RUN   TestNameRulesUnitsBindingOwner/units_constant_expression
+    rules_names_test.go:109: unexpected B-3: {Rule:B-3 Path:contracts/units/directory.go Symbol:DirectoryBinding Detail:binding has no reserved owner prefix: units.directory Line:2 Warning:false}
+=== RUN   TestNameRulesUnitsBindingOwner/existing_core_owner
+=== RUN   TestNameRulesUnitsBindingOwner/foreign_owner
+=== RUN   TestNameRulesUnitsBindingOwner/lookalike_owner
+=== RUN   TestNameRulesUnitsBindingOwner/prefixed_owner
+=== RUN   TestNameRulesUnitsBindingOwner/singular_owner
+=== RUN   TestNameRulesUnitsBindingOwner/wrong_case
+=== RUN   TestNameRulesUnitsBindingOwner/missing_separator
+=== RUN   TestNameRulesUnitsBindingOwner/empty_name
+=== RUN   TestNameRulesUnitsBindingOwner/empty_owner
+=== RUN   TestNameRulesUnitsBindingOwner/empty_binding
+--- FAIL: TestNameRulesUnitsBindingOwner (0.00s)
+    --- FAIL: TestNameRulesUnitsBindingOwner/units_owner (0.00s)
+    --- FAIL: TestNameRulesUnitsBindingOwner/units_constant_expression (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/existing_core_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/foreign_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/lookalike_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/prefixed_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/singular_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/wrong_case (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/missing_separator (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/empty_name (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/empty_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/empty_binding (0.00s)
+FAIL
+FAIL	github.com/gorazana/core/testing/archtest	0.017s
+FAIL

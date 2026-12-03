@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-03T08:27:06Z",
+  "repository": "gorazana/core",
+  "url": "https://github.com/gorazana/core/pull/55",
+  "number": 55,
+  "title": "fix(archtest): implement ADR-20 R9 checker rulings",
+  "state": "closed",
+  "merged": true,
+  "base": "main",
+  "base_sha": "6b4ad3bece28e33fd450d421e1f89931ee112b30",
+  "head": "c3/adr20-checker",
+  "head_sha": "b4e0f9184d61c16f4230e10aceffd40baeadd4eb",
+  "merge_commit_sha": "f16207350342420eb46e08629abc1b6acb7f0af7",
+  "merged_at": "2026-12-03T08:24:15Z",
+  "commits": 1,
+  "changed_files": 10,
+  "additions": 307,
+  "deletions": 32,
+  "source_tree": "e0fe03e5dceb1a21faeb1c97f4c9bf9abeb2d168",
+  "merge_tree": "e0fe03e5dceb1a21faeb1c97f4c9bf9abeb2d168",
+  "tree_comparison": "Local fetched Git commit objects: source and merged main trees are identical."
+}

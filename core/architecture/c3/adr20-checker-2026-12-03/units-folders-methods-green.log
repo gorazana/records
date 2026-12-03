@@ -1,0 +1,256 @@
+=== RUN   TestFolderRulesRejectInvalidLocations
+=== RUN   TestFolderRulesRejectInvalidLocations/F-1
+=== RUN   TestFolderRulesRejectInvalidLocations/F-1/bad
+=== RUN   TestFolderRulesRejectInvalidLocations/F-1/good
+=== RUN   TestFolderRulesRejectInvalidLocations/F-3
+=== RUN   TestFolderRulesRejectInvalidLocations/F-3/bad
+=== RUN   TestFolderRulesRejectInvalidLocations/F-3/good
+=== RUN   TestFolderRulesRejectInvalidLocations/F-4
+=== RUN   TestFolderRulesRejectInvalidLocations/F-4/bad
+=== RUN   TestFolderRulesRejectInvalidLocations/F-4/good
+=== RUN   TestFolderRulesRejectInvalidLocations/F-6
+=== RUN   TestFolderRulesRejectInvalidLocations/F-6/bad
+=== RUN   TestFolderRulesRejectInvalidLocations/F-6/good
+=== RUN   TestFolderRulesRejectInvalidLocations/F-7
+=== RUN   TestFolderRulesRejectInvalidLocations/F-7/bad
+=== RUN   TestFolderRulesRejectInvalidLocations/F-7/good
+=== RUN   TestFolderRulesRejectInvalidLocations/F-8
+=== RUN   TestFolderRulesRejectInvalidLocations/F-8/bad
+=== RUN   TestFolderRulesRejectInvalidLocations/F-8/good
+--- PASS: TestFolderRulesRejectInvalidLocations (0.00s)
+    --- PASS: TestFolderRulesRejectInvalidLocations/F-1 (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-1/bad (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-1/good (0.00s)
+    --- PASS: TestFolderRulesRejectInvalidLocations/F-3 (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-3/bad (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-3/good (0.00s)
+    --- PASS: TestFolderRulesRejectInvalidLocations/F-4 (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-4/bad (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-4/good (0.00s)
+    --- PASS: TestFolderRulesRejectInvalidLocations/F-6 (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-6/bad (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-6/good (0.00s)
+    --- PASS: TestFolderRulesRejectInvalidLocations/F-7 (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-7/bad (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-7/good (0.00s)
+    --- PASS: TestFolderRulesRejectInvalidLocations/F-8 (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-8/bad (0.00s)
+        --- PASS: TestFolderRulesRejectInvalidLocations/F-8/good (0.00s)
+=== RUN   TestFolderRuleFileAndPackageSize
+--- PASS: TestFolderRuleFileAndPackageSize (0.00s)
+=== RUN   TestFolderRulePackageDocumentation
+=== RUN   TestFolderRulePackageDocumentation/missing
+=== RUN   TestFolderRulePackageDocumentation/wrong_name
+=== RUN   TestFolderRulePackageDocumentation/missing_layer
+=== RUN   TestFolderRulePackageDocumentation/wrong_layer
+=== RUN   TestFolderRulePackageDocumentation/good
+--- PASS: TestFolderRulePackageDocumentation (0.00s)
+    --- PASS: TestFolderRulePackageDocumentation/missing (0.00s)
+    --- PASS: TestFolderRulePackageDocumentation/wrong_name (0.00s)
+    --- PASS: TestFolderRulePackageDocumentation/missing_layer (0.00s)
+    --- PASS: TestFolderRulePackageDocumentation/wrong_layer (0.00s)
+    --- PASS: TestFolderRulePackageDocumentation/good (0.00s)
+=== RUN   TestFolderRuleRootPackageFiles
+=== RUN   TestFolderRuleRootPackageFiles/core_and_documentation
+=== RUN   TestFolderRuleRootPackageFiles/extra_source
+=== RUN   TestFolderRuleRootPackageFiles/platform_source
+=== RUN   TestFolderRuleRootPackageFiles/test_source
+--- PASS: TestFolderRuleRootPackageFiles (0.00s)
+    --- PASS: TestFolderRuleRootPackageFiles/core_and_documentation (0.00s)
+    --- PASS: TestFolderRuleRootPackageFiles/extra_source (0.00s)
+    --- PASS: TestFolderRuleRootPackageFiles/platform_source (0.00s)
+    --- PASS: TestFolderRuleRootPackageFiles/test_source (0.00s)
+=== RUN   TestFolderRuleRootPackageDocumentation
+=== RUN   TestFolderRuleRootPackageDocumentation/missing_doc
+=== RUN   TestFolderRuleRootPackageDocumentation/comment_in_core_file
+=== RUN   TestFolderRuleRootPackageDocumentation/missing_comment
+=== RUN   TestFolderRuleRootPackageDocumentation/wrong_name
+=== RUN   TestFolderRuleRootPackageDocumentation/missing_layer
+=== RUN   TestFolderRuleRootPackageDocumentation/wrong_layer
+=== RUN   TestFolderRuleRootPackageDocumentation/good
+--- PASS: TestFolderRuleRootPackageDocumentation (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/missing_doc (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/comment_in_core_file (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/missing_comment (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/wrong_name (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/missing_layer (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/wrong_layer (0.00s)
+    --- PASS: TestFolderRuleRootPackageDocumentation/good (0.00s)
+=== RUN   TestFolderRuleAllowsPackageOwnedTestdata
+--- PASS: TestFolderRuleAllowsPackageOwnedTestdata (0.00s)
+=== RUN   TestFolderRuleRecognizesNestedModulesAndBinaryArtifacts
+--- PASS: TestFolderRuleRecognizesNestedModulesAndBinaryArtifacts (0.00s)
+=== RUN   TestFolderRuleDetectsBinaryContentWithoutExtension
+--- PASS: TestFolderRuleDetectsBinaryContentWithoutExtension (0.00s)
+=== RUN   TestFolderSizeBaselineIdentitySurvivesReduction
+--- PASS: TestFolderSizeBaselineIdentitySurvivesReduction (0.00s)
+=== RUN   TestFolderArtifactRuleUsesGitIndex
+=== RUN   TestFolderArtifactRuleUsesGitIndex/untracked_verification_output
+=== RUN   TestFolderArtifactRuleUsesGitIndex/indexed_verification_output
+--- PASS: TestFolderArtifactRuleUsesGitIndex (0.00s)
+    --- PASS: TestFolderArtifactRuleUsesGitIndex/untracked_verification_output (0.00s)
+    --- PASS: TestFolderArtifactRuleUsesGitIndex/indexed_verification_output (0.00s)
+=== RUN   TestNoLegacyRuleIsRegistered
+--- PASS: TestNoLegacyRuleIsRegistered (0.00s)
+=== RUN   TestNoLegacyRejectsDeprecationMarkers
+=== RUN   TestNoLegacyRejectsDeprecationMarkers/line_comment
+=== RUN   TestNoLegacyRejectsDeprecationMarkers/block_comment
+=== RUN   TestNoLegacyRejectsDeprecationMarkers/ordinary_documentation
+=== RUN   TestNoLegacyRejectsDeprecationMarkers/literal_input_data
+--- PASS: TestNoLegacyRejectsDeprecationMarkers (0.00s)
+    --- PASS: TestNoLegacyRejectsDeprecationMarkers/line_comment (0.00s)
+    --- PASS: TestNoLegacyRejectsDeprecationMarkers/block_comment (0.00s)
+    --- PASS: TestNoLegacyRejectsDeprecationMarkers/ordinary_documentation (0.00s)
+    --- PASS: TestNoLegacyRejectsDeprecationMarkers/literal_input_data (0.00s)
+=== RUN   TestNoLegacyDeprecationBaselineCannotCoverAnotherDeclaration
+--- PASS: TestNoLegacyDeprecationBaselineCannotCoverAnotherDeclaration (0.00s)
+=== RUN   TestNoLegacyGroupedDeprecationCoversEveryDeclaration
+--- PASS: TestNoLegacyGroupedDeprecationCoversEveryDeclaration (0.00s)
+=== RUN   TestNoLegacyRejectsAliasesToOtherCorePackages
+=== RUN   TestNoLegacyRejectsAliasesToOtherCorePackages/import_alias
+=== RUN   TestNoLegacyRejectsAliasesToOtherCorePackages/private_alias
+=== RUN   TestNoLegacyRejectsAliasesToOtherCorePackages/generic_alias
+=== RUN   TestNoLegacyRejectsAliasesToOtherCorePackages/dot_import
+=== RUN   TestNoLegacyRejectsAliasesToOtherCorePackages/pointer_alias
+=== RUN   TestNoLegacyRejectsAliasesToOtherCorePackages/new_named_type
+=== RUN   TestNoLegacyRejectsAliasesToOtherCorePackages/same-package_alias
+=== RUN   TestNoLegacyRejectsAliasesToOtherCorePackages/external_alias
+--- PASS: TestNoLegacyRejectsAliasesToOtherCorePackages (0.04s)
+    --- PASS: TestNoLegacyRejectsAliasesToOtherCorePackages/import_alias (0.00s)
+    --- PASS: TestNoLegacyRejectsAliasesToOtherCorePackages/private_alias (0.00s)
+    --- PASS: TestNoLegacyRejectsAliasesToOtherCorePackages/generic_alias (0.00s)
+    --- PASS: TestNoLegacyRejectsAliasesToOtherCorePackages/dot_import (0.00s)
+    --- PASS: TestNoLegacyRejectsAliasesToOtherCorePackages/pointer_alias (0.00s)
+    --- PASS: TestNoLegacyRejectsAliasesToOtherCorePackages/new_named_type (0.00s)
+    --- PASS: TestNoLegacyRejectsAliasesToOtherCorePackages/same-package_alias (0.00s)
+    --- PASS: TestNoLegacyRejectsAliasesToOtherCorePackages/external_alias (0.03s)
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/return
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/void
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/variadic
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/generic
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/callee_method
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/same_package
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/zero_arguments
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/changed_argument
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/extra_argument
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/dropped_argument
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/reordered_arguments
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/additional_behavior
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/private_caller
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/private_callee
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/recursive_call
+=== RUN   TestNoLegacyRejectsUnchangedExportedFunctionDelegation/function_parameter
+--- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/return (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/void (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/variadic (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/generic (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/callee_method (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/same_package (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/zero_arguments (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/changed_argument (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/extra_argument (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/dropped_argument (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/reordered_arguments (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/additional_behavior (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/private_caller (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/private_callee (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/recursive_call (0.00s)
+    --- PASS: TestNoLegacyRejectsUnchangedExportedFunctionDelegation/function_parameter (0.00s)
+=== RUN   TestNoLegacyDoesNotFlagCallsToOtherModules
+--- PASS: TestNoLegacyDoesNotFlagCallsToOtherModules (0.04s)
+=== RUN   TestNoLegacyAllowsMethodCallers
+=== RUN   TestNoLegacyAllowsMethodCallers/value_receiver
+=== RUN   TestNoLegacyAllowsMethodCallers/pointer_receiver
+=== RUN   TestNoLegacyAllowsMethodCallers/provider_boot
+=== RUN   TestNoLegacyAllowsMethodCallers/lifecycle_hook
+=== RUN   TestNoLegacyAllowsMethodCallers/method_callee
+=== RUN   TestNoLegacyAllowsMethodCallers/generic_receiver
+--- PASS: TestNoLegacyAllowsMethodCallers (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/value_receiver (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/pointer_receiver (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/provider_boot (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/lifecycle_hook (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/method_callee (0.00s)
+    --- PASS: TestNoLegacyAllowsMethodCallers/generic_receiver (0.00s)
+=== RUN   TestNameRulesRejectModuleSpecifics
+=== RUN   TestNameRulesRejectModuleSpecifics/B-1
+=== RUN   TestNameRulesRejectModuleSpecifics/B-1/bad
+=== RUN   TestNameRulesRejectModuleSpecifics/B-1/good
+=== RUN   TestNameRulesRejectModuleSpecifics/B-2
+=== RUN   TestNameRulesRejectModuleSpecifics/B-2/bad
+=== RUN   TestNameRulesRejectModuleSpecifics/B-2/good
+=== RUN   TestNameRulesRejectModuleSpecifics/B-3
+=== RUN   TestNameRulesRejectModuleSpecifics/B-3/bad
+=== RUN   TestNameRulesRejectModuleSpecifics/B-3/good
+=== RUN   TestNameRulesRejectModuleSpecifics/B-4
+=== RUN   TestNameRulesRejectModuleSpecifics/B-4/bad
+=== RUN   TestNameRulesRejectModuleSpecifics/B-4/good
+=== RUN   TestNameRulesRejectModuleSpecifics/B-5
+=== RUN   TestNameRulesRejectModuleSpecifics/B-5/bad
+=== RUN   TestNameRulesRejectModuleSpecifics/B-5/good
+=== RUN   TestNameRulesRejectModuleSpecifics/B-7
+=== RUN   TestNameRulesRejectModuleSpecifics/B-7/bad
+=== RUN   TestNameRulesRejectModuleSpecifics/B-7/good
+--- PASS: TestNameRulesRejectModuleSpecifics (0.00s)
+    --- PASS: TestNameRulesRejectModuleSpecifics/B-1 (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-1/bad (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-1/good (0.00s)
+    --- PASS: TestNameRulesRejectModuleSpecifics/B-2 (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-2/bad (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-2/good (0.00s)
+    --- PASS: TestNameRulesRejectModuleSpecifics/B-3 (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-3/bad (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-3/good (0.00s)
+    --- PASS: TestNameRulesRejectModuleSpecifics/B-4 (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-4/bad (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-4/good (0.00s)
+    --- PASS: TestNameRulesRejectModuleSpecifics/B-5 (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-5/bad (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-5/good (0.00s)
+    --- PASS: TestNameRulesRejectModuleSpecifics/B-7 (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-7/bad (0.00s)
+        --- PASS: TestNameRulesRejectModuleSpecifics/B-7/good (0.00s)
+=== RUN   TestNameRulesContractDirectoryInventory
+--- PASS: TestNameRulesContractDirectoryInventory (0.00s)
+=== RUN   TestNameRulesRecognizeWordBoundaries
+--- PASS: TestNameRulesRecognizeWordBoundaries (0.00s)
+=== RUN   TestNameRulesPathsAndDocumentExclusion
+--- PASS: TestNameRulesPathsAndDocumentExclusion (0.00s)
+=== RUN   TestNameRulesAllForeignRoutePatterns
+--- PASS: TestNameRulesAllForeignRoutePatterns (0.00s)
+=== RUN   TestNameRulesBindingConstantsAndSQLTables
+--- PASS: TestNameRulesBindingConstantsAndSQLTables (0.00s)
+=== RUN   TestNameRulesUnitsBindingOwner
+=== RUN   TestNameRulesUnitsBindingOwner/units_owner
+=== RUN   TestNameRulesUnitsBindingOwner/units_constant_expression
+=== RUN   TestNameRulesUnitsBindingOwner/existing_core_owner
+=== RUN   TestNameRulesUnitsBindingOwner/foreign_owner
+=== RUN   TestNameRulesUnitsBindingOwner/lookalike_owner
+=== RUN   TestNameRulesUnitsBindingOwner/prefixed_owner
+=== RUN   TestNameRulesUnitsBindingOwner/singular_owner
+=== RUN   TestNameRulesUnitsBindingOwner/wrong_case
+=== RUN   TestNameRulesUnitsBindingOwner/missing_separator
+=== RUN   TestNameRulesUnitsBindingOwner/empty_name
+=== RUN   TestNameRulesUnitsBindingOwner/empty_owner
+=== RUN   TestNameRulesUnitsBindingOwner/empty_binding
+--- PASS: TestNameRulesUnitsBindingOwner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/units_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/units_constant_expression (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/existing_core_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/foreign_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/lookalike_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/prefixed_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/singular_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/wrong_case (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/missing_separator (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/empty_name (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/empty_owner (0.00s)
+    --- PASS: TestNameRulesUnitsBindingOwner/empty_binding (0.00s)
+=== RUN   TestNameRulesDoNotMistakeStructFieldsForModuleLists
+--- PASS: TestNameRulesDoNotMistakeStructFieldsForModuleLists (0.00s)
+=== RUN   TestNameRulesMigrationSQLForms
+--- PASS: TestNameRulesMigrationSQLForms (0.00s)
+PASS
+ok  	github.com/gorazana/core/testing/archtest	0.095s
