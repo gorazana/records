@@ -8,6 +8,7 @@ for Gorazana. Production source and current architecture decisions remain in
 
 | Record | Entry point |
 | --- | --- |
+| C3 settings payload boundary, 3 December 2026 | [Exact settings signatures and checker regression proof](core/architecture/c3/settings-boundary-2026-12-03/README.md) |
 | C3 ADR-20 R9 checker, 3 December 2026 | [Checker regressions, architecture/race gates and root asset proof](core/architecture/c3/adr20-checker-2026-12-03/README.md) |
 | Core P-A security prerequisites, 1 December 2026 | [Compatibility, vulnerability and endpoint evidence](core/architecture/phase-a/security-2026-12-01/README.md) |
 | Core P-A continuation, 2 December 2026 — provisional | [Accepted C-3 boundary and local cutover proof; release acceptance pending](core/architecture/phase-a/continuation-2026-12-02/README.md) |
