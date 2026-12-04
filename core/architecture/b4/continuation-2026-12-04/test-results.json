@@ -1,0 +1,1305 @@
+{
+  "core_dependency": "3524162e6c6adf5ef3a30018fdee8643481cfe3b",
+  "core_tree": "2ca04be16cd0c45297e8c51b572563eebef107d0",
+  "go": "1.26.11",
+  "goravel": "v1.18.0",
+  "node": "22.23.5",
+  "runs": [
+    {
+      "name": "core-baseline",
+      "scope": "complete suite; initial PATH lacked Node",
+      "exit_code": 1,
+      "raw_sha256": "9846255c8955e47a81f59da22d5b3ac9d6a8ef67d6620df830fd2742e6059904",
+      "raw_bytes": 5908420,
+      "counts": {
+        "skip_packages": 20,
+        "pass_top_level": 1870,
+        "pass_subtests": 4455,
+        "pass_packages": 77,
+        "fail_packages": 5,
+        "skip_top_level": 10,
+        "fail_subtests": 2,
+        "fail_top_level": 4,
+        "skip_subtests": 2
+      },
+      "failures": [
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/apppackages",
+          "test": "TestPackagePathsRealSyncRollback/absent"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/apppackages",
+          "test": "TestPackagePathsRealSyncRollback/existing"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/apppackages",
+          "test": "TestPackagePathsRealSyncRollback"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/apppackages"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/corepublication",
+          "test": "TestBootstrapPackagePathsPublication"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/corepublication",
+          "test": "TestBootstrapPackagePathsRunRealGo"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/corepublication"
+        },
+        {
+          "package": "github.com/gorazana/core/testbench"
+        },
+        {
+          "package": "github.com/gorazana/core/testing/archtest",
+          "test": "TestCore"
+        },
+        {
+          "package": "github.com/gorazana/core/testing/archtest"
+        }
+      ],
+      "skipped_tests": [
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStorePostgresAcceptance"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/scaffold",
+          "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestWizardEndToEnd"
+        },
+        {
+          "package": "github.com/gorazana/core/database",
+          "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestPublishedNodeValidationAndActiveModules"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedContractsRetryAfterPartialGeneratorFailure/first-install"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedContractsRetryAfterPartialGeneratorFailure/existing-install"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedContractsRollbackAfterLockPublicationFailure"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedHostSynchronizesBothMessageStores"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appupgrade",
+          "test": "TestUpgradeThroughGoProxy"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedHostContractsCompileAndDecodeRealApplication"
+        }
+      ],
+      "packages": {
+        "github.com/gorazana/core": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/authz": {
+          "pass_top_level": 14,
+          "pass_subtests": 4,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/authz/permissionset": {
+          "pass_top_level": 23,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/blocks/fields": {
+          "pass_top_level": 7,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/blocks/labels": {
+          "pass_top_level": 10,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/blocks/money": {
+          "pass_top_level": 8,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/blocks/rules": {
+          "pass_top_level": 7,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/brand": {
+          "pass_top_level": 17,
+          "pass_subtests": 91,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/cmd/gorazana": {
+          "fail_packages": 1
+        },
+        "github.com/gorazana/core/cmd/gorazana/internal/cliterm": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/cmd/internal/exportmodulenames": {
+          "pass_top_level": 3,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/console": {
+          "pass_top_level": 83,
+          "pass_subtests": 60,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/console/moduletools/catalogue": {
+          "pass_top_level": 214,
+          "pass_subtests": 595,
+          "skip_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/console/moduletools/moduleops": {
+          "pass_top_level": 62,
+          "pass_subtests": 17,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/console/moduletools/purge": {
+          "pass_top_level": 25,
+          "pass_subtests": 13,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/console/moduletools/scaffold": {
+          "pass_top_level": 41,
+          "pass_subtests": 86,
+          "skip_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/console/moduletools/setup": {
+          "pass_top_level": 86,
+          "skip_top_level": 2,
+          "pass_subtests": 10,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/console/supervise": {
+          "pass_top_level": 11,
+          "pass_subtests": 9,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/contracts": {
+          "pass_top_level": 14,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/contracts/audit": {
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/contracts/entitlement": {
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/contracts/notify": {
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/contracts/search": {
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/contracts/security": {
+          "pass_top_level": 3,
+          "pass_subtests": 5,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/contracts/settings": {
+          "pass_top_level": 9,
+          "pass_subtests": 53,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/contracts/tenancy": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/contracts/tenancy/contracttest": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/contracts/tenancy/fake": {
+          "pass_subtests": 12,
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/database": {
+          "skip_top_level": 1,
+          "pass_subtests": 23,
+          "pass_top_level": 75,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/database/migrations": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/domain": {
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/events": {
+          "pass_top_level": 7,
+          "pass_subtests": 3,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/facades": {
+          "pass_top_level": 5,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/filesystem": {
+          "pass_top_level": 5,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/http": {
+          "pass_top_level": 126,
+          "pass_subtests": 119,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/http/featuretest": {
+          "pass_top_level": 4,
+          "pass_subtests": 11,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/http/inertiatest": {
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/http/pipeline": {
+          "pass_top_level": 11,
+          "pass_subtests": 24,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/http/server": {
+          "pass_top_level": 10,
+          "pass_subtests": 5,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/i18n": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/internal/appinit": {
+          "pass_subtests": 23,
+          "pass_top_level": 23,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/internal/apppackages": {
+          "fail_subtests": 2,
+          "fail_top_level": 1,
+          "pass_top_level": 108,
+          "pass_subtests": 175,
+          "fail_packages": 1
+        },
+        "github.com/gorazana/core/internal/appui": {
+          "pass_subtests": 78,
+          "pass_top_level": 55,
+          "skip_top_level": 4,
+          "skip_subtests": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/installer": {
+          "pass_top_level": 8,
+          "pass_subtests": 13,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/internal/appupgrade": {
+          "pass_subtests": 29,
+          "pass_top_level": 28,
+          "skip_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/internal/clioutput": {
+          "pass_top_level": 12,
+          "pass_subtests": 3,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/internal/corecompat": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/internal/corepublication": {
+          "fail_top_level": 2,
+          "fail_packages": 1
+        },
+        "github.com/gorazana/core/internal/filemerge": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/internal/goenv": {
+          "pass_subtests": 17,
+          "pass_top_level": 8,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/internal/modulelayout": {
+          "pass_top_level": 9,
+          "pass_subtests": 107,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/internal/packagemanager": {
+          "pass_subtests": 69,
+          "pass_top_level": 17,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/internal/packageownership": {
+          "pass_top_level": 12,
+          "pass_subtests": 92,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/internal/privateaccess": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/internal/upgradepkg": {
+          "pass_subtests": 439,
+          "pass_top_level": 93,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/jobs": {
+          "pass_top_level": 3,
+          "pass_subtests": 7,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/kernel/errs": {
+          "pass_top_level": 7,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/kernel/extension": {
+          "pass_subtests": 20,
+          "pass_top_level": 10,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/kernel/scope": {
+          "pass_top_level": 5,
+          "pass_subtests": 16,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/kernel/subject": {
+          "pass_subtests": 9,
+          "pass_top_level": 7,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/module": {
+          "pass_top_level": 81,
+          "pass_subtests": 422,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/module/manifest": {
+          "pass_subtests": 597,
+          "pass_top_level": 41,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/outbox": {
+          "pass_top_level": 3,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/profiles": {
+          "pass_subtests": 1,
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/providers": {
+          "pass_top_level": 15,
+          "pass_subtests": 9,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/readsource": {
+          "pass_subtests": 8,
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/requestcontext": {
+          "pass_top_level": 6,
+          "pass_subtests": 7,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/requestmemo": {
+          "pass_top_level": 4,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/resources/brand/styles": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/resources/lang": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/routes": {
+          "pass_top_level": 6,
+          "pass_subtests": 8,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/session": {
+          "pass_top_level": 6,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/settings": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/subjects": {
+          "pass_subtests": 71,
+          "pass_top_level": 14,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/support/media": {
+          "pass_top_level": 9,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/support/qr": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/target": {
+          "pass_top_level": 23,
+          "pass_subtests": 32,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/testbench": {
+          "fail_packages": 1
+        },
+        "github.com/gorazana/core/testbench/standins": {
+          "pass_top_level": 10,
+          "pass_subtests": 8,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/testing/archtest": {
+          "pass_subtests": 715,
+          "pass_top_level": 184,
+          "fail_top_level": 1,
+          "fail_packages": 1
+        },
+        "github.com/gorazana/core/testing/fakes": {
+          "pass_top_level": 16,
+          "pass_subtests": 24,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/ui": {
+          "pass_top_level": 28,
+          "pass_subtests": 135,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/ui/codegen": {
+          "pass_top_level": 5,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/ui/examples": {
+          "pass_subtests": 17,
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/ui/examples/cmd/generate": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/ui/examples/cmd/roundtrip": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/ui/examples/editor": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/ui/examples/generated": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/ui/examples/kit": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/ui/examples/phone": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/uihttp": {
+          "pass_top_level": 37,
+          "pass_subtests": 39,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/workspace": {
+          "pass_subtests": 26,
+          "pass_top_level": 18,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/workspace/database/entities": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/workspace/database/mappers": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/workspace/database/migrations": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/core/workspace/database/migrations/tenant": {
+          "pass_top_level": 3,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/workspace/database/repositories": {
+          "pass_subtests": 12,
+          "pass_top_level": 9,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/workspace/domain": {
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/workspace/http/controllers": {
+          "pass_subtests": 64,
+          "pass_top_level": 18,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/workspace/providers": {
+          "pass_subtests": 23,
+          "pass_top_level": 4,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/workspace/usecases": {
+          "pass_top_level": 22,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/workspace/workspacetest": {
+          "skip_packages": 1
+        }
+      }
+    },
+    {
+      "name": "core-node-corrected",
+      "scope": "complete internal/apppackages and internal/corepublication with Node22",
+      "exit_code": 0,
+      "raw_sha256": "88dd150fb5d2b66a605f6a0aad18be362a1fce75d329a2f882a92e97e40f173e",
+      "raw_bytes": 272035,
+      "counts": {
+        "pass_top_level": 111,
+        "pass_subtests": 177,
+        "pass_packages": 2
+      },
+      "failures": [],
+      "skipped_tests": [],
+      "packages": {
+        "github.com/gorazana/core/internal/corepublication": {
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/core/internal/apppackages": {
+          "pass_subtests": 177,
+          "pass_top_level": 109,
+          "pass_packages": 1
+        }
+      }
+    },
+    {
+      "name": "core-appui-corrected",
+      "scope": "complete internal/appui with Node22",
+      "exit_code": 0,
+      "raw_sha256": "31dba3e55b26ac0ac2f737a4a1bc0c86d7ee3687497685d68da53e875f71e9b1",
+      "raw_bytes": 130552,
+      "counts": {
+        "pass_subtests": 88,
+        "pass_top_level": 59,
+        "pass_packages": 1
+      },
+      "failures": [],
+      "skipped_tests": [],
+      "packages": {
+        "github.com/gorazana/core/internal/appui": {
+          "pass_subtests": 88,
+          "pass_top_level": 59,
+          "pass_packages": 1
+        }
+      }
+    },
+    {
+      "name": "defender-baseline",
+      "scope": "original source baseline",
+      "exit_code": 1,
+      "raw_sha256": "1a01557b216d74ae89fcc34094b32239ce77109f0ea0570553af8286ee74befb",
+      "raw_bytes": 499410,
+      "counts": {
+        "pass_top_level": 239,
+        "pass_subtests": 280,
+        "pass_packages": 17,
+        "skip_packages": 5,
+        "fail_subtests": 1,
+        "fail_top_level": 3,
+        "fail_packages": 2
+      },
+      "failures": [
+        {
+          "package": "github.com/gorazana/defender/http/controllers",
+          "test": "TestAvatarHandlersRequireAnActiveHumanSession/anonymous"
+        },
+        {
+          "package": "github.com/gorazana/defender/http/controllers",
+          "test": "TestAvatarHandlersRequireAnActiveHumanSession"
+        },
+        {
+          "package": "github.com/gorazana/defender/http/controllers",
+          "test": "TestAvatarUploadReadAndRemovalUseTheSessionAccount"
+        },
+        {
+          "package": "github.com/gorazana/defender/http/controllers"
+        },
+        {
+          "package": "github.com/gorazana/defender/providers",
+          "test": "TestSessionPruneRegisteredHandlerReturnsNilAfterDatabaseSuccess"
+        },
+        {
+          "package": "github.com/gorazana/defender/providers"
+        }
+      ],
+      "skipped_tests": [],
+      "packages": {
+        "github.com/gorazana/defender": {
+          "pass_top_level": 3,
+          "pass_subtests": 5,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/access": {
+          "pass_top_level": 4,
+          "pass_subtests": 8,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/config": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/defender/contracts": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/defender/database/entities": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/defender/database/factories": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/defender/database/mappers": {
+          "pass_top_level": 4,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/database/migrations": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/database/migrations/tenant": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/database/repositories": {
+          "pass_top_level": 45,
+          "pass_subtests": 30,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/database/seeders": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/documents": {
+          "pass_top_level": 8,
+          "pass_subtests": 13,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/domain": {
+          "pass_top_level": 13,
+          "pass_subtests": 33,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/facades": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/gates": {
+          "pass_subtests": 7,
+          "pass_top_level": 8,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/http/controllers": {
+          "pass_subtests": 10,
+          "pass_top_level": 6,
+          "fail_subtests": 1,
+          "fail_top_level": 2,
+          "fail_packages": 1
+        },
+        "github.com/gorazana/defender/http/middleware": {
+          "pass_top_level": 7,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/http/props": {
+          "pass_subtests": 8,
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/http/requests": {
+          "pass_subtests": 24,
+          "pass_top_level": 7,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/labels": {
+          "pass_top_level": 4,
+          "pass_subtests": 3,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/providers": {
+          "pass_subtests": 93,
+          "pass_top_level": 25,
+          "fail_top_level": 1,
+          "fail_packages": 1
+        },
+        "github.com/gorazana/defender/routes": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/defender/usecases": {
+          "pass_top_level": 63,
+          "pass_subtests": 15,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/security": {
+          "pass_subtests": 31,
+          "pass_top_level": 37,
+          "pass_packages": 1
+        }
+      }
+    },
+    {
+      "name": "defender-avatar",
+      "scope": "complete http/controllers after avatar fixture correction",
+      "exit_code": 0,
+      "raw_sha256": "d95f4d3e91b22ce092ea1362b99b8b52475e9ec4d5d7a29ccace9a1bfb2ea428",
+      "raw_bytes": 38252,
+      "counts": {
+        "pass_subtests": 14,
+        "pass_top_level": 8,
+        "pass_packages": 1
+      },
+      "failures": [],
+      "skipped_tests": [],
+      "packages": {
+        "github.com/gorazana/defender/http/controllers": {
+          "pass_subtests": 14,
+          "pass_top_level": 8,
+          "pass_packages": 1
+        }
+      }
+    },
+    {
+      "name": "defender-pruning",
+      "scope": "pruning group after real migration fixture correction",
+      "exit_code": 0,
+      "raw_sha256": "18f97b7d8587e549afe34bc4955da62271ac87a2e0c663758573b7647158f369",
+      "raw_bytes": 16963,
+      "counts": {
+        "pass_top_level": 6,
+        "pass_subtests": 10,
+        "pass_packages": 1
+      },
+      "failures": [],
+      "skipped_tests": [],
+      "packages": {
+        "github.com/gorazana/defender/providers": {
+          "pass_top_level": 6,
+          "pass_subtests": 10,
+          "pass_packages": 1
+        }
+      }
+    },
+    {
+      "name": "defender-final",
+      "scope": "complete ordinary suite at published tree601e3c0",
+      "exit_code": 0,
+      "raw_sha256": "fc353278829195aacac42ae5e9147eafdc2c40aff82e56b75a3d84294b6fe0c3",
+      "raw_bytes": 518944,
+      "counts": {
+        "pass_top_level": 247,
+        "pass_subtests": 294,
+        "pass_packages": 19,
+        "skip_packages": 5
+      },
+      "failures": [],
+      "skipped_tests": [],
+      "packages": {
+        "github.com/gorazana/defender": {
+          "pass_top_level": 3,
+          "pass_subtests": 5,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/access": {
+          "pass_top_level": 4,
+          "pass_subtests": 8,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/config": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/defender/contracts": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/defender/database/entities": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/defender/database/factories": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/defender/database/mappers": {
+          "pass_top_level": 4,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/database/migrations": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/database/migrations/tenant": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/database/seeders": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/database/repositories": {
+          "pass_top_level": 45,
+          "pass_subtests": 30,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/documents": {
+          "pass_top_level": 8,
+          "pass_subtests": 13,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/domain": {
+          "pass_top_level": 13,
+          "pass_subtests": 33,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/facades": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/gates": {
+          "pass_subtests": 7,
+          "pass_top_level": 8,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/http/controllers": {
+          "pass_subtests": 14,
+          "pass_top_level": 8,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/http/middleware": {
+          "pass_top_level": 7,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/http/props": {
+          "pass_subtests": 8,
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/http/requests": {
+          "pass_subtests": 24,
+          "pass_top_level": 7,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/labels": {
+          "pass_top_level": 4,
+          "pass_subtests": 3,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/providers": {
+          "pass_subtests": 103,
+          "pass_top_level": 31,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/routes": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/defender/security": {
+          "pass_subtests": 31,
+          "pass_top_level": 37,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/defender/usecases": {
+          "pass_top_level": 63,
+          "pass_subtests": 15,
+          "pass_packages": 1
+        }
+      }
+    },
+    {
+      "name": "tenancy-baseline",
+      "scope": "complete original suite; root/provider compiler holds",
+      "exit_code": 1,
+      "raw_sha256": "c1818dfad4e40a112deb891550e2214dc1af846f768b9b9a9dda6eab6660464b",
+      "raw_bytes": 470880,
+      "counts": {
+        "fail_packages": 4,
+        "pass_top_level": 261,
+        "pass_packages": 11,
+        "skip_packages": 6,
+        "skip_top_level": 15,
+        "pass_subtests": 241
+      },
+      "failures": [
+        {
+          "package": "github.com/gorazana/tenancy"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/facades"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/providers"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/routes"
+        }
+      ],
+      "skipped_tests": [
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestMigrateRebuildsADataOnlyCopyOnPostgreSQL"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestAdoptionConvertsCopyTypesOnPostgreSQL"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestLocksPostgresBoundedAdmissionUnderConcurrentTenants"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestLocksPostgresNestedLockWaitsForOtherProcessThenAcquires"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestLocksPostgresPoolDoesNotStarveLandlord"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLTenantStorage"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLPurgeDeletesOneOrganisationAndDropsAfterTheLast"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLTransferCarriesRetiredTables"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLFailedTransferCreatesNoRetiredTables"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLSnapshotAndRestoreCarryRetiredTables"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLRetainedCopyTypesDoNotDependOnTheFirstOrganisation"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLCarryRefusesOnlyAGenuineTypeConflict"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLRetiredTablesInAForeignKeyCycleAreStillCarried"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLRestoreRefusesALossyColumnType"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLRestoreIsVerifiedWhenTypesCannotBeCompared"
+        }
+      ],
+      "packages": {
+        "github.com/gorazana/tenancy": {
+          "fail_packages": 1
+        },
+        "github.com/gorazana/tenancy/config": {
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/tenancy/console": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/tenancy/contracts": {
+          "pass_top_level": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/tenancy/database/entities": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/tenancy/database/mappers": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/tenancy/database/migrations/landlord": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/tenancy/database/seeders": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/tenancy/database/repositories": {
+          "pass_top_level": 19,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/tenancy/database/storage": {
+          "pass_top_level": 109,
+          "skip_top_level": 15,
+          "pass_subtests": 29,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/tenancy/domain": {
+          "pass_subtests": 34,
+          "pass_top_level": 19,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/tenancy/facades": {
+          "fail_packages": 1
+        },
+        "github.com/gorazana/tenancy/http/controllers": {
+          "pass_subtests": 49,
+          "pass_top_level": 12,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/tenancy/http/props": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/tenancy/http/middleware": {
+          "pass_top_level": 15,
+          "pass_subtests": 2,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/tenancy/http/requests": {
+          "pass_subtests": 42,
+          "pass_top_level": 6,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/tenancy/providers": {
+          "fail_packages": 1
+        },
+        "github.com/gorazana/tenancy/routes": {
+          "fail_packages": 1
+        },
+        "github.com/gorazana/tenancy/readsources": {
+          "pass_top_level": 1,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/tenancy/usecases": {
+          "pass_top_level": 68,
+          "pass_subtests": 74,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/tenancy/workspace": {
+          "pass_top_level": 8,
+          "pass_subtests": 11,
+          "pass_packages": 1
+        }
+      }
+    },
+    {
+      "name": "tenancy-red",
+      "scope": "new regression against original purge implementation",
+      "exit_code": 1,
+      "raw_sha256": "28d9065fff0cd28babd71ba6487d64a7a82f2dc5b5ac55e26234441ded6bc023",
+      "raw_bytes": 8359,
+      "counts": {
+        "fail_subtests": 4,
+        "fail_top_level": 1,
+        "fail_packages": 1
+      },
+      "failures": [
+        {
+          "package": "github.com/gorazana/tenancy/usecases",
+          "test": "TestPurgeKeepsConfiguredStoreDiscoveryFailure/apply=false/classified=false"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/usecases",
+          "test": "TestPurgeKeepsConfiguredStoreDiscoveryFailure/apply=false/classified=true"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/usecases",
+          "test": "TestPurgeKeepsConfiguredStoreDiscoveryFailure/apply=true/classified=false"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/usecases",
+          "test": "TestPurgeKeepsConfiguredStoreDiscoveryFailure/apply=true/classified=true"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/usecases",
+          "test": "TestPurgeKeepsConfiguredStoreDiscoveryFailure"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/usecases"
+        }
+      ],
+      "skipped_tests": [],
+      "packages": {
+        "github.com/gorazana/tenancy/usecases": {
+          "fail_subtests": 4,
+          "fail_top_level": 1,
+          "fail_packages": 1
+        }
+      }
+    },
+    {
+      "name": "tenancy-final-ordinary",
+      "scope": "complete usecases at published tree5851302",
+      "exit_code": 0,
+      "raw_sha256": "d298d6752e7f461a1ab40dc18dc02d8f894159d844853f51e62c5cdf76d1b2a4",
+      "raw_bytes": 128750,
+      "counts": {
+        "pass_top_level": 69,
+        "pass_subtests": 78,
+        "pass_packages": 1
+      },
+      "failures": [],
+      "skipped_tests": [],
+      "packages": {
+        "github.com/gorazana/tenancy/usecases": {
+          "pass_top_level": 69,
+          "pass_subtests": 78,
+          "pass_packages": 1
+        }
+      }
+    },
+    {
+      "name": "tenancy-final-race",
+      "scope": "complete usecases and database/storage with race at published tree5851302",
+      "exit_code": 0,
+      "raw_sha256": "85c1ca1035dd345ae11e65b371dcbdad7bf794b8b6252de948ca3e5d0cd8faea",
+      "raw_bytes": 267211,
+      "counts": {
+        "pass_top_level": 178,
+        "pass_subtests": 107,
+        "pass_packages": 2,
+        "skip_top_level": 15
+      },
+      "failures": [],
+      "skipped_tests": [
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestMigrateRebuildsADataOnlyCopyOnPostgreSQL"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestAdoptionConvertsCopyTypesOnPostgreSQL"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestLocksPostgresBoundedAdmissionUnderConcurrentTenants"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestLocksPostgresNestedLockWaitsForOtherProcessThenAcquires"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestLocksPostgresPoolDoesNotStarveLandlord"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLTenantStorage"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLPurgeDeletesOneOrganisationAndDropsAfterTheLast"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLTransferCarriesRetiredTables"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLFailedTransferCreatesNoRetiredTables"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLSnapshotAndRestoreCarryRetiredTables"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLRetainedCopyTypesDoNotDependOnTheFirstOrganisation"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLCarryRefusesOnlyAGenuineTypeConflict"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLRetiredTablesInAForeignKeyCycleAreStillCarried"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLRestoreRefusesALossyColumnType"
+        },
+        {
+          "package": "github.com/gorazana/tenancy/database/storage",
+          "test": "TestPostgreSQLRestoreIsVerifiedWhenTypesCannotBeCompared"
+        }
+      ],
+      "packages": {
+        "github.com/gorazana/tenancy/usecases": {
+          "pass_top_level": 69,
+          "pass_subtests": 78,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/tenancy/database/storage": {
+          "pass_top_level": 109,
+          "skip_top_level": 15,
+          "pass_subtests": 29,
+          "pass_packages": 1
+        }
+      }
+    },
+    {
+      "name": "native-final",
+      "scope": "complete ordinary suite at unchanged5277c34",
+      "exit_code": 0,
+      "raw_sha256": "0b2be65cd5a3d2a7f963606b7bfdb40068c9defb1de23cb337c1d9d833d97c1a",
+      "raw_bytes": 111645,
+      "counts": {
+        "pass_top_level": 68,
+        "pass_packages": 6,
+        "skip_packages": 1,
+        "pass_subtests": 55
+      },
+      "failures": [],
+      "skipped_tests": [],
+      "packages": {
+        "github.com/gorazana/native": {
+          "pass_top_level": 19,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/native/cmd/native-package": {
+          "skip_packages": 1
+        },
+        "github.com/gorazana/native/cmd/pack-assets": {
+          "pass_top_level": 2,
+          "pass_subtests": 9,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/native/internal/lifecycle": {
+          "pass_top_level": 3,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/native/internal/packaging": {
+          "pass_top_level": 23,
+          "pass_subtests": 5,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/native/syncproof": {
+          "pass_top_level": 20,
+          "pass_subtests": 35,
+          "pass_packages": 1
+        },
+        "github.com/gorazana/native/syncproof/cmd/syncproof": {
+          "pass_subtests": 6,
+          "pass_top_level": 1,
+          "pass_packages": 1
+        }
+      }
+    }
+  ]
+}

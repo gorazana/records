@@ -1,0 +1,38 @@
+{
+  "status": "BLOCKED",
+  "reason": "Execution environment denied creating the private Unix-domain socket (Operation not permitted); server shut down before tests could run. No alternative route or security configuration was used.",
+  "engine": "PostgreSQL 17.12 (Debian 17.12-0+deb13u1)",
+  "executed_tests": 0,
+  "planned_previously_skipped_tests": 15,
+  "cleanup": {
+    "server_started": false,
+    "server_log_confirms_shutdown": true,
+    "postmaster_pid_absent": true,
+    "new_disposable_data_and_socket_directories_removed": true,
+    "system_package_state_changed": false,
+    "external_or_user_database_used": false
+  },
+  "packages": {
+    "libpq5": {
+      "Version": "17.12-0+deb13u1",
+      "Filename": "pool/main/p/postgresql-17/libpq5_17.12-0+deb13u1_amd64.deb",
+      "SHA256": "b93ae6e06672919c28eb018e7e13af34f1a94fc357f21e28488d339faf53ec98"
+    },
+    "postgresql-17": {
+      "Version": "17.12-0+deb13u1",
+      "Filename": "pool/main/p/postgresql-17/postgresql-17_17.12-0+deb13u1_amd64.deb",
+      "SHA256": "72443dcedfa0bdfa79dafdf414c18498b89929eeee1555e987c87154f3082fea"
+    },
+    "postgresql-client-17": {
+      "Version": "17.12-0+deb13u1",
+      "Filename": "pool/main/p/postgresql-17/postgresql-client-17_17.12-0+deb13u1_amd64.deb",
+      "SHA256": "53466b127f3f6e95c7a30352db7fcdd7b83d2143a03efbdcd005032b5047aa83"
+    }
+  },
+  "evidence_hashes": {
+    "initdb.log": "0f684e6709e743ec8d87955188eda59e33cb4f9b5855a8ea02636864badc4663",
+    "start.log": "072bdd374cf4acca521b5f507cda71baccaba16e1ebc37c9bcecf8f3f5f1fd02",
+    "server.log": "b433c1507ab266502bf93fa5354c41b693d7362649c9934e97b404b4aaed1207",
+    "commands.json": "306f1e68035bf96205862f1f3d030f9605ba15b9c74e150cffee72177406b0f5"
+  }
+}
