@@ -1,0 +1,36 @@
+{
+  "source": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+  "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+  "version": "v0.8.2",
+  "argv": [
+    "staticcheck",
+    "./..."
+  ],
+  "status": "COMPLETE_FAIL",
+  "exit_code": 1,
+  "findings": [
+    {
+      "path": "testbench/selected_checkout.go",
+      "line": 60,
+      "column": 14,
+      "message": "error strings should not be capitalized",
+      "check": "ST1005"
+    },
+    {
+      "path": "testbench/source_selection.go",
+      "line": 38,
+      "column": 21,
+      "message": "error strings should not be capitalized",
+      "check": "ST1005"
+    },
+    {
+      "path": "testbench/source_selection.go",
+      "line": 53,
+      "column": 21,
+      "message": "error strings should not be capitalized",
+      "check": "ST1005"
+    }
+  ],
+  "source_unchanged": true,
+  "scope": "Complete unchanged default checks; no exclusions or ignores."
+}

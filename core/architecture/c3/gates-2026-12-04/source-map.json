@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-04",
+  "previous_records_checkpoint": {
+    "local": "c247e9490bb591473bc80d75e4c6ae9894b44891",
+    "published": "d0ef273e1b2d15e0576123641b0c154ae2143ce5",
+    "tree": "44c15fbf0b3833fef9b2684e14945f09dd14e38b",
+    "unchanged_directory": "../continuation-2026-12-04"
+  },
+  "completed_local_gates": {
+    "local": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "published": "e510e0d7538d426b631c569490ce3f28c93c0ce6",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+    "core_pr": 161,
+    "receipt": "gates-3662d70/receipt.json"
+  },
+  "completed_correction_gates": {
+    "local": "241c1f34df324048ec7111342c13d91d1532831d",
+    "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+    "receipt": "gates-241c1f3/receipt.json",
+    "result": "Exact staticcheck PASS; complete non-race architecture FAIL only on the unchanged 53 enforced A records, F-2 removed.",
+    "published": "354fd52fb0009d61713da25ec8634e0fa54afbb6",
+    "core_pr": 163,
+    "publication_receipt": "publication/gate-corrections.json"
+  },
+  "hosted_cli": {
+    "published_head": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+    "local_equivalent": "13b28a5b61a332652736faaf63c460015fff2f03",
+    "pr_merge_checkout": "4d07807c2bb286d7944317867354bc2d46befb9b",
+    "identical_tree": "fb539154edf8440affca7214fceddb833c7583f1",
+    "runs": [
+      47325714849,
+      47325707781,
+      47325698682
+    ],
+    "scope": "CLI workflows only; source head, merge checkout and equal tree are distinct identities."
+  },
+  "hosted_core": {
+    "head": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+    "runs": [
+      47325714854,
+      47325706128
+    ],
+    "merge_checkouts": [
+      "4d07807c2bb286d7944317867354bc2d46befb9b",
+      "f4af7973d0257a0b64a354f9f6172e4108fde0a5"
+    ],
+    "identical_tree": "fb539154edf8440affca7214fceddb833c7583f1",
+    "scope": "All 16 failed-job logs plus API conclusions for successful/skipped jobs; those latter logs were not fetched in this bundle."
+  },
+  "hosted_vulnerability": {
+    "head": "e510e0d7538d426b631c569490ce3f28c93c0ce6",
+    "local_equivalent": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+    "runs": [
+      47328232560,
+      47328224846
+    ],
+    "jobs": [
+      145024851694,
+      145024825360
+    ],
+    "checkouts": [
+      "5b31553a1ffbf4496038aae0e6270c033726c8ee",
+      "e510e0d7538d426b631c569490ce3f28c93c0ce6"
+    ],
+    "scope": "Complete hosted policy PASS with six existing scopes; raw reports and artifact ZIPs verified. Does not claim the later 241c1f3 scan."
+  },
+  "final_source_vulnerability": {
+    "head": "354fd52fb0009d61713da25ec8634e0fa54afbb6",
+    "local_equivalent": "241c1f34df324048ec7111342c13d91d1532831d",
+    "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+    "runs": [
+      47331086748,
+      47331076153
+    ],
+    "jobs": [
+      145034582063,
+      145034546582
+    ],
+    "checkouts": [
+      "8248a78a8f6ad542230de75fa3a1d9a3c98d3ec7",
+      "39a4b88011a809b7a73e7a3ee876e86d694c4ec3"
+    ],
+    "receipt": "hosted-vulnerability-final/diagnosis.json",
+    "result": "Two complete actual final-tree hosted policy PASS results, six existing scopes; independent original artifacts and exact source verification.",
+    "local_retry": "vulnerability-final-local/summary.json remains FAIL/incomplete after a second local SIGKILL."
+  },
+  "reviewed_corrections": [
+    {
+      "concern": "F-2 file budget",
+      "authored": "59164d371c32c1e03200b94cb9d2f3191458af98",
+      "tree": "82fea9bb802e00b81c6d1aedfd302549178c7023",
+      "scope": "Reviewed exact-body moves; composed 241c1f3 checker emits no F-2 finding"
+    },
+    {
+      "concern": "Three ST1005 literals",
+      "authored": "7909e2f5370c4e848eb35191198f610ba94265b4",
+      "tree": "4c9714128153972002ade2624b73144ca14c561d",
+      "scope": "Reviewed exact literal replacements; complete composed 241c1f3 staticcheck PASS"
+    }
+  ],
+  "final_hosted_go": {
+    "head": "354fd52fb0009d61713da25ec8634e0fa54afbb6",
+    "local_equivalent": "241c1f34df324048ec7111342c13d91d1532831d",
+    "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+    "observed_completed_at_utc": "2026-12-04 12:21:51 UTC",
+    "executions": [
+      {
+        "run": 47331086748,
+        "job": 145034582163,
+        "checkout": "8248a78a8f6ad542230de75fa3a1d9a3c98d3ec7",
+        "counts": {
+          "top_level": {
+            "pass": 2125,
+            "fail": 1,
+            "skip": 9
+          },
+          "subtest": {
+            "pass": 5179,
+            "fail": 0,
+            "skip": 0
+          },
+          "package": {
+            "pass": 81,
+            "fail": 1,
+            "skip": 20
+          }
+        },
+        "result": "FAIL only on TestCore; exact unchanged 53 enforced A records."
+      },
+      {
+        "run": 47331076153,
+        "job": 145034546457,
+        "checkout": "39a4b88011a809b7a73e7a3ee876e86d694c4ec3",
+        "counts": {
+          "top_level": {
+            "pass": 2125,
+            "fail": 1,
+            "skip": 9
+          },
+          "subtest": {
+            "pass": 5179,
+            "fail": 0,
+            "skip": 0
+          },
+          "package": {
+            "pass": 81,
+            "fail": 1,
+            "skip": 20
+          }
+        },
+        "result": "FAIL only on TestCore; exact unchanged 53 enforced A records."
+      }
+    ],
+    "receipt": "hosted-go-final/diagnosis.json",
+    "scope": "Two distinct complete hosted race executions; original ZIPs and source archives retained. Every archived source tree matches all 2,110 tracked blobs and modes. Counts are per run; skipped controls and downstream vet remain unaccepted."
+  },
+  "candidate_module": {
+    "module": "github.com/gorazana/core",
+    "version": "v0.7.3-0.20261204120541-354fd52fb000",
+    "origin_hash": "354fd52fb0009d61713da25ec8634e0fa54afbb6",
+    "go_version": "1.26.11",
+    "receipt": "candidate-module/receipt.json",
+    "scope": "Read-only public module resolution for the exact prerelease candidate. Distinct from declared CoreVersion 0.8.0 and a future release tag; no companion source or pin was changed."
+  }
+}

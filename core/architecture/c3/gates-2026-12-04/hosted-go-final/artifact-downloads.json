@@ -1,0 +1,46 @@
+[
+  {
+    "run_id": 47331086748,
+    "artifact_id": 15840995502,
+    "zip_file": "artifact-15840995502.zip",
+    "zip_bytes": 3952221,
+    "zip_sha256": "6aef4615b08591291ede35fc967b53dbf71e6f067561b98a1b91227c74b0db38",
+    "github_artifact_digest_match": true,
+    "extracted": [
+      {
+        "original_name": "candidate-source.tar.gz",
+        "file": "47331086748-candidate-source.tar.gz",
+        "bytes": 3464815,
+        "sha256": "8af8eb897bdd67361b51550846674d41199eccb6c1eaadabad310880bdbda097"
+      },
+      {
+        "original_name": "go-tests.jsonl",
+        "file": "47331086748-go-tests.jsonl",
+        "bytes": 6867745,
+        "sha256": "28bdf965fdd47892fe90477302f18088b38a6f943b83f8ebb66f4d17db145b04"
+      }
+    ]
+  },
+  {
+    "run_id": 47331076153,
+    "artifact_id": 15840676241,
+    "zip_file": "artifact-15840676241.zip",
+    "zip_bytes": 3951290,
+    "zip_sha256": "412b24751a32e0578a085cc4c643816f3035ed1c55a340753604b5400fb7f2cc",
+    "github_artifact_digest_match": true,
+    "extracted": [
+      {
+        "original_name": "candidate-source.tar.gz",
+        "file": "47331076153-candidate-source.tar.gz",
+        "bytes": 3464814,
+        "sha256": "aac1e24d43dcd701b5517f3fa29fc0d61d994fcb3bd04c03da226d20b62fcaa5"
+      },
+      {
+        "original_name": "go-tests.jsonl",
+        "file": "47331076153-go-tests.jsonl",
+        "bytes": 6874755,
+        "sha256": "20ea011dae6fed2fbc46fcb38b763f10bfdc3b85297c42ebaaa0199fee929d63"
+      }
+    ]
+  }
+]

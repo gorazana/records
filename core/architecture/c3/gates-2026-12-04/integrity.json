@@ -1,0 +1,232 @@
+{
+  "status": "PASS",
+  "scope": "Artifact and metadata integrity only; no Go, build, scanner, product tests or remote writes were executed by this verification.",
+  "artifact_index_entries": 235,
+  "original_files_byte_matched": 234,
+  "historical_snapshots_retained_after_source_path_update": [
+    {
+      "artifact": "publication/pr109-after-pr163.md",
+      "captured_sha256": "3bd9424dc193ce070eea41e613c87738be8045ae75ba335d77c5e420e60141ab",
+      "later_artifact": "publication/pr109-final-status.md",
+      "scope": "The parent intentionally refreshed the mutable publication source after this earlier capture. Its previously verified bytes are preserved unchanged; the later capture records the final update separately."
+    }
+  ],
+  "raw_input_bytes": 39353335,
+  "stored_input_bytes": 18968911,
+  "deterministic_gzip_files": 82,
+  "input_manifest_verifications": [
+    {
+      "path": "hosted-cli/files.sha256.json",
+      "files": 19
+    },
+    {
+      "path": "hosted-core/files.sha256.json",
+      "files": 27
+    },
+    {
+      "path": "hosted-go-final/files.sha256.json",
+      "files": 34
+    },
+    {
+      "path": "hosted-vulnerability/files.sha256.json",
+      "files": 28
+    },
+    {
+      "path": "hosted-vulnerability-final/files.sha256.json",
+      "files": 27
+    }
+  ],
+  "parsed_single_json_files": 107,
+  "parsed_scanner_streams": [
+    {
+      "artifact": "gates-3662d70/govulncheck.json.gz",
+      "messages": {
+        "config": 1,
+        "SBOM": 1,
+        "progress": 2,
+        "osv": 276,
+        "finding": 19
+      },
+      "bytes": 927772
+    },
+    {
+      "artifact": "hosted-vulnerability-final/govulncheck-47331076153.json.gz",
+      "messages": {
+        "config": 1,
+        "SBOM": 1,
+        "progress": 2,
+        "osv": 276,
+        "finding": 51
+      },
+      "bytes": 995477
+    },
+    {
+      "artifact": "hosted-vulnerability-final/govulncheck-47331086748.json.gz",
+      "messages": {
+        "config": 1,
+        "SBOM": 1,
+        "progress": 2,
+        "osv": 276,
+        "finding": 51
+      },
+      "bytes": 995477
+    },
+    {
+      "artifact": "hosted-vulnerability/govulncheck-47328224846.json.gz",
+      "messages": {
+        "config": 1,
+        "SBOM": 1,
+        "progress": 2,
+        "osv": 276,
+        "finding": 51
+      },
+      "bytes": 995477
+    },
+    {
+      "artifact": "hosted-vulnerability/govulncheck-47328232560.json.gz",
+      "messages": {
+        "config": 1,
+        "SBOM": 1,
+        "progress": 2,
+        "osv": 276,
+        "finding": 51
+      },
+      "bytes": 995477
+    },
+    {
+      "artifact": "vulnerability-final-local/govulncheck.json.gz",
+      "messages": {
+        "config": 1,
+        "SBOM": 1,
+        "progress": 2,
+        "osv": 276,
+        "finding": 19
+      },
+      "bytes": 927772
+    }
+  ],
+  "scanner_scope_limit": "Parsing a partial stream does not establish completed analysis. Only separately verified successful hosted executions establish policy acceptance.",
+  "zip_report_byte_matches": [
+    {
+      "zip": "hosted-vulnerability/artifact-15838121653.zip",
+      "report": "hosted-vulnerability/govulncheck-47328232560.json.gz",
+      "report_bytes": 995477,
+      "report_sha256": "d15e6752a88d5df66d15f11fcf1cbe043b1f0ece5c6c9560cafedcc984f29797"
+    },
+    {
+      "zip": "hosted-vulnerability/artifact-15838940585.zip",
+      "report": "hosted-vulnerability/govulncheck-47328224846.json.gz",
+      "report_bytes": 995477,
+      "report_sha256": "c29c014bdb2d12d7d3d80f0a8953ffc0451b92a7f7b6cb82800d0439a6067a07"
+    },
+    {
+      "zip": "hosted-vulnerability-final/artifact-15838809118.zip",
+      "report": "hosted-vulnerability-final/govulncheck-47331086748.json.gz",
+      "report_bytes": 995477,
+      "report_sha256": "c4587584d12de92212130a3180d07d039c8643b75628317ab091d384669b5183"
+    },
+    {
+      "zip": "hosted-vulnerability-final/artifact-15839204098.zip",
+      "report": "hosted-vulnerability-final/govulncheck-47331076153.json.gz",
+      "report_bytes": 995477,
+      "report_sha256": "ce37d6f87aaae1739d22e1ce69b9ccda1e6a0c2fc14ffd8f17920544448f8345"
+    }
+  ],
+  "final_hosted_go_zip_members_byte_matched": [
+    {
+      "zip": "hosted-go-final/artifact-15840676241.zip",
+      "member": "candidate-source.tar.gz",
+      "archived_file": "hosted-go-final/47331076153-candidate-source.tar.gz",
+      "sha256": "aac1e24d43dcd701b5517f3fa29fc0d61d994fcb3bd04c03da226d20b62fcaa5"
+    },
+    {
+      "zip": "hosted-go-final/artifact-15840676241.zip",
+      "member": "go-tests.jsonl",
+      "archived_file": "hosted-go-final/47331076153-go-tests.jsonl.gz",
+      "sha256": "20ea011dae6fed2fbc46fcb38b763f10bfdc3b85297c42ebaaa0199fee929d63"
+    },
+    {
+      "zip": "hosted-go-final/artifact-15840995502.zip",
+      "member": "candidate-source.tar.gz",
+      "archived_file": "hosted-go-final/47331086748-candidate-source.tar.gz",
+      "sha256": "8af8eb897bdd67361b51550846674d41199eccb6c1eaadabad310880bdbda097"
+    },
+    {
+      "zip": "hosted-go-final/artifact-15840995502.zip",
+      "member": "go-tests.jsonl",
+      "archived_file": "hosted-go-final/47331086748-go-tests.jsonl.gz",
+      "sha256": "28bdf965fdd47892fe90477302f18088b38a6f943b83f8ebb66f4d17db145b04"
+    }
+  ],
+  "final_hosted_go_per_run_recounts": [
+    {
+      "artifact": "hosted-go-final/47331076153-go-tests.jsonl.gz",
+      "counts": {
+        "package_skip": 20,
+        "top_pass": 2125,
+        "sub_pass": 5179,
+        "package_pass": 81,
+        "top_skip": 9,
+        "top_fail": 1,
+        "package_fail": 1
+      },
+      "only_failed_test": "TestCore",
+      "duplicate_terminal_keys": 0
+    },
+    {
+      "artifact": "hosted-go-final/47331086748-go-tests.jsonl.gz",
+      "counts": {
+        "package_skip": 20,
+        "top_pass": 2125,
+        "sub_pass": 5179,
+        "package_pass": 81,
+        "top_skip": 9,
+        "top_fail": 1,
+        "package_fail": 1
+      },
+      "only_failed_test": "TestCore",
+      "duplicate_terminal_keys": 0
+    }
+  ],
+  "local_source_tree_checks": [
+    {
+      "commit": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+      "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae"
+    },
+    {
+      "commit": "241c1f34df324048ec7111342c13d91d1532831d",
+      "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272"
+    },
+    {
+      "commit": "59164d371c32c1e03200b94cb9d2f3191458af98",
+      "tree": "82fea9bb802e00b81c6d1aedfd302549178c7023"
+    },
+    {
+      "commit": "7909e2f5370c4e848eb35191198f610ba94265b4",
+      "tree": "4c9714128153972002ade2624b73144ca14c561d"
+    }
+  ],
+  "final_hosted_source_files_match_local_commit": 7,
+  "architecture_verbose_recounts": [
+    {
+      "source": "3662d70",
+      "counts": {
+        "top_pass": 195,
+        "sub_pass": 764,
+        "top_fail": 1
+      }
+    },
+    {
+      "source": "241c1f3",
+      "counts": {
+        "top_pass": 195,
+        "sub_pass": 764,
+        "top_fail": 1
+      }
+    }
+  ],
+  "correction_exact_53_record_comparison": "PASS",
+  "current_narrative_local_links": 210,
+  "prior_checkpoint_directory_unchanged_from": "c247e9490bb591473bc80d75e4c6ae9894b44891",
+  "checksum_scope": "checksums.sha256 covers every packet file except itself; raw copied inputs remain byte-preserved."
+}

@@ -1,0 +1,138 @@
+{
+  "47331076153-TestCore.output.txt": {
+    "bytes": 10773,
+    "sha256": "a1a061b863202db10cc211d114bcd60b76865f9bcd47eefbec02896e359f761b"
+  },
+  "47331076153-architecture.findings.txt": {
+    "bytes": 5953,
+    "sha256": "c9c21182fc89bb943b0376ddbba645db6b55532fe779c42f9301b98633f8f080"
+  },
+  "47331076153-candidate-source.tar.gz": {
+    "bytes": 3464814,
+    "sha256": "aac1e24d43dcd701b5517f3fa29fc0d61d994fcb3bd04c03da226d20b62fcaa5"
+  },
+  "47331076153-go-tests.jsonl": {
+    "bytes": 6874755,
+    "sha256": "20ea011dae6fed2fbc46fcb38b763f10bfdc3b85297c42ebaaa0199fee929d63"
+  },
+  "47331086748-TestCore.output.txt": {
+    "bytes": 10774,
+    "sha256": "3cdbf75d26b3d2bfca4672edca518210b630c5a737bb6127d14b87731fdf2de5"
+  },
+  "47331086748-architecture.findings.txt": {
+    "bytes": 5953,
+    "sha256": "c9c21182fc89bb943b0376ddbba645db6b55532fe779c42f9301b98633f8f080"
+  },
+  "47331086748-candidate-source.tar.gz": {
+    "bytes": 3464815,
+    "sha256": "8af8eb897bdd67361b51550846674d41199eccb6c1eaadabad310880bdbda097"
+  },
+  "47331086748-go-tests.jsonl": {
+    "bytes": 6867745,
+    "sha256": "28bdf965fdd47892fe90477302f18088b38a6f943b83f8ebb66f4d17db145b04"
+  },
+  "README.md": {
+    "bytes": 6989,
+    "sha256": "4aaed1602056b7f934596bb4010027f7f4cfaf84f5339d76f8537cd6a9d60ed8"
+  },
+  "analyze.py": {
+    "bytes": 11504,
+    "sha256": "19132ae76c041b958b59e6cf1d48f16751a94bb38482364b6a24f00d82b4ac3d"
+  },
+  "artifact-15840676241.zip": {
+    "bytes": 3951290,
+    "sha256": "412b24751a32e0578a085cc4c643816f3035ed1c55a340753604b5400fb7f2cc"
+  },
+  "artifact-15840995502.zip": {
+    "bytes": 3952221,
+    "sha256": "6aef4615b08591291ede35fc967b53dbf71e6f067561b98a1b91227c74b0db38"
+  },
+  "artifact-downloads.json": {
+    "bytes": 1487,
+    "sha256": "1e0345a50e80ef99cf1c2a7af70424006d068f7c77ef240ac1cc71032ad0bb46"
+  },
+  "artifacts-47331076153.json": {
+    "bytes": 2485,
+    "sha256": "8c54d40edd10eacbfcb57547754e6c2c94376151819d4f56e486cd167709263c"
+  },
+  "artifacts-47331086748.json": {
+    "bytes": 2434,
+    "sha256": "8f62901195bb92ff7a3242c0a342061679f20032e88e86ed62600270396515e2"
+  },
+  "commit-354fd52.json": {
+    "bytes": 1105,
+    "sha256": "6cf77852f98b29514793bc9ee8f70932faf7e8561b3097bb14987e352bff8eed"
+  },
+  "commit-39a4b88.json": {
+    "bytes": 2571,
+    "sha256": "b8378f8b81ed53d8e0f4ea413bd177d39c2e58e546f46fb947f763ff72a66af5"
+  },
+  "commit-8248a78.json": {
+    "bytes": 2571,
+    "sha256": "a0e116df89b1d6c5a56071f2f7201434cdbd72ce7c7f411c507d9c0f73ff3540"
+  },
+  "diagnosis.json": {
+    "bytes": 36455,
+    "sha256": "bd4cb2c440edaf0eddc10d2d5032119f1163ba49440d4f8bdbb3fbfc1f9a8430"
+  },
+  "job-145034546457.log": {
+    "bytes": 75410,
+    "sha256": "c27fc373cbc42ddf3ca224134936d3b8462c9402fe64734e435becb4e849f735"
+  },
+  "job-145034582163.log": {
+    "bytes": 73985,
+    "sha256": "ec6750ef1b25d1d9f8657c2b05512dd8d42b2199587fb5d103d659d1f7f411cc"
+  },
+  "jobs-47331076153-121701.json": {
+    "bytes": 26005,
+    "sha256": "87306eb84ef660fa27260f9d665b5053312f3600e0602fbb5f25f81432cdc571"
+  },
+  "jobs-47331076153-completed.json": {
+    "bytes": 26399,
+    "sha256": "ff0b1b7e82e7253bf3b8b7c73c070b4544e8cf6457925c2cfa4e7497438b1ae4"
+  },
+  "jobs-47331086748-121701.json": {
+    "bytes": 26005,
+    "sha256": "5ab8488ec798a995325b77308ce513cd250bb8cadf78c770b058dcec22b2a2e6"
+  },
+  "jobs-47331086748-completed.json": {
+    "bytes": 26399,
+    "sha256": "120222e010c39285e25d74e21547f8e299c3b394aeb0f24e1b0999845358bcd2"
+  },
+  "reference-architecture.findings.txt": {
+    "bytes": 5953,
+    "sha256": "c9c21182fc89bb943b0376ddbba645db6b55532fe779c42f9301b98633f8f080"
+  },
+  "review.json": {
+    "bytes": 830,
+    "sha256": "f7536f71b74483968f49028417a7d72e06ccfe6d52d97ed4f1e450b88e019721"
+  },
+  "run-47331076153-121701.json": {
+    "bytes": 11686,
+    "sha256": "8401fefc54cf1f13ec0c32b8ba4feabd26e40c43fa54a8ea5ff1e7d8a77b74ab"
+  },
+  "run-47331076153-completed.json": {
+    "bytes": 11689,
+    "sha256": "167ca79d978e34b23b3ec016015f2425012e4e6e6bca0260db75d72f5753b772"
+  },
+  "run-47331086748-121701.json": {
+    "bytes": 12107,
+    "sha256": "14e828c4a0a2e5154af17855d14ada674cb84ad3af40d1159b40c02c524bf483"
+  },
+  "run-47331086748-completed.json": {
+    "bytes": 12110,
+    "sha256": "90a8a3cc18f9c17c741d61cf1a9e18bb50057af28432ef7d2308a7089b9cc61c"
+  },
+  "source/.github/scripts/verify-go.py": {
+    "bytes": 1526,
+    "sha256": "8bc520114925300715c416b979e5a9f8e70944a3c257a310037a8cf234811581"
+  },
+  "source/.github/workflows/ci.yml": {
+    "bytes": 13882,
+    "sha256": "e1c70ed4235fd4edbd53a5aed6c5f006d926e429cd74e47e03ed44d661c3a930"
+  },
+  "status-121701.json": {
+    "bytes": 774,
+    "sha256": "ce4a1defb5e0a88dd97072b359aa5a0823947230ee64fdc74df921e7f1344360"
+  }
+}

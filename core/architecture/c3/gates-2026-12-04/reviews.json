@@ -1,0 +1,59 @@
+{
+  "kind": "Independent source and evidence reviews; reviews do not claim new Go or product-test execution",
+  "reviewer": "/root/c3_release_audit",
+  "reviews": [
+    {
+      "source": "59164d371c32c1e03200b94cb9d2f3191458af98",
+      "result": "PASS",
+      "scope": "Exactly four changed paths; destination prefixes and moved 3716/1072-byte bodies independently replayed; imports already present; 15 non-test files, maximum 590 lines; no other bytes/tests/baselines/policy/API changed."
+    },
+    {
+      "source": "7909e2f5370c4e848eb35191198f610ba94265b4",
+      "result": "PASS",
+      "scope": "Full changed-path list exactly two; exact 1 + 2 literal-prefix substitutions independently replayed; other bytes and tests unchanged; no suppressions or logic changes."
+    }
+  ],
+  "hosted_input_integrity": {
+    "cli": "All 19 manifest-listed files match size and SHA256.",
+    "core": "All 27 manifest-listed files match size and SHA256.",
+    "earlier_vulnerability": "All 28 manifest-listed files match size and SHA256, including original ZIPs and raw reports.",
+    "final_vulnerability": "All 27 manifest-listed files match size and SHA256, including final-tree original ZIPs and reports.",
+    "final_go": "All 34 manifest-listed input files match size and SHA256, including both original source/results ZIPs, raw JSONL and source archives."
+  },
+  "evidence_reviews": [
+    {
+      "reviewer": "/root/tooling_drift_audit",
+      "result": "PASS",
+      "scope": "Read-only review of hosted CLI, earlier hosted Core and e510e0d vulnerability provenance and narrative. Checkout/tree identities, artifact evidence and the local incomplete versus hosted complete distinction match the preserved inputs. This review preceded the final-source additions."
+    },
+    {
+      "reviewer": "/root/testbench_recovery",
+      "result": "PASS",
+      "scope": "Read-only review of the 3662d70 and 241c1f3 local receipts and narrative. Independently byte-matched 56 earlier and 10 correction archive files and recounted both architecture logs at 195 top-level and 764 subtest PASS, only TestCore FAIL, no skip. Verified exact 54-to-53 enforced transition and correction-driver scope."
+    },
+    {
+      "reviewer": "/root/testbench_recovery",
+      "result": "PASS",
+      "scope": "Independently verified all 27 final-hosted-vulnerability manifest inputs, seven final-source files, actual checkout/PASS logs, both GitHub ZIP digests and report-entry byte matches. Each complete report has the pinned configuration, 102 roots, 133 modules and 51 finding messages across six unchanged policy scopes expiring 2026-12-17. No overall CI or finding-free conclusion."
+    },
+    {
+      "reviewer": "/root/testbench_recovery",
+      "result": "PASS",
+      "scope": "Independently verified all 34 final hosted-Go inputs, original ZIP digests and extracted member bytes, exact checkout/source tree mappings, and all 2,110 tracked blob contents and executable/symlink modes in each source archive without extraction. Recounted both raw JSONL streams: each 2,125 top-level and 5,179 subtest PASS, nine top-level skips, only TestCore FAIL and exact previous 53 A records. No duplicate terminal keys, build failure, race warning or killed-process output; downstream vet skipped. Per-run counts remain separate; bounded TempDir-name differences disclosed."
+    }
+  ],
+  "final_packet_review": {
+    "reviewer": "/root/testbench_recovery",
+    "result": "PASS",
+    "reviewed_date": "2026-12-04",
+    "reviewed_sha256": {
+      "README.md": "982aaa123da10242202643345015a83b8fb0c31efd82ea00238c8e9e79105a58",
+      "source-map.json": "cb5db3854a441b1ec3bd43eff02fdc2d17c71fa53e0344849ed7be4f63ce7196",
+      "pending.json": "cda0d1fd093308a7a04b256853c7fa1d8f4559643f7310fe6df360ded0e64bba",
+      "artifact-index.json": "501ad0ba55f3be254d8d8e7d35784ae9cd4d201eb8d2f7b04e0ed4b49885869e"
+    },
+    "integrity_scope": "Independently checked all 235 indexed stored/raw hashes, 234 current originals plus exactly the declared preserved old PR109 snapshot, all 82 deterministic gzip files, and all 241 checksum-listed packet files before this attestation. The prior continuation directory remains unchanged.",
+    "semantic_scope": "Verified source mappings, both local SIGKILL attempts versus final hosted policy PASS, final 53-only architecture failure and Staticcheck PASS, earlier-source vet/build/UI limits, separate per-run 2,125 top-level plus 5,179 subtest passes and nine skips, D2/A4/B5/pin/release holds, exact candidate metadata, and separate historical/final communications.",
+    "limits": "Read-only review; no source edits, Go commands, builds, product tests, scanner execution or remote writes. This attestation and checksum refresh do not modify the four reviewed narrative/index files."
+  }
+}

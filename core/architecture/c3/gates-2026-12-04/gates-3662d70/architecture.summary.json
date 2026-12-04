@@ -1,0 +1,31 @@
+{
+  "source": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+  "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+  "status": "COMPLETE_NON_RACE_ARCHITECTURE_FAIL",
+  "exit_code": 1,
+  "timed_out": false,
+  "signal_killed": false,
+  "findings_new_enforced": 54,
+  "new_by_rule": {
+    "A-1": 21,
+    "A-3": 2,
+    "A-5": 26,
+    "A-6": 4,
+    "F-2": 1
+  },
+  "reported_total_findings": 1859,
+  "reported_baseline_records": 3087,
+  "test_result_counts_from_verbose_stream": {
+    "top_pass": 195,
+    "subtest_pass": 764,
+    "top_fail": 1
+  },
+  "known_owner_question_findings": 53,
+  "additional_finding": {
+    "rule": "F-2",
+    "finding": "testing/archtest:0 [package] package directory exceeds the maximum of 15 non-test Go files"
+  },
+  "scope": "Complete unchanged CI non-race architecture command; not a replacement for the killed full-race TestCore result.",
+  "raw_log_sha256": "ebad12bc960c8347f2b61c94754c04413297348b36cbd02493d225e091f2c9b0",
+  "findings_sha256": "45e8969a0f6e2de285f4bb0c7769c709c378d703716649338b63cd4989324f46"
+}

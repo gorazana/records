@@ -1,0 +1,23 @@
+{
+  "reviewer": "/root/testbench_recovery",
+  "scope": "Independent read-only recount of both original final-source go-tests.jsonl files; no analyzer, tests or builds executed.",
+  "status": "PASS",
+  "per_run": {
+    "top_level_pass": 2125,
+    "subtest_pass": 5179,
+    "top_level_skip": 9,
+    "package_pass": 81,
+    "package_skip": 20,
+    "package_fail": 1,
+    "only_named_failure": "TestCore",
+    "architecture_counts": {"A-1": 21, "A-3": 2, "A-5": 26, "A-6": 4},
+    "no_duplicate_terminal_keys": true,
+    "no_build_fail_events": true,
+    "no_race_warning_or_signal_killed_output": true,
+    "hosted_vet": "skipped"
+  },
+  "raw_sha256": {
+    "47331086748": "28bdf965fdd47892fe90477302f18088b38a6f943b83f8ebb66f4d17db145b04",
+    "47331076153": "20ea011dae6fed2fbc46fcb38b763f10bfdc3b85297c42ebaaa0199fee929d63"
+  }
+}

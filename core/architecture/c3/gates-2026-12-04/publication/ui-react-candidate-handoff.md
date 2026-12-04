@@ -1,0 +1,12 @@
+C3 implementation handoff: the current published integration candidate is **Core `354fd52fb0009d61713da25ec8634e0fa54afbb6`**, tree `8232099a25b91ea3c01095d78acfceb3dc77d272`, in [Core #109](https://github.com/gorazana/core/pull/109). Its declared Core source version is 0.8.0; it is an unreleased candidate.
+
+This source already contains the runtime work listed as pending in this PR's current description:
+- [R24 Availability and Permission declarations](https://github.com/gorazana/core/blob/354fd52fb0009d61713da25ec8634e0fa54afbb6/contracts/security/declarations.go).
+- [R21 application-bound generated bootstrap](https://github.com/gorazana/core/blob/354fd52fb0009d61713da25ec8634e0fa54afbb6/stubs/bootstrap/app.go.stub) and [bare configureUI hook](https://github.com/gorazana/core/blob/354fd52fb0009d61713da25ec8634e0fa54afbb6/stubs/bootstrap/ui.go.stub).
+- [Content-only Help transport](https://github.com/gorazana/core/blob/354fd52fb0009d61713da25ec8634e0fa54afbb6/http/help.go) and the corrected Core article client.
+
+Please use this published candidate for the remaining R24 Go-fixture and R27.4 Help-client work. The immediate generated-application failure is concrete: current tygo generation correctly removes the old checklist/guide/progress DTOs and search summary, while the copied Core frontend and kit still consume them. The original local scenario, all nine inspected hosted CLI jobs, and ten hosted package jobs fail at the same 33 TypeScript diagnostics. [The source inventory and handoff](https://github.com/gorazana/core/pull/54#issuecomment-7410224590) identifies those consumers.
+
+A4 owns the content-only Help conversion in Core and ui-react under the already-merged R27.4 contract. Preserve article/search authorization, safe rendering, visibility and request cancellation; retire only the obsolete completion/guide behavior and its corresponding tests. The complete Core UI-contract gate already passes at its recorded source, but full npm/pnpm application, HTTP/browser and paired-provider stages remain unreached because of this frontend failure.
+
+C3's final-source Staticcheck passes. The complete architecture run retains only the exact 53 A-rule findings already with D2. B5's R28 implementation and P-3 records also remain required. Final coordinated pins, cohort acceptance and release follow those source completions; this handoff does not authorize an independent release.

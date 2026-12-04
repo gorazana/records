@@ -1,0 +1,14 @@
+{
+  "overall_acceptance": "NOT_COMPLETE",
+  "completed_bundle": "gates-3662d70/summary.json",
+  "architecture": "Initial 3662d70 complete gate FAIL with 54 findings. Corrected 241c1f3 complete gate FAIL with 53 findings with exact unchanged prior A records and zero new advisory; F-2 removed. Owner decisions remain pending.",
+  "staticcheck": "Initial 3662d70 complete v0.8.2 FAIL with three ST1005 findings. Corrected 241c1f3 complete v0.8.2 PASS, empty stdout/stderr.",
+  "vulnerability": "Complete final-tree 8232099 hosted policy PASS is verified independently in two jobs with full reports and artifact digests, six existing scopes until 2026-12-17. Local 3662d70 and final 241c1f3 executions remain failed/incomplete after distinct SIGKILLs; no cause inferred and no further local retry.",
+  "ui_contract": "Entire unchanged contract script PASS; does not establish full frontend, Help migration, generated application, companion, Windows or packaging acceptance.",
+  "hosted_cli": "Nine failed jobs in three exact-source runs reproduce the known 33 Help TypeScript diagnostics. Later installation/kit/Native stages are not accepted; Core workflows are outside this diagnosis.",
+  "hosted_core": "Separate completed diagnosis: actual 54 new records in four checker reports, three ST1005 diagnostics, known Prune failure and same 33 Help diagnostics in 10 package jobs. Success/skips are job-API evidence only in this older bundle.",
+  "other_lanes": "B5/A4 source, coordinated pins and full application/platform/cohort/release gates remain pending as documented in the prior checkpoint.",
+  "publication": "Prepared for a local Records checkpoint; remote publication belongs to the parent agent. No remote write was performed by the packaging agent.",
+  "final_hosted_go": "Both complete final-tree race suites FAIL only on TestCore and the exact unchanged 53 enforced A records. Each passes 2,125 top-level tests and 5,179 subtests, with nine top-level skips and 20 no-test package skips. No unrelated failure or race warning; downstream vet is skipped. No further hosted status polling is pending for this packet.",
+  "candidate_pin": "Public Go module metadata resolves published 354fd52 to v0.7.3-0.20261204120541-354fd52fb000 with exact Origin.Hash and GoVersion 1.26.11. This is available coordination metadata, not an applied companion pin, release tag or new acceptance result."
+}

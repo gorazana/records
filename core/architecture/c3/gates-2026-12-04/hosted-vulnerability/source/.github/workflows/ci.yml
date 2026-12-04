@@ -1,0 +1,358 @@
+name: core verification
+
+on:
+  push:
+    branches: [main, 'work/core-v020-*', 'a1/ui-phase1']
+    tags: ['**']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      release_minor:
+        description: Create the approved minor tag on main after all verification succeeds
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  go:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GOPRIVATE: github.com/gorazana/*
+      GH_TOKEN: ${{ github.event.repository.private && (secrets.GORAZANA_CI_TOKEN || secrets.GORAZANA_READ_TOKEN) || '' }}
+      GIT_TERMINAL_PROMPT: '0'
+      GOWORK: 'off'
+      GOMAXPROCS: '2'
+      GOFLAGS: '-p=2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Verify architecture base selection
+        run: python3 .github/scripts/test_architecture_base.py
+      - name: Select architecture comparison base
+        run: python3 .github/scripts/architecture-base.py
+      - name: Configure private Go module access
+        if: env.GH_TOKEN != ''
+        run: gh auth setup-git --hostname github.com
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+      - name: Check Go formatting
+        run: |
+          mapfile -d '' -t go_files < <(git ls-files -z -- \
+            ':(glob)internal/apppackages/*.go' \
+            ':(glob)cmd/gorazana/*.go' \
+            ':(glob)http/i18n*.go' \
+            ':(glob)internal/appinit/*.go' \
+            ':(glob)testbench/*.go' \
+            ':(glob)module/catalogue*.go' \
+            console/moduletools/catalogue/manifest.go \
+            console/moduletools/catalogue/export.go \
+            ':(glob)console/moduletools/catalogue/*ui*.go' \
+            console/moduletools/moduleops/add.go \
+            console/moduletools/moduleops/ui_test.go \
+            console/moduletools/scaffold/manifest_generation_test.go)
+          if (( ${#go_files[@]} == 0 )); then
+            printf '%s\n' 'No tracked Go files selected for formatting' >&2
+            exit 1
+          fi
+          unformatted="$(gofmt -l "${go_files[@]}")"
+          if [ -n "$unformatted" ]; then
+            printf '%s\n' "$unformatted"
+            exit 1
+          fi
+      - name: Test the complete Go suite
+        run: python3 .github/scripts/verify-go.py --race
+      - name: Vet the complete Go suite
+        run: go vet ./...
+      - name: Archive the verified source and Go results
+        if: always()
+        run: git archive --format=tar.gz --output=candidate-source.tar.gz HEAD
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: core-source-and-go-results
+          path: |
+            candidate-source.tar.gz
+            go-tests.jsonl
+          retention-days: 7
+
+  architecture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GOPRIVATE: github.com/gorazana/*
+      GH_TOKEN: ${{ github.event.repository.private && (secrets.GORAZANA_CI_TOKEN || secrets.GORAZANA_READ_TOKEN) || '' }}
+      GIT_TERMINAL_PROMPT: '0'
+      GOWORK: 'off'
+      GOTOOLCHAIN: local
+      GOMAXPROCS: '2'
+      GOFLAGS: '-p=2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Select architecture comparison base
+        run: python3 .github/scripts/architecture-base.py
+      - name: Configure private Go module access
+        if: env.GH_TOKEN != ''
+        run: gh auth setup-git --hostname github.com
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+      - name: Run architecture
+        run: |
+          go test -count=1 -v ./testing/archtest/...
+
+  staticcheck:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GOPRIVATE: github.com/gorazana/*
+      GH_TOKEN: ${{ github.event.repository.private && (secrets.GORAZANA_CI_TOKEN || secrets.GORAZANA_READ_TOKEN) || '' }}
+      GIT_TERMINAL_PROMPT: '0'
+      GOWORK: 'off'
+      GOTOOLCHAIN: local
+      GOMAXPROCS: '2'
+      GOFLAGS: '-p=2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Configure private Go module access
+        if: env.GH_TOKEN != ''
+        run: gh auth setup-git --hostname github.com
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+      - name: Run staticcheck
+        run: |
+          go install honnef.co/go/tools/cmd/staticcheck@v0.8.2
+          staticcheck ./...
+
+  govulncheck:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GOPRIVATE: github.com/gorazana/*
+      GH_TOKEN: ${{ github.event.repository.private && (secrets.GORAZANA_CI_TOKEN || secrets.GORAZANA_READ_TOKEN) || '' }}
+      GIT_TERMINAL_PROMPT: '0'
+      GOWORK: 'off'
+      GOTOOLCHAIN: local
+      GOMAXPROCS: '1'
+      GOFLAGS: '-p=1'
+      GOGC: '10'
+      GOMEMLIMIT: '900MiB'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Configure private Go module access
+        if: env.GH_TOKEN != ''
+        run: gh auth setup-git --hostname github.com
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+      - name: Verify vulnerability exception enforcement
+        run: python3 -m unittest discover -s .github/scripts -p test_verify_vulnerabilities.py -v
+      - name: Run govulncheck with exact expiring exceptions
+        run: |
+          go install golang.org/x/vuln/cmd/govulncheck@v1.10.0
+          python3 .github/scripts/verify-vulnerabilities.py
+      - name: Preserve the complete vulnerability report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: core-vulnerability-report
+          path: govulncheck.json
+          retention-days: 7
+
+  packages:
+    name: Linux packages (${{ matrix.proof }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        proof: [lifecycle, generated, defender-signin, fakeauth-tenancy, profiles]
+    env:
+      GOPRIVATE: github.com/gorazana/*
+      GH_TOKEN: ${{ github.event.repository.private && (secrets.GORAZANA_CI_TOKEN || secrets.GORAZANA_READ_TOKEN) || '' }}
+      GIT_TERMINAL_PROMPT: '0'
+      GOWORK: 'off'
+      GOTOOLCHAIN: local
+      GOMAXPROCS: '2'
+      GOFLAGS: '-p=2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Configure private package access
+        if: env.GH_TOKEN != ''
+        run: gh auth setup-git --hostname github.com
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Install type generator
+        run: go install github.com/gzuidhof/tygo@v0.2.21
+      - name: Check out Defender v0.4.0
+        if: matrix.proof == 'generated' || matrix.proof == 'defender-signin'
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: gorazana/defender
+          ref: ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b
+          token: ${{ env.GH_TOKEN || github.token }}
+          path: .proof-sources/defender
+          persist-credentials: false
+      - name: Check out Tenancy v0.4.0
+        if: matrix.proof == 'generated' || matrix.proof == 'fakeauth-tenancy'
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: gorazana/tenancy
+          ref: 80d81317f5c257f2a6ebcd0ffc72369efeb0ed32
+          token: ${{ env.GH_TOKEN || github.token }}
+          path: .proof-sources/tenancy
+          persist-credentials: false
+      - name: Verify independent package composition
+        if: matrix.proof == 'generated' || matrix.proof == 'defender-signin' || matrix.proof == 'fakeauth-tenancy'
+        env:
+          PROOF: ${{ matrix.proof }}
+        run: |
+          python3 .github/scripts/verify-independent-packages.py "$PROOF" --core "$GITHUB_WORKSPACE" \
+            --defender "$GITHUB_WORKSPACE/.proof-sources/defender" --tenancy "$GITHUB_WORKSPACE/.proof-sources/tenancy"
+      - name: Verify exact profile pins with published companions
+        if: matrix.proof == 'profiles'
+        run: bash .github/scripts/verify-profiles.sh "$GITHUB_WORKSPACE"
+      - name: Verify real app package lifecycle
+        if: matrix.proof == 'lifecycle'
+        id: verify
+        run: bash .github/scripts/verify-real-packages.sh "$GITHUB_WORKSPACE"
+      - name: Preserve package verification logs
+        if: always() && steps.verify.outputs.verification_logs != ''
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: real-package-verification-logs
+          path: ${{ steps.verify.outputs.verification_logs }}
+          retention-days: 7
+
+  windows:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/')
+    runs-on: windows-latest
+    timeout-minutes: 90
+    env:
+      GOPRIVATE: github.com/gorazana/*
+      GH_TOKEN: ${{ github.event.repository.private && (secrets.GORAZANA_CI_TOKEN || secrets.GORAZANA_READ_TOKEN) || '' }}
+      GIT_TERMINAL_PROMPT: '0'
+      GOWORK: 'off'
+      GOTOOLCHAIN: local
+      GOMAXPROCS: '2'
+      GOFLAGS: '-p=2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Select architecture comparison base
+        run: python .github/scripts/architecture-base.py
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Configure private Go module access
+        if: env.GH_TOKEN != ''
+        shell: pwsh
+        run: gh auth setup-git --hostname github.com
+      - run: go install github.com/gzuidhof/tygo@v0.2.21
+      - name: Test the complete Go suite
+        run: python .github/scripts/verify-go.py
+      - name: Preserve Windows Go results
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: windows-core-go-results
+          path: go-tests.jsonl
+          retention-days: 7
+      - name: Vet the complete Go suite
+        run: go vet ./...
+      - name: Verify Windows app and standalone packages
+        shell: pwsh
+        run: ./.github/scripts/verify-windows.ps1 -Core $env:GITHUB_WORKSPACE
+
+  ui_contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.event.repository.private && (secrets.GORAZANA_CI_TOKEN || secrets.GORAZANA_READ_TOKEN) || '' }}
+      GOTOOLCHAIN: local
+      GOWORK: 'off'
+      GOMAXPROCS: '2'
+      GOFLAGS: '-p=2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: ui/verification/package-lock.json
+      - name: Install pinned contract verification tools
+        run: npm ci --prefix ui/verification --ignore-scripts
+      - name: Verify concrete UI contracts and response adoption
+        run: bash .github/scripts/verify-ui-contract.sh
+
+  # The same-commit reusable workflow includes both Windows package managers and
+  # the real Native acceptance job. Push/PR runs retain their separate Linux jobs.
+  cli_acceptance:
+    if: github.event_name == 'workflow_dispatch'
+    uses: ./.github/workflows/cli.yml
+    with:
+      native: true
+    secrets: inherit
+
+  # Minor releases require manual opt-in and an actual [release:next-minor] main commit.
+  # Every verification job, including the Windows CLI acceptance, must pass.
+  tag_minor_release:
+    needs: [go, architecture, staticcheck, govulncheck, packages, windows, ui_contract, cli_acceptance]
+    if: >-
+      always() && !cancelled() &&
+      github.event_name == 'workflow_dispatch' && inputs.release_minor &&
+      github.repository == 'gorazana/core' &&
+      github.ref == 'refs/heads/main' &&
+      needs.go.result == 'success' && needs.architecture.result == 'success' &&
+      needs.staticcheck.result == 'success' && needs.govulncheck.result == 'success' &&
+      needs.packages.result == 'success' &&
+      needs.windows.result == 'success' &&
+      needs.ui_contract.result == 'success' && needs.cli_acceptance.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: core-minor-release
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify release guard
+        run: python3 -m unittest discover -s .github/scripts -p 'test_tag_core_release.py' -v
+      - name: Create the next immutable minor tag for the verified main commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/tag-core-release.py

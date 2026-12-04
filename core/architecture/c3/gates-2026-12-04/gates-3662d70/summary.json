@@ -1,0 +1,111 @@
+{
+  "source": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+  "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+  "overall": "FAIL",
+  "source_tracked_unchanged": true,
+  "completed_gates": {
+    "architecture": {
+      "status": "FAIL",
+      "exit_code": 1,
+      "duration_seconds": 144.96586347300035,
+      "timed_out": false
+    },
+    "vet": {
+      "status": "PASS",
+      "exit_code": 0,
+      "duration_seconds": 9.306155439000577,
+      "timed_out": false
+    },
+    "build": {
+      "status": "PASS",
+      "exit_code": 0,
+      "duration_seconds": 5.228190375999475,
+      "timed_out": false
+    },
+    "staticcheck": {
+      "status": "FAIL",
+      "exit_code": 1,
+      "duration_seconds": 63.693276410998806,
+      "timed_out": false
+    },
+    "govulncheck": {
+      "status": "FAIL",
+      "exit_code": 1,
+      "duration_seconds": 59.42125471299914,
+      "timed_out": false
+    },
+    "ui_contract": {
+      "status": "PASS",
+      "exit_code": 0,
+      "duration_seconds": 12.54227777900087,
+      "timed_out": false
+    }
+  },
+  "prune_regression_reused": {
+    "status": "PASS",
+    "top": 1,
+    "sub": 3,
+    "receipt": {
+      "path": "/workspace/scratch/1df10443455f/verification/prune-planning-message-3662d70/race.receipt.json",
+      "bytes": 2167,
+      "sha256": "d6c39945f19cdcb09ed531569fc49adf4b8ede1eb5993c87cb3c21bae57e6995"
+    }
+  },
+  "python_policy_reused": {
+    "status": "PASS",
+    "tests": 90,
+    "receipt": {
+      "path": "/workspace/scratch/1df10443455f/verification/python-policy-13b28a5/receipt.json",
+      "bytes": 1255,
+      "sha256": "4a77abcf6d205abbfc87cea61b0a51832f74b60f3c8ee19ad5acad737e0aad42"
+    }
+  },
+  "architecture": {
+    "new_enforced": 54,
+    "known_owner_question": 53,
+    "additional": "F-2 testing/archtest exceeds 15 non-test Go files"
+  },
+  "staticcheck": {
+    "version": "v0.8.2",
+    "findings": 3,
+    "check": "ST1005"
+  },
+  "vulnerability": {
+    "version": "v1.10.0",
+    "wrapper_exit": 1,
+    "scanner_exit": -9,
+    "scanner_signal": "SIGKILL",
+    "harness_timeout": false,
+    "acceptance": "NOT_COMPLETE",
+    "causal_resource_explanation": "Not established by this receipt; no timeout or policy rejection inferred.",
+    "official_database": "https://vuln.go.dev",
+    "configuration": {
+      "config": {
+        "protocol_version": "v1.0.0",
+        "scanner_name": "govulncheck",
+        "scanner_version": "v1.10.0",
+        "db": "https://vuln.go.dev",
+        "db_last_modified": "2026-11-24T15:56:00Z",
+        "go_version": "go1.26.11",
+        "scan_level": "symbol",
+        "scan_mode": "source"
+      }
+    },
+    "raw_report": {
+      "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/govulncheck.json",
+      "bytes": 927772,
+      "sha256": "35bdfddb5a8acc7a963508d3266159b6d971ac45b1dfa56833a8cb8f5db76047"
+    }
+  },
+  "ui_contract": {
+    "status": "PASS",
+    "vitest_tests": 103,
+    "vitest_files": 3,
+    "concrete_roundtrip_fixtures": 5,
+    "generation_pages": 5,
+    "generation_selected_types": 10,
+    "scope": "Entire unchanged verify-ui-contract.sh; not full frontend or generated application/browser acceptance."
+  },
+  "go_slot": "RELEASED; all harness groups closed",
+  "limits": "Complete non-race architecture does not replace the killed full-race TestCore. Raw scanner prefix does not establish successful or accepted vulnerability scan. No policy/exclusion/source changes."
+}

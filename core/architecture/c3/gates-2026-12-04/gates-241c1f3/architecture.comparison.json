@@ -1,0 +1,504 @@
+{
+  "source": "241c1f34df324048ec7111342c13d91d1532831d",
+  "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+  "previous_source": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+  "previous_findings_file": {
+    "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/architecture.findings.txt",
+    "bytes": 6048,
+    "sha256": "45e8969a0f6e2de285f4bb0c7769c709c378d703716649338b63cd4989324f46"
+  },
+  "previous_a_record_count": 53,
+  "actual_record_count": 53,
+  "actual_by_rule": {
+    "A-1": 21,
+    "A-3": 2,
+    "A-5": 26,
+    "A-6": 4
+  },
+  "exact_raw_record_multiset_equal": true,
+  "record_identity_excluding_line_equal": true,
+  "raw_added": [],
+  "raw_removed": [],
+  "identity_added": [],
+  "identity_removed": [],
+  "current_records": [
+    {
+      "rule": "A-1",
+      "path": "console/module_purge_target.go",
+      "line": 12,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+      "record": "A-1 console/module_purge_target.go:12 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+      "without_line": "A-1 console/module_purge_target.go [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue"
+    },
+    {
+      "rule": "A-1",
+      "path": "console/module_purge_target.go",
+      "line": 13,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/console/moduletools/purge",
+      "record": "A-1 console/module_purge_target.go:13 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/purge",
+      "without_line": "A-1 console/module_purge_target.go [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/purge"
+    },
+    {
+      "rule": "A-1",
+      "path": "console/moduletools/moduleops/observation.go",
+      "line": 9,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+      "record": "A-1 console/moduletools/moduleops/observation.go:9 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+      "without_line": "A-1 console/moduletools/moduleops/observation.go [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue"
+    },
+    {
+      "rule": "A-1",
+      "path": "console/moduletools/moduleops/toolchain.go",
+      "line": 11,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+      "record": "A-1 console/moduletools/moduleops/toolchain.go:11 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+      "without_line": "A-1 console/moduletools/moduleops/toolchain.go [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue"
+    },
+    {
+      "rule": "A-1",
+      "path": "contracts/access.go",
+      "line": 24,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/contracts/security",
+      "record": "A-1 contracts/access.go:24 [imports] layer direction forbids import github.com/gorazana/core/contracts/security",
+      "without_line": "A-1 contracts/access.go [imports] layer direction forbids import github.com/gorazana/core/contracts/security"
+    },
+    {
+      "rule": "A-1",
+      "path": "contracts/api.go",
+      "line": 11,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/contracts/security",
+      "record": "A-1 contracts/api.go:11 [imports] layer direction forbids import github.com/gorazana/core/contracts/security",
+      "without_line": "A-1 contracts/api.go [imports] layer direction forbids import github.com/gorazana/core/contracts/security"
+    },
+    {
+      "rule": "A-1",
+      "path": "http/featuretest/browser.go",
+      "line": 22,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/console",
+      "record": "A-1 http/featuretest/browser.go:22 [imports] layer direction forbids import github.com/gorazana/core/console",
+      "without_line": "A-1 http/featuretest/browser.go [imports] layer direction forbids import github.com/gorazana/core/console"
+    },
+    {
+      "rule": "A-1",
+      "path": "http/pipeline/validation.go",
+      "line": 9,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/http",
+      "record": "A-1 http/pipeline/validation.go:9 [imports] layer direction forbids import github.com/gorazana/core/http",
+      "without_line": "A-1 http/pipeline/validation.go [imports] layer direction forbids import github.com/gorazana/core/http"
+    },
+    {
+      "rule": "A-1",
+      "path": "module/capabilities.go",
+      "line": 10,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/module/manifest",
+      "record": "A-1 module/capabilities.go:10 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+      "without_line": "A-1 module/capabilities.go [imports] layer direction forbids import github.com/gorazana/core/module/manifest"
+    },
+    {
+      "rule": "A-1",
+      "path": "module/core_version.go",
+      "line": 9,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/module/manifest",
+      "record": "A-1 module/core_version.go:9 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+      "without_line": "A-1 module/core_version.go [imports] layer direction forbids import github.com/gorazana/core/module/manifest"
+    },
+    {
+      "rule": "A-1",
+      "path": "module/module.go",
+      "line": 10,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/module/manifest",
+      "record": "A-1 module/module.go:10 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+      "without_line": "A-1 module/module.go [imports] layer direction forbids import github.com/gorazana/core/module/manifest"
+    },
+    {
+      "rule": "A-1",
+      "path": "module/registry.go",
+      "line": 13,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/module/manifest",
+      "record": "A-1 module/registry.go:13 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+      "without_line": "A-1 module/registry.go [imports] layer direction forbids import github.com/gorazana/core/module/manifest"
+    },
+    {
+      "rule": "A-1",
+      "path": "module/version.go",
+      "line": 9,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/module/manifest",
+      "record": "A-1 module/version.go:9 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+      "without_line": "A-1 module/version.go [imports] layer direction forbids import github.com/gorazana/core/module/manifest"
+    },
+    {
+      "rule": "A-1",
+      "path": "providers/module.go",
+      "line": 5,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/workspace/providers",
+      "record": "A-1 providers/module.go:5 [imports] layer direction forbids import github.com/gorazana/core/workspace/providers",
+      "without_line": "A-1 providers/module.go [imports] layer direction forbids import github.com/gorazana/core/workspace/providers"
+    },
+    {
+      "rule": "A-1",
+      "path": "uihttp/startup.go",
+      "line": 20,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/http/pipeline",
+      "record": "A-1 uihttp/startup.go:20 [imports] layer direction forbids import github.com/gorazana/core/http/pipeline",
+      "without_line": "A-1 uihttp/startup.go [imports] layer direction forbids import github.com/gorazana/core/http/pipeline"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/database/migrations/tenant/workspace.go",
+      "line": 6,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/database",
+      "record": "A-1 workspace/database/migrations/tenant/workspace.go:6 [imports] layer direction forbids import github.com/gorazana/core/database",
+      "without_line": "A-1 workspace/database/migrations/tenant/workspace.go [imports] layer direction forbids import github.com/gorazana/core/database"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/http/controllers/help_article.go",
+      "line": 14,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/http",
+      "record": "A-1 workspace/http/controllers/help_article.go:14 [imports] layer direction forbids import github.com/gorazana/core/http",
+      "without_line": "A-1 workspace/http/controllers/help_article.go [imports] layer direction forbids import github.com/gorazana/core/http"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/http/controllers/help_markdown.go",
+      "line": 11,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/http",
+      "record": "A-1 workspace/http/controllers/help_markdown.go:11 [imports] layer direction forbids import github.com/gorazana/core/http",
+      "without_line": "A-1 workspace/http/controllers/help_markdown.go [imports] layer direction forbids import github.com/gorazana/core/http"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/http/controllers/help_reader.go",
+      "line": 12,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/http",
+      "record": "A-1 workspace/http/controllers/help_reader.go:12 [imports] layer direction forbids import github.com/gorazana/core/http",
+      "without_line": "A-1 workspace/http/controllers/help_reader.go [imports] layer direction forbids import github.com/gorazana/core/http"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/http/controllers/help_reader.go",
+      "line": 13,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/http/pipeline",
+      "record": "A-1 workspace/http/controllers/help_reader.go:13 [imports] layer direction forbids import github.com/gorazana/core/http/pipeline",
+      "without_line": "A-1 workspace/http/controllers/help_reader.go [imports] layer direction forbids import github.com/gorazana/core/http/pipeline"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/http/controllers/sign_in.go",
+      "line": 7,
+      "key": "imports",
+      "message": "layer direction forbids import github.com/gorazana/core/http",
+      "record": "A-1 workspace/http/controllers/sign_in.go:7 [imports] layer direction forbids import github.com/gorazana/core/http",
+      "without_line": "A-1 workspace/http/controllers/sign_in.go [imports] layer direction forbids import github.com/gorazana/core/http"
+    },
+    {
+      "rule": "A-3",
+      "path": "contracts/access.go",
+      "line": 24,
+      "key": "imports",
+      "message": "port dependency is outside L0: github.com/gorazana/core/contracts/security",
+      "record": "A-3 contracts/access.go:24 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security",
+      "without_line": "A-3 contracts/access.go [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security"
+    },
+    {
+      "rule": "A-3",
+      "path": "contracts/api.go",
+      "line": 11,
+      "key": "imports",
+      "message": "port dependency is outside L0: github.com/gorazana/core/contracts/security",
+      "record": "A-3 contracts/api.go:11 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security",
+      "without_line": "A-3 contracts/api.go [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security"
+    },
+    {
+      "rule": "A-5",
+      "path": "authz/permission_registration_test.go",
+      "line": 14,
+      "key": "imports",
+      "message": "top-level import participates in cycle: authz -> testing",
+      "record": "A-5 authz/permission_registration_test.go:14 [imports] top-level import participates in cycle: authz -> testing",
+      "without_line": "A-5 authz/permission_registration_test.go [imports] top-level import participates in cycle: authz -> testing"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/module_purge.go",
+      "line": 17,
+      "key": "imports",
+      "message": "top-level import participates in cycle: console -> authz",
+      "record": "A-5 console/module_purge.go:17 [imports] top-level import participates in cycle: console -> authz",
+      "without_line": "A-5 console/module_purge.go [imports] top-level import participates in cycle: console -> authz"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/demo_seed.go",
+      "line": 16,
+      "key": "imports",
+      "message": "top-level import participates in cycle: console -> contracts",
+      "record": "A-5 console/demo_seed.go:16 [imports] top-level import participates in cycle: console -> contracts",
+      "without_line": "A-5 console/demo_seed.go [imports] top-level import participates in cycle: console -> contracts"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/demo_seed.go",
+      "line": 17,
+      "key": "imports",
+      "message": "top-level import participates in cycle: console -> database",
+      "record": "A-5 console/demo_seed.go:17 [imports] top-level import participates in cycle: console -> database",
+      "without_line": "A-5 console/demo_seed.go [imports] top-level import participates in cycle: console -> database"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/module_describe.go",
+      "line": 10,
+      "key": "imports",
+      "message": "top-level import participates in cycle: console -> facades",
+      "record": "A-5 console/module_describe.go:10 [imports] top-level import participates in cycle: console -> facades",
+      "without_line": "A-5 console/module_describe.go [imports] top-level import participates in cycle: console -> facades"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/routes_generate_test.go",
+      "line": 19,
+      "key": "imports",
+      "message": "top-level import participates in cycle: console -> http",
+      "record": "A-5 console/routes_generate_test.go:19 [imports] top-level import participates in cycle: console -> http",
+      "without_line": "A-5 console/routes_generate_test.go [imports] top-level import participates in cycle: console -> http"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/demo_seed.go",
+      "line": 19,
+      "key": "imports",
+      "message": "top-level import participates in cycle: console -> module",
+      "record": "A-5 console/demo_seed.go:19 [imports] top-level import participates in cycle: console -> module",
+      "without_line": "A-5 console/demo_seed.go [imports] top-level import participates in cycle: console -> module"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/demo_seed_fixture_test.go",
+      "line": 19,
+      "key": "imports",
+      "message": "top-level import participates in cycle: console -> testing",
+      "record": "A-5 console/demo_seed_fixture_test.go:19 [imports] top-level import participates in cycle: console -> testing",
+      "without_line": "A-5 console/demo_seed_fixture_test.go [imports] top-level import participates in cycle: console -> testing"
+    },
+    {
+      "rule": "A-5",
+      "path": "database/owned.go",
+      "line": 8,
+      "key": "imports",
+      "message": "top-level import participates in cycle: database -> module",
+      "record": "A-5 database/owned.go:8 [imports] top-level import participates in cycle: database -> module",
+      "without_line": "A-5 database/owned.go [imports] top-level import participates in cycle: database -> module"
+    },
+    {
+      "rule": "A-5",
+      "path": "facades/modules.go",
+      "line": 3,
+      "key": "imports",
+      "message": "top-level import participates in cycle: facades -> module",
+      "record": "A-5 facades/modules.go:3 [imports] top-level import participates in cycle: facades -> module",
+      "without_line": "A-5 facades/modules.go [imports] top-level import participates in cycle: facades -> module"
+    },
+    {
+      "rule": "A-5",
+      "path": "facades/subjects.go",
+      "line": 5,
+      "key": "imports",
+      "message": "top-level import participates in cycle: facades -> subjects",
+      "record": "A-5 facades/subjects.go:5 [imports] top-level import participates in cycle: facades -> subjects",
+      "without_line": "A-5 facades/subjects.go [imports] top-level import participates in cycle: facades -> subjects"
+    },
+    {
+      "rule": "A-5",
+      "path": "http/featuretest/browser.go",
+      "line": 22,
+      "key": "imports",
+      "message": "top-level import participates in cycle: http -> console",
+      "record": "A-5 http/featuretest/browser.go:22 [imports] top-level import participates in cycle: http -> console",
+      "without_line": "A-5 http/featuretest/browser.go [imports] top-level import participates in cycle: http -> console"
+    },
+    {
+      "rule": "A-5",
+      "path": "http/client_registry_test.go",
+      "line": 15,
+      "key": "imports",
+      "message": "top-level import participates in cycle: http -> testing",
+      "record": "A-5 http/client_registry_test.go:15 [imports] top-level import participates in cycle: http -> testing",
+      "without_line": "A-5 http/client_registry_test.go [imports] top-level import participates in cycle: http -> testing"
+    },
+    {
+      "rule": "A-5",
+      "path": "http/client_registry_test.go",
+      "line": 16,
+      "key": "imports",
+      "message": "top-level import participates in cycle: http -> ui",
+      "record": "A-5 http/client_registry_test.go:16 [imports] top-level import participates in cycle: http -> ui",
+      "without_line": "A-5 http/client_registry_test.go [imports] top-level import participates in cycle: http -> ui"
+    },
+    {
+      "rule": "A-5",
+      "path": "installer/installer.go",
+      "line": 26,
+      "key": "imports",
+      "message": "top-level import participates in cycle: installer -> module",
+      "record": "A-5 installer/installer.go:26 [imports] top-level import participates in cycle: installer -> module",
+      "without_line": "A-5 installer/installer.go [imports] top-level import participates in cycle: installer -> module"
+    },
+    {
+      "rule": "A-5",
+      "path": "internal/apppackages/composition_keys.go",
+      "line": 12,
+      "key": "imports",
+      "message": "top-level import participates in cycle: internal -> module",
+      "record": "A-5 internal/apppackages/composition_keys.go:12 [imports] top-level import participates in cycle: internal -> module",
+      "without_line": "A-5 internal/apppackages/composition_keys.go [imports] top-level import participates in cycle: internal -> module"
+    },
+    {
+      "rule": "A-5",
+      "path": "internal/appui/config.go",
+      "line": 10,
+      "key": "imports",
+      "message": "top-level import participates in cycle: internal -> ui",
+      "record": "A-5 internal/appui/config.go:10 [imports] top-level import participates in cycle: internal -> ui",
+      "without_line": "A-5 internal/appui/config.go [imports] top-level import participates in cycle: internal -> ui"
+    },
+    {
+      "rule": "A-5",
+      "path": "module/config_test.go",
+      "line": 15,
+      "key": "imports",
+      "message": "top-level import participates in cycle: module -> testing",
+      "record": "A-5 module/config_test.go:15 [imports] top-level import participates in cycle: module -> testing",
+      "without_line": "A-5 module/config_test.go [imports] top-level import participates in cycle: module -> testing"
+    },
+    {
+      "rule": "A-5",
+      "path": "profiles/profiles_test.go",
+      "line": 8,
+      "key": "imports",
+      "message": "top-level import participates in cycle: profiles -> module",
+      "record": "A-5 profiles/profiles_test.go:8 [imports] top-level import participates in cycle: profiles -> module",
+      "without_line": "A-5 profiles/profiles_test.go [imports] top-level import participates in cycle: profiles -> module"
+    },
+    {
+      "rule": "A-5",
+      "path": "subjects/binding.go",
+      "line": 7,
+      "key": "imports",
+      "message": "top-level import participates in cycle: subjects -> module",
+      "record": "A-5 subjects/binding.go:7 [imports] top-level import participates in cycle: subjects -> module",
+      "without_line": "A-5 subjects/binding.go [imports] top-level import participates in cycle: subjects -> module"
+    },
+    {
+      "rule": "A-5",
+      "path": "testing/archtest/rules_package_manifest.go",
+      "line": 16,
+      "key": "imports",
+      "message": "top-level import participates in cycle: testing -> module",
+      "record": "A-5 testing/archtest/rules_package_manifest.go:16 [imports] top-level import participates in cycle: testing -> module",
+      "without_line": "A-5 testing/archtest/rules_package_manifest.go [imports] top-level import participates in cycle: testing -> module"
+    },
+    {
+      "rule": "A-5",
+      "path": "testing/fakes/app.go",
+      "line": 14,
+      "key": "imports",
+      "message": "top-level import participates in cycle: testing -> subjects",
+      "record": "A-5 testing/fakes/app.go:14 [imports] top-level import participates in cycle: testing -> subjects",
+      "without_line": "A-5 testing/fakes/app.go [imports] top-level import participates in cycle: testing -> subjects"
+    },
+    {
+      "rule": "A-5",
+      "path": "ui/help_test.go",
+      "line": 17,
+      "key": "imports",
+      "message": "top-level import participates in cycle: ui -> module",
+      "record": "A-5 ui/help_test.go:17 [imports] top-level import participates in cycle: ui -> module",
+      "without_line": "A-5 ui/help_test.go [imports] top-level import participates in cycle: ui -> module"
+    },
+    {
+      "rule": "A-5",
+      "path": "ui/help_test.go",
+      "line": 19,
+      "key": "imports",
+      "message": "top-level import participates in cycle: ui -> testing",
+      "record": "A-5 ui/help_test.go:19 [imports] top-level import participates in cycle: ui -> testing",
+      "without_line": "A-5 ui/help_test.go [imports] top-level import participates in cycle: ui -> testing"
+    },
+    {
+      "rule": "A-5",
+      "path": "workspace/http/controllers/help_reader_fixture_test.go",
+      "line": 17,
+      "key": "imports",
+      "message": "top-level import participates in cycle: workspace -> testing",
+      "record": "A-5 workspace/http/controllers/help_reader_fixture_test.go:17 [imports] top-level import participates in cycle: workspace -> testing",
+      "without_line": "A-5 workspace/http/controllers/help_reader_fixture_test.go [imports] top-level import participates in cycle: workspace -> testing"
+    },
+    {
+      "rule": "A-5",
+      "path": "workspace/http/controllers/help_article_test.go",
+      "line": 27,
+      "key": "imports",
+      "message": "top-level import participates in cycle: workspace -> ui",
+      "record": "A-5 workspace/http/controllers/help_article_test.go:27 [imports] top-level import participates in cycle: workspace -> ui",
+      "without_line": "A-5 workspace/http/controllers/help_article_test.go [imports] top-level import participates in cycle: workspace -> ui"
+    },
+    {
+      "rule": "A-6",
+      "path": "cmd/gorazana/doctor_observation.go",
+      "line": 15,
+      "key": "imports",
+      "message": "runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "record": "A-6 cmd/gorazana/doctor_observation.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "without_line": "A-6 cmd/gorazana/doctor_observation.go [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue"
+    },
+    {
+      "rule": "A-6",
+      "path": "cmd/gorazana/utilities.go",
+      "line": 15,
+      "key": "imports",
+      "message": "runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "record": "A-6 cmd/gorazana/utilities.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "without_line": "A-6 cmd/gorazana/utilities.go [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue"
+    },
+    {
+      "rule": "A-6",
+      "path": "internal/appupgrade/release.go",
+      "line": 15,
+      "key": "imports",
+      "message": "runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "record": "A-6 internal/appupgrade/release.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "without_line": "A-6 internal/appupgrade/release.go [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue"
+    },
+    {
+      "rule": "A-6",
+      "path": "internal/appupgrade/retained_v072.go",
+      "line": 12,
+      "key": "imports",
+      "message": "runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "record": "A-6 internal/appupgrade/retained_v072.go:12 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "without_line": "A-6 internal/appupgrade/retained_v072.go [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue"
+    }
+  ],
+  "scope": "Comparison of actual complete TestCore output against the previous A-rule set; line-only changes are disclosed, not silently treated as exact raw equality."
+}

@@ -1,0 +1,128 @@
+{
+  "retrieved_at_utc": "2026-12-04 11:57:11 UTC",
+  "repository": "gorazana/core",
+  "account": "elcomware",
+  "source": "GitHub connector run/job API and decoded completed failing-job logs",
+  "runs": [
+    47325714854,
+    47325706128
+  ],
+  "log_filter": "status completed AND conclusion failure",
+  "successful_job_logs_fetched": false,
+  "skipped_job_logs_fetched": false,
+  "logs": [
+    {
+      "run_id": 47325714854,
+      "job_id": 145016249464,
+      "name": "Linux packages (profiles)",
+      "file": "job-145016249464.log",
+      "characters": 29981
+    },
+    {
+      "run_id": 47325714854,
+      "job_id": 145016249511,
+      "name": "architecture",
+      "file": "job-145016249511.log",
+      "characters": 255658
+    },
+    {
+      "run_id": 47325714854,
+      "job_id": 145016249522,
+      "name": "staticcheck",
+      "file": "job-145016249522.log",
+      "characters": 41433
+    },
+    {
+      "run_id": 47325714854,
+      "job_id": 145016249539,
+      "name": "Linux packages (lifecycle)",
+      "file": "job-145016249539.log",
+      "characters": 32093
+    },
+    {
+      "run_id": 47325714854,
+      "job_id": 145016249632,
+      "name": "Linux packages (generated)",
+      "file": "job-145016249632.log",
+      "characters": 52170
+    },
+    {
+      "run_id": 47325714854,
+      "job_id": 145016249638,
+      "name": "Linux packages (defender-signin)",
+      "file": "job-145016249638.log",
+      "characters": 41897
+    },
+    {
+      "run_id": 47325714854,
+      "job_id": 145016249667,
+      "name": "go",
+      "file": "job-145016249667.log",
+      "characters": 74248
+    },
+    {
+      "run_id": 47325714854,
+      "job_id": 145016249713,
+      "name": "Linux packages (fakeauth-tenancy)",
+      "file": "job-145016249713.log",
+      "characters": 41489
+    },
+    {
+      "run_id": 47325706128,
+      "job_id": 145016219722,
+      "name": "architecture",
+      "file": "job-145016219722.log",
+      "characters": 255132
+    },
+    {
+      "run_id": 47325706128,
+      "job_id": 145016219725,
+      "name": "Linux packages (profiles)",
+      "file": "job-145016219725.log",
+      "characters": 29905
+    },
+    {
+      "run_id": 47325706128,
+      "job_id": 145016219729,
+      "name": "Linux packages (generated)",
+      "file": "job-145016219729.log",
+      "characters": 52666
+    },
+    {
+      "run_id": 47325706128,
+      "job_id": 145016219860,
+      "name": "go",
+      "file": "job-145016219860.log",
+      "characters": 75768
+    },
+    {
+      "run_id": 47325706128,
+      "job_id": 145016219867,
+      "name": "Linux packages (lifecycle)",
+      "file": "job-145016219867.log",
+      "characters": 32412
+    },
+    {
+      "run_id": 47325706128,
+      "job_id": 145016219913,
+      "name": "Linux packages (fakeauth-tenancy)",
+      "file": "job-145016219913.log",
+      "characters": 41911
+    },
+    {
+      "run_id": 47325706128,
+      "job_id": 145016219937,
+      "name": "Linux packages (defender-signin)",
+      "file": "job-145016219937.log",
+      "characters": 41903
+    },
+    {
+      "run_id": 47325706128,
+      "job_id": 145016220203,
+      "name": "staticcheck",
+      "file": "job-145016220203.log",
+      "characters": 40977
+    }
+  ],
+  "scope": "Separate hosted Core evidence. No source edits or Go/build/type loads performed for this diagnosis."
+}

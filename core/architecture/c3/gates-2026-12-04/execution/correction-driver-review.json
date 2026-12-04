@@ -1,0 +1,14 @@
+{
+  "status": "SOURCE_REVIEW_PASS",
+  "harness": "/workspace/scratch/1df10443455f/verification/run_core_correction_gates.py",
+  "sha256": "4e76d1170e15b7890fbbdb192f6c58a11be6ac77cd56c06da3b3b5d5e63c8f29",
+  "reviewer": "/root/tooling_drift_audit",
+  "scope": [
+    "Pinned reviewed shared Runner",
+    "Rehashed analyzer/version/build-info/Go artifacts",
+    "Both commands remain complete",
+    "Command failures remain aggregate FAIL",
+    "Comparison requires completed TestCore boundaries and preserves raw plus line-independent multisets"
+  ],
+  "limits": "Comparison parses enforced A-H finding lines. Advisory WARNING lines remain in raw output and require separate enumeration; this is not complete-race evidence. Reviewer ran no Go/build/type load."
+}

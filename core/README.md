@@ -179,3 +179,9 @@ records the R28/R29/R30 and R13/R26 source mappings through PR161, 511 Core and
 four separate companion migration records, browser/VCS environment diagnoses,
 the complete architecture failure and scoped corrections, preserved interrupted
 runs, the 53-finding owner question, and pending complete composed/cohort acceptance.
+
+The separate [4 December gate follow-up](architecture/c3/gates-2026-12-04/README.md)
+preserves the completed immutable gate sequence, PR162–163 corrections, exact
+53 remaining architecture findings, and hosted CLI/Core and vulnerability
+evidence. It leaves the earlier checkpoint unchanged and keeps each result
+bound to the source that was actually checked.

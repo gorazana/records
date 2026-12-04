@@ -1,0 +1,64 @@
+{
+  "source": "241c1f34df324048ec7111342c13d91d1532831d",
+  "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+  "status": "CORRECTIONS_VERIFIED_FULL_ARCHITECTURE_STILL_FAILS_KNOWN_A_RULES",
+  "source_before": {
+    "head": "241c1f34df324048ec7111342c13d91d1532831d",
+    "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+    "status": ""
+  },
+  "source_after": {
+    "head": "241c1f34df324048ec7111342c13d91d1532831d",
+    "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+    "status": ""
+  },
+  "source_clean_and_unchanged": true,
+  "architecture": {
+    "complete_non_race_command": [
+      "go",
+      "test",
+      "-count=1",
+      "-v",
+      "./testing/archtest/..."
+    ],
+    "exit_code": 1,
+    "duration_seconds": 140.19072911699914,
+    "timed_out": false,
+    "killed": false,
+    "result_counts": {
+      "top_pass": 195,
+      "subtest_pass": 764,
+      "top_fail": 1
+    },
+    "summary_line": "core_test.go:15: architecture: 1858 findings, 3087 baseline records, 53 new records (including advisory)",
+    "new_enforced_records": 53,
+    "new_advisory_records": 0,
+    "new_by_rule": {
+      "A-1": 21,
+      "A-3": 2,
+      "A-5": 26,
+      "A-6": 4
+    },
+    "raw_record_multiset_exactly_equals_previous_53_A_records": true,
+    "line_independent_identity_also_equal": true,
+    "F2_record_removed": true,
+    "added_records": [],
+    "removed_prior_A_records": []
+  },
+  "staticcheck": {
+    "version": "v0.8.2",
+    "argv": [
+      "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin/staticcheck",
+      "./..."
+    ],
+    "exit_code": 0,
+    "duration_seconds": 5.979194646999531,
+    "status": "PASS",
+    "stdout_bytes": 0,
+    "stderr_bytes": 0,
+    "verified_binary_sha256": "c8ea4373ae35043db1a4973abc68b6feb911bb16816bb77a170e243a56fadd4f"
+  },
+  "scope": "Only the two authorized correction gates ran. No Go-source, baseline, policy, overlay or exclusion edits; no unrelated passed-gate reruns or vulnerability retry. This does not replace the earlier killed full-race TestCore result.",
+  "go_slot": "RELEASED; both process groups closed",
+  "driver_source_review": "PASS by /root/tooling_drift_audit; verification/run_core_correction_gates.review.json"
+}

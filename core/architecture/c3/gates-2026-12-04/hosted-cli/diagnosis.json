@@ -1,0 +1,2006 @@
+{
+  "diagnosed_at_utc": "2026-12-04T11:48:25.388452+00:00",
+  "repository": "gorazana/core",
+  "head": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+  "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+  "local_source_equivalent": "13b28a5b61a332652736faaf63c460015fff2f03",
+  "pull_request_checkout": {
+    "sha": "4d07807c2bb286d7944317867354bc2d46befb9b",
+    "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+    "parents": [
+      "b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f",
+      "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c"
+    ]
+  },
+  "read_only": true,
+  "runs": [
+    {
+      "id": 47325714849,
+      "url": "https://github.com/gorazana/core/actions/runs/47325714849",
+      "event": "pull_request",
+      "head": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+      "head_tree": "fb539154edf8440affca7214fceddb833c7583f1",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "failed_jobs": [
+        {
+          "id": 145016255414,
+          "name": "cli (ubuntu-24.04, npm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325714849/job/145016255414",
+          "log_file": "job-145016255414.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 36506
+        },
+        {
+          "id": 145016255904,
+          "name": "native",
+          "url": "https://github.com/gorazana/core/actions/runs/47325714849/job/145016255904",
+          "log_file": "job-145016255904.log",
+          "failed_steps": [
+            {
+              "name": "Build installed Native target",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9
+            }
+          ],
+          "decoded_log_characters": 180279
+        },
+        {
+          "id": 145016256011,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325714849/job/145016256011",
+          "log_file": "job-145016256011.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 43442
+        }
+      ],
+      "jobs": [
+        {
+          "id": 145016255414,
+          "name": "cli (ubuntu-24.04, npm)",
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Configure private module access",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Install pinned pnpm",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 6
+            },
+            {
+              "name": "Convert the template lockfile for pnpm",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 7
+            },
+            {
+              "name": "Cache pnpm dependencies",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 8
+            },
+            {
+              "name": "Remove the temporary cache lockfile before embedding templates",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 9
+            },
+            {
+              "name": "CLI unit and execution tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Enable Windows Developer Mode for local package links",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 11
+            },
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            },
+            {
+              "name": "Install the pinned React kit in existing and new applications",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 13
+            },
+            {
+              "name": "Reuse the published pnpm dependency tree",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 14
+            },
+            {
+              "name": "Bash help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 15
+            },
+            {
+              "name": "PowerShell help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16
+            },
+            {
+              "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 17
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 32
+            },
+            {
+              "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 33
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 34
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 35
+            }
+          ],
+          "url": "https://github.com/gorazana/core/actions/runs/47325714849/job/145016255414",
+          "log_file": "job-145016255414.log",
+          "log_bytes": 36550,
+          "log_sha256": "9c45f5049f91cc42ae8935246f22c9d48e25f412f29808c544b653a25c1a9bad",
+          "checked_out_commits": [
+            "4d07807c2bb286d7944317867354bc2d46befb9b"
+          ],
+          "typescript_diagnostic_count": 33,
+          "typescript_counts": {
+            "TS7006": 21,
+            "TS2305": 4,
+            "TS2724": 3,
+            "TS2339": 2,
+            "TS18046": 3
+          },
+          "diagnostics_equal_local_33": true,
+          "diagnostics_not_in_local": [],
+          "local_diagnostics_absent": [],
+          "other_error_annotations": [
+            "2026-12-04T11:34:29.2485103Z ##[error]Process completed with exit code 1."
+          ],
+          "explicit_native_test_pass_lines": [],
+          "failure_classification": "A4 Help frontend migration: regenerated current Core HTTP types reject stale checklist/guide/progress consumers and search summary use",
+          "limits": "Frontend build failed before later pinned kit/native install or artifact acceptance; no Prune regression or environment fault is demonstrated by this job."
+        },
+        {
+          "id": 145016255904,
+          "name": "native",
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Configure private module access",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Install native build prerequisites",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Verify native package-manager routing with real Wails",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Verify Native packaging and real task cancellation",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Build installed Native target",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9
+            },
+            {
+              "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 10
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 18
+            },
+            {
+              "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 19
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 20
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 21
+            }
+          ],
+          "url": "https://github.com/gorazana/core/actions/runs/47325714849/job/145016255904",
+          "log_file": "job-145016255904.log",
+          "log_bytes": 180305,
+          "log_sha256": "cb8371eaea7eb823624db7b28768912ddd6df17e800f6a2ccb43ad99f79fcf4c",
+          "checked_out_commits": [
+            "4d07807c2bb286d7944317867354bc2d46befb9b"
+          ],
+          "typescript_diagnostic_count": 33,
+          "typescript_counts": {
+            "TS7006": 21,
+            "TS2305": 4,
+            "TS2724": 3,
+            "TS2339": 2,
+            "TS18046": 3
+          },
+          "diagnostics_equal_local_33": true,
+          "diagnostics_not_in_local": [],
+          "local_diagnostics_absent": [],
+          "other_error_annotations": [
+            "2026-12-04T11:35:25.1338822Z ##[error]Process completed with exit code 1."
+          ],
+          "explicit_native_test_pass_lines": [
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/host_OS (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/host_architecture (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/architecture (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/mode (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/format (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/destination (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/target (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/manager (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements (0.01s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/schema (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/Go_pin (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/Goravel_pin (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/Wails_pin (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/taskfile_escape (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/request_variable (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/result_filename (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/arbitrary_task (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/wrong_task (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unverified_recipe (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unknown_top_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/case_folded_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/duplicate_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/escaped_duplicate (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/nested_duplicate (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unknown_nested_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/missing_experimental (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/null_experimental (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/false_desktop_status (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/duplicate_capability_value (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/empty_capability_value (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unsupported_host (0.00s)",
+            "--- PASS: TestNativePackagingKeepsCapabilityRowsIndependent (0.00s)",
+            "--- PASS: TestNativePackagingRejectsNonDirectoryRootsClearly (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles (0.03s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/schema (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/target (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/arch (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/mode (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/destination (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/experimental (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/empty_artifacts (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/duplicate_artifact (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/format (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/trusted_signature_claim (0.01s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/unexpected_application_signature (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/traversal (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/backslash_traversal (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/Windows_alternate_stream (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/absolute_path (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/empty_package (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/missing_package (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/extra_file (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/extra_directory (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/symlink_package (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/symlink_result (0.00s)",
+            "--- PASS: TestNativePackagingRejectsEmptyApplicationSigningField (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/linux (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/windows (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/darwin (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/android (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/ios (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/duplicate_identity (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/duplicate_artifact (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/unknown_artifact_field (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/case_variant (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/null_signing (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/null_optional_signing (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/missing_required_status (0.00s)",
+            "--- PASS: TestNativePackagingRealTaskCancellation (0.24s)",
+            "--- PASS: TestNativePackagingControlledCompiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorMobileUsesItsOwnSDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorMobileUsesItsOwnSDK/android (0.00s)",
+            "--- PASS: TestNativePackagingDoctorMobileUsesItsOwnSDK/ios (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs (0.02s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/SDK_root (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/relative_SDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/platform_35 (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/APK_signer (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/NDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/relative_NDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/compiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/JDK_version (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/pinned_Wails (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/Wails_Linux_installation (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/pinned_common_Go (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidMatchesRecipeSelection (0.00s)",
+            "--- PASS: TestNativePackagingDoctorUsesGradlesSelectedJDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler (0.01s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/JRE_without_compiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/unrelated_PATH_compiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/compiler_version_mismatch (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/missing_runtime_location (0.00s)",
+            "--- PASS: TestNativePackagingDoctorReadsJavaSettingsFromStderr (0.13s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/linux/pkg-config_--modversion_gtk4 (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/linux/pkg-config_--modversion_webkitgtk-6.0 (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/linux/cc (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/windows/makensis (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/darwin/hdiutil (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/darwin/codesign (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--sdk_iphonesimulator_--show-sdk-path (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--find_clang (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--find_ibtool (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--find_actool (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRejectsUnsupportedHostsBeforeToolProbes (0.00s)",
+            "--- PASS: TestNativePackagingPreflightRequiresInstalledTarget (0.00s)",
+            "--- PASS: TestNativePackagingPreflightReadsTheApplicationManager (0.00s)",
+            "--- PASS: TestNativePackagingDoctorProbesTheHostGoEnvironment (0.01s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/running (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/sleeping (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/uninterruptible (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/stopped_but_alive (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/zombie (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/dead (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/reused_pid (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/missing_proc_entry (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/wrapped_missing_proc_entry (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/exited_during_read (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/wrapped_exited_during_read (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/permission_denied (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/operation_forbidden (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/io_error (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/interrupted_read (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/malformed_status (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/same_text_is_not_ESRCH (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/error_with_different_start (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/error_with_zombie_state (0.00s)",
+            "--- PASS: TestNativePackagingDispatcherPublishesOnlyVerifiedResult (0.19s)",
+            "--- PASS: TestNativePackagingDispatcherPublishesOnlyVerifiedResult/npm (0.01s)",
+            "--- PASS: TestNativePackagingDispatcherPublishesOnlyVerifiedResult/pnpm (0.00s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput (0.20s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput/failure (0.01s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput/wrong-identity (0.01s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput/extra (0.01s)",
+            "--- PASS: TestNativePackagingCanceledResultPreservesPublishedOutput (0.00s)",
+            "--- PASS: TestNativePackagingDispatchesExperimentalAndroidPackage (0.18s)",
+            "--- PASS: TestNativePackagingProbeEnvironmentHasNoRequest (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments/build_mobile_android_--arch_arm (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments/build_mobile_ios_--arch_amd64 (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments/build_mobile_android_--mode_arbitrary (0.00s)"
+          ],
+          "failure_classification": "A4 Help frontend migration: regenerated current Core HTTP types reject stale checklist/guide/progress consumers and search summary use",
+          "limits": "Frontend build failed before later pinned kit/native install or artifact acceptance; no Prune regression or environment fault is demonstrated by this job."
+        },
+        {
+          "id": 145016256011,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Configure private module access",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Install pinned pnpm",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Convert the template lockfile for pnpm",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Cache pnpm dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Remove the temporary cache lockfile before embedding templates",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9
+            },
+            {
+              "name": "CLI unit and execution tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Enable Windows Developer Mode for local package links",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 11
+            },
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            },
+            {
+              "name": "Install the pinned React kit in existing and new applications",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 13
+            },
+            {
+              "name": "Reuse the published pnpm dependency tree",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 14
+            },
+            {
+              "name": "Bash help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 15
+            },
+            {
+              "name": "PowerShell help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16
+            },
+            {
+              "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 17
+            },
+            {
+              "name": "Post Cache pnpm dependencies",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 31
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 32
+            },
+            {
+              "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 33
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 34
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 35
+            }
+          ],
+          "url": "https://github.com/gorazana/core/actions/runs/47325714849/job/145016256011",
+          "log_file": "job-145016256011.log",
+          "log_bytes": 43510,
+          "log_sha256": "e0973a4a0ab27904a0b6b2600bf7863ac81cdc8817574ba3ab4fd534eccd1fd7",
+          "checked_out_commits": [
+            "4d07807c2bb286d7944317867354bc2d46befb9b"
+          ],
+          "typescript_diagnostic_count": 33,
+          "typescript_counts": {
+            "TS7006": 21,
+            "TS2305": 4,
+            "TS2724": 3,
+            "TS2339": 2,
+            "TS18046": 3
+          },
+          "diagnostics_equal_local_33": true,
+          "diagnostics_not_in_local": [],
+          "local_diagnostics_absent": [],
+          "other_error_annotations": [
+            "2026-12-04T11:37:41.0765613Z ##[error]Process completed with exit code 1."
+          ],
+          "explicit_native_test_pass_lines": [],
+          "failure_classification": "A4 Help frontend migration: regenerated current Core HTTP types reject stale checklist/guide/progress consumers and search summary use",
+          "limits": "Frontend build failed before later pinned kit/native install or artifact acceptance; no Prune regression or environment fault is demonstrated by this job."
+        },
+        {
+          "id": 145016257994,
+          "name": "Windows Native task cancellation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "steps": null
+        }
+      ]
+    },
+    {
+      "id": 47325707781,
+      "url": "https://github.com/gorazana/core/actions/runs/47325707781",
+      "event": "push",
+      "head": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+      "head_tree": "fb539154edf8440affca7214fceddb833c7583f1",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "failed_jobs": [
+        {
+          "id": 145016352544,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325707781/job/145016352544",
+          "log_file": "job-145016352544.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 42082
+        },
+        {
+          "id": 145016352962,
+          "name": "cli (ubuntu-24.04, npm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325707781/job/145016352962",
+          "log_file": "job-145016352962.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 35859
+        },
+        {
+          "id": 145016353127,
+          "name": "native",
+          "url": "https://github.com/gorazana/core/actions/runs/47325707781/job/145016353127",
+          "log_file": "job-145016353127.log",
+          "failed_steps": [
+            {
+              "name": "Build installed Native target",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9
+            }
+          ],
+          "decoded_log_characters": 188327
+        }
+      ],
+      "jobs": [
+        {
+          "id": 145016352544,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Configure private module access",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Install pinned pnpm",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Convert the template lockfile for pnpm",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Cache pnpm dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Remove the temporary cache lockfile before embedding templates",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9
+            },
+            {
+              "name": "CLI unit and execution tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Enable Windows Developer Mode for local package links",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 11
+            },
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            },
+            {
+              "name": "Install the pinned React kit in existing and new applications",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 13
+            },
+            {
+              "name": "Reuse the published pnpm dependency tree",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 14
+            },
+            {
+              "name": "Bash help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 15
+            },
+            {
+              "name": "PowerShell help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16
+            },
+            {
+              "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 17
+            },
+            {
+              "name": "Post Cache pnpm dependencies",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 31
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 32
+            },
+            {
+              "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 33
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 34
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 35
+            }
+          ],
+          "url": "https://github.com/gorazana/core/actions/runs/47325707781/job/145016352544",
+          "log_file": "job-145016352544.log",
+          "log_bytes": 42150,
+          "log_sha256": "48bb79770ce10d35aead44e5d5c97f643f481431e9aa273ebd61290b747fa9d5",
+          "checked_out_commits": [
+            "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c"
+          ],
+          "typescript_diagnostic_count": 33,
+          "typescript_counts": {
+            "TS7006": 21,
+            "TS2305": 4,
+            "TS2724": 3,
+            "TS2339": 2,
+            "TS18046": 3
+          },
+          "diagnostics_equal_local_33": true,
+          "diagnostics_not_in_local": [],
+          "local_diagnostics_absent": [],
+          "other_error_annotations": [
+            "2026-12-04T11:34:38.8847612Z ##[error]Process completed with exit code 1."
+          ],
+          "explicit_native_test_pass_lines": [],
+          "failure_classification": "A4 Help frontend migration: regenerated current Core HTTP types reject stale checklist/guide/progress consumers and search summary use",
+          "limits": "Frontend build failed before later pinned kit/native install or artifact acceptance; no Prune regression or environment fault is demonstrated by this job."
+        },
+        {
+          "id": 145016352962,
+          "name": "cli (ubuntu-24.04, npm)",
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Configure private module access",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Install pinned pnpm",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 6
+            },
+            {
+              "name": "Convert the template lockfile for pnpm",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 7
+            },
+            {
+              "name": "Cache pnpm dependencies",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 8
+            },
+            {
+              "name": "Remove the temporary cache lockfile before embedding templates",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 9
+            },
+            {
+              "name": "CLI unit and execution tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Enable Windows Developer Mode for local package links",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 11
+            },
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            },
+            {
+              "name": "Install the pinned React kit in existing and new applications",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 13
+            },
+            {
+              "name": "Reuse the published pnpm dependency tree",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 14
+            },
+            {
+              "name": "Bash help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 15
+            },
+            {
+              "name": "PowerShell help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16
+            },
+            {
+              "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 17
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 32
+            },
+            {
+              "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 33
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 34
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 35
+            }
+          ],
+          "url": "https://github.com/gorazana/core/actions/runs/47325707781/job/145016352962",
+          "log_file": "job-145016352962.log",
+          "log_bytes": 35903,
+          "log_sha256": "ccf6bd316aaa05922ab88940cbdcede9dd36177e820c1db5cd77c443051a0468",
+          "checked_out_commits": [
+            "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c"
+          ],
+          "typescript_diagnostic_count": 33,
+          "typescript_counts": {
+            "TS7006": 21,
+            "TS2305": 4,
+            "TS2724": 3,
+            "TS2339": 2,
+            "TS18046": 3
+          },
+          "diagnostics_equal_local_33": true,
+          "diagnostics_not_in_local": [],
+          "local_diagnostics_absent": [],
+          "other_error_annotations": [
+            "2026-12-04T11:36:19.2698050Z ##[error]Process completed with exit code 1."
+          ],
+          "explicit_native_test_pass_lines": [],
+          "failure_classification": "A4 Help frontend migration: regenerated current Core HTTP types reject stale checklist/guide/progress consumers and search summary use",
+          "limits": "Frontend build failed before later pinned kit/native install or artifact acceptance; no Prune regression or environment fault is demonstrated by this job."
+        },
+        {
+          "id": 145016353127,
+          "name": "native",
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Configure private module access",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Install native build prerequisites",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Verify native package-manager routing with real Wails",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Verify Native packaging and real task cancellation",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Build installed Native target",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9
+            },
+            {
+              "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 10
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 18
+            },
+            {
+              "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 19
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 20
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 21
+            }
+          ],
+          "url": "https://github.com/gorazana/core/actions/runs/47325707781/job/145016353127",
+          "log_file": "job-145016353127.log",
+          "log_bytes": 188353,
+          "log_sha256": "d9a5d3cee28cff61ac9e3be72791af0d280ee558823f316cc2dac4d475bd554e",
+          "checked_out_commits": [
+            "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c"
+          ],
+          "typescript_diagnostic_count": 33,
+          "typescript_counts": {
+            "TS7006": 21,
+            "TS2305": 4,
+            "TS2724": 3,
+            "TS2339": 2,
+            "TS18046": 3
+          },
+          "diagnostics_equal_local_33": true,
+          "diagnostics_not_in_local": [],
+          "local_diagnostics_absent": [],
+          "other_error_annotations": [
+            "2026-12-04T11:38:08.3093474Z ##[error]Process completed with exit code 1."
+          ],
+          "explicit_native_test_pass_lines": [
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/host_OS (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/host_architecture (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/architecture (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/mode (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/format (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/destination (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/target (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/manager (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements (0.01s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/schema (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/Go_pin (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/Goravel_pin (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/Wails_pin (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/taskfile_escape (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/request_variable (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/result_filename (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/arbitrary_task (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/wrong_task (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unverified_recipe (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unknown_top_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/case_folded_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/duplicate_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/escaped_duplicate (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/nested_duplicate (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unknown_nested_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/missing_experimental (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/null_experimental (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/false_desktop_status (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/duplicate_capability_value (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/empty_capability_value (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unsupported_host (0.00s)",
+            "--- PASS: TestNativePackagingKeepsCapabilityRowsIndependent (0.00s)",
+            "--- PASS: TestNativePackagingRejectsNonDirectoryRootsClearly (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles (0.01s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/schema (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/target (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/arch (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/mode (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/destination (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/experimental (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/empty_artifacts (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/duplicate_artifact (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/format (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/trusted_signature_claim (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/unexpected_application_signature (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/traversal (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/backslash_traversal (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/Windows_alternate_stream (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/absolute_path (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/empty_package (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/missing_package (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/extra_file (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/extra_directory (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/symlink_package (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/symlink_result (0.00s)",
+            "--- PASS: TestNativePackagingRejectsEmptyApplicationSigningField (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/linux (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/windows (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/darwin (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/android (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/ios (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/duplicate_identity (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/duplicate_artifact (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/unknown_artifact_field (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/case_variant (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/null_signing (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/null_optional_signing (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/missing_required_status (0.00s)",
+            "--- PASS: TestNativePackagingRealTaskCancellation (0.23s)",
+            "--- PASS: TestNativePackagingControlledCompiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorMobileUsesItsOwnSDK (0.01s)",
+            "--- PASS: TestNativePackagingDoctorMobileUsesItsOwnSDK/android (0.00s)",
+            "--- PASS: TestNativePackagingDoctorMobileUsesItsOwnSDK/ios (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs (0.03s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/SDK_root (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/relative_SDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/platform_35 (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/APK_signer (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/NDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/relative_NDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/compiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/JDK_version (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/pinned_Wails (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/Wails_Linux_installation (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/pinned_common_Go (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidMatchesRecipeSelection (0.00s)",
+            "--- PASS: TestNativePackagingDoctorUsesGradlesSelectedJDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler (0.01s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/JRE_without_compiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/unrelated_PATH_compiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/compiler_version_mismatch (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/missing_runtime_location (0.00s)",
+            "--- PASS: TestNativePackagingDoctorReadsJavaSettingsFromStderr (0.14s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/linux/pkg-config_--modversion_gtk4 (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/linux/pkg-config_--modversion_webkitgtk-6.0 (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/linux/cc (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/windows/makensis (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/darwin/hdiutil (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/darwin/codesign (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--sdk_iphonesimulator_--show-sdk-path (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--find_clang (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--find_ibtool (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--find_actool (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRejectsUnsupportedHostsBeforeToolProbes (0.00s)",
+            "--- PASS: TestNativePackagingPreflightRequiresInstalledTarget (0.00s)",
+            "--- PASS: TestNativePackagingPreflightReadsTheApplicationManager (0.00s)",
+            "--- PASS: TestNativePackagingDoctorProbesTheHostGoEnvironment (0.01s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/running (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/sleeping (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/uninterruptible (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/stopped_but_alive (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/zombie (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/dead (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/reused_pid (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/missing_proc_entry (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/wrapped_missing_proc_entry (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/exited_during_read (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/wrapped_exited_during_read (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/permission_denied (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/operation_forbidden (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/io_error (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/interrupted_read (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/malformed_status (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/same_text_is_not_ESRCH (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/error_with_different_start (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/error_with_zombie_state (0.00s)",
+            "--- PASS: TestNativePackagingDispatcherPublishesOnlyVerifiedResult (0.20s)",
+            "--- PASS: TestNativePackagingDispatcherPublishesOnlyVerifiedResult/npm (0.01s)",
+            "--- PASS: TestNativePackagingDispatcherPublishesOnlyVerifiedResult/pnpm (0.00s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput (0.18s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput/failure (0.01s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput/wrong-identity (0.01s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput/extra (0.01s)",
+            "--- PASS: TestNativePackagingCanceledResultPreservesPublishedOutput (0.00s)",
+            "--- PASS: TestNativePackagingDispatchesExperimentalAndroidPackage (0.16s)",
+            "--- PASS: TestNativePackagingProbeEnvironmentHasNoRequest (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments/build_mobile_android_--arch_arm (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments/build_mobile_ios_--arch_amd64 (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments/build_mobile_android_--mode_arbitrary (0.00s)"
+          ],
+          "failure_classification": "A4 Help frontend migration: regenerated current Core HTTP types reject stale checklist/guide/progress consumers and search summary use",
+          "limits": "Frontend build failed before later pinned kit/native install or artifact acceptance; no Prune regression or environment fault is demonstrated by this job."
+        },
+        {
+          "id": 145016354719,
+          "name": "Windows Native task cancellation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "steps": null
+        }
+      ]
+    },
+    {
+      "id": 47325698682,
+      "url": "https://github.com/gorazana/core/actions/runs/47325698682",
+      "event": "push",
+      "head": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+      "head_tree": "fb539154edf8440affca7214fceddb833c7583f1",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "failed_jobs": [
+        {
+          "id": 145016193121,
+          "name": "native",
+          "url": "https://github.com/gorazana/core/actions/runs/47325698682/job/145016193121",
+          "log_file": "job-145016193121.log",
+          "failed_steps": [
+            {
+              "name": "Build installed Native target",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9
+            }
+          ],
+          "decoded_log_characters": 197616
+        },
+        {
+          "id": 145016193522,
+          "name": "cli (ubuntu-24.04, npm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325698682/job/145016193522",
+          "log_file": "job-145016193522.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 45166
+        },
+        {
+          "id": 145016193574,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325698682/job/145016193574",
+          "log_file": "job-145016193574.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 51531
+        }
+      ],
+      "jobs": [
+        {
+          "id": 145016193121,
+          "name": "native",
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Configure private module access",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Install native build prerequisites",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Verify native package-manager routing with real Wails",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Verify Native packaging and real task cancellation",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Build installed Native target",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9
+            },
+            {
+              "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 10
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 18
+            },
+            {
+              "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 19
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 20
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 21
+            }
+          ],
+          "url": "https://github.com/gorazana/core/actions/runs/47325698682/job/145016193121",
+          "log_file": "job-145016193121.log",
+          "log_bytes": 197642,
+          "log_sha256": "07fca9c2b88dba13287fae171d03ae075522723c5fb436baf04c63cb62d2c58c",
+          "checked_out_commits": [
+            "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c"
+          ],
+          "typescript_diagnostic_count": 33,
+          "typescript_counts": {
+            "TS7006": 21,
+            "TS2305": 4,
+            "TS2724": 3,
+            "TS2339": 2,
+            "TS18046": 3
+          },
+          "diagnostics_equal_local_33": true,
+          "diagnostics_not_in_local": [],
+          "local_diagnostics_absent": [],
+          "other_error_annotations": [
+            "2026-12-04T11:35:17.2143665Z ##[error]Process completed with exit code 1."
+          ],
+          "explicit_native_test_pass_lines": [
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/host_OS (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/host_architecture (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/architecture (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/mode (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/format (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/destination (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/target (0.00s)",
+            "--- PASS: TestNativePackagingSelectsOnlyAdvertisedCapabilities/manager (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements (0.01s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/schema (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/Go_pin (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/Goravel_pin (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/Wails_pin (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/taskfile_escape (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/request_variable (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/result_filename (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/arbitrary_task (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/wrong_task (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unverified_recipe (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unknown_top_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/case_folded_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/duplicate_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/escaped_duplicate (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/nested_duplicate (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unknown_nested_field (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/missing_experimental (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/null_experimental (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/false_desktop_status (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/duplicate_capability_value (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/empty_capability_value (0.00s)",
+            "--- PASS: TestNativePackagingContractRejectsMalformedAdvertisements/unsupported_host (0.00s)",
+            "--- PASS: TestNativePackagingKeepsCapabilityRowsIndependent (0.00s)",
+            "--- PASS: TestNativePackagingRejectsNonDirectoryRootsClearly (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles (0.01s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/schema (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/target (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/arch (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/mode (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/destination (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/experimental (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/empty_artifacts (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/duplicate_artifact (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/format (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/trusted_signature_claim (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/unexpected_application_signature (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/traversal (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/backslash_traversal (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/Windows_alternate_stream (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/absolute_path (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/empty_package (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/missing_package (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/extra_file (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/extra_directory (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/symlink_package (0.00s)",
+            "--- PASS: TestNativePackagingValidatesArtifactIdentityAndFiles/symlink_result (0.00s)",
+            "--- PASS: TestNativePackagingRejectsEmptyApplicationSigningField (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/linux (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/windows (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/darwin (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/android (0.00s)",
+            "--- PASS: TestNativePackagingAcceptsDeclaredPackageKinds/ios (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/duplicate_identity (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/duplicate_artifact (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/unknown_artifact_field (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/case_variant (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/null_signing (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/null_optional_signing (0.00s)",
+            "--- PASS: TestNativePackagingRejectsMalformedResultJSON/missing_required_status (0.00s)",
+            "--- PASS: TestNativePackagingRealTaskCancellation (0.26s)",
+            "--- PASS: TestNativePackagingControlledCompiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorMobileUsesItsOwnSDK (0.01s)",
+            "--- PASS: TestNativePackagingDoctorMobileUsesItsOwnSDK/android (0.00s)",
+            "--- PASS: TestNativePackagingDoctorMobileUsesItsOwnSDK/ios (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs (0.04s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/SDK_root (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/relative_SDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/platform_35 (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/APK_signer (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/NDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/relative_NDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/compiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/JDK_version (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/pinned_Wails (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/Wails_Linux_installation (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidFailuresHaveRepairs/pinned_common_Go (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAndroidMatchesRecipeSelection (0.00s)",
+            "--- PASS: TestNativePackagingDoctorUsesGradlesSelectedJDK (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler (0.02s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/JRE_without_compiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/unrelated_PATH_compiler (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/compiler_version_mismatch (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRequiresTheSelectedJDKCompiler/missing_runtime_location (0.00s)",
+            "--- PASS: TestNativePackagingDoctorReadsJavaSettingsFromStderr (1.19s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites (0.01s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/linux/pkg-config_--modversion_gtk4 (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/linux/pkg-config_--modversion_webkitgtk-6.0 (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/linux/cc (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/windows/makensis (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/darwin/hdiutil (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/darwin/codesign (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--sdk_iphonesimulator_--show-sdk-path (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--find_clang (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--find_ibtool (0.00s)",
+            "--- PASS: TestNativePackagingDoctorAppleAndDesktopPrerequisites/ios/xcrun_--find_actool (0.00s)",
+            "--- PASS: TestNativePackagingDoctorRejectsUnsupportedHostsBeforeToolProbes (0.00s)",
+            "--- PASS: TestNativePackagingPreflightRequiresInstalledTarget (0.00s)",
+            "--- PASS: TestNativePackagingPreflightReadsTheApplicationManager (0.00s)",
+            "--- PASS: TestNativePackagingDoctorProbesTheHostGoEnvironment (0.01s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/running (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/sleeping (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/uninterruptible (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/stopped_but_alive (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/zombie (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/dead (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/reused_pid (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/missing_proc_entry (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/wrapped_missing_proc_entry (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/exited_during_read (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/wrapped_exited_during_read (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/permission_denied (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/operation_forbidden (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/io_error (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/interrupted_read (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/malformed_status (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/same_text_is_not_ESRCH (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/error_with_different_start (0.00s)",
+            "--- PASS: TestNativePackagingStoppedProcessInspection/error_with_zombie_state (0.00s)",
+            "--- PASS: TestNativePackagingDispatcherPublishesOnlyVerifiedResult (0.22s)",
+            "--- PASS: TestNativePackagingDispatcherPublishesOnlyVerifiedResult/npm (0.01s)",
+            "--- PASS: TestNativePackagingDispatcherPublishesOnlyVerifiedResult/pnpm (0.00s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput (0.22s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput/failure (0.01s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput/wrong-identity (0.01s)",
+            "--- PASS: TestNativePackagingFailurePreservesPublishedOutput/extra (0.01s)",
+            "--- PASS: TestNativePackagingCanceledResultPreservesPublishedOutput (0.00s)",
+            "--- PASS: TestNativePackagingDispatchesExperimentalAndroidPackage (0.21s)",
+            "--- PASS: TestNativePackagingProbeEnvironmentHasNoRequest (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments/build_mobile_android_--arch_arm (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments/build_mobile_ios_--arch_amd64 (0.00s)",
+            "--- PASS: TestNativePackagingCommandArguments/build_mobile_android_--mode_arbitrary (0.00s)"
+          ],
+          "failure_classification": "A4 Help frontend migration: regenerated current Core HTTP types reject stale checklist/guide/progress consumers and search summary use",
+          "limits": "Frontend build failed before later pinned kit/native install or artifact acceptance; no Prune regression or environment fault is demonstrated by this job."
+        },
+        {
+          "id": 145016193522,
+          "name": "cli (ubuntu-24.04, npm)",
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Configure private module access",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Install pinned pnpm",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 6
+            },
+            {
+              "name": "Convert the template lockfile for pnpm",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 7
+            },
+            {
+              "name": "Cache pnpm dependencies",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 8
+            },
+            {
+              "name": "Remove the temporary cache lockfile before embedding templates",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 9
+            },
+            {
+              "name": "CLI unit and execution tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Enable Windows Developer Mode for local package links",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 11
+            },
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            },
+            {
+              "name": "Install the pinned React kit in existing and new applications",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 13
+            },
+            {
+              "name": "Reuse the published pnpm dependency tree",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 14
+            },
+            {
+              "name": "Bash help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 15
+            },
+            {
+              "name": "PowerShell help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16
+            },
+            {
+              "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 17
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 32
+            },
+            {
+              "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 33
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 34
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 35
+            }
+          ],
+          "url": "https://github.com/gorazana/core/actions/runs/47325698682/job/145016193522",
+          "log_file": "job-145016193522.log",
+          "log_bytes": 45210,
+          "log_sha256": "86dee7d37cab7085da3097de2bc089d9ca402c35038f1687a16ac10aaa43a945",
+          "checked_out_commits": [
+            "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c"
+          ],
+          "typescript_diagnostic_count": 33,
+          "typescript_counts": {
+            "TS7006": 21,
+            "TS2305": 4,
+            "TS2724": 3,
+            "TS2339": 2,
+            "TS18046": 3
+          },
+          "diagnostics_equal_local_33": true,
+          "diagnostics_not_in_local": [],
+          "local_diagnostics_absent": [],
+          "other_error_annotations": [
+            "2026-12-04T11:35:36.4165111Z ##[error]Process completed with exit code 1."
+          ],
+          "explicit_native_test_pass_lines": [],
+          "failure_classification": "A4 Help frontend migration: regenerated current Core HTTP types reject stale checklist/guide/progress consumers and search summary use",
+          "limits": "Frontend build failed before later pinned kit/native install or artifact acceptance; no Prune regression or environment fault is demonstrated by this job."
+        },
+        {
+          "id": 145016193574,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Configure private module access",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Install pinned pnpm",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Convert the template lockfile for pnpm",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Cache pnpm dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Remove the temporary cache lockfile before embedding templates",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9
+            },
+            {
+              "name": "CLI unit and execution tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Enable Windows Developer Mode for local package links",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 11
+            },
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            },
+            {
+              "name": "Install the pinned React kit in existing and new applications",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 13
+            },
+            {
+              "name": "Reuse the published pnpm dependency tree",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 14
+            },
+            {
+              "name": "Bash help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 15
+            },
+            {
+              "name": "PowerShell help transcript",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16
+            },
+            {
+              "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 17
+            },
+            {
+              "name": "Post Cache pnpm dependencies",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 31
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 32
+            },
+            {
+              "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 33
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 34
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 35
+            }
+          ],
+          "url": "https://github.com/gorazana/core/actions/runs/47325698682/job/145016193574",
+          "log_file": "job-145016193574.log",
+          "log_bytes": 51599,
+          "log_sha256": "e367adf21ec65b63880cdadcff3d26c51e04dd2e6eae887ef3e3bdd796fdb4dc",
+          "checked_out_commits": [
+            "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c"
+          ],
+          "typescript_diagnostic_count": 33,
+          "typescript_counts": {
+            "TS7006": 21,
+            "TS2305": 4,
+            "TS2724": 3,
+            "TS2339": 2,
+            "TS18046": 3
+          },
+          "diagnostics_equal_local_33": true,
+          "diagnostics_not_in_local": [],
+          "local_diagnostics_absent": [],
+          "other_error_annotations": [
+            "2026-12-04T11:35:42.9658756Z ##[error]Process completed with exit code 1."
+          ],
+          "explicit_native_test_pass_lines": [],
+          "failure_classification": "A4 Help frontend migration: regenerated current Core HTTP types reject stale checklist/guide/progress consumers and search summary use",
+          "limits": "Frontend build failed before later pinned kit/native install or artifact acceptance; no Prune regression or environment fault is demonstrated by this job."
+        },
+        {
+          "id": 145016196124,
+          "name": "Windows Native task cancellation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "steps": null
+        }
+      ]
+    }
+  ],
+  "local_reference": "verification/independent-generated-13b28a5/receipt.json",
+  "all_failed_jobs_match_local_33": true,
+  "failed_job_count": 9,
+  "skipped_job_count": 3,
+  "source_references": [
+    {
+      "path": ".github/workflows/cli.yml",
+      "git_blob": "d3d7ebd85796c01355ae342e44142a9c0c5d70a6",
+      "sha256": "401e3e7d2febea3f0da2abc189dd74950278c0ba54b95af2ebe3b6bbdb990327"
+    },
+    {
+      "path": "http/help.go",
+      "git_blob": "e6255218de1e89b619709c3ed7226dee6fb5ef0e",
+      "sha256": "09ba73719460da4e7c55aa85c9dcdd4cf0c100de24fab77fdaab77f11537395a"
+    },
+    {
+      "path": "stubs/scripts/module-discovery.mjs",
+      "git_blob": "4d39edec9241d11d3a8b859b166fcf1b7d167a58",
+      "sha256": "ae5daa9f95123b8c60b73ecdc42fde3956b26948ac712401a01c6ea8e47c8883"
+    },
+    {
+      "path": "resources/js/types/generated.ts",
+      "git_blob": "c38b6d58d02fd79dbbff1fd2fc86a211ef5f1fa6",
+      "sha256": "ab4bb32bc69b6dc25eedde3a99138d80ed9a8c7e7fc67c285f5a0183f6210d9c"
+    },
+    {
+      "path": "resources/js/components/Help/HelpProvider.tsx",
+      "git_blob": "487256057b2e8ce20909d179df618d75870689e7",
+      "sha256": "c0cc06924213d37c84ac7e431e81939007bfda70fce2d8452f43a1dc203bbdf4"
+    },
+    {
+      "path": "docs/architecture/adr/22-step5-rulings.md",
+      "git_blob": "44fbad5e6e1872c8da438f1811989c8b1ac25d07",
+      "sha256": "d7da07b052ded46b48a28902b08193fcb6483c1e0910303c98c20293b424299f"
+    }
+  ],
+  "actionable_handoff": "A4 must migrate the remaining Core Help client to the ruled content-only contract, removing retired completion/guide/progress behavior and its retired-behavior tests while preserving content/route-authority tests. Regenerate TypeScript from current Core/http and rerun the unchanged npm/pnpm/Native and generated-package gates. No C3 source or pins were changed during this diagnosis.",
+  "core_workflow_scope": "Core verification runs47325714854 and47325706128 were not assessed; this report assigns them no conclusion."
+}

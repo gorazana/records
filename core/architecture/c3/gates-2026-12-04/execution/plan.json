@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "created_on": "2026-12-04",
+  "status": "completed_with_gate_failures",
+  "scope": {
+    "no_gate_execution": true,
+    "no_install_or_download": true,
+    "no_source_or_policy_changes": true,
+    "read_only_preflight_and_report_only": true
+  },
+  "source": {
+    "repository": "/workspace/scratch/1df10443455f/core",
+    "capture_at_execution": [
+      "git rev-parse HEAD",
+      "git rev-parse HEAD^{tree}",
+      "git status --porcelain",
+      "SHA256 of go.mod/go.sum, gate scripts, policy and UI lock"
+    ],
+    "freeze_rule": "Run on one completed immutable source without edits. Capture identity/status before and after. Reports/build/cache outputs are allowed; no unrecorded source regeneration."
+  },
+  "authority": {
+    "workflow": ".github/workflows/ci.yml",
+    "staticcheck_lines": "112-137",
+    "vulnerability_lines": "139-174",
+    "vet_lines": "68-71",
+    "ui_lines": "294-317"
+  },
+  "tools": {
+    "go": {
+      "version": "go1.26.11",
+      "path": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin/go",
+      "present": true
+    },
+    "node": {
+      "version": "v22.23.5",
+      "bin_dir": "/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin",
+      "present": true
+    },
+    "staticcheck": {
+      "version": "v0.8.2",
+      "module": "honnef.co/go/tools/cmd/staticcheck",
+      "binary_found": false,
+      "proposed_bin_dir": "/workspace/scratch/1df10443455f/gate-tools/bin",
+      "install_after_slot": [
+        "go",
+        "install",
+        "honnef.co/go/tools/cmd/staticcheck@v0.8.2"
+      ],
+      "verify_after_install": [
+        "staticcheck",
+        "-version"
+      ]
+    },
+    "govulncheck": {
+      "version": "v1.10.0",
+      "module": "golang.org/x/vuln/cmd/govulncheck",
+      "binary_found": false,
+      "proposed_bin_dir": "/workspace/scratch/1df10443455f/gate-tools/bin",
+      "install_after_slot": [
+        "go",
+        "install",
+        "golang.org/x/vuln/cmd/govulncheck@v1.10.0"
+      ],
+      "verify_after_install": [
+        "govulncheck",
+        "-version"
+      ]
+    },
+    "ui_tools": {
+      "path": "ui/verification/node_modules",
+      "typescript": "5.9.3",
+      "vitest": "3.2.7",
+      "both_present": true,
+      "ci_preparation": [
+        "npm",
+        "ci",
+        "--prefix",
+        "ui/verification",
+        "--ignore-scripts"
+      ],
+      "preparation_note": "No npm install was run here. Reuse installed locked tools if provenance is captured; otherwise run the exact pinned CI preparation in the execution slot, with controlled dependency access. Never unpinned npx."
+    },
+    "search": {
+      "path_lookup_found_neither_analyzer": true,
+      "searched": [
+        "/workspace/scratch (excluding caches, modules, node_modules, .git and Records)",
+        "/tmp",
+        "/usr/local/bin",
+        "/usr/local",
+        "/opt",
+        "/home/agent",
+        "/workspace/scratch/e24dd2817ba7/tools"
+      ],
+      "historical_toolchain_path_absent": "/workspace/scratch/f71682a25aad/c3-work/toolchain",
+      "warning": "/workspace/scratch/21f5df764368/bin/go is a broken historical symlink; exact SDK bin must lead PATH."
+    }
+  },
+  "execution": {
+    "parallelism": "Strictly sequential, only after parent explicitly grants the Go slot; no overlap with full race, architecture loads, npm generated builds or another analyzer.",
+    "output_root_pattern": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-<full_source_sha>",
+    "temporary_root_pattern": "/tmp/gorazana-c3-remaining-gates-<short_source_sha>-<unique>",
+    "temporary_note": "Fresh unversioned directory; set both TMPDIR and GOTMPDIR because Go1.26 tests use GOTMPDIR. Preserve existing source/cache/tools/logs; remove only this run's confirmed inactive disposable outputs after receipt.",
+    "environment": {
+      "PATH_prefix": [
+        "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin",
+        "/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin",
+        "/workspace/scratch/1df10443455f/gate-tools/bin"
+      ],
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+      "GOMAXPROCS": "2",
+      "GOFLAGS": "-p=1",
+      "GOPROXY": "off",
+      "GOSUMDB": "off",
+      "GOPRIVATE": "",
+      "GONOPROXY": "",
+      "GONOSUMDB": "*",
+      "GIT_TERMINAL_PROMPT": "0"
+    },
+    "environment_notes": [
+      "CI uses -p=2 for vet/static/UI; local -p=1 is only a concurrency bound, not a package or check exclusion.",
+      "Keep the actual existing module cache; capture effective GOPATH/GOMODCACHE at execution without substituting source graphs.",
+      "Analyzer installation may need pinned tool dependencies absent from cache. Isolate installation GOBIN; any needed network resolution is a distinct recorded setup step, never a silent direct fallback.",
+      "Dependency-offline settings do not supply the vulnerability database. GOVULNDB must point to the live official database, with availability and database timestamp recorded."
+    ],
+    "process_control": "Capture stdout/stderr separately plus actual exit status and timestamps; use a process-group supervisor so a gate deadline cleans up its own children. Poll without blocking commentary for more than60seconds.",
+    "gates": [
+      {
+        "id": "prune_regression",
+        "argv": [
+          "go",
+          "test",
+          "-race",
+          "-count=1",
+          "-json",
+          "./console/moduletools/moduleops",
+          "-run",
+          "^TestRemoveAndMoveRefuseALockChangedWhilePlanning$"
+        ],
+        "status": "PASS at exact3662d70; reuse recorded1top/3sub result",
+        "receipt": "/workspace/scratch/1df10443455f/verification/prune-planning-message-3662d70/race.receipt.json"
+      },
+      {
+        "id": "architecture",
+        "argv": [
+          "go",
+          "test",
+          "-count=1",
+          "-v",
+          "./testing/archtest/..."
+        ],
+        "environment_overrides": {
+          "GOGC": "10",
+          "GOMEMLIMIT": "900MiB"
+        },
+        "timeout_seconds": 1800,
+        "pass": "Complete unmodified architecture gate exits0; all actual findings remain enforced and archived on failure."
+      },
+      {
+        "id": "vet",
+        "argv": [
+          "go",
+          "vet",
+          "./..."
+        ],
+        "timeout_seconds": 1800,
+        "artifacts": [
+          "vet.stdout.log",
+          "vet.stderr.log",
+          "vet.receipt.json"
+        ],
+        "pass": "Actual zero exit over all root-module packages; no narrowed package list."
+      },
+      {
+        "id": "build",
+        "argv": [
+          "go",
+          "build",
+          "./..."
+        ],
+        "timeout_seconds": 1800,
+        "artifacts": [
+          "build.stdout.log",
+          "build.stderr.log",
+          "build.receipt.json"
+        ],
+        "pass": "Actual zero exit over all root-module production packages; record no tracked source changes."
+      },
+      {
+        "id": "staticcheck",
+        "argv": [
+          "staticcheck",
+          "./..."
+        ],
+        "timeout_seconds": 1800,
+        "prerequisite": "Exact v0.8.2 executable verified; full source type load available.",
+        "artifacts": [
+          "staticcheck.version.txt",
+          "staticcheck.stdout.log",
+          "staticcheck.stderr.log",
+          "staticcheck.receipt.json"
+        ],
+        "pass": "Actual zero exit with the unchanged default full check set and ./...; no exclusions, ignored findings or altered policy."
+      },
+      {
+        "id": "govulncheck",
+        "argv": [
+          "python3",
+          ".github/scripts/verify-vulnerabilities.py"
+        ],
+        "timeout_seconds": 1800,
+        "environment_overrides": {
+          "GOMAXPROCS": "1",
+          "GOFLAGS": "-p=1",
+          "GOGC": "10",
+          "GOMEMLIMIT": "900MiB",
+          "GOVULNDB": "https://vuln.go.dev"
+        },
+        "scanner_argv": [
+          "govulncheck",
+          "-json",
+          "-scan=symbol",
+          "-mode=source",
+          "./..."
+        ],
+        "prerequisite": "Exact v1.10.0 executable and official database access; all source packages load.",
+        "artifacts": [
+          "govulncheck.version.txt",
+          "govulncheck.stdout.log",
+          "govulncheck.stderr.log",
+          "govulncheck.receipt.json",
+          "complete core/govulncheck.json copied with SHA256",
+          "scanner config including db and db_last_modified"
+        ],
+        "pass": "Unchanged policy script exits zero after complete scanner exit0, exact pinned config and one valid SBOM, all findings matched exactly, no expired or stale exceptions."
+      },
+      {
+        "id": "ui_contract",
+        "argv": [
+          "bash",
+          ".github/scripts/verify-ui-contract.sh"
+        ],
+        "timeout_seconds": 1200,
+        "prerequisite": "Exact Node22 and locked ui/verification tools; source packages load.",
+        "steps": [
+          "gofmt -l over ui/uihttp and module/ui_descriptions*.go",
+          "go list -deps ./ui: enforce standard library plus exact L0/kernel boundary",
+          "go test -count=1 ./ui/... ./uihttp ./module",
+          "go run ./ui/examples/cmd/generate -check",
+          "npm --prefix ui/verification run typecheck",
+          "npm --prefix ui/verification run typecheck:app",
+          "npm --prefix ui/verification test",
+          "node ui/verification/node_modules/typescript/bin/tsc -p ui/verification/tsconfig.roundtrip.json",
+          "node ui/verification/roundtrip.cjs",
+          "go run ./ui/examples/cmd/roundtrip ui/verification/build/roundtrip.json"
+        ],
+        "artifacts": [
+          "ui-contract.stdout.log",
+          "ui-contract.stderr.log",
+          "ui-contract.receipt.json",
+          "ui/verification/build/roundtrip.json with SHA256",
+          "optional generated roundtrip JS files"
+        ],
+        "pass": "Entire unchanged script exits zero; concrete generated files unchanged under -check; no skipped subcommand.",
+        "generated_outputs": [
+          "ui/verification/build/**",
+          "ui/verification/.vite/**"
+        ],
+        "scope_limit": "Contract transport/decoder examples and resources/js/lib/ui only. This is a full UI-contract gate, not the full frontend application build, A4 Help conversion, browser/login/axe/CSP acceptance or npm/pnpm generated app release acceptance."
+      }
+    ]
+  },
+  "policy": {
+    "path": "docs/security/vuln-exceptions.md",
+    "sha256": "46eed5f59906b0f41f408de79c66c96c1e28d10410a664ad90780687d5615c70",
+    "reviewed": "2026-12-03",
+    "checked_on": "2026-12-04",
+    "expires_utc": "2026-12-17T00:00:00Z",
+    "all_six_unexpired_at_review": true,
+    "exceptions": [
+      {
+        "id": "GO-2026-6508",
+        "module": "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc",
+        "version": "v0.20.0"
+      },
+      {
+        "id": "GO-2026-6615",
+        "module": "go.opentelemetry.io/otel/sdk/log",
+        "version": "v0.20.0"
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/sdk",
+        "version": "v1.46.0"
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/sdk/log",
+        "version": "v0.20.0"
+      },
+      {
+        "id": "GO-2026-6974",
+        "module": "go.opentelemetry.io/otel/trace",
+        "version": "v1.46.0"
+      },
+      {
+        "id": "GO-2026-6975",
+        "module": "go.opentelemetry.io/otel",
+        "version": "v1.46.0"
+      }
+    ],
+    "enforcement": "Exact ID/module/version only, including module-only findings. Reject malformed/truncated/duplicate/unknown scanner records, incorrect toolchain/scan mode, missing inventory, scanner failure, unlisted findings, stale exceptions and expiry at start or completion. No policy changes authorized.",
+    "boundary": "Existing exceptions are owner-authorized compatibility exceptions for unmodified Goravel1.18.0, not safety/unreachability claims. Current live scan may report new findings; six prior scopes do not predetermine a pass."
+  },
+  "preflight_hashes": {
+    ".github/scripts/verify-ui-contract.sh": "5a80a582362fb2e08f79c8a70cada7530a7a07806e95f1db300290e1ae121449",
+    ".github/scripts/verify-vulnerabilities.py": "a22ba0aff8c089e864f362eba664e66a33bc38b11dddc5f1ab648dff165e0c74",
+    "ui/verification/package-lock.json": "f191edf117c663eac22bcd83eb24227821c076ad0c20a6189a25b3de0bfb206c",
+    "go.mod": "505afa412c7d1b876b716c954d50f10bfe2d324b3935d8dc57e5a951278dc149",
+    "go.sum": "7ebc64c7288ce5b197da620fa09f55b149c2b64280c7fef0040fef1a0bd77497"
+  },
+  "setup_blockers": [
+    {
+      "kind": "confirmed",
+      "item": "No staticcheck v0.8.2 or govulncheck v1.10.0 executable found. Install exact tools after slot grant or recover a verified existing binary."
+    },
+    {
+      "kind": "not_probed",
+      "item": "Official vulnerability database/network and any uncached pinned tool dependencies. Do not treat unavailable inputs as a successful or skipped scan."
+    },
+    {
+      "kind": "separate_acceptance",
+      "item": "A4 Help completion consumers block the full generated application npm build; they do not justify skipping any unchanged UI contract command."
+    }
+  ],
+  "receipt_requirements": [
+    "Exact source SHA/tree and clean/dirty state before+after",
+    "Tool versions and binary SHA256/build provenance",
+    "Exact argv/cwd/environment and concurrency bounds",
+    "Start/end UTC, wall duration, exit/signal/timeout",
+    "Complete stdout/stderr and raw scanner JSON with file hashes",
+    "Current UTC exception validity and live database identity",
+    "Honest distinction among setup failure, gate failure and pass",
+    "No claim of full cohort/Windows/Native/A4 application acceptance from these Core gates"
+  ],
+  "harness": {
+    "path": "/workspace/scratch/1df10443455f/verification/run_remaining_core_gates.py",
+    "sha256": "85f59ad0a81a26ff782598879e396b056cf380d098d54f28d02669b06bea3b95",
+    "required_arguments": [
+      "--expected-sha",
+      "--expected-tree",
+      "--execute"
+    ],
+    "running_receipt": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/receipt.json"
+  },
+  "reused_python_evidence": {
+    "path": "/workspace/scratch/1df10443455f/verification/python-policy-13b28a5/receipt.json",
+    "test_count": 90,
+    "reason": "Parent explicitly directed reuse; harness verifies artifacts and all .github/scripts unchanged since receipt source."
+  },
+  "execution_receipt": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/receipt.json",
+  "execution_summary": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/summary.json",
+  "execution_note": "Exact analyzers installed successfully; full architecture and staticcheck failed on recorded findings; vulnerability scanner killed; vet/build/UI passed. Historical preflight setup notes are retained as such. Exclusive Go slot released; tracked root restored clean after preserving the run-created raw scanner report."
+}

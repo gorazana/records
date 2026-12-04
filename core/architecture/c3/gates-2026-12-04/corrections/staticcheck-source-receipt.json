@@ -1,0 +1,43 @@
+{
+  "base": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+  "commit": "7909e2f5370c4e848eb35191198f610ba94265b4",
+  "tree": "4c9714128153972002ade2624b73144ca14c561d",
+  "scope": "Exactly three authored error literals receive the lowercase prefix the; conditions, formatting arguments, return values and test assertions are unchanged.",
+  "files": [
+    {
+      "path": "testbench/selected_checkout.go",
+      "replacements": 1,
+      "old_literal": "fmt.Errorf(\"Go replacement for %s must select a checkout directory\", importPath)",
+      "new_literal": "fmt.Errorf(\"the Go replacement for %s must select a checkout directory\", importPath)",
+      "base_sha256": "d9baa66f46a290f405609d60745584e92795b4bbd6ad9b59ec62e3e1f9eeafb3",
+      "head_sha256": "bf9bd5300d7565bb337e9dac8288dfd814fd3ca5341914cb22ab9c68ae7f96d7",
+      "exact_byte_replacement": true
+    },
+    {
+      "path": "testbench/source_selection.go",
+      "replacements": 2,
+      "old_literal": "fmt.Errorf(\"Go module %q declares both %q and %q\", source.mod, previous, source.Key)",
+      "new_literal": "fmt.Errorf(\"the Go module %q declares both %q and %q\", source.mod, previous, source.Key)",
+      "base_sha256": "a4620d160da07f002997c4fe50e1f20e33d62a1e7fb634f3870df0cbc333eb06",
+      "head_sha256": "cc37c00bb80ea2891fdeb62a087c92e0c345d29b4ddf09ef9f62ba972c73390b",
+      "exact_byte_replacement": true
+    }
+  ],
+  "related_tests": [
+    {
+      "path": "testbench/selected_checkout_test.go",
+      "sha256": "bd27e3733cca96b4e99167a1cb578cdb108bc14407d9d900192573d670f653c5",
+      "byte_identical_to_base": true
+    },
+    {
+      "path": "testbench/source_selection_test.go",
+      "sha256": "61733e2f4c0df45ad36392dfd61caac1bf75c8295fa05180fdb1890ff7e6d330",
+      "byte_identical_to_base": true
+    }
+  ],
+  "all_test_files_unchanged": true,
+  "diff_check": "PASS",
+  "working_tree_clean": true,
+  "go_invoked": false,
+  "staticcheck_rerun": "Pending parent-coordinated composed gate; no execution claim."
+}

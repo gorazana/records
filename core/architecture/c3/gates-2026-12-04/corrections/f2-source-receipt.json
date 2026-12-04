@@ -1,0 +1,48 @@
+{
+  "base": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+  "scope": "Source-only consolidation of byte-identical private helper bodies into existing files; no Go build/test/type load.",
+  "moves": [
+    {
+      "source": "testing/archtest/mechanism_boot.go",
+      "target": "testing/archtest/helpers.go",
+      "original_source_sha256": "dbb92777840d74066dc1a742145c204f55e65f805593d6ea4c93330a7bdfe903",
+      "original_target_sha256": "3f44dcb04925cfb80b390292613144cbccd3838d390a2075dade4b9d1316d3ce",
+      "moved_body_sha256": "148fd1bf58aa2917b9aa7b4cf90cc05fe3465a9ceac5acde66448c3b178bfcdd",
+      "moved_body_bytes": 3716,
+      "original_target_bytes_unchanged": true,
+      "moved_body_bytes_unchanged": true,
+      "result_lines": 590
+    },
+    {
+      "source": "testing/archtest/package_table_baselines.go",
+      "target": "testing/archtest/rules_package.go",
+      "original_source_sha256": "efa0c9fb4f18c25455b75a965b121a389401a3325280a429b81c75cc517b0ae8",
+      "original_target_sha256": "924ebc080c1a8015a5c3806d088628c4058158246df50c6a6c46ed352fe4b3de",
+      "moved_body_sha256": "f346aad46d50fc73361a0ff81c7e5465ecfe53330c56e5a447b569298c3b2ec1",
+      "moved_body_bytes": 1072,
+      "original_target_bytes_unchanged": true,
+      "moved_body_bytes_unchanged": true,
+      "result_lines": 563
+    }
+  ],
+  "non_test_go_files": 15,
+  "file_lines": {
+    "testing/archtest/doc.go": 166,
+    "testing/archtest/helpers.go": 590,
+    "testing/archtest/history.go": 496,
+    "testing/archtest/load.go": 262,
+    "testing/archtest/rules_goravel.go": 437,
+    "testing/archtest/rules_layers.go": 459,
+    "testing/archtest/rules_mechanisms.go": 521,
+    "testing/archtest/rules_names.go": 301,
+    "testing/archtest/rules_package.go": 563,
+    "testing/archtest/rules_package_manifest.go": 571,
+    "testing/archtest/rules_package_providers.go": 586,
+    "testing/archtest/rules_ports.go": 580,
+    "testing/archtest/rules_safety.go": 523,
+    "testing/archtest/rules_surface.go": 510,
+    "testing/archtest/surface.go": 571
+  },
+  "gofmt": "PASS",
+  "git_diff_check": "PASS"
+}

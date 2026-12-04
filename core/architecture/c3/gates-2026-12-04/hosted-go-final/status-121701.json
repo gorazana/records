@@ -1,0 +1,24 @@
+{
+  "observed_at_utc": "2026-12-04 12:17:01 UTC",
+  "head": "354fd52fb0009d61713da25ec8634e0fa54afbb6",
+  "local_equivalent": "241c1f34df324048ec7111342c13d91d1532831d",
+  "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+  "go_jobs": [
+    {
+      "run": 47331086748,
+      "job": 145034582163,
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "run": 47331076153,
+      "job": 145034546457,
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "running_job_logs_fetched": false,
+  "counts_or_acceptance_inferred": false,
+  "follow_up_policy": "Single post-packaging check; no polling loop. Preserve final logs only after an observed completed job.",
+  "vulnerability_evidence": "../hosted-vulnerability-354fd52/diagnosis.json"
+}

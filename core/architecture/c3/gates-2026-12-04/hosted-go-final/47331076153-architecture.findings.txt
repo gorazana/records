@@ -1,0 +1,53 @@
+A-1 console/module_purge_target.go:12 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue
+A-1 console/module_purge_target.go:13 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/purge
+A-1 console/moduletools/moduleops/observation.go:9 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue
+A-1 console/moduletools/moduleops/toolchain.go:11 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue
+A-1 contracts/access.go:24 [imports] layer direction forbids import github.com/gorazana/core/contracts/security
+A-1 contracts/api.go:11 [imports] layer direction forbids import github.com/gorazana/core/contracts/security
+A-1 http/featuretest/browser.go:22 [imports] layer direction forbids import github.com/gorazana/core/console
+A-1 http/pipeline/validation.go:9 [imports] layer direction forbids import github.com/gorazana/core/http
+A-1 module/capabilities.go:10 [imports] layer direction forbids import github.com/gorazana/core/module/manifest
+A-1 module/core_version.go:9 [imports] layer direction forbids import github.com/gorazana/core/module/manifest
+A-1 module/module.go:10 [imports] layer direction forbids import github.com/gorazana/core/module/manifest
+A-1 module/registry.go:13 [imports] layer direction forbids import github.com/gorazana/core/module/manifest
+A-1 module/version.go:9 [imports] layer direction forbids import github.com/gorazana/core/module/manifest
+A-1 providers/module.go:5 [imports] layer direction forbids import github.com/gorazana/core/workspace/providers
+A-1 uihttp/startup.go:20 [imports] layer direction forbids import github.com/gorazana/core/http/pipeline
+A-1 workspace/database/migrations/tenant/workspace.go:6 [imports] layer direction forbids import github.com/gorazana/core/database
+A-1 workspace/http/controllers/help_article.go:14 [imports] layer direction forbids import github.com/gorazana/core/http
+A-1 workspace/http/controllers/help_markdown.go:11 [imports] layer direction forbids import github.com/gorazana/core/http
+A-1 workspace/http/controllers/help_reader.go:12 [imports] layer direction forbids import github.com/gorazana/core/http
+A-1 workspace/http/controllers/help_reader.go:13 [imports] layer direction forbids import github.com/gorazana/core/http/pipeline
+A-1 workspace/http/controllers/sign_in.go:7 [imports] layer direction forbids import github.com/gorazana/core/http
+A-3 contracts/access.go:24 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security
+A-3 contracts/api.go:11 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security
+A-5 authz/permission_registration_test.go:14 [imports] top-level import participates in cycle: authz -> testing
+A-5 console/module_purge.go:17 [imports] top-level import participates in cycle: console -> authz
+A-5 console/demo_seed.go:16 [imports] top-level import participates in cycle: console -> contracts
+A-5 console/demo_seed.go:17 [imports] top-level import participates in cycle: console -> database
+A-5 console/module_describe.go:10 [imports] top-level import participates in cycle: console -> facades
+A-5 console/routes_generate_test.go:19 [imports] top-level import participates in cycle: console -> http
+A-5 console/demo_seed.go:19 [imports] top-level import participates in cycle: console -> module
+A-5 console/demo_seed_fixture_test.go:19 [imports] top-level import participates in cycle: console -> testing
+A-5 database/owned.go:8 [imports] top-level import participates in cycle: database -> module
+A-5 facades/modules.go:3 [imports] top-level import participates in cycle: facades -> module
+A-5 facades/subjects.go:5 [imports] top-level import participates in cycle: facades -> subjects
+A-5 http/featuretest/browser.go:22 [imports] top-level import participates in cycle: http -> console
+A-5 http/client_registry_test.go:15 [imports] top-level import participates in cycle: http -> testing
+A-5 http/client_registry_test.go:16 [imports] top-level import participates in cycle: http -> ui
+A-5 installer/installer.go:26 [imports] top-level import participates in cycle: installer -> module
+A-5 internal/apppackages/composition_keys.go:12 [imports] top-level import participates in cycle: internal -> module
+A-5 internal/appui/config.go:10 [imports] top-level import participates in cycle: internal -> ui
+A-5 module/config_test.go:15 [imports] top-level import participates in cycle: module -> testing
+A-5 profiles/profiles_test.go:8 [imports] top-level import participates in cycle: profiles -> module
+A-5 subjects/binding.go:7 [imports] top-level import participates in cycle: subjects -> module
+A-5 testing/archtest/rules_package_manifest.go:16 [imports] top-level import participates in cycle: testing -> module
+A-5 testing/fakes/app.go:14 [imports] top-level import participates in cycle: testing -> subjects
+A-5 ui/help_test.go:17 [imports] top-level import participates in cycle: ui -> module
+A-5 ui/help_test.go:19 [imports] top-level import participates in cycle: ui -> testing
+A-5 workspace/http/controllers/help_reader_fixture_test.go:17 [imports] top-level import participates in cycle: workspace -> testing
+A-5 workspace/http/controllers/help_article_test.go:27 [imports] top-level import participates in cycle: workspace -> ui
+A-6 cmd/gorazana/doctor_observation.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue
+A-6 cmd/gorazana/utilities.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue
+A-6 internal/appupgrade/release.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue
+A-6 internal/appupgrade/retained_v072.go:12 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue

@@ -1,0 +1,15 @@
+{
+  "status": "SOURCE_REVIEW_PASS",
+  "harness": "/workspace/scratch/1df10443455f/verification/run_remaining_core_gates.py",
+  "sha256": "85f59ad0a81a26ff782598879e396b056cf380d098d54f28d02669b06bea3b95",
+  "reviewer": "/root/tooling_drift_audit",
+  "checks": [
+    "Exact non-race architecture and analyzer/UI commands matched current CI",
+    "Exact staticcheck v0.8.2 and govulncheck v1.10.0 pins",
+    "Required immutable source SHA/tree guards",
+    "Reused Python and Prune evidence source/hash checks",
+    "Scoped bounded process-group cleanup",
+    "Aggregate failure is preserved"
+  ],
+  "limits": "Reviewer ran no Go/build/type load. Standalone non-race architecture results cannot replace the earlier killed race TestCore result."
+}

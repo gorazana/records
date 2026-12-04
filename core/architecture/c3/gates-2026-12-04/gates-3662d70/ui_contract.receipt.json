@@ -1,0 +1,63 @@
+{
+  "label": "ui_contract",
+  "kind": "gate",
+  "status": "PASS",
+  "argv": [
+    "bash",
+    ".github/scripts/verify-ui-contract.sh"
+  ],
+  "cwd": "/workspace/scratch/1df10443455f/core",
+  "source_before": {
+    "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+    "status": "?? govulncheck.json"
+  },
+  "started_utc": "2026-12-04T11:54:51.137659+00:00",
+  "timeout_seconds": 1200,
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "GOVCS": "*:off",
+    "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+    "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+    "GIT_TERMINAL_PROMPT": "0",
+    "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+    "npm_config_offline": "true",
+    "npm_config_audit": "false",
+    "npm_config_fund": "false"
+  },
+  "pid": 21967,
+  "finished_utc": "2026-12-04T11:55:03.680745+00:00",
+  "duration_seconds": 12.54227777900087,
+  "exit_code": 0,
+  "timed_out": false,
+  "interrupted": false,
+  "cleanup": {
+    "signals": [],
+    "group_still_exists": false
+  },
+  "source_after": {
+    "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+    "status": "?? govulncheck.json"
+  },
+  "stdout": {
+    "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/ui_contract.stdout.log",
+    "bytes": 1564,
+    "sha256": "2e498aa07b3c84b4acaf3107797b1f7aaa6baa9409b0b84906249fdeb42a82fe"
+  },
+  "stderr": {
+    "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/ui_contract.stderr.log",
+    "bytes": 2848,
+    "sha256": "10054b54406f9594c30147795b708bc497b12e74e6731aba112c2c7063b1bc3a"
+  }
+}
