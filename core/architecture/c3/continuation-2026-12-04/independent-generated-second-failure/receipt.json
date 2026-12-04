@@ -1,0 +1,414 @@
+{
+  "source_before": {
+    "core": {
+      "path": "/workspace/scratch/1df10443455f/core",
+      "head": "13b28a5b61a332652736faaf63c460015fff2f03",
+      "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+      "status": "clean"
+    },
+    "defender": {
+      "path": "/workspace/scratch/e24dd2817ba7/defender",
+      "head": "5dec932780757b9b69afd22cd7c174d7c42bfc00",
+      "tree": "601e3c0ca15a9b94514908235a98f1fff47ea7c1",
+      "status": "clean"
+    },
+    "tenancy": {
+      "path": "/workspace/scratch/e24dd2817ba7/tenancy",
+      "head": "f426c4020b4da6018c652bb83f07005a773cf187",
+      "tree": "5851302fe00a790b6fcdf21bd8d70678dd68a25f",
+      "status": "clean"
+    }
+  },
+  "source_sha256": {
+    ".github/scripts/verify-independent-packages.py": "db6f7ff54912bfe396a72e003dfc24a5d70a228124c79ba9aad528fadd146400",
+    ".github/scripts/independent-bench_test.go.tmpl": "a90c529caa202dd532aadb37f67fc6802276e5b639434c90873f5eadbbe3380b",
+    ".github/scripts/test_verify_independent_packages.py": "67a2c24ad2ffb2852a792bc2eafe680ffcb36d80c47ab22e413a29694a073bc5"
+  },
+  "started_utc": "2026-12-04T11:29:25.195682+00:00",
+  "cwd": "/workspace/scratch/1df10443455f/core",
+  "command_argv": [
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=30s",
+    "30m",
+    "env",
+    "PATH=/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/21f5df764368/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOCACHE=/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS=2",
+    "GOFLAGS=-p=1",
+    "GOWORK=off",
+    "GOTOOLCHAIN=local",
+    "TMPDIR=/tmp/gorazana-c3-independent-13b28a5",
+    "GOTMPDIR=/tmp/gorazana-c3-independent-13b28a5",
+    "GOPRIVATE=github.com/gorazana/*",
+    "GIT_TERMINAL_PROMPT=0",
+    "TESTBENCH_WORKERS=1",
+    "npm_config_cache=/workspace/scratch/1df10443455f/verification/independent-npm-cache",
+    "npm_config_fetch_retries=1",
+    "npm_config_fetch_timeout=30000",
+    "python3",
+    "-u",
+    ".github/scripts/verify-independent-packages.py",
+    "generated",
+    "--core",
+    "/workspace/scratch/1df10443455f/core",
+    "--defender",
+    "/workspace/scratch/e24dd2817ba7/defender",
+    "--tenancy",
+    "/workspace/scratch/e24dd2817ba7/tenancy"
+  ],
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/21f5df764368/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOWORK": "off",
+    "GOTOOLCHAIN": "local",
+    "TMPDIR": "/tmp/gorazana-c3-independent-13b28a5",
+    "GOTMPDIR": "/tmp/gorazana-c3-independent-13b28a5",
+    "GOPRIVATE": "github.com/gorazana/*",
+    "GIT_TERMINAL_PROMPT": "0",
+    "TESTBENCH_WORKERS": "1",
+    "npm_config_cache": "/workspace/scratch/1df10443455f/verification/independent-npm-cache",
+    "npm_config_fetch_retries": "1",
+    "npm_config_fetch_timeout": "30000"
+  },
+  "status": "FAIL",
+  "limits": "One Go package build at a time, GOMAXPROCS=2, one Vitest worker, sequential scenarios, outer 30m plus 30s termination grace. No buildvcs override, overlay, temporary Git parent, skip mode or companion mutation.",
+  "stage_review": "Completed from the unchanged scenario log and its checked-call order; completion of each earlier initialization step is evidenced by advancing to the next step.",
+  "original_failed_run": "/workspace/scratch/1df10443455f/verification/independent-generated-f19d852/receipt.json",
+  "finished_utc": "2026-12-04T11:30:14.863466+00:00",
+  "exit_code": 1,
+  "source_after": {
+    "core": {
+      "path": "/workspace/scratch/1df10443455f/core",
+      "head": "13b28a5b61a332652736faaf63c460015fff2f03",
+      "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+      "status": "clean"
+    },
+    "defender": {
+      "path": "/workspace/scratch/e24dd2817ba7/defender",
+      "head": "5dec932780757b9b69afd22cd7c174d7c42bfc00",
+      "tree": "601e3c0ca15a9b94514908235a98f1fff47ea7c1",
+      "status": "clean"
+    },
+    "tenancy": {
+      "path": "/workspace/scratch/e24dd2817ba7/tenancy",
+      "head": "f426c4020b4da6018c652bb83f07005a773cf187",
+      "tree": "5851302fe00a790b6fcdf21bd8d70678dd68a25f",
+      "status": "clean"
+    }
+  },
+  "log_sha256": "93cc5ac45b4d6415f637dc79b827acf0c03c54ccb3b2852e8779decee1014666",
+  "log_bytes": 8456,
+  "stages": [
+    {
+      "stage": "Python gate regression suite",
+      "status": "PASS",
+      "tests": 7
+    },
+    {
+      "stage": "Exact Go1.26.11, Node22 and companion module identity checks",
+      "status": "PASS"
+    },
+    {
+      "stage": "CLI build at immutable Core source",
+      "status": "PASS"
+    },
+    {
+      "stage": "Plain invoices package scaffold and schema2 assertions",
+      "status": "PASS"
+    },
+    {
+      "stage": "Plain bench clone pinned Goravel v1.18.0 and install Core",
+      "status": "PASS"
+    },
+    {
+      "stage": "Plain bench application key generation",
+      "status": "PASS",
+      "evidence": "Advanced to Running migrations; key streams remained discarded"
+    },
+    {
+      "stage": "Plain bench migrations",
+      "status": "PASS"
+    },
+    {
+      "stage": "Plain bench npm dependency installation",
+      "status": "PASS"
+    },
+    {
+      "stage": "Plain bench frontend type generation",
+      "status": "PASS",
+      "limit": "Generation completed; its output failed the subsequent TypeScript consumer check"
+    },
+    {
+      "stage": "Plain bench glyph generation",
+      "status": "PASS"
+    },
+    {
+      "stage": "Plain bench frontend build",
+      "status": "FAIL",
+      "command": "npm run build",
+      "child_exit_code": 2,
+      "failure": "tsc --noEmit rejected stale Help consumers against regenerated Core HTTP types",
+      "typescript_diagnostics": 33
+    },
+    {
+      "stage": "New Go helper compilation and execution",
+      "status": "NOT RUN"
+    },
+    {
+      "stage": "Standalone plain and tenant HTTP feature tests",
+      "status": "NOT RUN"
+    },
+    {
+      "stage": "Mixed helper and both HTTP feature tests",
+      "status": "NOT RUN"
+    },
+    {
+      "stage": "Actual Defender/Tenancy add and provider replacement",
+      "status": "NOT RUN"
+    }
+  ],
+  "acceptance": "Overall unchanged generated scenario FAIL. The original bare-bootstrap failure point was passed; helper execution and all standalone/mixed/paired acceptance remain pending. No network/pin/provider failure inferred from this earlier TypeScript failure.",
+  "typescript_diagnostics": [
+    {
+      "file": "core/resources/js/components/Help/ChecklistCard.tsx",
+      "line": 28,
+      "column": 50,
+      "code": "TS7006",
+      "message": "Parameter 'task' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/ChecklistCard.tsx",
+      "line": 28,
+      "column": 78,
+      "code": "TS7006",
+      "message": "Parameter 'item' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/ChecklistCard.tsx",
+      "line": 30,
+      "column": 29,
+      "code": "TS7006",
+      "message": "Parameter 'task' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/ChecklistCard.tsx",
+      "line": 41,
+      "column": 44,
+      "code": "TS7006",
+      "message": "Parameter 'task' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/ChecklistCard.tsx",
+      "line": 41,
+      "column": 50,
+      "code": "TS7006",
+      "message": "Parameter 'index' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/Help.test.tsx",
+      "line": 6,
+      "column": 15,
+      "code": "TS2305",
+      "message": "Module '\"@core/types/generated\"' has no exported member 'HelpChecklistView'."
+    },
+    {
+      "file": "core/resources/js/components/Help/Help.test.tsx",
+      "line": 6,
+      "column": 34,
+      "code": "TS2724",
+      "message": "'\"@core/types/generated\"' has no exported member named 'HelpGuideView'. Did you mean 'HelpItemView'?"
+    },
+    {
+      "file": "core/resources/js/components/Help/Help.test.tsx",
+      "line": 600,
+      "column": 92,
+      "code": "TS7006",
+      "message": "Parameter 'item' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpFeedback.tsx",
+      "line": 16,
+      "column": 41,
+      "code": "TS7006",
+      "message": "Parameter 'item' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpPanel.tsx",
+      "line": 52,
+      "column": 43,
+      "code": "TS7006",
+      "message": "Parameter 'item' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpPanel.tsx",
+      "line": 53,
+      "column": 51,
+      "code": "TS7006",
+      "message": "Parameter 'guide' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpPanel.tsx",
+      "line": 53,
+      "column": 77,
+      "code": "TS7006",
+      "message": "Parameter 'step' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpPanel.tsx",
+      "line": 88,
+      "column": 55,
+      "code": "TS7006",
+      "message": "Parameter 'guide' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpPanel.tsx",
+      "line": 104,
+      "column": 45,
+      "code": "TS2339",
+      "message": "Property 'summary' does not exist on type 'HelpSearchResult'."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.test.tsx",
+      "line": 5,
+      "column": 15,
+      "code": "TS2724",
+      "message": "'\"@core/types/generated\"' has no exported member named 'HelpGuideView'. Did you mean 'HelpItemView'?"
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 6,
+      "column": 32,
+      "code": "TS2305",
+      "message": "Module '\"@core/types/generated\"' has no exported member 'HelpChecklistView'."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 6,
+      "column": 51,
+      "code": "TS2724",
+      "message": "'\"@core/types/generated\"' has no exported member named 'HelpGuideView'. Did you mean 'HelpItemView'?"
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 6,
+      "column": 66,
+      "code": "TS2305",
+      "message": "Module '\"@core/types/generated\"' has no exported member 'HelpProgressView'."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 36,
+      "column": 29,
+      "code": "TS7006",
+      "message": "Parameter 'task' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 37,
+      "column": 50,
+      "code": "TS7006",
+      "message": "Parameter 'task' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 37,
+      "column": 72,
+      "code": "TS7006",
+      "message": "Parameter 'item' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 38,
+      "column": 35,
+      "code": "TS7006",
+      "message": "Parameter 'item' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 215,
+      "column": 85,
+      "code": "TS7006",
+      "message": "Parameter 'item' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 264,
+      "column": 45,
+      "code": "TS7006",
+      "message": "Parameter 'item' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 265,
+      "column": 74,
+      "code": "TS7006",
+      "message": "Parameter 'step' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 341,
+      "column": 43,
+      "code": "TS7006",
+      "message": "Parameter 'item' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpProvider.tsx",
+      "line": 425,
+      "column": 46,
+      "code": "TS7006",
+      "message": "Parameter 'item' implicitly has an 'any' type."
+    },
+    {
+      "file": "core/resources/js/components/Help/HelpSearch.tsx",
+      "line": 43,
+      "column": 159,
+      "code": "TS2339",
+      "message": "Property 'summary' does not exist on type 'HelpSearchResult'."
+    },
+    {
+      "file": "core/resources/js/components/Help/WelcomeDialog.test.tsx",
+      "line": 5,
+      "column": 15,
+      "code": "TS2305",
+      "message": "Module '\"@core/types/generated\"' has no exported member 'HelpChecklistView'."
+    },
+    {
+      "file": "core/resources/js/pages/core/workspace/Help.tsx",
+      "line": 24,
+      "column": 98,
+      "code": "TS18046",
+      "message": "'guide' is of type 'unknown'."
+    },
+    {
+      "file": "core/resources/js/pages/core/workspace/Help.tsx",
+      "line": 25,
+      "column": 46,
+      "code": "TS18046",
+      "message": "'guide' is of type 'unknown'."
+    },
+    {
+      "file": "core/resources/js/pages/core/workspace/Help.tsx",
+      "line": 25,
+      "column": 115,
+      "code": "TS18046",
+      "message": "'guide' is of type 'unknown'."
+    },
+    {
+      "file": "core/resources/js/pages/core/workspace/Status.tsx",
+      "line": 50,
+      "column": 94,
+      "code": "TS7006",
+      "message": "Parameter 'key' implicitly has an 'any' type."
+    }
+  ],
+  "typescript_diagnostic_counts": {
+    "TS7006": 21,
+    "TS2305": 4,
+    "TS2724": 3,
+    "TS2339": 2,
+    "TS18046": 3
+  }
+}

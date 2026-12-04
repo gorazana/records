@@ -1,0 +1,6 @@
+{
+  "Replace": {
+    "/workspace/scratch/1df10443455f/semantic-guards-work/testing/archtest/c3_semantic_architecture_test.go": "/workspace/scratch/1df10443455f/semantic-guards-proof/semantic_architecture_test.go",
+    "/workspace/scratch/1df10443455f/semantic-guards-work/testing/archtest/c3_final_surface_test.go": "/workspace/scratch/1df10443455f/semantic-guards-proof/surface_final_check.go"
+  }
+}

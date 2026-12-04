@@ -1,0 +1,125 @@
+{
+  "source": "3e1be774103c43d7ae3dfb4f83068deb724acd32",
+  "tree": "1e7b01759482fb076b5a8674ed81f4fe6cd1a3f1",
+  "base": "a85314201f51e2a9a232d36b12c02378032a470d",
+  "prerequisite": "f5c9923b3eda626b979459ef4a216e658a0f956f",
+  "worktree": "/workspace/scratch/1df10443455f/r30-ordering-work",
+  "go_version": "go version go1.26.11 linux/amd64",
+  "authority": "gorazana/core@993580e5a6d1f264e13caa1074fc8cb59b40e5bc docs/architecture/adr/22-step5-rulings.md R30",
+  "environment": {
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "TMPDIR": "/tmp/gorazana-c3-r30-drx9dvzr",
+    "GOTMPDIR": "/tmp/gorazana-c3-r30-drx9dvzr",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOVCS": "*:off"
+  },
+  "scope": "Module package and two CLI tests; not repository full acceptance.",
+  "results": [
+    {
+      "name": "module-race",
+      "command": [
+        "go",
+        "test",
+        "-json",
+        "-race",
+        "-count=1",
+        "-timeout=120s",
+        "./module"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 3.47,
+      "top_level_passes": 88,
+      "subtest_passes": 449,
+      "failures_or_skips": [],
+      "stdout": "/workspace/scratch/1df10443455f/r30-ordering-proof/module-race.jsonl",
+      "stderr": "/workspace/scratch/1df10443455f/r30-ordering-proof/module-race.stderr",
+      "stderr_bytes": 0,
+      "sha256": {
+        "module-race.jsonl": "88d9f33650cb55d1129aa75cc7723b42822a45ce2139dfd6dd2a2ff75d355e26",
+        "module-race.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "cli-race",
+      "command": [
+        "go",
+        "test",
+        "-json",
+        "-race",
+        "-count=1",
+        "-timeout=120s",
+        "-run",
+        "^(TestGeneratedPackageAcceptsEitherSecurityProvider|TestStandalonePackageManifestDescribesItsDependenciesAndData)$",
+        "./cmd/gorazana"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 6.473,
+      "top_level_passes": 2,
+      "subtest_passes": 5,
+      "failures_or_skips": [],
+      "stdout": "/workspace/scratch/1df10443455f/r30-ordering-proof/cli-race.jsonl",
+      "stderr": "/workspace/scratch/1df10443455f/r30-ordering-proof/cli-race.stderr",
+      "stderr_bytes": 0,
+      "sha256": {
+        "cli-race.jsonl": "8639467da82f0c6de622ee0b73a8186fe655ec3d8c8a54ea6de11214c3eafb64",
+        "cli-race.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "postrun": {
+    "source": "3e1be774103c43d7ae3dfb4f83068deb724acd32",
+    "tree": "1e7b01759482fb076b5a8674ed81f4fe6cd1a3f1",
+    "clean": true
+  },
+  "status": "PASS",
+  "changed_files": [
+    "cmd/gorazana/newpackage_manifest_test.go",
+    "module/README.md",
+    "module/capabilities.go",
+    "module/core_version.go",
+    "module/dependency_order_test.go",
+    "module/observation_test.go",
+    "module/registry.go"
+  ],
+  "root_prerequisite": "f9cdc83bf0cac1762082e888da3beb9038fe228d (path-only rename; locally cherry-picked as f5c9923b3eda626b979459ef4a216e658a0f956f)",
+  "adr_blob": "44fbad5e6e1872c8da438f1811989c8b1ac25d07",
+  "independent_review": {
+    "reviewer": "/root/tooling_drift_audit",
+    "status": "PASS",
+    "source": "3e1be774103c43d7ae3dfb4f83068deb724acd32",
+    "summary": "Required selected-only edges, self-edge exclusion, ready input priority, sorted actual SCC members, exact fixture hashes, all six R30 controls, and preserved optional version/integration/P4 behavior."
+  },
+  "ruling_test_mapping": {
+    "R30 test 1 real pair": "TestRegistryRequiredOrderAcceptsPublishedPair/reverse=false and /reverse=true; current captured 5dec932 security manifest and b788bc6 tenancy manifest with controlled providers and integration lifecycle assertions",
+    "R30 test 2 required cycle": "TestRegistryRequiredDependencyOrderAndCycles/required_cycle",
+    "R30 test 3 optional-only cycle": "TestRegistryRequiredDependencyOrderAndCycles/optional_cycle and /optional_cycle_reversed",
+    "R30 test 4 mixed chain": "TestRegistryRequiredDependencyOrderAndCycles/mixed_chain and /required_back-edge",
+    "R30 test 5 present optional wrong version": "TestRegistryRequiredOrderStillChecksPresentOptionalVersion",
+    "R30 test 6 determinism/isolation": "TestRegistryRequiredOrderIsDeterministicAndApplicationLocal",
+    "R30 ready input priority": "TestRegistryRequiredDependencyOrderAndCycles/newly_ready_input_priority and retained full TestObserveExcludesSelectedAwayProviderContributions projection",
+    "R30 sorted actual cycle members": "TestRegistryRequiredDependencyOrderAndCycles/cycle_excludes_blocked_dependent",
+    "R30 CLI": "TestGeneratedPackageAcceptsEitherSecurityProvider \u2014 current real pair accepted; original 86f2035 fixture negative with only tenancy.database optional=false; other provider alternatives preserved"
+  },
+  "fixture_provenance": {
+    "security-provider-r29.json": {
+      "source": "gorazana/defender@5dec932780757b9b69afd22cd7c174d7c42bfc00",
+      "sha256": "b59470f399eee0945e65afdad8af970ff4e88b82598b2485b24d2c19fd834af0"
+    },
+    "tenancy.json": {
+      "source": "gorazana/tenancy@b788bc6fbc9f8c97cd29af4037c2007c32a80488",
+      "sha256": "6ebc695d6c04c6dc541824b8a33d673ff0f895399f320923d7819bef0f886799"
+    },
+    "defender.json": {
+      "source": "gorazana/defender@86f203553e410683b29fb0360f33df886ff226fa",
+      "sha256": "9c20fd65858abf3db7dc049cd634aea7fa4a195582322922940c2f0932bf3263"
+    }
+  },
+  "public_api_shape_delta": false,
+  "architecture_baselines_or_rules_changed": false,
+  "go_sessions_closed": true
+}

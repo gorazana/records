@@ -1,0 +1,32 @@
+Exact Go 1.26.11 source: /workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/src/testing/testing.go
+SHA-256: bb48f8fd36ad46a7d67dfe720dd367a25cdac91739f568830d1b0863ae0255ce
+
+1415: // TempDir returns a temporary directory for the test to use.
+1416: // The directory is automatically removed when the test and
+1417: // all its subtests complete.
+1418: // Each subsequent call to TempDir returns a unique directory;
+1419: // if the directory creation fails, TempDir terminates the test by calling Fatal.
+1420: // If the environment variable GOTMPDIR is set, the temporary directory will
+1421: // be created somewhere beneath it.
+1422: func (c *common) TempDir() string {
+1423: 	c.checkFuzzFn("TempDir")
+1424: 	dir, err := c.makeTempDir()
+1425: 	if err != nil {
+1426: 		c.Fatalf("TempDir: %v", err)
+1427: 	}
+1428: 	return dir
+1429: }
+1451: 		// Invalid runes from slicing are dropped by strings.Map below.
+1452: 		pattern = pattern[:min(len(pattern), 64)]
+1453: 
+1454: 		// Drop unusual characters (such as path separators or
+1455: 		// characters interacting with globs) from the directory name to
+1456: 		// avoid surprising os.MkdirTemp behavior.
+1457: 		const allowed = "!#$%&()+,-.=@^_{}~ "
+1458: 		pattern = removeSymbolsExcept(pattern, allowed)
+1459: 
+1460: 		c.tempDir, c.tempDirErr = os.MkdirTemp(os.Getenv("GOTMPDIR"), pattern)
+1461: 		if c.tempDirErr == nil {
+1462: 			c.Cleanup(func() {
+1463: 				if err := removeAll(c.tempDir); err != nil {
+1464: 					c.Errorf("TempDir RemoveAll cleanup: %v", err)

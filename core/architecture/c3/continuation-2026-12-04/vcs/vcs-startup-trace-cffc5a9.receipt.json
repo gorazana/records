@@ -1,0 +1,38 @@
+{
+  "source": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+  "tree": "992e3345ddc5d2b977d7c78cee9512d4642b9cbe",
+  "instrumentation": "GIT_TRACE2_EVENT only; no source overlay or stamping change",
+  "command": [
+    "go",
+    "test",
+    "-json",
+    "-race",
+    "-count=1",
+    "-timeout=180s",
+    "-run",
+    "^TestGeneratedApplicationStartup$",
+    "./internal/appui"
+  ],
+  "environment": {
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOFLAGS": "-p=2",
+    "GOMAXPROCS": "2",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "TMPDIR": "/tmp/gorazana-c3-vcs-fixtures-20261204",
+    "GOTMPDIR": "/workspace/scratch/1df10443455f/verification/compiler-tmp",
+    "GIT_TRACE2_EVENT": "/workspace/scratch/1df10443455f/verification/vcs-startup-trace-cffc5a9.git-trace.jsonl"
+  },
+  "go": "go version go1.26.11 linux/amd64",
+  "node": "v22.23.5",
+  "start_utc": "2026-12-04T10:27:49.384695+00:00",
+  "exit_code": 1,
+  "end_utc": "2026-12-04T10:27:54.533917+00:00",
+  "source_after": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+  "clean_after": true
+}

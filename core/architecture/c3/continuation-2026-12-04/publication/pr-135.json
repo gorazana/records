@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:15:34 UTC",
+  "repository": "gorazana/core",
+  "number": 135,
+  "url": "https://github.com/gorazana/core/pull/135",
+  "title": "fix(archtest): verify a release on its own candidate tag",
+  "body": "## Why\nThe literal no-tag freshness condition rejected a release's own tag-triggered verification. D2 #132 allows the matching tag on the candidate commit while still rejecting prior publication.\n\n## Changes\nCompare the declared release tag's peeled commit with HEAD. A tag on another commit remains ineligible, and Git lookup failures fail closed. Preserve comparison-base history, matching event tag, published rule-ID/meaning protection and new Breaking-line requirements. Update the checker documentation and actual Git-history controls.\n\n## Validation\nBoth lightweight and annotated candidate-tag cases failed with the old gate. The corrected Go 1.26.11 race selection passed 17 top-level tests plus 47 subtests, zero failures/skips. Controls include ancestor-tag rejection, mismatched event tags and published-ID reuse. Independent source review and diff checks passed.\n\nD2 ruling: merged #132, R26 amendment. Authored source: a31be7537eabc6687962b094ece4d65ef4405b2d. No release tag or workflow was dispatched.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "cda667a4e57e60642fd562fef9eaff57cdd8ed7e",
+  "head": "c3/r26-release-tag-verification",
+  "head_sha": "ca1580054d8323ca95f17e04ae982a107c44c87c",
+  "merge_commit_sha": "25e96ee88414c0046e84c4c887674694929022cb",
+  "created_at": "2026-12-04T09:42:53Z",
+  "updated_at": "2026-12-04T09:43:53Z"
+}

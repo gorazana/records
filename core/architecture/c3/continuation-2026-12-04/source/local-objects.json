@@ -1,0 +1,492 @@
+[
+  {
+    "commit": "a3034c8d7514c605e7007c7a220453938fed5cbe",
+    "tree": "36d853e591159454353e1e3d43dbc5f6e9800c9d",
+    "parents": [
+      "df52e7025c636fc811e5abce4c94a06d89df4247"
+    ],
+    "subject": "fix(module): claim named authentication providers and defaults",
+    "patch": "source/a3034c8d7514c605e7007c7a220453938fed5cbe.patch.gz",
+    "patch_raw_sha256": "3cf6279dd7fe1dcb2a9a97e3bbecf3ab54a6a957ab0a21488a05ffa3b9d48eae"
+  },
+  {
+    "commit": "0d77011804b6e96eb60a6e007326023f14651116",
+    "tree": "c623f0ab7a7b541c94bd8f2c5b3b6911458e40d7",
+    "parents": [
+      "7f4657b2502af2738e9d89d6eb8cc1d97db68c37"
+    ],
+    "subject": "fix(ci): read final Core version for minor releases",
+    "patch": "source/0d77011804b6e96eb60a6e007326023f14651116.patch.gz",
+    "patch_raw_sha256": "c3efddbc615296b66ec38677c001728f39639b48a1033e9812beffcb8aef3a0d"
+  },
+  {
+    "commit": "16d179f29859fb524522f483514ca2040acdf441",
+    "tree": "01af42b4672e51036871dfa0fc0b6e95b29874ea",
+    "parents": [
+      "7f4657b2502af2738e9d89d6eb8cc1d97db68c37"
+    ],
+    "subject": "test: align simulated major fixture with step-5 declarations",
+    "patch": "source/16d179f29859fb524522f483514ca2040acdf441.patch.gz",
+    "patch_raw_sha256": "3db06882d7ebf9c19df477b1cee89683befb51ea90f4dc3aaefd9b394ef7790d"
+  },
+  {
+    "commit": "3cb4bda39b5eef1c89c7d4a8e63d74e2cc0e6db0",
+    "tree": "4714c97ba306ce56d576445d74a97db2c6b54e4e",
+    "parents": [
+      "df52e7025c636fc811e5abce4c94a06d89df4247"
+    ],
+    "subject": "docs: align step-5 upgrade guidance with completed tooling",
+    "patch": "source/3cb4bda39b5eef1c89c7d4a8e63d74e2cc0e6db0.patch.gz",
+    "patch_raw_sha256": "d44ee681105607fc1b9c1bf05c3c84728269cfbbf5397a2b30e8fda22a1b901a"
+  },
+  {
+    "commit": "c6e60b7dbc7e90e62ddd28eaf9b53865b26ace52",
+    "tree": "1bcf609308f7793981d96f524b3939a8f9a48565",
+    "parents": [
+      "7f4657b2502af2738e9d89d6eb8cc1d97db68c37"
+    ],
+    "subject": "test(scaffold): verify browser lifecycle through final module APIs",
+    "patch": "source/c6e60b7dbc7e90e62ddd28eaf9b53865b26ace52.patch.gz",
+    "patch_raw_sha256": "6f3fb98cd27ffb54c1ae5fece09029a0b251c03cacf92cdc1bddf9e623c30cea"
+  },
+  {
+    "commit": "04d53a50f2fec22eb0e811a048f8b4e1e3af28f5",
+    "tree": "8916da4c6890c2e876e6072cbf40651c3538dc16",
+    "parents": [
+      "df18368132697b6491fedb9473ad43bc52dd785b"
+    ],
+    "subject": "Enforce shared manifest table ownership without renaming tables",
+    "patch": "source/04d53a50f2fec22eb0e811a048f8b4e1e3af28f5.patch.gz",
+    "patch_raw_sha256": "93e61155c330690275438522b172dcf4c981dacc568baa50dfcc4edca9a292bd"
+  },
+  {
+    "commit": "acd53d7177910821b037315d8a0718656d8fdbc0",
+    "tree": "fcef8c2acdc46238f3a96e0a6dcf3a20c05ccdcd",
+    "parents": [
+      "e74bb92569402674a6dbbc486cab013f102ef9d3"
+    ],
+    "subject": "refactor(manifest): share target destination validation",
+    "patch": "source/acd53d7177910821b037315d8a0718656d8fdbc0.patch.gz",
+    "patch_raw_sha256": "e5fb7e515cd8d69ab23c96cec706221ebe723f7911f0b6e85cc590f616365ce8"
+  },
+  {
+    "commit": "a31be7537eabc6687962b094ece4d65ef4405b2d",
+    "tree": "bf7ffcedc1d8c225417de42dd1ce8f6f4646cd64",
+    "parents": [
+      "e74bb92569402674a6dbbc486cab013f102ef9d3"
+    ],
+    "subject": "fix(archtest): verify the release candidate on its own tag",
+    "patch": "source/a31be7537eabc6687962b094ece4d65ef4405b2d.patch.gz",
+    "patch_raw_sha256": "d2fa84122a373546c9369bed3e9f56e9f57eed2eca70429c9a8a9e34df3c8dba"
+  },
+  {
+    "commit": "3ebbe6e979d66ef8a43df6099000d2a57905b854",
+    "tree": "dc959ad0618b60e80dab2fde43b5654a71842f70",
+    "parents": [
+      "1bb594c06b5b46974a448cdb955080885ae67b0e"
+    ],
+    "subject": "Complete R29 explicit testbench stand-in inputs and registry ownership",
+    "patch": "source/3ebbe6e979d66ef8a43df6099000d2a57905b854.patch.gz",
+    "patch_raw_sha256": "20ecb6aa681b454fbd06f3a680fddb11fb4a061194312dad919fb663d3067479"
+  },
+  {
+    "commit": "100eaa8f7ca57f4e651cb8f7449baaa56f5cd8b5",
+    "tree": "659902faa7342d98a08ef37eface99c80e5080fd",
+    "parents": [
+      "521c7da73d150d2f8eef7856a17cd091ed756708"
+    ],
+    "subject": "Record published stand-in migration and refresh step 5 API surfaces",
+    "patch": "source/100eaa8f7ca57f4e651cb8f7449baaa56f5cd8b5.patch.gz",
+    "patch_raw_sha256": "a0342b97b39003a7f80b9b01bedfa9047e3e39f7f61a830aa01de80d8571aad1"
+  },
+  {
+    "commit": "829eb3a6b1977e03a9cbfb7e6d58fb6fc9293ed4",
+    "tree": "2a82e09c1f6baf5e7c6ddfe51bbd80616de709c1",
+    "parents": [
+      "100eaa8f7ca57f4e651cb8f7449baaa56f5cd8b5"
+    ],
+    "subject": "Remove snapshots of retired staging-only contract packages",
+    "patch": "source/829eb3a6b1977e03a9cbfb7e6d58fb6fc9293ed4.patch.gz",
+    "patch_raw_sha256": "964e3a7d9fbd0998065fe3ea89e066c38831d999e5ac8394028683dd0266d2e1"
+  },
+  {
+    "commit": "53403ccd7936d3db4d007f36065025c3a3fc1a8b",
+    "tree": "485b3a2f1a0a60904f3a03821aa9a3a046285fa5",
+    "parents": [
+      "b8fdb9ea81454633c80d68370b8b42af7586edfa"
+    ],
+    "subject": "feat(archtest): baseline historical package table names",
+    "patch": "source/53403ccd7936d3db4d007f36065025c3a3fc1a8b.patch.gz",
+    "patch_raw_sha256": "5e48d81638baf889f39acfad8ff08650c2dda51a0de1fe9d68b362b3284e1f6a"
+  },
+  {
+    "commit": "dcb9f73f617907a1b85a9a4ff4d92118844421e3",
+    "tree": "76aa0fb3396fc0ae6ea6a4bf4c8819fe566810a5",
+    "parents": [
+      "53403ccd7936d3db4d007f36065025c3a3fc1a8b"
+    ],
+    "subject": "fix(archtest): preserve source receiver baseline findings",
+    "patch": "source/dcb9f73f617907a1b85a9a4ff4d92118844421e3.patch.gz",
+    "patch_raw_sha256": "e9f93cf2350039e3ddd65088e189ae601e0e64d0aa94c7c0df3b20316b17cea7"
+  },
+  {
+    "commit": "f5af94cdbb87784359d5f98efe3b3bcc5954e133",
+    "tree": "de1caaf5b1272acaf65d42a637a7fe83c8c15fc5",
+    "parents": [
+      "d0843f0d7957f6bbcbbb909a222fcb53090c6500"
+    ],
+    "subject": "test(cli): align help and provider neutrality coverage",
+    "patch": "source/f5af94cdbb87784359d5f98efe3b3bcc5954e133.patch.gz",
+    "patch_raw_sha256": "8ad3fd538bb7a0d4d3c9e25045b905a3e7054c974dccc425c07d467ddaa98db6"
+  },
+  {
+    "commit": "d8d4c003a10954dab8ba83597ab76e3000bb9453",
+    "tree": "e65b85b6f6f7d6a86eea0b86fb04edb04d18ba75",
+    "parents": [
+      "f5af94cdbb87784359d5f98efe3b3bcc5954e133"
+    ],
+    "subject": "docs: explain historical table baseline selection",
+    "patch": "source/d8d4c003a10954dab8ba83597ab76e3000bb9453.patch.gz",
+    "patch_raw_sha256": "6d1323e3b22b79b6efe0e2627be9792804b2f0d5cc3f41e6147e50645e734c2c"
+  },
+  {
+    "commit": "d4ec75af001799514c1a01ba8ed12e26752f1258",
+    "tree": "5394b1433b22407fa1e832be7e82215fbb9ae5ab",
+    "parents": [
+      "d0843f0d7957f6bbcbbb909a222fcb53090c6500"
+    ],
+    "subject": "Document and diagnose published Defender caller migrations",
+    "patch": "source/d4ec75af001799514c1a01ba8ed12e26752f1258.patch.gz",
+    "patch_raw_sha256": "502f282a00fa09b4bdcfcc12d463e0b6dfddaa1f83ba5f4f903cb5fddf3cfcd7"
+  },
+  {
+    "commit": "40308c1836fbe2494c657cd9095d281c9867dcea",
+    "tree": "3a616bdb7c29f339cae489c01c052b27063a6059",
+    "parents": [
+      "d4ec75af001799514c1a01ba8ed12e26752f1258"
+    ],
+    "subject": "Explain ruled job handler and runner migration responsibilities",
+    "patch": "source/40308c1836fbe2494c657cd9095d281c9867dcea.patch.gz",
+    "patch_raw_sha256": "8e6c548a53c3d62e4530b478a772b283d0089a92d046321cc4cc423bfe876726"
+  },
+  {
+    "commit": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+    "tree": "992e3345ddc5d2b977d7c78cee9512d4642b9cbe",
+    "parents": [
+      "b16b402ff5b8c4ef44b82c7031fb615c89d9aa12"
+    ],
+    "subject": "test(catalogue): isolate managed source fixtures from network",
+    "patch": "source/cffc5a9e02d451e648849278c9d714f18aef41b3.patch.gz",
+    "patch_raw_sha256": "df6a6f30b58266f94bb32b0a7829d49a3080de356944cb11fa806f96fa0ae6fc"
+  },
+  {
+    "commit": "f64da615bbfeeaccd8a106676a71bd536ecba103",
+    "tree": "ea4def26d3e7b7270a3361f07575b7065891029a",
+    "parents": [
+      "b16b402ff5b8c4ef44b82c7031fb615c89d9aa12"
+    ],
+    "subject": "Migrate real-package gate assertions to schema 2",
+    "patch": "source/f64da615bbfeeaccd8a106676a71bd536ecba103.patch.gz",
+    "patch_raw_sha256": "6337f984e95c0e932cb33ee9a0a51455442275dc8b49bc82596277ede0c4f424"
+  },
+  {
+    "commit": "189f5b06d4cd42ea5f1aa58f4ae3355f06e3ed98",
+    "tree": "c81a0935b4e37f68013fca26a40e026328604a80",
+    "parents": [
+      "f64da615bbfeeaccd8a106676a71bd536ecba103"
+    ],
+    "subject": "Remove retired scaffold group option from Windows gate",
+    "patch": "source/189f5b06d4cd42ea5f1aa58f4ae3355f06e3ed98.patch.gz",
+    "patch_raw_sha256": "8d77e366a07333d2a864f48186b6fa081cb554451d17f938bf3fcc0326e0e4e0"
+  },
+  {
+    "commit": "fc3f7adfbc89a0ae114c70f3ebaf60c47d808fcf",
+    "tree": "c53e07a594a845241460425ebe0c53e15a032670",
+    "parents": [
+      "b16b402ff5b8c4ef44b82c7031fb615c89d9aa12"
+    ],
+    "subject": "ci: migrate independent package proofs to final declarations",
+    "patch": "source/fc3f7adfbc89a0ae114c70f3ebaf60c47d808fcf.patch.gz",
+    "patch_raw_sha256": "845288130e3aaaf52e4d9d7c3cb28b0be6c6936672428d2412c2cd43f08674e4"
+  },
+  {
+    "commit": "6ba76fa92bab25eed682dab18c2b80eb2f269a46",
+    "tree": "423b5e8a7ae44bf3857a53f25ce2a0150f1676b5",
+    "parents": [
+      "cffc5a9e02d451e648849278c9d714f18aef41b3"
+    ],
+    "subject": "test(testbench): check storage ownership under R29.2",
+    "patch": "source/6ba76fa92bab25eed682dab18c2b80eb2f269a46.patch.gz",
+    "patch_raw_sha256": "e2801910bdb5c8b93d15e68a3cf490202a5688d84dc9c128d8833996153daed7"
+  },
+  {
+    "commit": "b12919997473e571f6195391be25ea572ce23459",
+    "tree": "e78a3755f986067b088f5e6e3977da3920556fa5",
+    "parents": [
+      "916e35fb1548cd051475a1ff9541d8063a3262f1"
+    ],
+    "subject": "docs(architecture): ADR-22 R30, optional requirements create no ordering edge",
+    "patch": "source/b12919997473e571f6195391be25ea572ce23459.patch.gz",
+    "patch_raw_sha256": "985e635984a394c67c0d74ddfddf0ff40137bf689abc4f9abcf54f84e9d15237",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "b12919997473e571f6195391be25ea572ce23459"
+    ]
+  },
+  {
+    "commit": "f9cdc83bf0cac1762082e888da3beb9038fe228d",
+    "tree": "ae9f2d59b36b847a1e07619bfbe5f66eeb958ec3",
+    "parents": [
+      "9d67db38449d5cf0b5a3734ef0bc611a334e3e3a"
+    ],
+    "subject": "test: keep captured provider fixture paths module-neutral",
+    "patch": "source/f9cdc83bf0cac1762082e888da3beb9038fe228d.patch.gz",
+    "patch_raw_sha256": "d02c269671270549938b66f609669db3e8c0d1733b23a2995dbef6e659bede2e",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "f9cdc83bf0cac1762082e888da3beb9038fe228d"
+    ]
+  },
+  {
+    "commit": "a7aa66b36c798265b64fe4493cf9f7b0f510b22f",
+    "tree": "54fc5870854bde520b91c48652aaf735555dda16",
+    "parents": [
+      "f9cdc83bf0cac1762082e888da3beb9038fe228d"
+    ],
+    "subject": "refactor(archtest): separate historical table baseline matching",
+    "patch": "source/a7aa66b36c798265b64fe4493cf9f7b0f510b22f.patch.gz",
+    "patch_raw_sha256": "b1f178078cfe0ec38a867c08e0d2101e26761e222737d663ba715f4d3e716366",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "a7aa66b36c798265b64fe4493cf9f7b0f510b22f"
+    ]
+  },
+  {
+    "commit": "3e1be774103c43d7ae3dfb4f83068deb724acd32",
+    "tree": "1e7b01759482fb076b5a8674ed81f4fe6cd1a3f1",
+    "parents": [
+      "f5c9923b3eda626b979459ef4a216e658a0f956f"
+    ],
+    "subject": "Order modules only by required capabilities",
+    "patch": "source/3e1be774103c43d7ae3dfb4f83068deb724acd32.patch.gz",
+    "patch_raw_sha256": "01bf87f398e69f87846f0e192bdbd03f60eab9d354bee60edc8eef3980e05d08",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "3e1be774103c43d7ae3dfb4f83068deb724acd32"
+    ]
+  },
+  {
+    "commit": "1fe2a9b51078a057bbd5462d266dcb5771119f9c",
+    "tree": "2a0355288450433af32589ae1487078e69abca57",
+    "parents": [
+      "f19d852558ea1b15dedea4bba75344d133d76553"
+    ],
+    "subject": "Publish the bare application UI hook before kit installation",
+    "patch": "source/1fe2a9b51078a057bbd5462d266dcb5771119f9c.patch.gz",
+    "patch_raw_sha256": "a2b3fba64fd1800f821713085709b976d602a84671439657fae0fcf55b9217b4",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "1fe2a9b51078a057bbd5462d266dcb5771119f9c"
+    ]
+  },
+  {
+    "commit": "1d94d605aeb01f38b05e3f3474b3277833c32ddd",
+    "tree": "a6cf548b7d07f5aa676d2e25a3a68e12e8f21478",
+    "parents": [
+      "f9cdc83bf0cac1762082e888da3beb9038fe228d"
+    ],
+    "subject": "Fix boot-only panic reachability for provider methods",
+    "patch": "source/1d94d605aeb01f38b05e3f3474b3277833c32ddd.patch.gz",
+    "patch_raw_sha256": "d203fcee3929dd5bc195bb470c496b0f75cb3153f09cd6656f718c90b170bcb2",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "1d94d605aeb01f38b05e3f3474b3277833c32ddd"
+    ]
+  },
+  {
+    "commit": "f9a0457945f76ce9344099d75299da489a3efb0e",
+    "tree": "5e17773998a422268137540ecabfade222238ea4",
+    "parents": [
+      "1d94d605aeb01f38b05e3f3474b3277833c32ddd"
+    ],
+    "subject": "Use installation names for retained storage Go fields",
+    "patch": "source/f9a0457945f76ce9344099d75299da489a3efb0e.patch.gz",
+    "patch_raw_sha256": "8bb989e599b77301ead1ff9d7d6653349f629fec608ed7e35e42d1ea2a09fd54",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "f9a0457945f76ce9344099d75299da489a3efb0e"
+    ]
+  },
+  {
+    "commit": "c3a750fb232bf59d058f02b541b979c77af803cc",
+    "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+    "parents": [
+      "f9a0457945f76ce9344099d75299da489a3efb0e"
+    ],
+    "subject": "Keep new purge diagnostics tenant-neutral",
+    "patch": "source/c3a750fb232bf59d058f02b541b979c77af803cc.patch.gz",
+    "patch_raw_sha256": "7b1ddb6fdedcc14ade85f6532cdfeb5a75aad8d97f97557f23c547543d85b128",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "c3a750fb232bf59d058f02b541b979c77af803cc"
+    ]
+  },
+  {
+    "commit": "c32a199076d20c10d64617504495abfcc9711a3b",
+    "tree": "06cf24b07fefddf510032fcd2a4e00ef5f88d89e",
+    "parents": [
+      "f19d852558ea1b15dedea4bba75344d133d76553"
+    ],
+    "subject": "Classify tool boundary errors while retaining private causes",
+    "patch": "source/c32a199076d20c10d64617504495abfcc9711a3b.patch.gz",
+    "patch_raw_sha256": "0a52571679c95004c616c188b2a97c3bc9fd49ffa764f5d53f1eb4e00dff60fa",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "c32a199076d20c10d64617504495abfcc9711a3b"
+    ]
+  },
+  {
+    "commit": "a3e1b9ebb4bac97fa42c0c8c42a905809f3cbc07",
+    "tree": "901161bd1d379b6005d560503a9c37197e4e5980",
+    "parents": [
+      "a85314201f51e2a9a232d36b12c02378032a470d"
+    ],
+    "subject": "Classify scoped-store port test support precisely",
+    "patch": "source/a3e1b9ebb4bac97fa42c0c8c42a905809f3cbc07.patch.gz",
+    "patch_raw_sha256": "c6d9fb5d6b91c80c125654a37046849cd671ec7f631393095cd7e3f53af6c442",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "a3e1b9ebb4bac97fa42c0c8c42a905809f3cbc07"
+    ]
+  },
+  {
+    "commit": "c8e8b4c93d32364a5ae69ea3757c343e2efb21d3",
+    "tree": "fb3234aa1648160c8b58c4e9f1af6ade49aea8bb",
+    "parents": [
+      "a3e1b9ebb4bac97fa42c0c8c42a905809f3cbc07"
+    ],
+    "subject": "Read framework application without higher-layer facades",
+    "patch": "source/c8e8b4c93d32364a5ae69ea3757c343e2efb21d3.patch.gz",
+    "patch_raw_sha256": "3929c2b0448831fe21db0b5f5b3b38b497549dc0d4ff3a20cc5f33d7fb3eca77",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "c8e8b4c93d32364a5ae69ea3757c343e2efb21d3"
+    ]
+  },
+  {
+    "commit": "31bda133c146c6e93d875ff5987d106e1e128bb2",
+    "tree": "b51769164c9225f801ab1d6c3f5befb49ce37b92",
+    "parents": [
+      "1f9767257fea717c04e5568160be56ade446af1c"
+    ],
+    "subject": "Record classified tool errors and exclude fixture-only codes",
+    "patch": "source/31bda133c146c6e93d875ff5987d106e1e128bb2.patch.gz",
+    "patch_raw_sha256": "2c76914dddf01930a9972be05bb02857f418f21427963685481a770f8ee7fbf2",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "31bda133c146c6e93d875ff5987d106e1e128bb2"
+    ]
+  },
+  {
+    "commit": "85ac3855e6a37edebce3ff7a4bc24b9ed14aa8d1",
+    "tree": "b295fcbe536cc56076f6b51c6ee560650107e54e",
+    "parents": [
+      "c32a199076d20c10d64617504495abfcc9711a3b"
+    ],
+    "subject": "Keep staged source and journal after incomplete rollback",
+    "patch": "source/85ac3855e6a37edebce3ff7a4bc24b9ed14aa8d1.patch.gz",
+    "patch_raw_sha256": "5a37ab6468bb27886767b7c520eb6a91458ddeb2d4e2fa1fd7760c3e6dbad8a6",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "85ac3855e6a37edebce3ff7a4bc24b9ed14aa8d1"
+    ]
+  },
+  {
+    "commit": "98a49dae27c4f3438be4730b465ce6674762acf1",
+    "tree": "7832b04587ee20434abc3c57319988e714861115",
+    "parents": [
+      "c32a199076d20c10d64617504495abfcc9711a3b"
+    ],
+    "subject": "Add control for retaining obstructed rollback recovery",
+    "patch": "source/98a49dae27c4f3438be4730b465ce6674762acf1.patch.gz",
+    "patch_raw_sha256": "e76eae358081f1ec8696aed5d0651f130cefabf6a1e47333d3ea275b4f2a0c89",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "98a49dae27c4f3438be4730b465ce6674762acf1"
+    ]
+  },
+  {
+    "commit": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+    "parents": [
+      "13b28a5b61a332652736faaf63c460015fff2f03"
+    ],
+    "subject": "fix(moduleops): retain prune planning conflict context",
+    "patch": "source/3662d70aa228a3dc4133f27775d562ffae4d4626.patch.gz",
+    "patch_raw_sha256": "2b3650fb49a4361470e5deab5c22f2233017a7546f7b014775fb90dd07e60f79",
+    "patch_command": [
+      "git",
+      "show",
+      "--format=fuller",
+      "--binary",
+      "--find-renames",
+      "3662d70aa228a3dc4133f27775d562ffae4d4626"
+    ]
+  }
+]

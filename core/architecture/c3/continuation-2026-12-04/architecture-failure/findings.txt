@@ -1,0 +1,197 @@
+=== RUN   TestCore
+    core_test.go:15: architecture A-1: 153 finding(s), 0 advisory
+    core_test.go:15: architecture A-2: 0 finding(s), 0 advisory
+    core_test.go:15: architecture A-3: 10 finding(s), 0 advisory
+    core_test.go:15: architecture A-4: 0 finding(s), 0 advisory
+    core_test.go:15: architecture A-5: 58 finding(s), 0 advisory
+    core_test.go:15: architecture A-6: 20 finding(s), 0 advisory
+    core_test.go:15: architecture A-7: 7 finding(s), 0 advisory
+    core_test.go:15: architecture A-8: 0 finding(s), 0 advisory
+    core_test.go:15: architecture B-1: 320 finding(s), 0 advisory
+    core_test.go:15: architecture B-2: 124 finding(s), 0 advisory
+    core_test.go:15: architecture B-3: 39 finding(s), 0 advisory
+    core_test.go:15: architecture B-4: 5 finding(s), 0 advisory
+    core_test.go:15: architecture B-5: 0 finding(s), 0 advisory
+    core_test.go:15: architecture B-6: 34 finding(s), 0 advisory
+    core_test.go:15: architecture B-7: 196 finding(s), 0 advisory
+    core_test.go:15: architecture C-1: 12 finding(s), 0 advisory
+    core_test.go:15: architecture C-2: 37 finding(s), 0 advisory
+    core_test.go:15: architecture C-3: 15 finding(s), 0 advisory
+    core_test.go:15: architecture C-4: 1 finding(s), 0 advisory
+    core_test.go:15: architecture C-5: 19 finding(s), 0 advisory
+    core_test.go:15: architecture C-6: 35 finding(s), 0 advisory
+    core_test.go:15: architecture C-7: 52 finding(s), 0 advisory
+    core_test.go:15: architecture D-1: 123 finding(s), 0 advisory
+    core_test.go:15: architecture D-2: 0 finding(s), 0 advisory
+    core_test.go:15: architecture D-3: 3 finding(s), 0 advisory
+    core_test.go:15: architecture D-4: 414 finding(s), 0 advisory
+    core_test.go:15: architecture D-5: 11 finding(s), 0 advisory
+    core_test.go:15: architecture D-6: 6 finding(s), 0 advisory
+    core_test.go:15: architecture D-7: 1 finding(s), 0 advisory
+    core_test.go:15: architecture D-8: 0 finding(s), 0 advisory
+    core_test.go:15: architecture D-9: 3 finding(s), 0 advisory
+    core_test.go:15: architecture E-1: 29 finding(s), 0 advisory
+    core_test.go:15: architecture E-2: 3 finding(s), 0 advisory
+    core_test.go:15: architecture E-3: 2 finding(s), 0 advisory
+    core_test.go:15: architecture E-4: 9 finding(s), 0 advisory
+    core_test.go:15: architecture E-5: 6 finding(s), 0 advisory
+    core_test.go:15: architecture F-1: 0 finding(s), 0 advisory
+    core_test.go:15: architecture F-2: 28 finding(s), 0 advisory
+    core_test.go:15: architecture F-3: 2 finding(s), 0 advisory
+    core_test.go:15: architecture F-4: 0 finding(s), 0 advisory
+    core_test.go:15: architecture F-5: 77 finding(s), 0 advisory
+    core_test.go:15: architecture F-6: 14 finding(s), 0 advisory
+    core_test.go:15: architecture F-7: 10 finding(s), 0 advisory
+    core_test.go:15: architecture F-8: 1 finding(s), 0 advisory
+    core_test.go:15: architecture G-1: 0 finding(s), 0 advisory
+    core_test.go:15: architecture G-2: 0 finding(s), 0 advisory
+    core_test.go:15: architecture G-3: 0 finding(s), 0 advisory
+    core_test.go:15: architecture G-4: 0 finding(s), 0 advisory
+    core_test.go:15: architecture G-5: 0 finding(s), 0 advisory
+    core_test.go:15: architecture H-1: 6 finding(s), 0 advisory
+    core_test.go:15: architecture H-2: 5 finding(s), 0 advisory
+    core_test.go:15: architecture H-3: 18 finding(s), 0 advisory
+    core_test.go:15: architecture H-4: 66 finding(s), 0 advisory
+    core_test.go:15: architecture H-5: 3 finding(s), 0 advisory
+    core_test.go:15: architecture H-6: 10 finding(s), 10 advisory
+    core_test.go:15: A-1 console/module_purge_target.go:11 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue
+    core_test.go:15: A-1 console/module_purge_target.go:12 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/purge
+    core_test.go:15: A-1 console/module_purge_target.go:15 [imports] layer direction forbids import github.com/gorazana/core/facades
+    core_test.go:15: A-1 console/moduletools/moduleops/observation.go:9 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue
+    core_test.go:15: A-1 console/moduletools/moduleops/toolchain.go:11 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue
+    core_test.go:15: A-1 contracts/access.go:24 [imports] layer direction forbids import github.com/gorazana/core/contracts/security
+    core_test.go:15: A-1 contracts/api.go:11 [imports] layer direction forbids import github.com/gorazana/core/contracts/security
+    core_test.go:15: A-1 contracts/tenancy/contracttest/store_purges.go:14 [imports] layer direction forbids import github.com/gorazana/core/contracts/tenancy
+    core_test.go:15: A-1 contracts/tenancy/fake/store_purges.go:7 [imports] layer direction forbids import github.com/gorazana/core/contracts/tenancy
+    core_test.go:15: A-1 http/featuretest/browser.go:22 [imports] layer direction forbids import github.com/gorazana/core/console
+    core_test.go:15: A-1 http/inertia.go:18 [imports] layer direction forbids import github.com/gorazana/core/facades
+    core_test.go:15: A-1 http/pipeline/validation.go:9 [imports] layer direction forbids import github.com/gorazana/core/http
+    core_test.go:15: A-1 module/capabilities.go:10 [imports] layer direction forbids import github.com/gorazana/core/module/manifest
+    core_test.go:15: A-1 module/core_version.go:9 [imports] layer direction forbids import github.com/gorazana/core/module/manifest
+    core_test.go:15: A-1 module/module.go:10 [imports] layer direction forbids import github.com/gorazana/core/module/manifest
+    core_test.go:15: A-1 module/registry.go:13 [imports] layer direction forbids import github.com/gorazana/core/module/manifest
+    core_test.go:15: A-1 module/version.go:9 [imports] layer direction forbids import github.com/gorazana/core/module/manifest
+    core_test.go:15: A-1 providers/module.go:5 [imports] layer direction forbids import github.com/gorazana/core/workspace/providers
+    core_test.go:15: A-1 uihttp/startup.go:20 [imports] layer direction forbids import github.com/gorazana/core/http/pipeline
+    core_test.go:15: A-1 workspace/database/migrations/tenant/workspace.go:6 [imports] layer direction forbids import github.com/gorazana/core/database
+    core_test.go:15: A-1 workspace/http/controllers/help_article.go:14 [imports] layer direction forbids import github.com/gorazana/core/http
+    core_test.go:15: A-1 workspace/http/controllers/help_markdown.go:11 [imports] layer direction forbids import github.com/gorazana/core/http
+    core_test.go:15: A-1 workspace/http/controllers/help_reader.go:12 [imports] layer direction forbids import github.com/gorazana/core/http
+    core_test.go:15: A-1 workspace/http/controllers/help_reader.go:13 [imports] layer direction forbids import github.com/gorazana/core/http/pipeline
+    core_test.go:15: A-1 workspace/http/controllers/sign_in.go:6 [imports] layer direction forbids import github.com/gorazana/core/facades
+    core_test.go:15: A-1 workspace/http/controllers/sign_in.go:7 [imports] layer direction forbids import github.com/gorazana/core/http
+    core_test.go:15: A-3 contracts/access.go:24 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security
+    core_test.go:15: A-3 contracts/api.go:11 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security
+    core_test.go:15: A-3 contracts/tenancy/contracttest/store_purges.go:14 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/tenancy
+    core_test.go:15: A-3 contracts/tenancy/fake/store_purges.go:7 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/tenancy
+    core_test.go:15: A-5 authz/permission_registration_test.go:14 [imports] top-level import participates in cycle: authz -> testing
+    core_test.go:15: A-5 console/module_purge.go:17 [imports] top-level import participates in cycle: console -> authz
+    core_test.go:15: A-5 console/demo_seed.go:16 [imports] top-level import participates in cycle: console -> contracts
+    core_test.go:15: A-5 console/demo_seed.go:17 [imports] top-level import participates in cycle: console -> database
+    core_test.go:15: A-5 console/module_describe.go:10 [imports] top-level import participates in cycle: console -> facades
+    core_test.go:15: A-5 console/routes_generate_test.go:19 [imports] top-level import participates in cycle: console -> http
+    core_test.go:15: A-5 console/demo_seed.go:19 [imports] top-level import participates in cycle: console -> module
+    core_test.go:15: A-5 console/demo_seed_fixture_test.go:19 [imports] top-level import participates in cycle: console -> testing
+    core_test.go:15: A-5 database/owned.go:8 [imports] top-level import participates in cycle: database -> module
+    core_test.go:15: A-5 facades/modules.go:3 [imports] top-level import participates in cycle: facades -> module
+    core_test.go:15: A-5 facades/subjects.go:5 [imports] top-level import participates in cycle: facades -> subjects
+    core_test.go:15: A-5 http/featuretest/browser.go:22 [imports] top-level import participates in cycle: http -> console
+    core_test.go:15: A-5 http/client_registry_test.go:15 [imports] top-level import participates in cycle: http -> testing
+    core_test.go:15: A-5 http/client_registry_test.go:16 [imports] top-level import participates in cycle: http -> ui
+    core_test.go:15: A-5 installer/installer.go:26 [imports] top-level import participates in cycle: installer -> module
+    core_test.go:15: A-5 internal/apppackages/composition_keys.go:12 [imports] top-level import participates in cycle: internal -> module
+    core_test.go:15: A-5 internal/appui/config.go:10 [imports] top-level import participates in cycle: internal -> ui
+    core_test.go:15: A-5 module/config_test.go:15 [imports] top-level import participates in cycle: module -> testing
+    core_test.go:15: A-5 profiles/profiles_test.go:8 [imports] top-level import participates in cycle: profiles -> module
+    core_test.go:15: A-5 subjects/binding.go:7 [imports] top-level import participates in cycle: subjects -> module
+    core_test.go:15: A-5 testing/archtest/rules_package_manifest.go:16 [imports] top-level import participates in cycle: testing -> module
+    core_test.go:15: A-5 testing/fakes/app.go:14 [imports] top-level import participates in cycle: testing -> subjects
+    core_test.go:15: A-5 ui/help_test.go:17 [imports] top-level import participates in cycle: ui -> module
+    core_test.go:15: A-5 ui/help_test.go:19 [imports] top-level import participates in cycle: ui -> testing
+    core_test.go:15: A-5 workspace/http/controllers/help_reader_fixture_test.go:17 [imports] top-level import participates in cycle: workspace -> testing
+    core_test.go:15: A-5 workspace/http/controllers/help_article_test.go:27 [imports] top-level import participates in cycle: workspace -> ui
+    core_test.go:15: A-6 cmd/gorazana/doctor_observation.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue
+    core_test.go:15: A-6 cmd/gorazana/utilities.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue
+    core_test.go:15: A-6 internal/appupgrade/release.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue
+    core_test.go:15: A-6 internal/appupgrade/retained_v072.go:12 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue
+    core_test.go:15: A-7 contracts/tenancy/contracttest/store_purges.go:12 [imports] production code imports testing package testing
+    core_test.go:15: B-1 cmd/gorazana/doctor_observation.go:69 [reportObservedDrift] module-specific identifier: Landlord
+    core_test.go:15: B-1 cmd/gorazana/doctor_observation.go:69 [reportObservedDrift] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/module_purge_target.go:87 [RetiredPurgeTarget] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/module_purge_target.go:88 [RetiredPurgeTarget] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/module_purge_target.go:88 [RetiredPurgeTarget] module-specific identifier: LandlordMigrations
+    core_test.go:15: B-1 console/module_purge_target.go:87 [RetiredPurgeTarget] module-specific identifier: LandlordTables
+    core_test.go:15: B-1 console/module_purge_target.go:138 [purgeTarget] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/module_purge_target.go:142 [purgeTarget] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/module_purge_target.go:144 [purgeTarget] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/module_purge_target.go:138 [purgeTarget] module-specific identifier: LandlordMigrations
+    core_test.go:15: B-1 console/module_purge_target.go:144 [purgeTarget] module-specific identifier: LandlordMigrations
+    core_test.go:15: B-1 console/module_purge_target.go:144 [purgeTarget] module-specific identifier: LandlordMigrations
+    core_test.go:15: B-1 console/module_purge_target.go:137 [purgeTarget] module-specific identifier: LandlordTables
+    core_test.go:15: B-1 console/module_purge_target.go:142 [purgeTarget] module-specific identifier: LandlordTables
+    core_test.go:15: B-1 console/module_purge_target.go:142 [purgeTarget] module-specific identifier: LandlordTables
+    core_test.go:15: B-1 console/moduletools/catalogue/live.go:26 [describeLive] module-specific literal word: starter
+    core_test.go:15: B-1 console/moduletools/catalogue/live.go:36 [describeLive] module-specific literal word: starter
+    core_test.go:15: B-1 console/moduletools/catalogue/live.go:42 [describeLive] module-specific literal word: starter
+    core_test.go:15: B-1 console/moduletools/catalogue/lock.go:309 [Lock.validateValues] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/lock.go:303 [Lock.validateValues] module-specific literal word: landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/lock.go:129 [ScopedNames] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/lock.go:129 [ScopedNames] module-specific literal word: landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/observed.go:68 [ObservedFacts] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/observed.go:75 [ObservedFacts] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/observed.go:75 [ObservedFacts] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/retained.go:39 [Retained] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/retirement.go:27 [Lock.UpdateLeftovers] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/retirement.go:33 [Lock.UpdateLeftovers] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/retirement.go:33 [Lock.UpdateLeftovers] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/retirement.go:50 [declaredStorage] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/retirement.go:63 [mergeScoped] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/retirement.go:63 [mergeScoped] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/retirement.go:63 [mergeScoped] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/retirement.go:75 [subtractScoped] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/retirement.go:75 [subtractScoped] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/catalogue/retirement.go:75 [subtractScoped] module-specific identifier: Landlord
+    core_test.go:15: B-1 console/moduletools/purge/purge.go:250 [Run] module-specific identifier: LandlordMigrations
+    core_test.go:15: B-1 console/moduletools/purge/purge.go:250 [Run] module-specific identifier: LandlordMigrations
+    core_test.go:15: B-1 console/moduletools/purge/purge.go:249 [Run] module-specific identifier: LandlordTables
+    core_test.go:15: B-1 console/moduletools/purge/purge.go:249 [Run] module-specific identifier: LandlordTables
+    core_test.go:15: B-1 internal/apppackages/testdata/manifests/defender-r29.json:0 [path] module-specific word in path: defender
+    core_test.go:15: B-1 internal/appupgrade/retained_v072.go:52 [previousRetainedV072] module-specific identifier: Landlord
+    core_test.go:15: B-1 internal/appupgrade/retained_v072.go:53 [previousRetainedV072] module-specific identifier: Landlord
+    core_test.go:15: B-1 internal/appupgrade/retained_v072.go:52 [previousRetainedV072] module-specific literal word: landlord
+    core_test.go:15: B-1 internal/appupgrade/retained_v072.go:53 [previousRetainedV072] module-specific literal word: landlord
+    core_test.go:15: B-1 internal/upgradepkg/defender_release_test.go:0 [path] module-specific word in path: defender
+    core_test.go:15: B-7 console/moduletools/purge/purge.go:545 [*runner.snapshot] unit-kind literal word: organisation
+    core_test.go:15: B-7 providers/product_settings.go:14 [registerProductSettings] unit-kind literal word: organisation
+    core_test.go:15: D-4 console/moduletools/catalogue/command.go:53 [Run] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/live.go:88 [DecodeDescriptions] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/live.go:92 [DecodeDescriptions] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/live.go:101 [DecodeDescriptions] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/observed.go:97 [Lock.Capture] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/observed.go:101 [Lock.Capture] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/observed.go:66 [ObservedFacts] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/source_metadata.go:56 [*boundedSourceOutput.Write] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/source_metadata.go:144 [ReadCoreManifest] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/source_metadata.go:148 [ReadCoreManifest] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/source_metadata.go:152 [ReadCoreManifest] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/source_metadata.go:156 [ReadCoreManifest] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/source_metadata.go:160 [ReadCoreManifest] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/source_metadata.go:164 [ReadCoreManifest] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/catalogue/source_metadata.go:167 [ReadCoreManifest] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/moduleops/prune.go:179 [Prune] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/scaffold/composition.go:356 [RemoveComposition] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/scaffold/render.go:134 [RenderPackageStorage] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/moduletools/setup/system_modules.go:195 [planOnly.Observe] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/routes_generate.go:98 [WriteRoutes] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/routes_generate.go:118 [WriteRoutes] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/routes_generate.go:131 [WriteRoutes] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 console/routes_generate.go:144 [WriteRoutes] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-4 target/target.go:73 [*Options.Validate] exported operation returns an error without kernel/errs wrapping
+    core_test.go:15: D-5 providers/retained.go:20 [mustRetainedData] panic is outside a boot-only must helper
+    core_test.go:15: D-5 providers/retained.go:23 [mustRetainedData] panic is outside a boot-only must helper
+    core_test.go:15: F-2 testing/archtest/rules_package_manifest.go:0 [file] Go file exceeds the maximum of 600 lines
+    core_test.go:15: F-5 contracts/tenancy/contracttest/doc.go:0 [package] package requires doc.go with its package sentence and layer
+    core_test.go:15: F-5 contracts/tenancy/doc.go:0 [package] package requires doc.go with its package sentence and layer
+    core_test.go:15: F-5 contracts/tenancy/fake/doc.go:0 [package] package requires doc.go with its package sentence and layer
+    core_test.go:15: architecture: 1987 findings, 3123 baseline records, 139 new records (including advisory)
+--- FAIL: TestCore (69.70s)

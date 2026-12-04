@@ -1,0 +1,98 @@
+{
+  "source": {
+    "commit": "3ebbe6e979d66ef8a43df6099000d2a57905b854",
+    "tree": "dc959ad0618b60e80dab2fde43b5654a71842f70",
+    "working_tree_status": ""
+  },
+  "versions": {
+    "go": "go1.26.11 linux/amd64",
+    "node": "v22.23.5"
+  },
+  "environment": {
+    "PATH_prefix": [
+      "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin",
+      "/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin"
+    ],
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=2",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off"
+  },
+  "commands": [
+    {
+      "command": "go test -race -json -count=1 -timeout=180s ./testbench/... ./internal/apppackages",
+      "exit_code": 0,
+      "packages": {
+        "github.com/gorazana/core/internal/apppackages": {
+          "top_level_pass": 112,
+          "subtest_pass": 195,
+          "fail": 0,
+          "skip": 0,
+          "package_result": [
+            {
+              "Time": "2026-12-04T09:39:19.12162431Z",
+              "Action": "pass",
+              "Package": "github.com/gorazana/core/internal/apppackages",
+              "Elapsed": 70.75
+            }
+          ]
+        },
+        "github.com/gorazana/core/testbench": {
+          "top_level_pass": 55,
+          "subtest_pass": 84,
+          "fail": 0,
+          "skip": 0,
+          "package_result": [
+            {
+              "Time": "2026-12-04T09:38:05.888416959Z",
+              "Action": "pass",
+              "Package": "github.com/gorazana/core/testbench",
+              "Elapsed": 1.947
+            }
+          ]
+        },
+        "github.com/gorazana/core/testbench/standins": {
+          "top_level_pass": 16,
+          "subtest_pass": 29,
+          "fail": 0,
+          "skip": 0,
+          "package_result": [
+            {
+              "Time": "2026-12-04T09:38:05.03745999Z",
+              "Action": "pass",
+              "Package": "github.com/gorazana/core/testbench/standins",
+              "Elapsed": 1.096
+            }
+          ]
+        }
+      }
+    },
+    {
+      "command": "go vet ./testbench/... ./internal/apppackages",
+      "exit_code": 0
+    }
+  ],
+  "logs": [
+    {
+      "path": "/workspace/scratch/1df10443455f/r29-standins-3ebbe6e-race.jsonl",
+      "sha256": "d85dea512e298e9c842ec9da84b7f75f3c21a50d78cae5ed4d0492bcf23c2e65",
+      "bytes": 475547
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/r29-standins-3ebbe6e-race.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/r29-standins-3ebbe6e-vet.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/r29-standins-3ebbe6e-vet.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ]
+}

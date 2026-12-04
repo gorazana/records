@@ -1,0 +1,32 @@
+{
+  "source_commit": "fc3f7adfbc89a0ae114c70f3ebaf60c47d808fcf",
+  "source_tree": "c53e07a594a845241460425ebe0c53e15a032670",
+  "cwd": "/workspace/scratch/1df10443455f/independent-gates-work",
+  "command": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    ".github/scripts",
+    "-p",
+    "test_verify_independent_packages.py",
+    "-v"
+  ],
+  "python_version": "3.12.16",
+  "exit_code": 0,
+  "elapsed_seconds": 0.123,
+  "source_sha256": {
+    ".github/scripts/verify-independent-packages.py": "db6f7ff54912bfe396a72e003dfc24a5d70a228124c79ba9aad528fadd146400",
+    ".github/scripts/independent-bench_test.go.tmpl": "a90c529caa202dd532aadb37f67fc6802276e5b639434c90873f5eadbbe3380b",
+    ".github/scripts/test_verify_independent_packages.py": "67a2c24ad2ffb2852a792bc2eafe680ffcb36d80c47ab22e413a29694a073bc5"
+  },
+  "output": "/workspace/scratch/1df10443455f/independent-gate-python-final.log",
+  "output_sha256": "34cb29bf0fa333d8f38d09bcb743d6026f401fa84cbe183a5b05a2c5ebcea88d",
+  "limits": [
+    "Python tests substitute external Go command boundaries; no Go, npm or companion acceptance run.",
+    "The generated-app Go probe was parsed/formatted with exact Go1.26.11 gofmt, not typechecked or executed.",
+    "The real Defender/Tenancy cycle remains a release integration blocker; no acceptance claimed."
+  ]
+}

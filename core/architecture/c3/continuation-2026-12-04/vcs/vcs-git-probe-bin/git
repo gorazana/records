@@ -1,0 +1,31 @@
+#!/usr/bin/python3
+"""Diagnostic wrapper: record Git's working directory, then exec real Git unchanged."""
+import json
+import os
+from pathlib import Path
+import sys
+import time
+
+cwd = Path.cwd()
+markers = []
+for parent in [cwd, *cwd.parents]:
+    marker = parent / '.git'
+    if os.path.lexists(marker):
+        entry = {'path': str(marker), 'directory': marker.is_dir(), 'file': marker.is_file()}
+        if marker.is_file():
+            entry['contents'] = marker.read_text(errors='replace')[:1024]
+        if marker.is_dir():
+            entry['names'] = sorted(item.name for item in marker.iterdir())[:30]
+        markers.append(entry)
+entry = {
+    'time_ns': time.time_ns(), 'cwd': str(cwd), 'argv': sys.argv,
+    'environment': {key: os.environ.get(key) for key in [
+        'PWD', 'GIT_DIR', 'GIT_WORK_TREE', 'GIT_COMMON_DIR', 'GIT_INDEX_FILE',
+        'GIT_CEILING_DIRECTORIES', 'GIT_DISCOVERY_ACROSS_FILESYSTEM', 'GOFLAGS',
+    ]},
+    'git_markers': markers,
+    'cwd_names': sorted(item.name for item in cwd.iterdir()),
+}
+with open(os.environ['GORAZANA_VCS_DIAGNOSTIC_LOG'], 'a') as stream:
+    stream.write(json.dumps(entry) + '\n')
+os.execv('/usr/local/bin/git', ['/usr/local/bin/git', *sys.argv[1:]])

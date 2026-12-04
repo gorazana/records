@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:15:34 UTC",
+  "repository": "gorazana/core",
+  "number": 138,
+  "url": "https://github.com/gorazana/core/pull/138",
+  "title": "feat(upgrade): retain historical table names through package baselines",
+  "body": "## Why\nADR-22 R29.2 keeps published physical names, enforces new names through package P-3, and requires schema-1 upgrades to retain exact historical exceptions. A source migration and its manifest must not need duplicate baseline entries.\n\n## Changes\nUse canonical manifest storage findings and reject stale/duplicate/noncanonical table records while retaining unrelated source findings. Generate or merge exact P-3 records during schema-1 conversion; schema-2 names gain no automatic exemption. New standalone packages get an empty baseline. Add --baseline-dir with Options.BaselineDir resolution. Extend the existing writer to create new baseline files transactionally, preserving rollback, input-byte checks, symlink refusal, hardlink contents and recovery backups.\n\n## Validation\nGo1.26.11 focused architecture/planner/scaffold:82 top-level+315 subtests PASS. Actual selected CLI production/transaction/newPackage path:11+10 PASS. Existing manifest acceptance:16+57 PASS. Receiver-classification red/green regression:4+33 PASS. All green receipts have0 failures/skips; these suites overlap and are not summed. Vet of architecture, planner and scaffold passed. Independent review passed both commits. The complete composed cmd/race/architecture gates are running on the resulting tree.\n\nAuthored commits53403ccd7936d3db4d007f36065025c3a3fc1a8b anddcb9f73f617907a1b85a9a4ff4d92118844421e3; composed source d0843f0d7957f6bbcbbb909a222fcb53090c6500. No table rename, mapping, legacyNames, companion edit or release pin change.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "ba71abe6548cfc60f040601a1af02493ef654a21",
+  "head": "c3/r29-table-baselines",
+  "head_sha": "b60d391f3c01465e7f29f85c922740f0b304c1bc",
+  "merge_commit_sha": "b60d391f3c01465e7f29f85c922740f0b304c1bc",
+  "created_at": "2026-12-04T09:52:18Z",
+  "updated_at": "2026-12-04T09:52:22Z"
+}

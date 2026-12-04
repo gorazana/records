@@ -1,0 +1,160 @@
+{
+  "initial_source_commit": "521c7da73d150d2f8eef7856a17cd091ed756708",
+  "commits": [
+    "100eaa8f7ca57f4e651cb8f7449baaa56f5cd8b5",
+    "829eb3a6b1977e03a9cbfb7e6d58fb6fc9293ed4"
+  ],
+  "verified_commit": "829eb3a6b1977e03a9cbfb7e6d58fb6fc9293ed4",
+  "verified_tree": "2a82e09c1f6baf5e7c6ddfe51bbd80616de709c1",
+  "status_at_verification": "",
+  "base": "916e35fb1548cd051475a1ff9541d8063a3262f1",
+  "last_published_tag": "v0.7.2",
+  "actual_checker": "audit.checkSurface (G1/G2/G4 and applicable surface policy checks; not the full architecture gate)",
+  "result": {
+    "exit_code": 0,
+    "findings": 0,
+    "package_variants": 274,
+    "public_packages": 86,
+    "source_files": 1044,
+    "excluded_packages": [],
+    "ill_typed_packages": 0,
+    "incompatible_pr_base_changes": 508,
+    "published_declaration_changes": 508,
+    "incompatible_last_published_changes": 508,
+    "cohort_only_rules_removed": 0,
+    "stored_api_snapshots": 86,
+    "stored_protocol_snapshots": 7,
+    "exact_one_record_per_required_change": true,
+    "unmatched_rule_changes": 0,
+    "missing_required_rule_changes": 0
+  },
+  "new_rules": [
+    {
+      "id": "v0.8.0-step5-api-testbench-standins-config-bindings",
+      "kind": "remove",
+      "package": "github.com/gorazana/core/testbench/standins",
+      "symbol": "Config.Bindings",
+      "change": "./testbench/standins.Config.Bindings: removed",
+      "replacement": "Replace Bindings with Config.Capabilities: the sorted, non-optional schema-2 requirements that no real bench package provides and standins.Supports accepts. The stand-in provides each capability at version 1.0. Pass the complete Config explicitly to standins.Module.",
+      "guide": "docs/guide/upgrade-v0.8.0.md#testbench-stand-ins",
+      "step": 5
+    },
+    {
+      "id": "v0.8.0-step5-api-testbench-standins-config-permissions",
+      "kind": "remove",
+      "package": "github.com/gorazana/core/testbench/standins",
+      "symbol": "Config.Permissions",
+      "change": "./testbench/standins.Config.Permissions: removed",
+      "replacement": "Replace the copied permission list with Config.Packages containing every real package key under test, sorted, excluding core and the stand-in. Grants come once from security.Declarations.ByOwner for those keys after Finalize; installing or seeding definitions adds no grants. Do not rename permission names into package keys.",
+      "guide": "docs/guide/upgrade-v0.8.0.md#testbench-stand-ins",
+      "step": 5
+    },
+    {
+      "id": "v0.8.0-step5-api-testbench-standins-config-tenantroutes",
+      "kind": "remove",
+      "package": "github.com/gorazana/core/testbench/standins",
+      "symbol": "Config.TenantRoutes",
+      "change": "./testbench/standins.Config.TenantRoutes: removed",
+      "replacement": "Replace route prefixes with Config.TenantPackages: the sorted subset of real Packages whose requires name a tenant-store capability supplied by the stand-in. Runtime scope uses registry.RouteOwner(method, matchedPattern), never path-prefix matching. Do not infer package ownership from a route path.",
+      "guide": "docs/guide/upgrade-v0.8.0.md#testbench-stand-ins",
+      "step": 5
+    },
+    {
+      "id": "v0.8.0-step5-api-testbench-standins-configname",
+      "kind": "remove",
+      "package": "github.com/gorazana/core/testbench/standins",
+      "symbol": "ConfigName",
+      "change": "./testbench/standins.ConfigName: removed",
+      "replacement": "Remove reads and writes of .gorazana-testbench-standins.json and regenerate the disposable bench with explicit Config literals in bootstrap/modules.go. Keep the marked-bench and environment conditions; the JSON file is no longer a runtime input.",
+      "guide": "docs/guide/upgrade-v0.8.0.md#testbench-stand-ins",
+      "step": 5
+    },
+    {
+      "id": "v0.8.0-step5-api-testbench-standins-module",
+      "kind": "manual",
+      "package": "github.com/gorazana/core/testbench/standins",
+      "symbol": "Module",
+      "change": "./testbench/standins.Module: changed from func() github.com/gorazana/core/module.Module to func(Config) github.com/gorazana/core/module.Module",
+      "replacement": "Call standins.Module(standins.Config{Capabilities: []string{...}, Packages: []string{...}, TenantPackages: []string{...}}) with the three sorted literal lists computed from the complete real bench selection. Module constructs values without file or environment reads; Configure validates inputs and returns marker, process and production-refusal errors before registration.",
+      "guide": "docs/guide/upgrade-v0.8.0.md#testbench-stand-ins",
+      "step": 5
+    }
+  ],
+  "removed_orphan_snapshots": [
+    "testing/archtest/api/contracts/facts.txt",
+    "testing/archtest/api/contracts/hr.txt",
+    "testing/archtest/api/contracts/hr/hrtest.txt",
+    "testing/archtest/api/contracts/pipelines.txt",
+    "testing/archtest/api/contracts/pipelines/pipelinestest.txt"
+  ],
+  "unchanged_control_files": [
+    "testing/archtest/api/policy.json",
+    "testing/archtest/allow.yaml",
+    "testing/archtest/baseline/**"
+  ],
+  "environment": {
+    "go": "go1.26.11 linux/amd64",
+    "node": "v22.23.5",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=2",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GORAZANA_ARCHTEST_BASE": "916e35fb1548cd051475a1ff9541d8063a3262f1",
+    "C3_SURFACE_VERIFY": "1"
+  },
+  "command": "go test -overlay=/workspace/scratch/1df10443455f/api-final/overlay.json -run ^TestC3FinalSurface$ -count=1 -v -timeout=20m ./testing/archtest",
+  "logs": [
+    {
+      "path": "/workspace/scratch/1df10443455f/api-final/surface_final_check.go",
+      "sha256": "d025cc0395b312c6feb1ef6cf869714228397566c57052579f854bfb676ce2c8",
+      "bytes": 6445
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/api-final/overlay.json",
+      "sha256": "35543cadc6390a6343496c16479757e0707cf8716e86e632065e11bf7a3a8403",
+      "bytes": 164
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/api-final/source-before.json",
+      "sha256": "d3899c2cb62164373b03ef9d631c370947795695bdc37c6971903e893cb62dc4",
+      "bytes": 127
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/api-final/source-api-report.json",
+      "sha256": "072b63eae58f8e7f51af59ccac1d001b527294fc40dd780995d05bed46d1d022",
+      "bytes": 103908
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/api-final/load-and-generate.log",
+      "sha256": "be22254a8fdd1cb10ec6ce2419f2740b83b27fd8e85eb95e999b2e71b76a3e2b",
+      "bytes": 605
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/api-final/load-and-generate.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/api-final/check-surface.log",
+      "sha256": "a09dcbec8f6797f2375edf9e7020de0594a02374ce0e5ef1ed6e8bb95e087463",
+      "bytes": 951
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/api-final/check-surface.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/api-final/check-surface-final.log",
+      "sha256": "e7b5b897a60ccc7bd0ad61be067ef7e1ba746e1fb806dfbbb69c53ecea75c81d",
+      "bytes": 273
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/api-final/check-surface-final.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ],
+  "prepared_not_executed": "rules-overlay.json / TestC3PublishedStandinMigrationEvidence (root may run after P3 composition)"
+}

@@ -1,0 +1,32 @@
+{
+  "head": "d0843f0d7957f6bbcbbb909a222fcb53090c6500",
+  "tree": "c1fbf1ad064cf53237f6934a5d177a29c63f2ad5",
+  "command": [
+    "go",
+    "test",
+    "-race",
+    "-json",
+    "-count=1",
+    "-timeout=180s",
+    "-run",
+    "^TestGeneratedBrowserTestsCompile$",
+    "./internal/appui"
+  ],
+  "cwd": "/workspace/scratch/1df10443455f/core",
+  "go": "go version go1.26.11 linux/amd64",
+  "node": "v22.23.5",
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=2",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache"
+  },
+  "start_utc": "2026-12-04T10:02:35Z",
+  "exit_code": 1,
+  "elapsed_seconds": 125.17781918500077,
+  "end_utc": "2026-12-04T10:04:40Z",
+  "log_sha256": "9b75c3e727ba49575de111f14858585e219454882adbe500cd3d829d32e384cb",
+  "resources_sha256": "3fc00e12bca67f51cc4eb6187c86013717efe2e0a1c9215196d5b0dce8ac395a"
+}

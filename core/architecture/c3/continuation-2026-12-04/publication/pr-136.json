@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:15:34 UTC",
+  "repository": "gorazana/core",
+  "number": 136,
+  "url": "https://github.com/gorazana/core/pull/136",
+  "title": "refactor(testbench): use explicit stand-in inputs and registry ownership",
+  "body": "## Why\nThe remaining testbench projection consumed removed schema-1 permission and route fields and made Module read configuration files. ADR-22 R29.1 specifies passive explicit inputs and registry-owned runtime behavior.\n\n## Changes\nGenerate sorted literal Capabilities, Packages and TenantPackages in bootstrap/modules.go. Remove the sidecar JSON path and argumentless constructor. Validate inputs, marker and environment in Configure. Capture grants once after finalization from security.Declarations.ByOwner, keep installation/seeding grant-free, and scope requests through Registry.RouteOwner. Extend the shared composition parser/editor only for the exact ruled literal shape. Preserve rollback, hardlink, production-refusal and database-ownership controls.\n\n## Validation\nImmutable authored commit with Go 1.26.11 and Node 22.23.5: full ./testbench/... and ./internal/apppackages race suites passed 183 top-level tests plus 308 subtests across three packages, zero failures/skips/race reports; full vet passed. Independent runtime/composition review passed. Exact published API upgrade records, Breaking lines and snapshots are being completed in the composed #109 concern before the full architecture gate.\n\nD2 ruling: #131, ADR-22 R29.1. Authored source: 3ebbe6e979d66ef8a43df6099000d2a57905b854. Existing disposable benches must regenerate their static inputs; permission names and route prefixes cannot be mechanically renamed into package keys.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "cda667a4e57e60642fd562fef9eaff57cdd8ed7e",
+  "head": "c3/r29-standins",
+  "head_sha": "5c0987e57db4d18b72ad1d2fb84f52d8451ae2f4",
+  "merge_commit_sha": "25e96ee88414c0046e84c4c887674694929022cb",
+  "created_at": "2026-12-04T09:42:58Z",
+  "updated_at": "2026-12-04T09:43:54Z"
+}

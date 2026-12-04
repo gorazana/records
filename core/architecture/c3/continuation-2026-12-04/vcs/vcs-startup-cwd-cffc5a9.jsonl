@@ -1,0 +1,22 @@
+{"Time":"2026-12-04T10:29:12.245307829Z","Action":"start","Package":"github.com/gorazana/core/internal/appui"}
+{"Time":"2026-12-04T10:29:12.297980405Z","Action":"run","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup"}
+{"Time":"2026-12-04T10:29:12.298036028Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup","Output":"=== RUN   TestGeneratedApplicationStartup\n"}
+{"Time":"2026-12-04T10:29:12.380270001Z","Action":"run","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/first_contextual_logs"}
+{"Time":"2026-12-04T10:29:12.380304091Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/first_contextual_logs","Output":"=== RUN   TestGeneratedApplicationStartup/first_contextual_logs\n"}
+{"Time":"2026-12-04T10:29:12.54169177Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/first_contextual_logs","Output":"    startup_test.go:60: build the generated application: exit status 1\n"}
+{"Time":"2026-12-04T10:29:12.541744068Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/first_contextual_logs","Output":"        error obtaining VCS status: exit status 128\n"}
+{"Time":"2026-12-04T10:29:12.541756656Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/first_contextual_logs","Output":"        \tUse -buildvcs=false to disable VCS stamping.\n"}
+{"Time":"2026-12-04T10:29:12.541866349Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/first_contextual_logs","Output":"--- FAIL: TestGeneratedApplicationStartup/first_contextual_logs (0.16s)\n"}
+{"Time":"2026-12-04T10:29:12.541917716Z","Action":"fail","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/first_contextual_logs","Elapsed":0.16}
+{"Time":"2026-12-04T10:29:12.541955452Z","Action":"run","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/broken_composition"}
+{"Time":"2026-12-04T10:29:12.541957805Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/broken_composition","Output":"=== RUN   TestGeneratedApplicationStartup/broken_composition\n"}
+{"Time":"2026-12-04T10:29:12.705385864Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/broken_composition","Output":"    startup_test.go:60: build the generated application: exit status 1\n"}
+{"Time":"2026-12-04T10:29:12.705420275Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/broken_composition","Output":"        error obtaining VCS status: exit status 128\n"}
+{"Time":"2026-12-04T10:29:12.705423921Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/broken_composition","Output":"        \tUse -buildvcs=false to disable VCS stamping.\n"}
+{"Time":"2026-12-04T10:29:12.705647423Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/broken_composition","Output":"--- FAIL: TestGeneratedApplicationStartup/broken_composition (0.16s)\n"}
+{"Time":"2026-12-04T10:29:12.705668023Z","Action":"fail","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/broken_composition","Elapsed":0.16}
+{"Time":"2026-12-04T10:29:12.710935771Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup","Output":"--- FAIL: TestGeneratedApplicationStartup (0.41s)\n"}
+{"Time":"2026-12-04T10:29:12.710953537Z","Action":"fail","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup","Elapsed":0.41}
+{"Time":"2026-12-04T10:29:12.710985174Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Output":"FAIL\n"}
+{"Time":"2026-12-04T10:29:12.713962804Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Output":"FAIL\tgithub.com/gorazana/core/internal/appui\t0.468s\n"}
+{"Time":"2026-12-04T10:29:12.714030375Z","Action":"fail","Package":"github.com/gorazana/core/internal/appui","Elapsed":0.469}

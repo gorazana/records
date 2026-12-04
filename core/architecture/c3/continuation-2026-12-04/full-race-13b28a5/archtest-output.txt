@@ -1,0 +1,19 @@
+=== RUN   TestExtractArchiveReleasesProducer
+=== RUN   TestExtractArchiveReleasesProducer/valid_archive_with_trailing_record_padding
+--- PASS: TestExtractArchiveReleasesProducer/valid_archive_with_trailing_record_padding (0.00s)
+=== RUN   TestExtractArchiveReleasesProducer/rejected_path_with_unread_archive_data
+--- PASS: TestExtractArchiveReleasesProducer/rejected_path_with_unread_archive_data (0.00s)
+--- PASS: TestExtractArchiveReleasesProducer (0.00s)
+=== RUN   TestExtractArchiveReportsTrailerReadError
+--- PASS: TestExtractArchiveReportsTrailerReadError (0.00s)
+=== RUN   TestExtractArchivePreservesExtractionError
+--- PASS: TestExtractArchivePreservesExtractionError (0.00s)
+=== RUN   TestBaselineRejectsNewAndRepeatedViolations
+--- PASS: TestBaselineRejectsNewAndRepeatedViolations (0.00s)
+=== RUN   TestExceptionRequiresAccountableMetadata
+--- PASS: TestExceptionRequiresAccountableMetadata (0.00s)
+=== RUN   TestAdvisoryBaselineCannotSuppressAnEnforcedViolation
+--- PASS: TestAdvisoryBaselineCannotSuppressAnEnforcedViolation (0.00s)
+=== RUN   TestCore
+signal: killed
+FAIL	github.com/gorazana/core/testing/archtest	17.550s

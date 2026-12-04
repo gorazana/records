@@ -1,0 +1,17 @@
+# github.com/gorazana/core/v2/contracts
+contracts/aliases.go:6:34: undefined: core.PermissionDefinition
+# github.com/gorazana/core/v2/module
+module/aliases.go:6:31: undefined: core.CatalogueMetadata
+module/aliases.go:7:24: undefined: core.Definition
+module/aliases.go:10:29: undefined: core.CatalogueSeeds
+module/aliases.go:11:32: undefined: core.FeatureMigrations
+module/aliases.go:13:23: undefined: core.Catalogues
+module/aliases.go:14:23: undefined: core.Migrations
+module/aliases.go:15:19: undefined: core.Routes
+module/aliases.go:16:20: undefined: core.Seeders
+?   	github.com/gorazana/core/v2/authz	[no test files]
+FAIL	github.com/gorazana/core/v2/contracts [build failed]
+?   	github.com/gorazana/core/v2/facades	[no test files]
+?   	github.com/gorazana/core/v2/http	[no test files]
+FAIL	github.com/gorazana/core/v2/module [build failed]
+FAIL

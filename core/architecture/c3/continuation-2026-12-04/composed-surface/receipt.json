@@ -1,0 +1,96 @@
+{
+  "source_before": {
+    "sha": "1f9767257fea717c04e5568160be56ade446af1c",
+    "tree": "52e01d071ab5bcf85c7ef8af40ff4158e2379d15",
+    "status": "clean"
+  },
+  "command_argv": [
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=30s",
+    "20m",
+    "go",
+    "test",
+    "-json",
+    "-overlay=/workspace/scratch/1df10443455f/verification/final-surface-1f97672/overlay.json",
+    "-run",
+    "^TestC3FinalSurface$",
+    "-count=1",
+    "-timeout=15m",
+    "./testing/archtest"
+  ],
+  "environment": {
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "TMPDIR": "/tmp/gorazana-c3-final-surface-20261204",
+    "GOTMPDIR": "/tmp/gorazana-c3-final-surface-20261204",
+    "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+    "C3_SURFACE_WRITE": "1",
+    "C3_SURFACE_VERIFY": "1"
+  },
+  "started_utc": "2026-12-04T11:22:59.424581+00:00",
+  "status": "PASS",
+  "scope": "Actual typed snapshot generation and audit.checkSurface only; not the complete architecture gate. No baseline or budget regeneration.",
+  "finished_utc": "2026-12-04T11:24:39.902542+00:00",
+  "exit_code": 0,
+  "source_after": {
+    "sha": "1f9767257fea717c04e5568160be56ade446af1c",
+    "tree": "52e01d071ab5bcf85c7ef8af40ff4158e2379d15",
+    "status": " M testing/archtest/surfaces/errors.txt\n"
+  },
+  "logs": [
+    {
+      "file": "surface.jsonl",
+      "bytes": 1932,
+      "sha256": "474bbc9727bcfcd0b09924422450b37bccd95c2a186e8a948a2df8474d3b7973"
+    },
+    {
+      "file": "surface.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "inventory_delta": {
+    "added": [
+      "core.module.check_failed",
+      "core.module.command_failed",
+      "core.module.command_invalid",
+      "core.module.composition_invalid",
+      "core.module.describe_failed",
+      "core.module.describe_invalid",
+      "core.module.descriptions_invalid",
+      "core.module.descriptions_read",
+      "core.module.manifest_missing",
+      "core.module.observation_missing",
+      "core.module.observation_unavailable",
+      "core.module.observations_invalid",
+      "core.module.prune_failed",
+      "core.module.prune_invalid",
+      "core.module.prune_verification",
+      "core.module.scaffold_failed",
+      "core.module.scaffold_invalid",
+      "core.module.source_invalid",
+      "core.module.source_output_limit",
+      "core.module.source_unavailable",
+      "core.routes.output_failed",
+      "core.routes.publication_invalid",
+      "core.routes.render_invalid",
+      "core.target.selection_invalid"
+    ],
+    "removed": [
+      "sample.cleanup.unavailable",
+      "sample.store.unavailable"
+    ],
+    "only_changed_file": "testing/archtest/surfaces/errors.txt",
+    "generated_sha256": "5b7e80d6adfcb4244caad956ab6c5cf652e36b68048af3857dd1c3bda278881f",
+    "api_policy_and_baselines_unchanged": true
+  }
+}

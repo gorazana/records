@@ -1,0 +1,6 @@
+Original gate rejects current schema2 fixture: TypeError
+Original gate accepts its historical schema1 fixture.
+Updated gate rejects the historical schema1 fixture.
+Only embedded blocks5(manifest) and8(selection) changed; all10others byte-identical, including SQL, retire and source-preservation checks.
+All12 embeddedPython blocks parse.
+Windows source differs only by removal of obsolete scaffold --group records.

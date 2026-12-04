@@ -1,0 +1,152 @@
+{
+  "source": "45ac6aeb69b1df1f21755906f6a4c31e2ef12edc",
+  "tree": "7c49792f9823929b629bedbce7ab405fe95b8984",
+  "base": "a85314201f51e2a9a232d36b12c02378032a470d",
+  "prerequisite": "f5c9923b3eda626b979459ef4a216e658a0f956f",
+  "worktree": "/workspace/scratch/1df10443455f/r30-ordering-work",
+  "go_version": "go version go1.26.11 linux/amd64",
+  "authority": "gorazana/core@993580e5a6d1f264e13caa1074fc8cb59b40e5bc docs/architecture/adr/22-step5-rulings.md R30",
+  "environment": {
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "TMPDIR": "/tmp/gorazana-c3-r30-kgteshtw",
+    "GOTMPDIR": "/tmp/gorazana-c3-r30-kgteshtw",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOVCS": "*:off"
+  },
+  "results": [
+    {
+      "name": "module-race",
+      "command": [
+        "go",
+        "test",
+        "-json",
+        "-race",
+        "-count=1",
+        "-timeout=120s",
+        "./module"
+      ],
+      "exit_code": 1,
+      "wall_seconds": 9.429,
+      "top_level_passes": 84,
+      "subtest_passes": 440,
+      "failures_or_skips": [
+        {
+          "Time": "2026-12-04T10:49:24.891210928Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredOrderAcceptsPublishedPair/reverse=false",
+          "Elapsed": 0.03
+        },
+        {
+          "Time": "2026-12-04T10:49:24.912720874Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredOrderAcceptsPublishedPair/reverse=true",
+          "Elapsed": 0.02
+        },
+        {
+          "Time": "2026-12-04T10:49:24.912787312Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredOrderAcceptsPublishedPair",
+          "Elapsed": 0.05
+        },
+        {
+          "Time": "2026-12-04T10:49:24.916642501Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredDependencyOrderAndCycles/required_cycle",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-04T10:49:24.919451612Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredDependencyOrderAndCycles/optional_cycle",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-04T10:49:24.923235476Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredDependencyOrderAndCycles/optional_cycle_reversed",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-04T10:49:24.927098987Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredDependencyOrderAndCycles/mixed_chain",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-04T10:49:24.934496813Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredDependencyOrderAndCycles/required_back-edge",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-04T10:49:24.936974943Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredDependencyOrderAndCycles/newly_ready_input_priority",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-04T10:49:24.941674753Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredDependencyOrderAndCycles/cycle_excludes_blocked_dependent",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-04T10:49:24.941692099Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredDependencyOrderAndCycles",
+          "Elapsed": 0.03
+        },
+        {
+          "Time": "2026-12-04T10:49:24.969535474Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestRegistryRequiredOrderIsDeterministicAndApplicationLocal",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-04T10:49:24.975347922Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Test": "TestObserveExcludesSelectedAwayProviderContributions",
+          "Elapsed": 0
+        },
+        {
+          "Time": "2026-12-04T10:49:25.143206704Z",
+          "Action": "fail",
+          "Package": "github.com/gorazana/core/module",
+          "Elapsed": 0.6
+        }
+      ],
+      "stdout": "/workspace/scratch/1df10443455f/r30-ordering-proof/diagnostic-45ac6ae/module-race.jsonl",
+      "stderr": "/workspace/scratch/1df10443455f/r30-ordering-proof/diagnostic-45ac6ae/module-race.stderr",
+      "stderr_bytes": 0,
+      "sha256": {
+        "module-race.jsonl": "87c694b4eb312cfb5fc6122067e33c73560c2d2129398142939ac133fd0655bf",
+        "module-race.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "scope": "Module package and two CLI tests; not repository full acceptance.",
+  "postrun": {
+    "source": "45ac6aeb69b1df1f21755906f6a4c31e2ef12edc",
+    "tree": "7c49792f9823929b629bedbce7ab405fe95b8984",
+    "clean": true
+  },
+  "status": "Diagnostic failure before correcting fixture selection maps and the ruled ready-order assertion"
+}

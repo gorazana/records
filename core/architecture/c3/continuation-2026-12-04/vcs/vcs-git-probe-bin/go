@@ -1,0 +1,21 @@
+#!/usr/bin/python3
+"""Diagnostic wrapper: record Go invocation location and execute exact Go unchanged."""
+import json
+import os
+from pathlib import Path
+import sys
+import time
+
+cwd = Path.cwd()
+entry = {
+    'time_ns':time.time_ns(), 'cwd':str(cwd), 'argv':sys.argv,
+    'environment':{key:os.environ.get(key) for key in [
+        'PWD','TMPDIR','GOTMPDIR','GIT_DIR','GIT_WORK_TREE','GOWORK','GOFLAGS','GOMOD',
+    ]},
+    'cwd_names':sorted(item.name for item in cwd.iterdir()),
+    'location_stat':{'device':cwd.stat().st_dev,'inode':cwd.stat().st_ino},
+}
+with open(os.environ['GORAZANA_VCS_DIAGNOSTIC_LOG']+'.go', 'a') as stream:
+    stream.write(json.dumps(entry)+'\n')
+os.execv('/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin/go', [
+    '/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin/go', *sys.argv[1:]])

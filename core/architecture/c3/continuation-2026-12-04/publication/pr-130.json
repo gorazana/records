@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:15:34 UTC",
+  "repository": "gorazana/core",
+  "number": 130,
+  "url": "https://github.com/gorazana/core/pull/130",
+  "title": "test(scaffold): exercise browser lifecycle through final module APIs",
+  "body": "## Problem and change\nGenerated application verification ran go build, which does not compile browser _test.go files. Those files still call removed module APIs and bootstrap provider overrides.\n\nAdd a generated browser test compilation gate. Read the owning app registry and final database points in the lifecycle stub. Read scoped table order from manifests and foreign keys from the live schema, preserving migration idempotence, tenant columns, required indexes and registry-stability assertions.\n\nMove the former runner/provider-removal test into explicit generated-app acceptance fixtures. They change only the isolated generated module composition before compilation and run the real, unchanged SetupFor; no production override or alternate lifecycle is introduced.\n\n## Preserved executable assertions\n- Scheduler provider Boot runs before runner selection, for enabled and disabled child processes; a missing scheduler is rejected.\n- Removing Documentation removes its route and scoped migration while retaining an independent typed permission port. The present-module control rejects both leftover contributions. No permission grant is synthesized.\n- Real SQLite scoped foreign keys obey parent-first manifest order and carry tenant columns; reversed declarations and unscoped keys are rejected.\n\n## Validation\nExact Go 1.26.11: generated browser compilation first failed on six removed APIs. New tests now pass **2 top-level + 7 subtests**, zero failures/skips. Four subtests verify expected failure controls. Full internal/appui vet, authored-file gofmt and git diff --check pass.\n\nPublished tree 1bcf609308f7793981d96f524b3939a8f9a48565 exactly equals tested local source c6e60b7dbc7e90e62ddd28eaf9b53865b26ace52. Root source review preserves the original behavioral checks.\n\nNo public API or dependency pin changes; no additional migration rule is needed. Full #54 / #109 acceptance, actual Defender/Tenancy browser composition, npm/pnpm, Windows and release remain pending. In particular the original workspace-after-identity migration assertion is retained for the real companion gate; synthetic application proofs do not establish that gate.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "a612408962508757a588a6b3ef3f113eeb63b6cc",
+  "head": "c3/step5-browser-tests",
+  "head_sha": "c7cfa813bda40579b7c40becde48f3d4289fde6d",
+  "merge_commit_sha": "e74bb92569402674a6dbbc486cab013f102ef9d3",
+  "created_at": "2026-12-04T09:19:46Z",
+  "updated_at": "2026-12-04T09:22:25Z"
+}

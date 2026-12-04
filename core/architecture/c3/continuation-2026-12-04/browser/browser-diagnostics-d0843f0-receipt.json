@@ -1,0 +1,280 @@
+{
+  "result": "Environment cause established; unchanged generated browser suite passes after resource relief.",
+  "source_head": "d0843f0d7957f6bbcbbb909a222fcb53090c6500",
+  "source_tree": "c1fbf1ad064cf53237f6934a5d177a29c63f2ad5",
+  "source_changes": false,
+  "deadline_changes": false,
+  "assertion_changes": false,
+  "go": "go1.26.11 linux/amd64",
+  "node": "v22.23.5",
+  "finding": "Accumulated inactive tmpfs Go build output reduced reclaimable memory; the linker repeatedly faulted mapped input archives. Moving new temporary files to disk alone passed with only4.43s margin. Removing1,138,557,191 bytes of specifically authorized inactive build output restored compile latency to6.26s and all7 lifecycle controls to3.22\u20135.86s.",
+  "before_linker_sample": {
+    "sample_elapsed_seconds": 120.23447985299936,
+    "major_faults": 180146,
+    "read_bytes": 218210635776,
+    "rss_kib": 273920,
+    "wchan": "folio_wait_bit_common"
+  },
+  "after_linker_sample": {
+    "sample_elapsed_seconds": 20.036375274999955,
+    "major_faults": 1,
+    "read_bytes": 0,
+    "rss_kib": 1135236,
+    "wchan": "0"
+  },
+  "cleanup_inventory": "browser-temp-cleanup-d0843f0.json",
+  "cleanup_inactivity_limit": "Global process scans unavailable across per-exec PID namespaces; parent and owning-agent session closure, source/timestamp provenance, and explicit exact-directory approval established disposal scope.",
+  "preserved": "Shared disk Go cache, old home Go cache, unknown392MB temp directory, all source/evidence/tools.",
+  "recommended_environment": {
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "TMPDIR": "/workspace/scratch/1df10443455f/verification/browser-tmp-d0843f0",
+    "GOTMPDIR": "/workspace/scratch/1df10443455f/verification/browser-gotmp-d0843f0",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=2"
+  },
+  "runs": [
+    {
+      "label": "browser-isolation-d0843f0",
+      "head": "d0843f0d7957f6bbcbbb909a222fcb53090c6500",
+      "tree": "c1fbf1ad064cf53237f6934a5d177a29c63f2ad5",
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "-json",
+        "-count=1",
+        "-timeout=180s",
+        "-run",
+        "^TestGeneratedBrowserTestsCompile$",
+        "./internal/appui"
+      ],
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=2",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache"
+      },
+      "exit_code": 1,
+      "wall_seconds": 125.17781918500077,
+      "start_utc": "2026-12-04T10:02:35Z",
+      "end_utc": "2026-12-04T10:04:40Z",
+      "counts": {
+        "pass": {
+          "top": 0,
+          "sub": 0
+        },
+        "fail": {
+          "top": 1,
+          "sub": 0
+        },
+        "skip": {
+          "top": 0,
+          "sub": 0
+        }
+      },
+      "outcomes": [
+        {
+          "Action": "fail",
+          "Test": "TestGeneratedBrowserTestsCompile",
+          "Elapsed": 120.11
+        }
+      ],
+      "artifacts": [
+        {
+          "file": "browser-isolation-d0843f0.jsonl",
+          "bytes": 1549,
+          "sha256": "9b75c3e727ba49575de111f14858585e219454882adbe500cd3d829d32e384cb"
+        },
+        {
+          "file": "browser-isolation-d0843f0.resources.jsonl",
+          "bytes": 28255,
+          "sha256": "3fc00e12bca67f51cc4eb6187c86013717efe2e0a1c9215196d5b0dce8ac395a"
+        },
+        {
+          "file": "browser-isolation-d0843f0.metadata.json",
+          "bytes": 1449,
+          "sha256": "32e63dc76e2a1c70116062711d5e2ee9141ef7f41f33238a7b2da004cae9dbab"
+        }
+      ]
+    },
+    {
+      "label": "browser-disk-tmp-d0843f0",
+      "head": "d0843f0d7957f6bbcbbb909a222fcb53090c6500",
+      "tree": "c1fbf1ad064cf53237f6934a5d177a29c63f2ad5",
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "-json",
+        "-count=1",
+        "-timeout=180s",
+        "-run",
+        "^TestGeneratedBrowserTestsCompile$",
+        "./internal/appui"
+      ],
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=2",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOTMPDIR": "/workspace/scratch/1df10443455f/verification/browser-gotmp-d0843f0",
+        "TMPDIR": "/workspace/scratch/1df10443455f/verification/browser-tmp-d0843f0"
+      },
+      "exit_code": 0,
+      "wall_seconds": 123.24537354699896,
+      "start_utc": "2026-12-04T10:06:50Z",
+      "end_utc": "2026-12-04T10:08:54Z",
+      "counts": {
+        "pass": {
+          "top": 1,
+          "sub": 0
+        },
+        "fail": {
+          "top": 0,
+          "sub": 0
+        },
+        "skip": {
+          "top": 0,
+          "sub": 0
+        }
+      },
+      "outcomes": [
+        {
+          "Action": "pass",
+          "Test": "TestGeneratedBrowserTestsCompile",
+          "Elapsed": 115.57
+        }
+      ],
+      "artifacts": [
+        {
+          "file": "browser-disk-tmp-d0843f0.jsonl",
+          "bytes": 1300,
+          "sha256": "467e874cfca17306a4ce01e8515877dd4088ac8d159dbae2b9e37d8f8576261b"
+        },
+        {
+          "file": "browser-disk-tmp-d0843f0.resources.jsonl",
+          "bytes": 67317,
+          "sha256": "8f933d6a213b5785613e9dc8455c52ce5923bd1d7de0bb7b54469bb637e785b1"
+        },
+        {
+          "file": "browser-disk-tmp-d0843f0.metadata.json",
+          "bytes": 1699,
+          "sha256": "c1cac5f2ffd29a6cf767954115980514b15d900965765061de77268410628ed1"
+        }
+      ]
+    },
+    {
+      "label": "browser-relieved-d0843f0",
+      "head": "d0843f0d7957f6bbcbbb909a222fcb53090c6500",
+      "tree": "c1fbf1ad064cf53237f6934a5d177a29c63f2ad5",
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "-json",
+        "-count=1",
+        "-timeout=180s",
+        "-run",
+        "^TestGeneratedBrowser(TestsCompile|ProviderLifecycle)$",
+        "./internal/appui"
+      ],
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=2",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOTMPDIR": "/workspace/scratch/1df10443455f/verification/browser-gotmp-d0843f0",
+        "TMPDIR": "/workspace/scratch/1df10443455f/verification/browser-tmp-d0843f0"
+      },
+      "exit_code": 0,
+      "wall_seconds": 43.091650396998375,
+      "start_utc": "2026-12-04T10:09:58Z",
+      "end_utc": "2026-12-04T10:10:41Z",
+      "counts": {
+        "pass": {
+          "top": 2,
+          "sub": 7
+        },
+        "fail": {
+          "top": 0,
+          "sub": 0
+        },
+        "skip": {
+          "top": 0,
+          "sub": 0
+        }
+      },
+      "outcomes": [
+        {
+          "Action": "pass",
+          "Test": "TestGeneratedBrowserTestsCompile",
+          "Elapsed": 6.26
+        },
+        {
+          "Action": "pass",
+          "Test": "TestGeneratedBrowserProviderLifecycle/schedule_absent_control",
+          "Elapsed": 5.86
+        },
+        {
+          "Action": "pass",
+          "Test": "TestGeneratedBrowserProviderLifecycle/schedule_from_provider_Boot",
+          "Elapsed": 5.13
+        },
+        {
+          "Action": "pass",
+          "Test": "TestGeneratedBrowserProviderLifecycle/documentation_present_control",
+          "Elapsed": 4.25
+        },
+        {
+          "Action": "pass",
+          "Test": "TestGeneratedBrowserProviderLifecycle/documentation_removed",
+          "Elapsed": 3.22
+        },
+        {
+          "Action": "pass",
+          "Test": "TestGeneratedBrowserProviderLifecycle/scoped_schema_metadata",
+          "Elapsed": 4.32
+        },
+        {
+          "Action": "pass",
+          "Test": "TestGeneratedBrowserProviderLifecycle/reversed_table_declaration_control",
+          "Elapsed": 4.07
+        },
+        {
+          "Action": "pass",
+          "Test": "TestGeneratedBrowserProviderLifecycle/unscoped_foreign_key_control",
+          "Elapsed": 4.16
+        },
+        {
+          "Action": "pass",
+          "Test": "TestGeneratedBrowserProviderLifecycle",
+          "Elapsed": 31.21
+        }
+      ],
+      "artifacts": [
+        {
+          "file": "browser-relieved-d0843f0.jsonl",
+          "bytes": 8648,
+          "sha256": "3a4eafc4779da20c028a889efd04bb71ce9c9d8136891dad92b28e31bc5d60ad"
+        },
+        {
+          "file": "browser-relieved-d0843f0.resources.jsonl",
+          "bytes": 22653,
+          "sha256": "37c363e9e6d1af3ac21aa64d5f1d2684902f1dd24ea30f05c5b9893176fac55c"
+        },
+        {
+          "file": "browser-relieved-d0843f0.metadata.json",
+          "bytes": 1719,
+          "sha256": "39e90294b57b3878d4f592ba927ae16c494fcb2541850ca1154ac1eca1c5a2df"
+        }
+      ]
+    }
+  ],
+  "reproduction_harness": "browser_isolation_probe.py"
+}

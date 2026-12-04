@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:15:34 UTC",
+  "repository": "gorazana/core",
+  "number": 133,
+  "url": "https://github.com/gorazana/core/pull/133",
+  "title": "fix(module): enforce shared physical table ownership",
+  "body": "## Why\nADR-22 R29.2 preserves existing physical table names while enforcing one installed owner. Host prefix checks rejected the unchanged Defender descriptor, and runtime manifest planning did not reject table ownership collisions.\n\n## Changes\nAdd the shared `core.storage.duplicate_table` Invalid diagnostic with deterministic `table` and `modules` metadata. Use it through CheckManifests, NewRegistry and provider replanning. Remove host prefix checks and duplicate cross-owner diagnostics while retaining same-owner, environment and npm collision controls. Include a byte-exact Defender fixture and update stale catalogue documentation.\n\n## Validation\nFocused shared/runtime ownership, deterministic aggregation, catalogue and real Defender preflight controls passed on Go 1.26.11 after reproducing the missing collisions and rejected existing names. The fixture matches Defender 5dec932. Independent implementation review completed. Full composed race/architecture and companion baseline gates remain part of #109/#54.\n\nD2 ruling: #131, ADR-22 R29.2. Authored source: 04d53a50f2fec22eb0e811a048f8b4e1e3af28f5. This publication applies that exact concern to the merged D2 documentation base.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "cda667a4e57e60642fd562fef9eaff57cdd8ed7e",
+  "head": "c3/r29-storage-ownership",
+  "head_sha": "3dbcd5649dd40c77b38e58e373c136b8d1dc4ccb",
+  "merge_commit_sha": "25e96ee88414c0046e84c4c887674694929022cb",
+  "created_at": "2026-12-04T09:42:43Z",
+  "updated_at": "2026-12-04T09:43:54Z"
+}

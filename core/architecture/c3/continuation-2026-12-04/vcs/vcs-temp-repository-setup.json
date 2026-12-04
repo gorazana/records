@@ -1,0 +1,16 @@
+{
+  "purpose": "Dedicated disposable disk-backed temp directory with valid local Git metadata; isolates generated Go1.26.11 t.TempDir fixtures from the empty outer workspace marker. No source or global Git configuration changed.",
+  "path": "/workspace/scratch/1df10443455f/verification/go-test-temporary-repository",
+  "command": [
+    "git",
+    "init",
+    "--initial-branch=c3-temp-evidence",
+    "/workspace/scratch/1df10443455f/verification/go-test-temporary-repository"
+  ],
+  "exit_code": 0,
+  "stdout": "Initialized empty Git repository in /workspace/scratch/1df10443455f/verification/go-test-temporary-repository/.git/\n",
+  "stderr": "",
+  "status_exit": 0,
+  "status_stdout": "",
+  "time_utc": "2026-12-04T10:31:47.301430+00:00"
+}

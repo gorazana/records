@@ -1,0 +1,40 @@
+{
+  "source": "13b28a5b61a332652736faaf63c460015fff2f03",
+  "raw_log_sha256": "1481b19d8c4a3c4d77b42391e3907f81883b2839f59b8580659c756a42c46ae4",
+  "scope": "Read-only extraction from the completed archived log; no rerun and no process-termination cause inferred.",
+  "test_core_events": [
+    {
+      "Time": "2026-12-04T11:41:25.467107172Z",
+      "Action": "run",
+      "Package": "github.com/gorazana/core/testing/archtest",
+      "Test": "TestCore"
+    },
+    {
+      "Time": "2026-12-04T11:41:25.467109316Z",
+      "Action": "output",
+      "Package": "github.com/gorazana/core/testing/archtest",
+      "Test": "TestCore",
+      "Output": "=== RUN   TestCore\n"
+    },
+    {
+      "Time": "2026-12-04T11:41:43.002502679Z",
+      "Action": "output",
+      "Package": "github.com/gorazana/core/testing/archtest",
+      "Test": "TestCore",
+      "Output": "signal: killed\n"
+    }
+  ],
+  "package_failures": [
+    {
+      "Time": "2026-12-04T11:41:43.0027132Z",
+      "Action": "fail",
+      "Package": "github.com/gorazana/core/testing/archtest",
+      "Elapsed": 17.55
+    }
+  ],
+  "named_architecture_test_failures": [],
+  "build_fail_events": 0,
+  "build_output_events": 0,
+  "stderr_bytes": 0,
+  "interpretation": "The architecture process terminated with signal: killed before producing a TestCore result or rule findings. The earlier 53-finding owner question is not a result emitted by this run."
+}

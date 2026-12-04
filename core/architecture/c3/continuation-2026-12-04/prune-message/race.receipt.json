@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "source_before": {
+    "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+    "status": ""
+  },
+  "cwd": "/workspace/scratch/1df10443455f/core",
+  "argv": [
+    "go",
+    "test",
+    "-race",
+    "-count=1",
+    "-json",
+    "./console/moduletools/moduleops",
+    "-run",
+    "^TestRemoveAndMoveRefuseALockChangedWhilePlanning$"
+  ],
+  "started_utc": "2026-12-04T11:45:57.350601+00:00",
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "GIT_TERMINAL_PROMPT": "0",
+    "TMPDIR": "/tmp/gorazana-c3-prune-3662d70-9x7cp9iw",
+    "GOTMPDIR": "/tmp/gorazana-c3-prune-3662d70-9x7cp9iw"
+  },
+  "timeout_seconds": 600,
+  "pid": 13,
+  "source_after": {
+    "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+    "status": ""
+  },
+  "finished_utc": "2026-12-04T11:46:03.902600+00:00",
+  "duration_seconds": 6.551733772999796,
+  "exit_code": 0,
+  "timed_out": false,
+  "counts": {
+    "subtest_pass": 3,
+    "top_pass": 1,
+    "package_pass": 1
+  },
+  "failures": [],
+  "artifacts": {
+    "race.jsonl": {
+      "bytes": 4335,
+      "sha256": "94fe6daba3742051332eb3540fe331facf77a6114efebd655dc683fde3226556"
+    },
+    "race.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

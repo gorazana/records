@@ -1,0 +1,1312 @@
+{
+  "Root": "/workspace/scratch/1df10443455f/semantic-guards-work",
+  "Applied": true,
+  "PackageVariants": 274,
+  "Targets": [
+    {
+      "Package": "github.com/gorazana/core/console/moduletools/catalogue",
+      "Struct": "ScopedNames",
+      "Before": "Landlord",
+      "After": "Installation"
+    },
+    {
+      "Package": "github.com/gorazana/core/console/moduletools/purge",
+      "Struct": "Target",
+      "Before": "LandlordTables",
+      "After": "InstallationTables"
+    },
+    {
+      "Package": "github.com/gorazana/core/console/moduletools/purge",
+      "Struct": "Target",
+      "Before": "LandlordMigrations",
+      "After": "InstallationMigrations"
+    }
+  ],
+  "Files": [
+    {
+      "Path": "cmd/gorazana/doctor_observation.go",
+      "BeforeSHA256": "945473f49dbe38a211321f29012d37eb0e6a669aa8bb29c9ade00a0d110a57f9",
+      "AfterSHA256": "356493dc9e0309fc897e283dbcff72f3dc217b361cbe2ce83e37c34faab83c41",
+      "Edits": [
+        {
+          "Offset": 2288,
+          "End": 2296,
+          "Line": 69,
+          "Column": 81,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2259,
+          "End": 2267,
+          "Line": 69,
+          "Column": 52,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "cmd/gorazana/doctor_observation_test.go",
+      "BeforeSHA256": "419d9cec3a14484906035fb6d90ccfb5d1e4345d575e22ed2e0083bd0d6884e3",
+      "AfterSHA256": "ce73d5c8b9753a9eb070847feebafbf59cea48a6448036a3d20df9e0260d6b35",
+      "Edits": [
+        {
+          "Offset": 1707,
+          "End": 1715,
+          "Line": 49,
+          "Column": 150,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 651,
+          "End": 659,
+          "Line": 24,
+          "Column": 68,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/module_purge_target.go",
+      "BeforeSHA256": "8d53efb2bb8905c4113ead690746abda64d0455ef584c8e342ae87a8952db452",
+      "AfterSHA256": "039ae7c6a132216861fcc8ea52f309b8d9a74312c35e1c7121a3149d5be00e46",
+      "Edits": [
+        {
+          "Offset": 4923,
+          "End": 4931,
+          "Line": 144,
+          "Column": 84,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 4884,
+          "End": 4902,
+          "Line": 144,
+          "Column": 45,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 4849,
+          "End": 4867,
+          "Line": 144,
+          "Column": 10,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 4749,
+          "End": 4757,
+          "Line": 142,
+          "Column": 72,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 4718,
+          "End": 4732,
+          "Line": 142,
+          "Column": 41,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 4687,
+          "End": 4701,
+          "Line": 142,
+          "Column": 10,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 4550,
+          "End": 4558,
+          "Line": 138,
+          "Column": 56,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 4497,
+          "End": 4515,
+          "Line": 138,
+          "Column": 3,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 4375,
+          "End": 4389,
+          "Line": 137,
+          "Column": 3,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 2755,
+          "End": 2763,
+          "Line": 88,
+          "Column": 52,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2706,
+          "End": 2724,
+          "Line": 88,
+          "Column": 3,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 2645,
+          "End": 2653,
+          "Line": 87,
+          "Column": 44,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2604,
+          "End": 2618,
+          "Line": 87,
+          "Column": 3,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        }
+      ]
+    },
+    {
+      "Path": "console/module_purge_target_test.go",
+      "BeforeSHA256": "702b0581763ded2638f1356686ac6f7adbaac1df21ddd13486269404d089d9d1",
+      "AfterSHA256": "e4b5f6bcdcf985dc923b6028160b9635b85e5d1efdded17d77c74d142d817be9",
+      "Edits": [
+        {
+          "Offset": 4636,
+          "End": 4650,
+          "Line": 107,
+          "Column": 47,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 4470,
+          "End": 4478,
+          "Line": 103,
+          "Column": 134,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 4439,
+          "End": 4453,
+          "Line": 103,
+          "Column": 103,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 3315,
+          "End": 3323,
+          "Line": 78,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 3201,
+          "End": 3209,
+          "Line": 77,
+          "Column": 67,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2844,
+          "End": 2862,
+          "Line": 71,
+          "Column": 24,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 2722,
+          "End": 2736,
+          "Line": 70,
+          "Column": 24,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/doctor_observation_review_test.go",
+      "BeforeSHA256": "c97aad0042556e16615d4c680b0d369ddc22fcc8ee097d14edb41395f3629342",
+      "AfterSHA256": "8482e4f6e56af44acbc5ed795b379e88f57fc408bbd906009c0d7d33aa0e6467",
+      "Edits": [
+        {
+          "Offset": 4067,
+          "End": 4075,
+          "Line": 99,
+          "Column": 30,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1172,
+          "End": 1180,
+          "Line": 41,
+          "Column": 24,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 820,
+          "End": 828,
+          "Line": 34,
+          "Column": 24,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 576,
+          "End": 584,
+          "Line": 26,
+          "Column": 24,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/doctor_result.go",
+      "BeforeSHA256": "77812a88aabe9a252cd4696abf95f3696fcd8164a6005325c4e17ec595b2072a",
+      "AfterSHA256": "e437401fafebd4d541ccf6e4e6e8f5b2f82a36b0bf6f3afd3666301b225fcb41",
+      "Edits": [
+        {
+          "Offset": 2663,
+          "End": 2671,
+          "Line": 84,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/doctor_test.go",
+      "BeforeSHA256": "1c1b6806704dd4f906b7a3e743e3373be1d3d88890bfd62c39f8741464498966",
+      "AfterSHA256": "129d16dbefbf03b7df9cea4cd464af8a3d17316185d0a2389edffcf31772619b",
+      "Edits": [
+        {
+          "Offset": 2420,
+          "End": 2428,
+          "Line": 59,
+          "Column": 71,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 511,
+          "End": 519,
+          "Line": 23,
+          "Column": 33,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 413,
+          "End": 421,
+          "Line": 22,
+          "Column": 33,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/lock.go",
+      "BeforeSHA256": "6695c25eaa8cea9af42277e1feb4fecab16dd3b95aca71421cbf6677314d5c44",
+      "AfterSHA256": "d24f01503bdabe2a1a69f9ac9d73d21d7039f2bde5d4ad79305081298fee1bd6",
+      "Edits": [
+        {
+          "Offset": 12727,
+          "End": 12735,
+          "Line": 309,
+          "Column": 57,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 12463,
+          "End": 12471,
+          "Line": 303,
+          "Column": 53,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 12352,
+          "End": 12360,
+          "Line": 302,
+          "Column": 45,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 11465,
+          "End": 11473,
+          "Line": 279,
+          "Column": 63,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 5110,
+          "End": 5118,
+          "Line": 129,
+          "Column": 2,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/lock_test.go",
+      "BeforeSHA256": "6538e3bcfaa36e9a57b90b93452054bf8da86971a6782197e7a5afd39481a3e1",
+      "AfterSHA256": "881bc0564b63b0272b6e2ce34e52f4540b264821c70abbf03d19f94510fabf46",
+      "Edits": [
+        {
+          "Offset": 13325,
+          "End": 13333,
+          "Line": 305,
+          "Column": 122,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 13258,
+          "End": 13266,
+          "Line": 305,
+          "Column": 55,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 13160,
+          "End": 13168,
+          "Line": 304,
+          "Column": 122,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 13093,
+          "End": 13101,
+          "Line": 304,
+          "Column": 55,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 9930,
+          "End": 9938,
+          "Line": 208,
+          "Column": 31,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1905,
+          "End": 1913,
+          "Line": 40,
+          "Column": 155,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1817,
+          "End": 1825,
+          "Line": 40,
+          "Column": 67,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/modules_doc.go",
+      "BeforeSHA256": "738f264682c34c7d9b74140e43494548ec69e271fc37c073e35bd52229df6a56",
+      "AfterSHA256": "98bb0813b33d1db10c62169243380e0cc41f36be14199de0b4b3e8ca6d508e9d",
+      "Edits": [
+        {
+          "Offset": 4875,
+          "End": 4883,
+          "Line": 118,
+          "Column": 105,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/observed.go",
+      "BeforeSHA256": "d52f1c55cf21816ded2f9785cc2bc41f63816d8369d7de444d57360ac39f8f8b",
+      "AfterSHA256": "eab3c1a467c301aa2f0d20418c218dcc637d5d66bc8a5cb559c26104eee335a4",
+      "Edits": [
+        {
+          "Offset": 2607,
+          "End": 2615,
+          "Line": 75,
+          "Column": 57,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2572,
+          "End": 2580,
+          "Line": 75,
+          "Column": 22,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2218,
+          "End": 2226,
+          "Line": 68,
+          "Column": 100,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/observed_test.go",
+      "BeforeSHA256": "315f949452c92604cc55e22adec22ef0912c95d803c7a9037fc354edee01f5b9",
+      "AfterSHA256": "bf0614c0a04082b22143080899d192dc99a1a0271fb47531b3a1f1b1e42e46db",
+      "Edits": [
+        {
+          "Offset": 1084,
+          "End": 1092,
+          "Line": 35,
+          "Column": 167,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 841,
+          "End": 849,
+          "Line": 34,
+          "Column": 103,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/retained.go",
+      "BeforeSHA256": "3cd4d5ad87ca694ed5a6647c00ddc28d57ce70705f6a030f73ec6acfe5c4b948",
+      "AfterSHA256": "7bf4fb3b987915e532671df28d8abe3fe0df3c18719ef969fc0cf256ac108d9a",
+      "Edits": [
+        {
+          "Offset": 1062,
+          "End": 1070,
+          "Line": 39,
+          "Column": 50,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/retained_test.go",
+      "BeforeSHA256": "baa3aae0211b6c87d3d0724b4de9f3859967ea5b2a00f492ce2bdab3c3b2e5f0",
+      "AfterSHA256": "009ef7edef87fe7646ec089961f863b3ddf73b94a54d052a845bb8b0d06fd712",
+      "Edits": [
+        {
+          "Offset": 519,
+          "End": 527,
+          "Line": 17,
+          "Column": 29,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 407,
+          "End": 415,
+          "Line": 16,
+          "Column": 59,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/retired_test.go",
+      "BeforeSHA256": "b3dc18228e559d8b1afcbd26b361ce583be3174c17b0c844a6c876be2c9188f6",
+      "AfterSHA256": "a2a13a6a0206cbbcb146151fa3095da8075995ca18c06943e1d726d203a6a51f",
+      "Edits": [
+        {
+          "Offset": 11943,
+          "End": 11951,
+          "Line": 304,
+          "Column": 164,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 11863,
+          "End": 11871,
+          "Line": 304,
+          "Column": 84,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 9877,
+          "End": 9885,
+          "Line": 264,
+          "Column": 34,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2642,
+          "End": 2650,
+          "Line": 73,
+          "Column": 166,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2561,
+          "End": 2569,
+          "Line": 73,
+          "Column": 85,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 791,
+          "End": 799,
+          "Line": 21,
+          "Column": 27,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 710,
+          "End": 718,
+          "Line": 20,
+          "Column": 27,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 542,
+          "End": 550,
+          "Line": 18,
+          "Column": 27,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 442,
+          "End": 450,
+          "Line": 17,
+          "Column": 27,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/catalogue/retirement.go",
+      "BeforeSHA256": "9165e06bf9ffc2d1e006149c034448d5c301e79f737939dc2bf671d44a9a3d63",
+      "AfterSHA256": "b8dade3b073e89884c9ee53a8d6cbcad5adee81a0cd9899533af550a1141e19b",
+      "Edits": [
+        {
+          "Offset": 2763,
+          "End": 2771,
+          "Line": 75,
+          "Column": 72,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2745,
+          "End": 2753,
+          "Line": 75,
+          "Column": 54,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2712,
+          "End": 2720,
+          "Line": 75,
+          "Column": 21,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2364,
+          "End": 2372,
+          "Line": 63,
+          "Column": 69,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2345,
+          "End": 2353,
+          "Line": 63,
+          "Column": 50,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2316,
+          "End": 2324,
+          "Line": 63,
+          "Column": 21,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1915,
+          "End": 1923,
+          "Line": 50,
+          "Column": 21,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1480,
+          "End": 1488,
+          "Line": 33,
+          "Column": 79,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1424,
+          "End": 1432,
+          "Line": 33,
+          "Column": 23,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1185,
+          "End": 1193,
+          "Line": 27,
+          "Column": 35,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/moduleops/fixture_test.go",
+      "BeforeSHA256": "130a3338a7db0fc704e844c5bf71d58e2b7d0bcec3a391de77b8a6af3e515e66",
+      "AfterSHA256": "ee68054149c0adc7fd9fc32b4d146b0ba09daaf3ef27778143c484a12be01031",
+      "Edits": [
+        {
+          "Offset": 8578,
+          "End": 8586,
+          "Line": 239,
+          "Column": 48,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 8364,
+          "End": 8372,
+          "Line": 235,
+          "Column": 93,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/moduleops/move_add_test.go",
+      "BeforeSHA256": "8a83666b9b128b47999c393056ad1a4d1763cbbff3857d2cfffd44ca77ee63c1",
+      "AfterSHA256": "29f51ff8593670b6a6c21442e578e7eba2c939a3d97e9b1aee0ab0e4784ea323",
+      "Edits": [
+        {
+          "Offset": 11840,
+          "End": 11848,
+          "Line": 228,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 11728,
+          "End": 11736,
+          "Line": 227,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 4475,
+          "End": 4483,
+          "Line": 97,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 4381,
+          "End": 4389,
+          "Line": 96,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/moduleops/observation_test.go",
+      "BeforeSHA256": "c71027cabcb3d94dd6fb7f39f9b308a78959a7f87d32ed04b3df92bdbf67736e",
+      "AfterSHA256": "29c81c5f9e058ee915617ff29671e066706a9f6f1277608708b77f6a4b50775c",
+      "Edits": [
+        {
+          "Offset": 2672,
+          "End": 2680,
+          "Line": 64,
+          "Column": 117,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1273,
+          "End": 1281,
+          "Line": 37,
+          "Column": 156,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/moduleops/prune_test.go",
+      "BeforeSHA256": "51b191803edaf29836fd85d836a6328859f83496bea62d899feff5286bb181b8",
+      "AfterSHA256": "d591d33ff62e65a361a0b9b55654032d5da9713be108d2bd08c07223f07cc788",
+      "Edits": [
+        {
+          "Offset": 5595,
+          "End": 5603,
+          "Line": 124,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 5506,
+          "End": 5514,
+          "Line": 123,
+          "Column": 115,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/moduleops/remove_test.go",
+      "BeforeSHA256": "871191279f2e42c61eb21cd84798208862768d41baf80c6a40c2d2d974bc0367",
+      "AfterSHA256": "01d3229781304e8f399abb30b29e58197d51fa8aa179484d99174ed412b627df",
+      "Edits": [
+        {
+          "Offset": 4051,
+          "End": 4059,
+          "Line": 104,
+          "Column": 31,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/moduleops/upgrade.go",
+      "BeforeSHA256": "198c3545f2c9af23e5ac519e4aaff6b3ab6e277433a19e15760e7b943ee8af38",
+      "AfterSHA256": "2db9e04a4a906e9a29298afa2c91d3795dc4518701684f8f40c6e84a0e66ab0d",
+      "Edits": [
+        {
+          "Offset": 13743,
+          "End": 13751,
+          "Line": 363,
+          "Column": 98,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/moduleops/upgrade_test.go",
+      "BeforeSHA256": "a5d04fead25183e9ac9b109979b909903ac6f257bb127391a8d727196e9df34d",
+      "AfterSHA256": "30476c025b162323341960e25ec88789746442941b2de9115cd9ef28d5e8fb37",
+      "Edits": [
+        {
+          "Offset": 20243,
+          "End": 20251,
+          "Line": 436,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 20145,
+          "End": 20153,
+          "Line": 435,
+          "Column": 123,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/purge/purge.go",
+      "BeforeSHA256": "2f01b1b0e5cb5002baba895b6e84ce93c6ca15812e191a051135150c4bd701b3",
+      "AfterSHA256": "1851cd93edeb80d64dc2b2b839c659a7a6c887729e5ca7489f5ffb0c1db2c5e6",
+      "Edits": [
+        {
+          "Offset": 25202,
+          "End": 25220,
+          "Line": 667,
+          "Column": 73,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 25177,
+          "End": 25191,
+          "Line": 667,
+          "Column": 48,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 15457,
+          "End": 15471,
+          "Line": 427,
+          "Column": 18,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 11271,
+          "End": 11289,
+          "Line": 316,
+          "Column": 56,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 11190,
+          "End": 11208,
+          "Line": 315,
+          "Column": 18,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 11119,
+          "End": 11133,
+          "Line": 312,
+          "Column": 18,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 10921,
+          "End": 10935,
+          "Line": 305,
+          "Column": 33,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 10840,
+          "End": 10854,
+          "Line": 301,
+          "Column": 45,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 8987,
+          "End": 9005,
+          "Line": 250,
+          "Column": 58,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 8939,
+          "End": 8957,
+          "Line": 250,
+          "Column": 10,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 8889,
+          "End": 8903,
+          "Line": 249,
+          "Column": 54,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 8845,
+          "End": 8859,
+          "Line": 249,
+          "Column": 10,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        },
+        {
+          "Offset": 989,
+          "End": 1007,
+          "Line": 33,
+          "Column": 2,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 942,
+          "End": 956,
+          "Line": 32,
+          "Column": 2,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/purge/purge_test.go",
+      "BeforeSHA256": "fd513ef58e74d92fae0978526fa4617bb696974ed248b68533b2fcc512c3b68f",
+      "AfterSHA256": "db3ac1c346907c59d0d0f095ab25cf1ae5b7a91480459f374ab91c4951b81ee2",
+      "Edits": [
+        {
+          "Offset": 8544,
+          "End": 8562,
+          "Line": 254,
+          "Column": 5,
+          "Before": "LandlordMigrations",
+          "After": "InstallationMigrations"
+        },
+        {
+          "Offset": 8449,
+          "End": 8463,
+          "Line": 253,
+          "Column": 53,
+          "Before": "LandlordTables",
+          "After": "InstallationTables"
+        }
+      ]
+    },
+    {
+      "Path": "console/moduletools/scaffold/manifest_generation_test.go",
+      "BeforeSHA256": "abbdd44768f1d8aceb6ac1173b825dc576214bd8e1b884e40695db0ddadcd078",
+      "AfterSHA256": "a207a73b2735c488c8bcaea5a75e8d1a6a787060d30968caf5ba6b305a6ea803",
+      "Edits": [
+        {
+          "Offset": 1316,
+          "End": 1324,
+          "Line": 45,
+          "Column": 39,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1220,
+          "End": 1228,
+          "Line": 44,
+          "Column": 60,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "internal/apppackages/manager_observation_test.go",
+      "BeforeSHA256": "1c05e3d006694add5d9cc297572bc396fb6f6fcb137283fb230b7bf1e22a1756",
+      "AfterSHA256": "7b701da366e8dcd5cfea68b887ed8c5e45980ff92bf42d7c629d5c439e3ad98c",
+      "Edits": [
+        {
+          "Offset": 1956,
+          "End": 1964,
+          "Line": 59,
+          "Column": 151,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "internal/apppackages/manager_reactivation_test.go",
+      "BeforeSHA256": "76214bebae1674e53fdb01b9f2dc373538a844c04d66d0b487b06b46361b6c64",
+      "AfterSHA256": "0e1653014b7f84b9a63ec6ea33aeb3922b329560dafad40378ea41fc16ee58ff",
+      "Edits": [
+        {
+          "Offset": 3694,
+          "End": 3702,
+          "Line": 102,
+          "Column": 65,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 3566,
+          "End": 3574,
+          "Line": 101,
+          "Column": 61,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2668,
+          "End": 2676,
+          "Line": 76,
+          "Column": 54,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2633,
+          "End": 2641,
+          "Line": 76,
+          "Column": 19,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2585,
+          "End": 2593,
+          "Line": 75,
+          "Column": 46,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2554,
+          "End": 2562,
+          "Line": 75,
+          "Column": 15,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "internal/apppackages/manager_test.go",
+      "BeforeSHA256": "7327b81e27965a39e38561b89fe91e33035cb466a4cc517e94d71826e4ccb264",
+      "AfterSHA256": "d6b02ee4e4224814253b1195637aeb909be958ecc6f96dfa61ac4f06b29dc6b8",
+      "Edits": [
+        {
+          "Offset": 7922,
+          "End": 7930,
+          "Line": 213,
+          "Column": 102,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 7857,
+          "End": 7865,
+          "Line": 213,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "internal/apppackages/retired_test.go",
+      "BeforeSHA256": "5147a8236c2d3123a383050707848d950c0652dbfed3fbc86c217b58cb973210",
+      "AfterSHA256": "38901dd9d2f5b4ece6e20beb8fd31547441227e9ff36db6387d536bfa3fa8a46",
+      "Edits": [
+        {
+          "Offset": 9176,
+          "End": 9184,
+          "Line": 230,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 9097,
+          "End": 9105,
+          "Line": 229,
+          "Column": 58,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 8687,
+          "End": 8695,
+          "Line": 220,
+          "Column": 46,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 8311,
+          "End": 8319,
+          "Line": 211,
+          "Column": 99,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 6965,
+          "End": 6973,
+          "Line": 177,
+          "Column": 117,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 4155,
+          "End": 4163,
+          "Line": 108,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 4042,
+          "End": 4050,
+          "Line": 107,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1569,
+          "End": 1577,
+          "Line": 42,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1475,
+          "End": 1483,
+          "Line": 41,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 1163,
+          "End": 1171,
+          "Line": 34,
+          "Column": 37,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "internal/appui/startup_test.go",
+      "BeforeSHA256": "bd2c1e8cd6f14bfda61759c867d137d21435c85519c0af2c347a402f5926b7f2",
+      "AfterSHA256": "1f6893c31010aa084c2bfa67b789f55127d383e40f9a2e600fe737b445d1fa00",
+      "Edits": [
+        {
+          "Offset": 7553,
+          "End": 7561,
+          "Line": 180,
+          "Column": 43,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "internal/appupgrade/manifest_check_test.go",
+      "BeforeSHA256": "6725e5486fe6588867b0870e750dc2b893ab600da267455bd27ab5bc047a75d0",
+      "AfterSHA256": "a3c344e107154d02aa25c31215fbaaebd75868f9d70ba2bd9edcc519bb7f5975",
+      "Edits": [
+        {
+          "Offset": 8089,
+          "End": 8097,
+          "Line": 184,
+          "Column": 164,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "internal/appupgrade/retained_v072.go",
+      "BeforeSHA256": "6aad8ade50847bef667dbf2fc975317fc64c4c0056a0fd0532e4c8363148bba7",
+      "AfterSHA256": "ad21c20b2b1e7c14c4d2f598dd2ca854e0ea04e89b709345c8cd3ff4dd6b9625",
+      "Edits": [
+        {
+          "Offset": 2310,
+          "End": 2318,
+          "Line": 53,
+          "Column": 122,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 2135,
+          "End": 2143,
+          "Line": 52,
+          "Column": 114,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "internal/appupgrade/retained_v072_test.go",
+      "BeforeSHA256": "dc27d5e2bb04a564fe2e5f0c4e1edaa766278c70d6f77c444cc420d662a4f865",
+      "AfterSHA256": "3213bcc7de614b6d5442b7794339acd14c2c309d0104d532daac15739c548711",
+      "Edits": [
+        {
+          "Offset": 1792,
+          "End": 1800,
+          "Line": 42,
+          "Column": 71,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    },
+    {
+      "Path": "internal/appupgrade/upgrade_test.go",
+      "BeforeSHA256": "9201356fbe704ec762b88127736c882d7bdcc334c90f500072c34b3b175dc86f",
+      "AfterSHA256": "c78909004bdee65f97571dba2184048a1d5de0b2da050420e7f2d1e4b6697c85",
+      "Edits": [
+        {
+          "Offset": 12179,
+          "End": 12187,
+          "Line": 317,
+          "Column": 152,
+          "Before": "Landlord",
+          "After": "Installation"
+        },
+        {
+          "Offset": 7803,
+          "End": 7811,
+          "Line": 191,
+          "Column": 150,
+          "Before": "Landlord",
+          "After": "Installation"
+        }
+      ]
+    }
+  ]
+}

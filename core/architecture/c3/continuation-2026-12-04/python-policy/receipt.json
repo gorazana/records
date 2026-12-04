@@ -1,0 +1,51 @@
+{
+  "source_before": {
+    "head": "13b28a5b61a332652736faaf63c460015fff2f03",
+    "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+    "status": ""
+  },
+  "source_after": {
+    "head": "13b28a5b61a332652736faaf63c460015fff2f03",
+    "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+    "status": ""
+  },
+  "argv": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    ".github/scripts",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "cwd": "/workspace/scratch/1df10443455f/core",
+  "started_utc": "2026-12-04T11:40:33.145704+00:00",
+  "completed_utc": "2026-12-04T11:40:35.891188+00:00",
+  "duration_seconds": 2.7338941960006196,
+  "exit_code": 0,
+  "test_count": 90,
+  "all_tests_ok": true,
+  "environment_overrides": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "GIT_TERMINAL_PROMPT": "0"
+  },
+  "artifacts": {
+    "stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr.log": {
+      "bytes": 14393,
+      "sha256": "e5436ef112fc9323b1544d11bc2a025227354ebfdad068f3100161b7a442c835"
+    }
+  }
+}

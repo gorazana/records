@@ -1,0 +1,72 @@
+{
+  "base": "b16b402ff5b8c4ef44b82c7031fb615c89d9aa12",
+  "commits": [
+    "f64da615bbfeeaccd8a106676a71bd536ecba103",
+    "189f5b06d4cd42ea5f1aa58f4ae3355f06e3ed98"
+  ],
+  "head": "189f5b06d4cd42ea5f1aa58f4ae3355f06e3ed98",
+  "tree": "c81a0935b4e37f68013fca26a40e026328604a80",
+  "clean": true,
+  "scope": "Schema2 manifest and observed-signature assertions; explicit R15 add/re-add grouping; removed Windows scaffold option. No root or Records modifications.",
+  "authority": [
+    "console/moduletools/scaffold/render.go:renderManifest",
+    "module/manifest/manifest.go",
+    "console/moduletools/catalogue/lock.go:ScopedNames,ObservedModule,RetiredModule",
+    "console/moduletools/catalogue/observed.go:ObservedFacts,Capture",
+    "internal/apppackages/manager.go:Add",
+    "docs/architecture/adr/22-step5-rulings.md:R15,R18"
+  ],
+  "validation": {
+    "python": "3.12.16",
+    "command": "python3 -B -m unittest discover -s .github/scripts -p test_verify_real_packages.py -v",
+    "tests_passed": 5,
+    "mutation_subcases": 15,
+    "retired_negative_control": true,
+    "shell_syntax": "bash -n PASS",
+    "embedded_python_blocks_parsed": 12,
+    "unchanged_embedded_blocks": 10,
+    "changed_blocks": [
+      5,
+      8
+    ],
+    "schema_controls": "Original rejects current schema2; original accepts historical schema1; updated accepts2 and rejects1.",
+    "windows_diff": "Exactly remove obsolete new-package --group records; all other source unchanged.",
+    "powershell_native_validation": "Not run; pwsh unavailable.",
+    "go_npm_live_execution": "Not run; parent requested no concurrentGo builds.",
+    "source_immutable_during_final_checks": true
+  },
+  "review": {
+    "reviewer": "/root/tooling_drift_audit",
+    "status": "PASS",
+    "mode": "Independent source review of both exact commits; no tests rerun by reviewer.",
+    "findings": []
+  },
+  "files": [
+    {
+      "path": ".github/scripts/verify-real-packages.sh",
+      "sha256": "ed58ef8dbdd01df03adfa46c2d3313d78a31766435aa7915126223dcf5b8f026"
+    },
+    {
+      "path": ".github/scripts/test_verify_real_packages.py",
+      "sha256": "69ab91975b378c904ab98ff8158182df0fb2b9a14b6e974fe81edaa1851a573b"
+    },
+    {
+      "path": ".github/scripts/verify-windows.ps1",
+      "sha256": "6e6ea5ed795c6c07aadb9758b26115920e89b44517ccb3228c59fbffa6773da1"
+    }
+  ],
+  "logs": [
+    {
+      "path": "/workspace/scratch/1df10443455f/gate-scripts-proof/python-tests.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/gate-scripts-proof/python-tests.stderr",
+      "sha256": "8b44a46b41f6c26840a110b04fa49597583c47b2e591bfdd769640fc9c2af272"
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/gate-scripts-proof/static-controls.log",
+      "sha256": "c7d1c3fc16cf3149ffec5c751012348d8129866b29aaf11d897b543463c45c58"
+    }
+  ]
+}

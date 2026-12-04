@@ -1,0 +1,16 @@
+{
+  "kind": "owning agent attestation of command and tested working tree",
+  "author": "tooling_drift_audit",
+  "base": "d0843f0d7957f6bbcbbb909a222fcb53090c6500",
+  "tested_changes": "Only the two CLI changes subsequently committed unchanged as f5af94cdbb87784359d5f98efe3b3bcc5954e133. Execution occurred before the commit.",
+  "commit": "f5af94cdbb87784359d5f98efe3b3bcc5954e133",
+  "cwd": "/workspace/scratch/1df10443455f/cli-fixes-work",
+  "command": "env PATH=/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:$PATH GOCACHE=/workspace/scratch/1df10443455f/go-cache GOMAXPROCS=2 go test -race -p=2 -count=1 -run '^(TestCLIHelpGolden|TestGeneratedPackageAcceptsEitherSecurityProvider|TestStandalonePackageManifestDescribesItsDependenciesAndData)$' -v ./cmd/gorazana > /workspace/scratch/1df10443455f/cli-final-fixture-tests.log 2>&1",
+  "exit_code": 0,
+  "top_level_pass": 3,
+  "subtest_pass": 10,
+  "fail": 0,
+  "skip": 0,
+  "toolchain": "Go1.26.11; Node22.23.5",
+  "guide_followup": "d8d4c003a10954dab8ba83597ab76e3000bb9453; documentation only, independently source reviewed."
+}

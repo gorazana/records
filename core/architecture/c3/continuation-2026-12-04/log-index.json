@@ -1,0 +1,3791 @@
+[
+  {
+    "source": "api-final/check-surface-final.log",
+    "artifact": "api/check-surface-final.log.gz",
+    "bytes": 273,
+    "stored_bytes": 221,
+    "raw_sha256": "e7b5b897a60ccc7bd0ad61be067ef7e1ba746e1fb806dfbbb69c53ecea75c81d",
+    "artifact_sha256": "31eb9aae5b8ee0103da555cc342391fcbace70c5b28dc303c39b5d6af3593505",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "31eb9aae5b8ee0103da555cc342391fcbace70c5b28dc303c39b5d6af3593505",
+    "format": "go-test-verbose",
+    "observed_counts": {
+      "pass": {
+        "tests": 1
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "scope": "Named result lines only; no inference of complete suite, immutable source, flags, or process exit."
+  },
+  {
+    "source": "api-final/check-surface-final.stderr",
+    "artifact": "api/check-surface-final.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "api-final/check-surface.log",
+    "artifact": "api/check-surface.log.gz",
+    "bytes": 951,
+    "stored_bytes": 322,
+    "raw_sha256": "a09dcbec8f6797f2375edf9e7020de0594a02374ce0e5ef1ed6e8bb95e087463",
+    "artifact_sha256": "970a44cb4899ad6695bf11ddf556503374f4c1896ee59edbeb8ce767a9851c14",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "970a44cb4899ad6695bf11ddf556503374f4c1896ee59edbeb8ce767a9851c14",
+    "format": "go-test-verbose",
+    "observed_counts": {
+      "pass": {},
+      "fail": {
+        "tests": 1
+      },
+      "skip": {}
+    },
+    "scope": "Named result lines only; no inference of complete suite, immutable source, flags, or process exit."
+  },
+  {
+    "source": "api-final/check-surface.stderr",
+    "artifact": "api/check-surface.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "api-final/load-and-generate.log",
+    "artifact": "api/load-and-generate.log.gz",
+    "bytes": 605,
+    "stored_bytes": 388,
+    "raw_sha256": "be22254a8fdd1cb10ec6ce2419f2740b83b27fd8e85eb95e999b2e71b76a3e2b",
+    "artifact_sha256": "cfdeb1a5a04ed5e7b48b38d7d257a03ad4ee2da7aba72a9b039876979fa2b218",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "cfdeb1a5a04ed5e7b48b38d7d257a03ad4ee2da7aba72a9b039876979fa2b218",
+    "format": "go-test-verbose",
+    "observed_counts": {
+      "pass": {
+        "tests": 1
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "scope": "Named result lines only; no inference of complete suite, immutable source, flags, or process exit."
+  },
+  {
+    "source": "api-final/load-and-generate.stderr",
+    "artifact": "api/load-and-generate.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "api-final/overlay.json",
+    "artifact": "api/overlay.json",
+    "bytes": 164,
+    "stored_bytes": 164,
+    "raw_sha256": "35543cadc6390a6343496c16479757e0707cf8716e86e632065e11bf7a3a8403",
+    "artifact_sha256": "35543cadc6390a6343496c16479757e0707cf8716e86e632065e11bf7a3a8403",
+    "compression": "none"
+  },
+  {
+    "source": "api-final/receipt.json",
+    "artifact": "api/receipt.json",
+    "bytes": 7657,
+    "stored_bytes": 7657,
+    "raw_sha256": "e60325b6a50a9f4fc22935e5dbd425b0426296c06249ef8d7c7fd5a02c014d19",
+    "artifact_sha256": "e60325b6a50a9f4fc22935e5dbd425b0426296c06249ef8d7c7fd5a02c014d19",
+    "compression": "none"
+  },
+  {
+    "source": "api-final/rules-overlay.json",
+    "artifact": "api/rules-overlay.json",
+    "bytes": 168,
+    "stored_bytes": 168,
+    "raw_sha256": "296d88fcbe9abc364080d97524e6cfd31d3e568790356ed5bd777540ef32510f",
+    "artifact_sha256": "296d88fcbe9abc364080d97524e6cfd31d3e568790356ed5bd777540ef32510f",
+    "compression": "none"
+  },
+  {
+    "source": "api-final/source-api-report.json",
+    "artifact": "api/source-api-report.json.gz",
+    "bytes": 103908,
+    "stored_bytes": 12714,
+    "raw_sha256": "072b63eae58f8e7f51af59ccac1d001b527294fc40dd780995d05bed46d1d022",
+    "artifact_sha256": "cd7b6f69ca6a92b6a08c54add52b48f35c27db4ab0a51bda37f94a6cc3922570",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "cd7b6f69ca6a92b6a08c54add52b48f35c27db4ab0a51bda37f94a6cc3922570"
+  },
+  {
+    "source": "api-final/source-before.json",
+    "artifact": "api/source-before.json",
+    "bytes": 127,
+    "stored_bytes": 127,
+    "raw_sha256": "d3899c2cb62164373b03ef9d631c370947795695bdc37c6971903e893cb62dc4",
+    "artifact_sha256": "d3899c2cb62164373b03ef9d631c370947795695bdc37c6971903e893cb62dc4",
+    "compression": "none"
+  },
+  {
+    "source": "api-final/standin_rules_test.go",
+    "artifact": "api/standin_rules_test.go",
+    "bytes": 14981,
+    "stored_bytes": 14981,
+    "raw_sha256": "8ce508d7ab9b51969fd78db6f69c39780308726126ec67b7047616bd161a001f",
+    "artifact_sha256": "8ce508d7ab9b51969fd78db6f69c39780308726126ec67b7047616bd161a001f",
+    "compression": "none"
+  },
+  {
+    "source": "api-final/surface_final_check.go",
+    "artifact": "api/surface_final_check.go",
+    "bytes": 6445,
+    "stored_bytes": 6445,
+    "raw_sha256": "d025cc0395b312c6feb1ef6cf869714228397566c57052579f854bfb676ce2c8",
+    "artifact_sha256": "d025cc0395b312c6feb1ef6cf869714228397566c57052579f854bfb676ce2c8",
+    "compression": "none"
+  },
+  {
+    "source": "verification/architecture-a853142-a-f-audit-input.json",
+    "artifact": "architecture-failure/a-f-input.json",
+    "bytes": 23504,
+    "stored_bytes": 23504,
+    "raw_sha256": "b69926a0bb179c62175c12f1501e985d27c3d535a1bc789e0f10f22c8675a77d",
+    "artifact_sha256": "b69926a0bb179c62175c12f1501e985d27c3d535a1bc789e0f10f22c8675a77d",
+    "compression": "none"
+  },
+  {
+    "source": "verification/architecture-a853142-a-f-audit.json",
+    "artifact": "architecture-failure/a-f-ledger.json",
+    "bytes": 47509,
+    "stored_bytes": 47509,
+    "raw_sha256": "a44466b05061052900bef260ad8e74a66e36edeed3e0a951d67de8d17624f003",
+    "artifact_sha256": "a44466b05061052900bef260ad8e74a66e36edeed3e0a951d67de8d17624f003",
+    "compression": "none"
+  },
+  {
+    "source": "verification/architecture-a853142-a-f-audit.md",
+    "artifact": "architecture-failure/a-f-ledger.md",
+    "bytes": 8592,
+    "stored_bytes": 8592,
+    "raw_sha256": "fe5424c41ac3b5a0720d796e4fe66627eb7ece08f694960f5acaaecf3a133e95",
+    "artifact_sha256": "fe5424c41ac3b5a0720d796e4fe66627eb7ece08f694960f5acaaecf3a133e95",
+    "compression": "none"
+  },
+  {
+    "source": "verification/architecture-a853142-d2-question.md",
+    "artifact": "architecture-failure/d2-question.md",
+    "bytes": 7352,
+    "stored_bytes": 7352,
+    "raw_sha256": "bb4724086ac1dbf2db658ab45f2d6919f0d2a706f317810b8f7b0020a287ed1e",
+    "artifact_sha256": "bb4724086ac1dbf2db658ab45f2d6919f0d2a706f317810b8f7b0020a287ed1e",
+    "compression": "none"
+  },
+  {
+    "source": "verification/architecture-a853142-findings.txt",
+    "artifact": "architecture-failure/findings.txt",
+    "bytes": 22109,
+    "stored_bytes": 22109,
+    "raw_sha256": "c1a42e416c4e9c657248ad8aed1e739ff698f91a62c91f315419ac7610c3e889",
+    "artifact_sha256": "c1a42e416c4e9c657248ad8aed1e739ff698f91a62c91f315419ac7610c3e889",
+    "compression": "none"
+  },
+  {
+    "source": "verification/architecture-a853142.receipt.json",
+    "artifact": "architecture-failure/receipt.json",
+    "bytes": 1191,
+    "stored_bytes": 1191,
+    "raw_sha256": "c40565cf19b59dc155920d116c2b6d4bf76c44acad30d3d677ee8c4be7f1c57f",
+    "artifact_sha256": "c40565cf19b59dc155920d116c2b6d4bf76c44acad30d3d677ee8c4be7f1c57f",
+    "compression": "none"
+  },
+  {
+    "source": "verification/architecture-a853142.jsonl",
+    "artifact": "architecture-failure/tests.jsonl.gz",
+    "bytes": 893389,
+    "stored_bytes": 56889,
+    "raw_sha256": "4a9183199ef3f0f491f103bda0d4232fb18cc113ebb2000104a25fcca0a58872",
+    "artifact_sha256": "600e0fbc9de3850e75793ae08066f077abbbcae5ec70a377913dfaf1b359fe1e",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "600e0fbc9de3850e75793ae08066f077abbbcae5ec70a377913dfaf1b359fe1e",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 189,
+        "sub": 738,
+        "package": 0
+      },
+      "fail": {
+        "top": 1,
+        "sub": 0,
+        "package": 1
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "verification/architecture-a853142.stderr",
+    "artifact": "architecture-failure/tests.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/architecture-focused-1f97672/command-1.jsonl",
+    "artifact": "architecture-focused/command-1.jsonl.gz",
+    "bytes": 58559,
+    "stored_bytes": 4087,
+    "raw_sha256": "bfc78683f77b65f49c62d6131a50c81a54e6f3d4c186291f209ba93d6fddecaa",
+    "artifact_sha256": "3fa5b80dc8e6392e08b9c22fb81a705eabc3e2f54638a8b0401a0163bd2329fd",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "3fa5b80dc8e6392e08b9c22fb81a705eabc3e2f54638a8b0401a0163bd2329fd",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 21,
+        "sub": 46,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "verification/architecture-focused-1f97672/command-1.stderr",
+    "artifact": "architecture-focused/command-1.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/architecture-focused-1f97672/command-2.jsonl",
+    "artifact": "architecture-focused/command-2.jsonl.gz",
+    "bytes": 32235,
+    "stored_bytes": 2698,
+    "raw_sha256": "11759ecc4d1d0d50cdff9731d65a9ddf4ddb42496735147cd68851e20df1284b",
+    "artifact_sha256": "0085f95c5229041159cb841acdff1c9778d2201b274961444ca2f007b5fb4241",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "0085f95c5229041159cb841acdff1c9778d2201b274961444ca2f007b5fb4241",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 15,
+        "sub": 20,
+        "package": 3
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "verification/architecture-focused-1f97672/command-2.stderr",
+    "artifact": "architecture-focused/command-2.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/architecture-focused-1f97672/receipt.json",
+    "artifact": "architecture-focused/receipt.json",
+    "bytes": 5095,
+    "stored_bytes": 5095,
+    "raw_sha256": "40eb95b29fb5ca39b030c4a2b0ecb26bbb2bc8c38ed1bf015aa12eb98929c367",
+    "artifact_sha256": "40eb95b29fb5ca39b030c4a2b0ecb26bbb2bc8c38ed1bf015aa12eb98929c367",
+    "compression": "none"
+  },
+  {
+    "source": "verification/architecture-focused-1f97672/run.py",
+    "artifact": "architecture-focused/run.py",
+    "bytes": 4149,
+    "stored_bytes": 4149,
+    "raw_sha256": "22c7c816a24f7bd1b7469a949bbefefdf9bd4cc98ca2c31d3017740ff8515719",
+    "artifact_sha256": "22c7c816a24f7bd1b7469a949bbefefdf9bd4cc98ca2c31d3017740ff8515719",
+    "compression": "none"
+  },
+  {
+    "source": "verification/bare-bootstrap-ui-1fe2a9b/README.md",
+    "artifact": "bare-ui/README.md",
+    "bytes": 2947,
+    "stored_bytes": 2947,
+    "raw_sha256": "d5ec8a7e0fc266667461ff9ca10daba85f895cd785b5ed0441eae0d2894396d6",
+    "artifact_sha256": "d5ec8a7e0fc266667461ff9ca10daba85f895cd785b5ed0441eae0d2894396d6",
+    "compression": "none"
+  },
+  {
+    "source": "verification/bare-bootstrap-ui-1fe2a9b/receipt.json",
+    "artifact": "bare-ui/receipt.json",
+    "bytes": 2742,
+    "stored_bytes": 2742,
+    "raw_sha256": "6da007fb7763391c7e7a8442ec69b487ce3b430fe31ac6f7dcf92ac32b619af9",
+    "artifact_sha256": "6da007fb7763391c7e7a8442ec69b487ce3b430fe31ac6f7dcf92ac32b619af9",
+    "compression": "none"
+  },
+  {
+    "source": "verification/bare-bootstrap-ui-1fe2a9b/tests.jsonl",
+    "artifact": "bare-ui/tests.jsonl.gz",
+    "bytes": 13023,
+    "stored_bytes": 1363,
+    "raw_sha256": "6b844a5e42d348430cde5ae0fa6073140c7a2eef6e7ddd6d2521067de2307dcf",
+    "artifact_sha256": "4531fa8b236900dfadd30c47762d4b2751a22e27beac934747cb3f64ed2c746b",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "4531fa8b236900dfadd30c47762d4b2751a22e27beac934747cb3f64ed2c746b",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 6,
+        "sub": 8,
+        "package": 2
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "verification/browser-diagnostics-d0843f0-receipt.json",
+    "artifact": "browser/browser-diagnostics-d0843f0-receipt.json",
+    "bytes": 10444,
+    "stored_bytes": 10444,
+    "raw_sha256": "595340350f1958869fe955fddecebf3dd2af080bf239566ce640028028dab755",
+    "artifact_sha256": "595340350f1958869fe955fddecebf3dd2af080bf239566ce640028028dab755",
+    "compression": "none"
+  },
+  {
+    "source": "verification/browser-disk-tmp-d0843f0.jsonl",
+    "artifact": "browser/browser-disk-tmp-d0843f0.jsonl",
+    "bytes": 1300,
+    "stored_bytes": 1300,
+    "raw_sha256": "467e874cfca17306a4ce01e8515877dd4088ac8d159dbae2b9e37d8f8576261b",
+    "artifact_sha256": "467e874cfca17306a4ce01e8515877dd4088ac8d159dbae2b9e37d8f8576261b",
+    "compression": "none",
+    "format": "go-test-json",
+    "events": 8,
+    "first_event": "2026-12-04T10:06:56.527339821Z",
+    "last_event": "2026-12-04T10:08:53.159241657Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 1,
+        "packages": 1
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/browser-disk-tmp-d0843f0.metadata.json",
+    "artifact": "browser/browser-disk-tmp-d0843f0.metadata.json",
+    "bytes": 1699,
+    "stored_bytes": 1699,
+    "raw_sha256": "c1cac5f2ffd29a6cf767954115980514b15d900965765061de77268410628ed1",
+    "artifact_sha256": "c1cac5f2ffd29a6cf767954115980514b15d900965765061de77268410628ed1",
+    "compression": "none"
+  },
+  {
+    "source": "verification/browser-disk-tmp-d0843f0.resources.jsonl",
+    "artifact": "browser/browser-disk-tmp-d0843f0.resources.jsonl.gz",
+    "bytes": 67317,
+    "stored_bytes": 4296,
+    "raw_sha256": "8f933d6a213b5785613e9dc8455c52ce5923bd1d7de0bb7b54469bb637e785b1",
+    "artifact_sha256": "19daf15d314cb71f806cc6bac9dac9c9140a5c19811a0bc7598b61063d8f5372",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "19daf15d314cb71f806cc6bac9dac9c9140a5c19811a0bc7598b61063d8f5372"
+  },
+  {
+    "source": "verification/browser-isolation-d0843f0.jsonl",
+    "artifact": "browser/browser-isolation-d0843f0.jsonl",
+    "bytes": 1549,
+    "stored_bytes": 1549,
+    "raw_sha256": "9b75c3e727ba49575de111f14858585e219454882adbe500cd3d829d32e384cb",
+    "artifact_sha256": "9b75c3e727ba49575de111f14858585e219454882adbe500cd3d829d32e384cb",
+    "compression": "none",
+    "format": "go-test-json",
+    "events": 9,
+    "first_event": "2026-12-04T10:02:39.826937685Z",
+    "last_event": "2026-12-04T10:04:39.974539594Z",
+    "observed_counts": {
+      "pass": {},
+      "fail": {
+        "tests": 1,
+        "packages": 1
+      },
+      "skip": {}
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserTestsCompile"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": null
+      }
+    ],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/browser-isolation-d0843f0.metadata.json",
+    "artifact": "browser/browser-isolation-d0843f0.metadata.json",
+    "bytes": 1449,
+    "stored_bytes": 1449,
+    "raw_sha256": "32e63dc76e2a1c70116062711d5e2ee9141ef7f41f33238a7b2da004cae9dbab",
+    "artifact_sha256": "32e63dc76e2a1c70116062711d5e2ee9141ef7f41f33238a7b2da004cae9dbab",
+    "compression": "none"
+  },
+  {
+    "source": "verification/browser-isolation-d0843f0.resources.jsonl",
+    "artifact": "browser/browser-isolation-d0843f0.resources.jsonl",
+    "bytes": 28255,
+    "stored_bytes": 28255,
+    "raw_sha256": "3fc00e12bca67f51cc4eb6187c86013717efe2e0a1c9215196d5b0dce8ac395a",
+    "artifact_sha256": "3fc00e12bca67f51cc4eb6187c86013717efe2e0a1c9215196d5b0dce8ac395a",
+    "compression": "none"
+  },
+  {
+    "source": "verification/browser-relieved-d0843f0.jsonl",
+    "artifact": "browser/browser-relieved-d0843f0.jsonl",
+    "bytes": 8648,
+    "stored_bytes": 8648,
+    "raw_sha256": "3a4eafc4779da20c028a889efd04bb71ce9c9d8136891dad92b28e31bc5d60ad",
+    "artifact_sha256": "3a4eafc4779da20c028a889efd04bb71ce9c9d8136891dad92b28e31bc5d60ad",
+    "compression": "none",
+    "format": "go-test-json",
+    "events": 40,
+    "first_event": "2026-12-04T10:10:02.687817164Z",
+    "last_event": "2026-12-04T10:10:41.221138974Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 2,
+        "subtests": 7,
+        "packages": 1
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/browser-relieved-d0843f0.metadata.json",
+    "artifact": "browser/browser-relieved-d0843f0.metadata.json",
+    "bytes": 1719,
+    "stored_bytes": 1719,
+    "raw_sha256": "39e90294b57b3878d4f592ba927ae16c494fcb2541850ca1154ac1eca1c5a2df",
+    "artifact_sha256": "39e90294b57b3878d4f592ba927ae16c494fcb2541850ca1154ac1eca1c5a2df",
+    "compression": "none"
+  },
+  {
+    "source": "verification/browser-relieved-d0843f0.resources.jsonl",
+    "artifact": "browser/browser-relieved-d0843f0.resources.jsonl",
+    "bytes": 22653,
+    "stored_bytes": 22653,
+    "raw_sha256": "37c363e9e6d1af3ac21aa64d5f1d2684902f1dd24ea30f05c5b9893176fac55c",
+    "artifact_sha256": "37c363e9e6d1af3ac21aa64d5f1d2684902f1dd24ea30f05c5b9893176fac55c",
+    "compression": "none"
+  },
+  {
+    "source": "verification/browser-temp-cleanup-d0843f0.json",
+    "artifact": "browser/browser-temp-cleanup-d0843f0.json",
+    "bytes": 13278,
+    "stored_bytes": 13278,
+    "raw_sha256": "38a376bd665b58a0a7cc2065279974a44db60fef17e5e0e6c413dbe27141aa32",
+    "artifact_sha256": "38a376bd665b58a0a7cc2065279974a44db60fef17e5e0e6c413dbe27141aa32",
+    "compression": "none"
+  },
+  {
+    "source": "verification/browser_isolation_probe.py",
+    "artifact": "browser/browser_isolation_probe.py",
+    "bytes": 4824,
+    "stored_bytes": 4824,
+    "raw_sha256": "ee4de5b8c52b19a4fad73437812f875e930b7d1d1b32a5f2ac1ae2559d492a29",
+    "artifact_sha256": "ee4de5b8c52b19a4fad73437812f875e930b7d1d1b32a5f2ac1ae2559d492a29",
+    "compression": "none"
+  },
+  {
+    "source": "cli-final-fixture-tests.log",
+    "artifact": "cli/cli-final-fixture-tests.log",
+    "bytes": 2623,
+    "stored_bytes": 2623,
+    "raw_sha256": "b9897e83548e53a3e4fe5ac3933a7c72e95aa2bbade03a5640a27fced6bb48e1",
+    "artifact_sha256": "b9897e83548e53a3e4fe5ac3933a7c72e95aa2bbade03a5640a27fced6bb48e1",
+    "compression": "none",
+    "format": "go-test-verbose",
+    "observed_counts": {
+      "pass": {
+        "tests": 3,
+        "subtests": 10
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "scope": "Named result lines only; no inference of complete suite, immutable source, flags, or process exit."
+  },
+  {
+    "source": "verification/companion-readiness-20261204.json",
+    "artifact": "companions/readiness.json",
+    "bytes": 10501,
+    "stored_bytes": 10501,
+    "raw_sha256": "ff254f68e75cc786d5b639dcf4becd5de72ef7a44be1cd9b681f317759612a10",
+    "artifact_sha256": "ff254f68e75cc786d5b639dcf4becd5de72ef7a44be1cd9b681f317759612a10",
+    "compression": "none"
+  },
+  {
+    "source": "verification/companion-readiness-20261204.md",
+    "artifact": "companions/readiness.md",
+    "bytes": 13274,
+    "stored_bytes": 13274,
+    "raw_sha256": "0369e927c69ee3c69c621a76703a6fe841bf7aa54b2b0c4390ee57c90bcb6766",
+    "artifact_sha256": "0369e927c69ee3c69c621a76703a6fe841bf7aa54b2b0c4390ee57c90bcb6766",
+    "compression": "none"
+  },
+  {
+    "source": "verification/final-surface-1f97672/overlay.json",
+    "artifact": "composed-surface/overlay.json",
+    "bytes": 164,
+    "stored_bytes": 164,
+    "raw_sha256": "35543cadc6390a6343496c16479757e0707cf8716e86e632065e11bf7a3a8403",
+    "artifact_sha256": "35543cadc6390a6343496c16479757e0707cf8716e86e632065e11bf7a3a8403",
+    "compression": "none"
+  },
+  {
+    "source": "verification/final-surface-1f97672/receipt.json",
+    "artifact": "composed-surface/receipt.json",
+    "bytes": 3089,
+    "stored_bytes": 3089,
+    "raw_sha256": "c13c0f9c8830bfccb436b0229868bfd8e095fc2ca96002e79cbfb439306cfcda",
+    "artifact_sha256": "c13c0f9c8830bfccb436b0229868bfd8e095fc2ca96002e79cbfb439306cfcda",
+    "compression": "none"
+  },
+  {
+    "source": "verification/final-surface-1f97672/source-before.json",
+    "artifact": "composed-surface/source-before.json",
+    "bytes": 131,
+    "stored_bytes": 131,
+    "raw_sha256": "719a4484ba3bb9d19a967557e028a02850c60ecd940cdbc44ce786b80f6a9d5e",
+    "artifact_sha256": "719a4484ba3bb9d19a967557e028a02850c60ecd940cdbc44ce786b80f6a9d5e",
+    "compression": "none"
+  },
+  {
+    "source": "verification/final-surface-1f97672/surface.jsonl",
+    "artifact": "composed-surface/surface.jsonl.gz",
+    "bytes": 1932,
+    "stored_bytes": 494,
+    "raw_sha256": "474bbc9727bcfcd0b09924422450b37bccd95c2a186e8a948a2df8474d3b7973",
+    "artifact_sha256": "f1aa3591ec11af9dbd3bb651e8e753be64dfc28d746651962f11b6c8010acca5",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "f1aa3591ec11af9dbd3bb651e8e753be64dfc28d746651962f11b6c8010acca5",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 1,
+        "sub": 0,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "verification/final-surface-1f97672/surface.stderr",
+    "artifact": "composed-surface/surface.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "api-final/surface_final_check.go",
+    "artifact": "composed-surface/surface_final_check.go",
+    "bytes": 6445,
+    "stored_bytes": 6445,
+    "raw_sha256": "d025cc0395b312c6feb1ef6cf869714228397566c57052579f854bfb676ce2c8",
+    "artifact_sha256": "d025cc0395b312c6feb1ef6cf869714228397566c57052579f854bfb676ce2c8",
+    "compression": "none"
+  },
+  {
+    "source": "d4-errors-proof/c32a199/race.jsonl",
+    "artifact": "d4/race.jsonl.gz",
+    "bytes": 268924,
+    "stored_bytes": 18487,
+    "raw_sha256": "62bf3699c431df941a6e7bd18d243f2ecd318a94babf5c443380820c4e9cf553",
+    "artifact_sha256": "18f1cad1c8916d54f88bdaacea965db1dc1a6c66de9706d23b19a12a7aabd1b8",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "18f1cad1c8916d54f88bdaacea965db1dc1a6c66de9706d23b19a12a7aabd1b8",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 99,
+        "sub": 185,
+        "package": 6
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "d4-errors-proof/c32a199/race.stderr",
+    "artifact": "d4/race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "d4-errors-proof/c32a199/receipt.json",
+    "artifact": "d4/receipt.json",
+    "bytes": 4272,
+    "stored_bytes": 4272,
+    "raw_sha256": "bd1fc42f7d95e1357585a2892018292f7f8856110312dae1f9ab27db0f7fbea7",
+    "artifact_sha256": "bd1fc42f7d95e1357585a2892018292f7f8856110312dae1f9ab27db0f7fbea7",
+    "compression": "none"
+  },
+  {
+    "source": "defender-migration-proof/planner.jsonl",
+    "artifact": "defender-migrations/planner.jsonl.gz",
+    "bytes": 31826,
+    "stored_bytes": 2104,
+    "raw_sha256": "2699fe0301c343e431067c00ff282c8e457566dd7ed666006cdff16ef7bbdb77",
+    "artifact_sha256": "b29419afc8a4a44ed3d3cfb615e95d4625e3884a4e4727f08d101f356c85d3e6",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "b29419afc8a4a44ed3d3cfb615e95d4625e3884a4e4727f08d101f356c85d3e6",
+    "format": "go-test-json",
+    "events": 128,
+    "first_event": "2026-12-04T10:12:01.892308522Z",
+    "last_event": "2026-12-04T10:12:01.926015064Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 5,
+        "subtests": 26,
+        "packages": 1
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "defender-migration-proof/planner.stderr",
+    "artifact": "defender-migrations/planner.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "defender-migration-proof/receipt.json",
+    "artifact": "defender-migrations/receipt.json",
+    "bytes": 5389,
+    "stored_bytes": 5389,
+    "raw_sha256": "2c96fe02728c81b17f646a3eccbaf98a5cb4dea647c5a8d9584ae5b03c5f9224",
+    "artifact_sha256": "2c96fe02728c81b17f646a3eccbaf98a5cb4dea647c5a8d9584ae5b03c5f9224",
+    "compression": "none"
+  },
+  {
+    "source": "defender-migration-proof/source-provenance.json",
+    "artifact": "defender-migrations/source-provenance.json",
+    "bytes": 2197,
+    "stored_bytes": 2197,
+    "raw_sha256": "ea923bc96a9472a91c7c1ac5cbd647b9413a6415a7cd6e8d33afdadb78ad7a23",
+    "artifact_sha256": "ea923bc96a9472a91c7c1ac5cbd647b9413a6415a7cd6e8d33afdadb78ad7a23",
+    "compression": "none"
+  },
+  {
+    "source": "gate-scripts-proof/python-tests.stderr",
+    "artifact": "external/gate-scripts/python-tests.stderr",
+    "bytes": 908,
+    "stored_bytes": 908,
+    "raw_sha256": "8b44a46b41f6c26840a110b04fa49597583c47b2e591bfdd769640fc9c2af272",
+    "artifact_sha256": "8b44a46b41f6c26840a110b04fa49597583c47b2e591bfdd769640fc9c2af272",
+    "compression": "none"
+  },
+  {
+    "source": "gate-scripts-proof/python-tests.stdout",
+    "artifact": "external/gate-scripts/python-tests.stdout",
+    "bytes": 0,
+    "stored_bytes": 0,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compression": "none"
+  },
+  {
+    "source": "gate-scripts-proof/receipt.json",
+    "artifact": "external/gate-scripts/receipt.json",
+    "bytes": 2912,
+    "stored_bytes": 2912,
+    "raw_sha256": "52d2ad931e16c5f7e5e8661a443bc3bce10085c1c50bd4f7287a5c2e3d89f0ed",
+    "artifact_sha256": "52d2ad931e16c5f7e5e8661a443bc3bce10085c1c50bd4f7287a5c2e3d89f0ed",
+    "compression": "none"
+  },
+  {
+    "source": "gate-scripts-proof/static-controls.log",
+    "artifact": "external/gate-scripts/static-controls.log",
+    "bytes": 415,
+    "stored_bytes": 415,
+    "raw_sha256": "c7d1c3fc16cf3149ffec5c751012348d8129866b29aaf11d897b543463c45c58",
+    "artifact_sha256": "c7d1c3fc16cf3149ffec5c751012348d8129866b29aaf11d897b543463c45c58",
+    "compression": "none"
+  },
+  {
+    "source": "independent-gate-python-final.log",
+    "artifact": "external/independent/independent-gate-python-final.log",
+    "bytes": 1464,
+    "stored_bytes": 1464,
+    "raw_sha256": "34cb29bf0fa333d8f38d09bcb743d6026f401fa84cbe183a5b05a2c5ebcea88d",
+    "artifact_sha256": "34cb29bf0fa333d8f38d09bcb743d6026f401fa84cbe183a5b05a2c5ebcea88d",
+    "compression": "none"
+  },
+  {
+    "source": "independent-gate-python-final.receipt.json",
+    "artifact": "external/independent/independent-gate-python-final.receipt.json",
+    "bytes": 1351,
+    "stored_bytes": 1351,
+    "raw_sha256": "fe2e8fd629957dfad2cf9d741f4f2b89b3a5773ca38feb8c923fec45ab80593d",
+    "artifact_sha256": "fe2e8fd629957dfad2cf9d741f4f2b89b3a5773ca38feb8c923fec45ab80593d",
+    "compression": "none"
+  },
+  {
+    "source": "verification/formatting-13b28a5/receipt.json",
+    "artifact": "format-current/receipt.json",
+    "bytes": 8993,
+    "stored_bytes": 8993,
+    "raw_sha256": "f94fc442261efc19bf00528d327532a9495a1143c781076080e93496ec0a66d2",
+    "artifact_sha256": "f94fc442261efc19bf00528d327532a9495a1143c781076080e93496ec0a66d2",
+    "compression": "none"
+  },
+  {
+    "source": "verification/formatting-13b28a5/selected-files.txt",
+    "artifact": "format-current/selected-files.txt",
+    "bytes": 6086,
+    "stored_bytes": 6086,
+    "raw_sha256": "9c7696113b4a62b0b5ff1b4b507650bb7c894435ec9fa0bf5be0af43d0aecf0d",
+    "artifact_sha256": "9c7696113b4a62b0b5ff1b4b507650bb7c894435ec9fa0bf5be0af43d0aecf0d",
+    "compression": "none"
+  },
+  {
+    "source": "verification/formatting-13b28a5/stderr.log",
+    "artifact": "format-current/stderr.log.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/formatting-13b28a5/stdout.log",
+    "artifact": "format-current/stdout.log.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/core-format-cffc5a9.json",
+    "artifact": "format/core-format-cffc5a9.json",
+    "bytes": 194,
+    "stored_bytes": 194,
+    "raw_sha256": "967bba8de4e18f8afc1aac2d9ff3c21f38f375e371269a1d4750dc4fa85236ed",
+    "artifact_sha256": "967bba8de4e18f8afc1aac2d9ff3c21f38f375e371269a1d4750dc4fa85236ed",
+    "compression": "none"
+  },
+  {
+    "source": "verification/core-final-13b28a5/archtest-diagnosis.json",
+    "artifact": "full-race-13b28a5/archtest-diagnosis.json",
+    "bytes": 2590,
+    "stored_bytes": 2590,
+    "raw_sha256": "bbf1771bd1dcef9642a8947f64613a69cf82a25e44d8a222689bbda0d4dbe146",
+    "artifact_sha256": "bbf1771bd1dcef9642a8947f64613a69cf82a25e44d8a222689bbda0d4dbe146",
+    "compression": "none"
+  },
+  {
+    "source": "verification/core-final-13b28a5/archtest-extracted.jsonl",
+    "artifact": "full-race-13b28a5/archtest-extracted.jsonl.gz",
+    "bytes": 7762,
+    "stored_bytes": 869,
+    "raw_sha256": "87dcdad7aedb84da9d6c0800e80f248f1fe288bfb8b8431f0e588db13768aa36",
+    "artifact_sha256": "a3fa8f79df62ca89046d67e01084d452585fb066ef38d13c41c45400b029d6cf",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "a3fa8f79df62ca89046d67e01084d452585fb066ef38d13c41c45400b029d6cf",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 6,
+        "sub": 2,
+        "package": 0
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 1
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Architecture-package extraction from a completed failed full race run; not a completed TestCore verdict."
+  },
+  {
+    "source": "verification/core-final-13b28a5/archtest-output.txt",
+    "artifact": "full-race-13b28a5/archtest-output.txt",
+    "bytes": 1135,
+    "stored_bytes": 1135,
+    "raw_sha256": "a951714d1c6b976d36f10d70614c25649ddcc6d6dc70fbfaf042a00185b9b3cd",
+    "artifact_sha256": "a951714d1c6b976d36f10d70614c25649ddcc6d6dc70fbfaf042a00185b9b3cd",
+    "compression": "none"
+  },
+  {
+    "source": "verification/core-final-13b28a5/race.jsonl",
+    "artifact": "full-race-13b28a5/race.jsonl.gz",
+    "bytes": 5977388,
+    "stored_bytes": 405456,
+    "raw_sha256": "1481b19d8c4a3c4d77b42391e3907f81883b2839f59b8580659c756a42c46ae4",
+    "artifact_sha256": "264a20fab80490e67227b765dbd833145fb1cf50478711f76aba779e232c804c",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "264a20fab80490e67227b765dbd833145fb1cf50478711f76aba779e232c804c",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 1935,
+        "sub": 4416,
+        "package": 80
+      },
+      "fail": {
+        "top": 1,
+        "sub": 1,
+        "package": 2
+      },
+      "skip": {
+        "top": 9,
+        "sub": 0,
+        "package": 20
+      }
+    },
+    "scope": "Completed full-run FAIL; counts are result events, not a passing acceptance receipt."
+  },
+  {
+    "source": "verification/core-final-13b28a5/race.stderr",
+    "artifact": "full-race-13b28a5/race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/core-final-13b28a5/receipt.json",
+    "artifact": "full-race-13b28a5/receipt.json",
+    "bytes": 6167,
+    "stored_bytes": 6167,
+    "raw_sha256": "59553355999c8369f1d6e523f84cb09403aa955ff033c27134a1bdd6ac566ca4",
+    "artifact_sha256": "59553355999c8369f1d6e523f84cb09403aa955ff033c27134a1bdd6ac566ca4",
+    "compression": "none"
+  },
+  {
+    "source": "verification/independent-generated-f19d852/diagnostic-app-build.log",
+    "artifact": "independent-generated-failure/diagnostic-app-build.log.gz",
+    "bytes": 63,
+    "stored_bytes": 74,
+    "raw_sha256": "13263a5ce759c8fc27984de6b9cf8dc781cbaa4351f37f19331009ccfe936829",
+    "artifact_sha256": "0f24681d69f20bb496c5f814a55bfac6b7f19eb6452aa6ce9243bd81fc5ec5f1",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "0f24681d69f20bb496c5f814a55bfac6b7f19eb6452aa6ce9243bd81fc5ec5f1"
+  },
+  {
+    "source": "verification/independent-generated-f19d852/diagnostic-cli-build.log",
+    "artifact": "independent-generated-failure/diagnostic-cli-build.log.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/independent-generated-f19d852/diagnostic-init.log",
+    "artifact": "independent-generated-failure/diagnostic-init.log.gz",
+    "bytes": 259,
+    "stored_bytes": 206,
+    "raw_sha256": "ea558ec6daa87146f2ddaa067b5dc4401daa51a474f33b6f75f5bfd77e998586",
+    "artifact_sha256": "e00af7730fd41f68ef818ddaa725032c5cafe261408fab7a0915ecbc676bb35d",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "e00af7730fd41f68ef818ddaa725032c5cafe261408fab7a0915ecbc676bb35d"
+  },
+  {
+    "source": "verification/independent-generated-f19d852/diagnostic-package.log",
+    "artifact": "independent-generated-failure/diagnostic-package.log.gz",
+    "bytes": 264,
+    "stored_bytes": 177,
+    "raw_sha256": "0ade02913fce01150493c31c3a72099ab57ccc955613e462e3dc2f0fc5fa730d",
+    "artifact_sha256": "18055df324ee6ef60f84969b8e900dba610628fe8c08e599a20423889690d034",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "18055df324ee6ef60f84969b8e900dba610628fe8c08e599a20423889690d034"
+  },
+  {
+    "source": "verification/independent-generated-f19d852/generated.log",
+    "artifact": "independent-generated-failure/generated.log.gz",
+    "bytes": 3869,
+    "stored_bytes": 1250,
+    "raw_sha256": "128dc55a333890674afb6bb60c825475684d44bb78ceb76862707766fcea04b5",
+    "artifact_sha256": "e40fe62f33d16dc967ec921f6f5309fddbce8d0fc0e8a3fabfda20ea02bf078d",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "e40fe62f33d16dc967ec921f6f5309fddbce8d0fc0e8a3fabfda20ea02bf078d"
+  },
+  {
+    "source": "verification/independent-generated-f19d852/key-diagnostic.receipt.json",
+    "artifact": "independent-generated-failure/key-diagnostic.receipt.json",
+    "bytes": 4659,
+    "stored_bytes": 4659,
+    "raw_sha256": "f39b4002f0bf1f32cd9f94f31155fbdf3f97cee02f5b285c0e086d2976a34a89",
+    "artifact_sha256": "f39b4002f0bf1f32cd9f94f31155fbdf3f97cee02f5b285c0e086d2976a34a89",
+    "compression": "none"
+  },
+  {
+    "source": "verification/independent-generated-f19d852/receipt.json",
+    "artifact": "independent-generated-failure/receipt.json",
+    "bytes": 6355,
+    "stored_bytes": 6355,
+    "raw_sha256": "2f483286233ce25328b61f4b079728c9d5e569ccb28d56e70d54a8f59366007d",
+    "artifact_sha256": "2f483286233ce25328b61f4b079728c9d5e569ccb28d56e70d54a8f59366007d",
+    "compression": "none"
+  },
+  {
+    "source": "verification/independent-generated-13b28a5/README.md",
+    "artifact": "independent-generated-second-failure/README.md",
+    "bytes": 3012,
+    "stored_bytes": 3012,
+    "raw_sha256": "420aea58af0de84a3457a11551020e3452fc45cb3e73edba52fb9dbd9ad61f16",
+    "artifact_sha256": "420aea58af0de84a3457a11551020e3452fc45cb3e73edba52fb9dbd9ad61f16",
+    "compression": "none"
+  },
+  {
+    "source": "verification/independent-generated-13b28a5/generated.log",
+    "artifact": "independent-generated-second-failure/generated.log.gz",
+    "bytes": 8456,
+    "stored_bytes": 1870,
+    "raw_sha256": "93cc5ac45b4d6415f637dc79b827acf0c03c54ccb3b2852e8779decee1014666",
+    "artifact_sha256": "81fbb4939f02740ec3ed21faba587d30aa7bebf082d0283af9eaf9132bd94d59",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "81fbb4939f02740ec3ed21faba587d30aa7bebf082d0283af9eaf9132bd94d59"
+  },
+  {
+    "source": "verification/independent-generated-13b28a5/receipt.json",
+    "artifact": "independent-generated-second-failure/receipt.json",
+    "bytes": 14664,
+    "stored_bytes": 14664,
+    "raw_sha256": "6e06d6b4f59bf2733b238e8f1efe5e1ff13fc5ce5f3f08f912d4a8e4ac8d2914",
+    "artifact_sha256": "6e06d6b4f59bf2733b238e8f1efe5e1ff13fc5ce5f3f08f912d4a8e4ac8d2914",
+    "compression": "none"
+  },
+  {
+    "source": "verification/composed-b16b402-race.receipt.json",
+    "artifact": "interrupted/b16b402-receipt.json",
+    "bytes": 1390,
+    "stored_bytes": 1390,
+    "raw_sha256": "900d6c937940192fceddf71413bc0306aa3e0b8e82e5788825dd644019f6d1c9",
+    "artifact_sha256": "900d6c937940192fceddf71413bc0306aa3e0b8e82e5788825dd644019f6d1c9",
+    "compression": "none"
+  },
+  {
+    "source": "verification/composed-cffc5a9-race.receipt.json",
+    "artifact": "interrupted/cffc5a9-receipt.json",
+    "bytes": 2596,
+    "stored_bytes": 2596,
+    "raw_sha256": "13456a34d7776e425b221e57569b1b051c5b8a144f0653ff5f76c5a322c163c5",
+    "artifact_sha256": "13456a34d7776e425b221e57569b1b051c5b8a144f0653ff5f76c5a322c163c5",
+    "compression": "none"
+  },
+  {
+    "source": "verification/final-source.txt",
+    "artifact": "interrupted/d0843f0-source.txt",
+    "bytes": 82,
+    "stored_bytes": 82,
+    "raw_sha256": "aafa6b74f2cea9405e07753c638acb064748d2d29f842c98460dd2adc38a22be",
+    "artifact_sha256": "aafa6b74f2cea9405e07753c638acb064748d2d29f842c98460dd2adc38a22be",
+    "compression": "none"
+  },
+  {
+    "source": "verification/composed-b16b402-race.jsonl",
+    "artifact": "logs/composed-b16b402-race.jsonl.gz",
+    "bytes": 767943,
+    "stored_bytes": 52284,
+    "raw_sha256": "ee993122a37901c52779f398145798353b4b961d223b9c2da5804dd256c03abf",
+    "artifact_sha256": "2f846c82f5a985aba8dcda08fe3d323a47b1d4447b98acc66ca150e2678b42fd",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "2f846c82f5a985aba8dcda08fe3d323a47b1d4447b98acc66ca150e2678b42fd",
+    "format": "go-test-json",
+    "events": 3301,
+    "first_event": "2026-12-04T10:13:59.999178377Z",
+    "last_event": "2026-12-04T10:14:31.38253558Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 297,
+        "subtests": 512,
+        "packages": 9
+      },
+      "fail": {},
+      "skip": {
+        "packages": 2,
+        "tests": 1
+      }
+    },
+    "failed_events": [],
+    "skipped_events": [
+      {
+        "package": "github.com/gorazana/core",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/catalogue",
+        "test": "TestSingleStorePostgresAcceptance"
+      }
+    ]
+  },
+  {
+    "source": "verification/composed-b16b402-race.stderr",
+    "artifact": "logs/composed-b16b402-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/composed-cffc5a9-race.jsonl",
+    "artifact": "logs/composed-cffc5a9-race.jsonl.gz",
+    "bytes": 5196514,
+    "stored_bytes": 351648,
+    "raw_sha256": "1cdeac0ea305acee10ba0e51a850cb694013f28cc13b620c55ac2ce45b328bbe",
+    "artifact_sha256": "351c6b8408b34989bb2da6916d40e0650f000159cc2b7e56d6b156c45b2955a0",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "351c6b8408b34989bb2da6916d40e0650f000159cc2b7e56d6b156c45b2955a0",
+    "format": "go-test-json",
+    "events": 23134,
+    "first_event": "2026-12-04T10:18:12.293433125Z",
+    "last_event": "2026-12-04T10:23:28.506962844Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 1672,
+        "subtests": 3877,
+        "packages": 65
+      },
+      "fail": {
+        "tests": 4,
+        "subtests": 2,
+        "packages": 2
+      },
+      "skip": {
+        "packages": 10,
+        "tests": 9
+      }
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestDevRealThreeProcessFixture"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedHostRunsRealBootstrapWithoutStorage"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/first_contextual_logs"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/broken_composition"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/testbench",
+        "test": "TestSourceSelectionPreservesStorageOwnershipChecks"
+      },
+      {
+        "package": "github.com/gorazana/core/testbench",
+        "test": null
+      }
+    ],
+    "skipped_events": [
+      {
+        "package": "github.com/gorazana/core",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/catalogue",
+        "test": "TestSingleStorePostgresAcceptance"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/scaffold",
+        "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/setup",
+        "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/setup",
+        "test": "TestWizardEndToEnd"
+      },
+      {
+        "package": "github.com/gorazana/core/contracts/tenancy",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/contracts/tenancy/contracttest",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/database",
+        "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativeManagerRealBuild"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativeManagerRealBuildFailureCleansAdapter"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativeManagerRealDevCleansAdapterOnCancel"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativePackagingRealTaskCancellation"
+      },
+      {
+        "package": "github.com/gorazana/core/database/migrations",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/i18n",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/internal/filemerge",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/resources/brand/styles",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/resources/lang",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/settings",
+        "test": null
+      }
+    ]
+  },
+  {
+    "source": "verification/composed-cffc5a9-race.stderr",
+    "artifact": "logs/composed-cffc5a9-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/composed-go-race.jsonl",
+    "artifact": "logs/composed-go-race.jsonl.gz",
+    "bytes": 4343779,
+    "stored_bytes": 292361,
+    "raw_sha256": "23c37b5f490a5371958faf715faba4c4f1f3a3b6004125181ed2b867e458b09f",
+    "artifact_sha256": "31f3a39d7c95485a6917a1987851515fb1ffe3b7156bd0c357c30797f891bdde",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "31f3a39d7c95485a6917a1987851515fb1ffe3b7156bd0c357c30797f891bdde",
+    "format": "go-test-json",
+    "events": 19302,
+    "first_event": "2026-12-04T09:20:10.9468646Z",
+    "last_event": "2026-12-04T09:30:20.75761347Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 1411,
+        "subtests": 3220,
+        "packages": 57
+      },
+      "fail": {
+        "packages": 1,
+        "subtests": 2,
+        "tests": 1
+      },
+      "skip": {
+        "packages": 7,
+        "tests": 5
+      }
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserProviderLifecycle/reversed_table_declaration_control"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserProviderLifecycle/unscoped_foreign_key_control"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserProviderLifecycle"
+      }
+    ],
+    "skipped_events": [
+      {
+        "package": "github.com/gorazana/core",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/catalogue",
+        "test": "TestSingleStorePostgresAcceptance"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/scaffold",
+        "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/setup",
+        "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/setup",
+        "test": "TestWizardEndToEnd"
+      },
+      {
+        "package": "github.com/gorazana/core/contracts/tenancy",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/contracts/tenancy/contracttest",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/database",
+        "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation"
+      },
+      {
+        "package": "github.com/gorazana/core/database/migrations",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/i18n",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/internal/filemerge",
+        "test": null
+      }
+    ]
+  },
+  {
+    "source": "verification/composed-go-race.stderr",
+    "artifact": "logs/composed-go-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/composed-python.log",
+    "artifact": "logs/composed-python.log.gz",
+    "bytes": 12217,
+    "stored_bytes": 2117,
+    "raw_sha256": "dfc6b8116f85109d0128367063738358321c6337d4fd97e4282376f0078bafce",
+    "artifact_sha256": "67caae6818a19d9bafef15cba11c49e71785db2c8001b45a0e97fba866e19ea6",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "67caae6818a19d9bafef15cba11c49e71785db2c8001b45a0e97fba866e19ea6"
+  },
+  {
+    "source": "verification/config-r28-red.jsonl",
+    "artifact": "logs/config-r28-red.jsonl.gz",
+    "bytes": 41767,
+    "stored_bytes": 3055,
+    "raw_sha256": "7abe6d310d254a6fa3ecfb8c9edbd6ef57a3a561b865778c876fffd588b7650c",
+    "artifact_sha256": "2f3528697e69a7e5b19688196b2c5b3e365097c175141d2476a9f1f44f204d59",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "2f3528697e69a7e5b19688196b2c5b3e365097c175141d2476a9f1f44f204d59",
+    "format": "go-test-json",
+    "events": 194,
+    "first_event": "2026-12-04T09:09:44.605332666Z",
+    "last_event": "2026-12-04T09:09:44.642163644Z",
+    "observed_counts": {
+      "pass": {
+        "subtests": 37,
+        "tests": 1
+      },
+      "fail": {
+        "subtests": 5,
+        "tests": 3,
+        "packages": 1
+      },
+      "skip": {}
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/module",
+        "test": "TestConfigurerWritesFollowOwnerRules/authentication_provider"
+      },
+      {
+        "package": "github.com/gorazana/core/module",
+        "test": "TestConfigurerWritesFollowOwnerRules/authentication_provider_case_alias"
+      },
+      {
+        "package": "github.com/gorazana/core/module",
+        "test": "TestConfigurerWritesFollowOwnerRules/authentication_default"
+      },
+      {
+        "package": "github.com/gorazana/core/module",
+        "test": "TestConfigurerWritesFollowOwnerRules/authentication_default_case_alias"
+      },
+      {
+        "package": "github.com/gorazana/core/module",
+        "test": "TestConfigurerWritesFollowOwnerRules"
+      },
+      {
+        "package": "github.com/gorazana/core/module",
+        "test": "TestConfigurerClaimsKeepTheFirstProfileOwner/auth.providers.shared"
+      },
+      {
+        "package": "github.com/gorazana/core/module",
+        "test": "TestConfigurerClaimsKeepTheFirstProfileOwner"
+      },
+      {
+        "package": "github.com/gorazana/core/module",
+        "test": "TestConfigurerDefaultKeepsTheFirstEntryOwner"
+      },
+      {
+        "package": "github.com/gorazana/core/module",
+        "test": null
+      }
+    ],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/config-r28-red.stderr",
+    "artifact": "logs/config-r28-red.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/final-go-race.jsonl",
+    "artifact": "logs/final-go-race.jsonl.gz",
+    "bytes": 2865173,
+    "stored_bytes": 200932,
+    "raw_sha256": "47b53eca4975f2ad3629bf2a03994ec53141aecc7261e6b48313cbac6c1b0963",
+    "artifact_sha256": "3e391d3e417ec6e454cb335dc50257566786108f2483f61f76135ac3aed2ad19",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "3e391d3e417ec6e454cb335dc50257566786108f2483f61f76135ac3aed2ad19",
+    "format": "go-test-json",
+    "events": 12562,
+    "first_event": "2026-12-04T09:50:28.939410574Z",
+    "last_event": "2026-12-04T09:58:56.744618307Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 1162,
+        "subtests": 1717,
+        "packages": 36
+      },
+      "fail": {
+        "subtests": 5,
+        "tests": 3,
+        "packages": 1
+      },
+      "skip": {
+        "packages": 6,
+        "tests": 9
+      }
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestCLIHelpGolden/root/pipe"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestCLIHelpGolden/root/flag"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestCLIHelpGolden/root/environment"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestCLIHelpGolden"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestGeneratedPackageAcceptsEitherSecurityProvider"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserTestsCompile"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserProviderLifecycle/schedule_absent_control"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserProviderLifecycle/schedule_from_provider_Boot"
+      }
+    ],
+    "skipped_events": [
+      {
+        "package": "github.com/gorazana/core",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativeManagerRealBuild"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativeManagerRealBuildFailureCleansAdapter"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativeManagerRealDevCleansAdapterOnCancel"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativePackagingRealTaskCancellation"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/catalogue",
+        "test": "TestSingleStorePostgresAcceptance"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/scaffold",
+        "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/setup",
+        "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/setup",
+        "test": "TestWizardEndToEnd"
+      },
+      {
+        "package": "github.com/gorazana/core/contracts/tenancy",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/contracts/tenancy/contracttest",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/database/migrations",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/database",
+        "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation"
+      },
+      {
+        "package": "github.com/gorazana/core/i18n",
+        "test": null
+      }
+    ]
+  },
+  {
+    "source": "verification/final-go-race.stderr",
+    "artifact": "logs/final-go-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/inventory-offline-race.jsonl",
+    "artifact": "logs/inventory-offline-race.jsonl.gz",
+    "bytes": 8371,
+    "stored_bytes": 745,
+    "raw_sha256": "820dc28036cd90fb1e2c66f1059138612670a1939b19d70c066c66195a431f47",
+    "artifact_sha256": "1b98df8b768d51cd511baa94e004e50c271762e1d06e8befa3f4a54d5c46524e",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "1b98df8b768d51cd511baa94e004e50c271762e1d06e8befa3f4a54d5c46524e",
+    "format": "go-test-json",
+    "events": 32,
+    "first_event": "2026-12-04T10:16:13.212796525Z",
+    "last_event": "2026-12-04T10:16:14.334383043Z",
+    "observed_counts": {
+      "pass": {
+        "subtests": 6,
+        "tests": 1,
+        "packages": 1
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/inventory-offline-race.stderr",
+    "artifact": "logs/inventory-offline-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/module-r28-race.jsonl",
+    "artifact": "logs/module-r28-race.jsonl.gz",
+    "bytes": 446380,
+    "stored_bytes": 29380,
+    "raw_sha256": "0523b8dd21dc6ddc88d9492335985fed50cba227fd6e698e6ca5cb4dcbcb0500",
+    "artifact_sha256": "cc58ae97ab81f5f6160e83c566bcf2478a5316f18ff1193a05f8f5d26f57e163",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "cc58ae97ab81f5f6160e83c566bcf2478a5316f18ff1193a05f8f5d26f57e163",
+    "format": "go-test-json",
+    "events": 2120,
+    "first_event": "2026-12-04T09:10:10.889488699Z",
+    "last_event": "2026-12-04T09:10:12.487591353Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 82,
+        "subtests": 435,
+        "packages": 1
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/module-r28-race.stderr",
+    "artifact": "logs/module-r28-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/r13-target-race.jsonl",
+    "artifact": "logs/r13-target-race.jsonl.gz",
+    "bytes": 302227,
+    "stored_bytes": 19149,
+    "raw_sha256": "253c3d3828b1f4d3b5ff8a6f0fd4e177dd045c0e5502225736b66c2d54c42e6f",
+    "artifact_sha256": "cddcc2744f5214b1367dacb57d9950e1bba078979eaf7397e5318093a081c33c",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "cddcc2744f5214b1367dacb57d9950e1bba078979eaf7397e5318093a081c33c",
+    "format": "go-test-json",
+    "events": 1300,
+    "first_event": "2026-12-04T09:32:27.947140149Z",
+    "last_event": "2026-12-04T09:33:31.207712534Z",
+    "observed_counts": {
+      "pass": {
+        "subtests": 277,
+        "tests": 44,
+        "packages": 4
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/r13-target-race.stderr",
+    "artifact": "logs/r13-target-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/r26-tag-race.jsonl",
+    "artifact": "logs/r26-tag-race.jsonl.gz",
+    "bytes": 59292,
+    "stored_bytes": 4455,
+    "raw_sha256": "0607efd8acb37b949af1fc912fc51ebbbd6a8a4c634d80977dd93fd272621ae7",
+    "artifact_sha256": "f69336613c15d9200eeb3e0257e94ddbcf435be9bbfd753f533e03158eb76082",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "f69336613c15d9200eeb3e0257e94ddbcf435be9bbfd753f533e03158eb76082",
+    "format": "go-test-json",
+    "events": 260,
+    "first_event": "2026-12-04T09:34:21.543531704Z",
+    "last_event": "2026-12-04T09:34:28.153617675Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 17,
+        "subtests": 47,
+        "packages": 1
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/r26-tag-race.stderr",
+    "artifact": "logs/r26-tag-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/r26-tag-red.jsonl",
+    "artifact": "logs/r26-tag-red.jsonl.gz",
+    "bytes": 4256,
+    "stored_bytes": 660,
+    "raw_sha256": "a73eddbe50d7033b7229e926a4d22f65a9a22b7b8b70161ed623956958babc57",
+    "artifact_sha256": "e158b11259a2dd3f168953cf5ea951827140cf25496be648024ffe7550063d26",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "e158b11259a2dd3f168953cf5ea951827140cf25496be648024ffe7550063d26",
+    "format": "go-test-json",
+    "events": 18,
+    "first_event": "2026-12-04T09:33:22.811119862Z",
+    "last_event": "2026-12-04T09:33:23.027330662Z",
+    "observed_counts": {
+      "pass": {},
+      "fail": {
+        "subtests": 2,
+        "tests": 1,
+        "packages": 1
+      },
+      "skip": {}
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/testing/archtest",
+        "test": "TestMigrationActualCandidateTagSuppliesFreshEvidence/lightweight"
+      },
+      {
+        "package": "github.com/gorazana/core/testing/archtest",
+        "test": "TestMigrationActualCandidateTagSuppliesFreshEvidence/annotated"
+      },
+      {
+        "package": "github.com/gorazana/core/testing/archtest",
+        "test": "TestMigrationActualCandidateTagSuppliesFreshEvidence"
+      },
+      {
+        "package": "github.com/gorazana/core/testing/archtest",
+        "test": null
+      }
+    ],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/r26-tag-red.stderr",
+    "artifact": "logs/r26-tag-red.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "r29-standins-3ebbe6e-race.jsonl",
+    "artifact": "logs/r29-standins-3ebbe6e-race.jsonl.gz",
+    "bytes": 475547,
+    "raw_sha256": "d85dea512e298e9c842ec9da84b7f75f3c21a50d78cae5ed4d0492bcf23c2e65",
+    "gzip_sha256": "972e8bfc381f23bf7c6c152716bb218a7583acfb28dde33da607904e307fb3af",
+    "passed": {
+      "tests": 183,
+      "subtests": 308,
+      "packages": 3
+    },
+    "failed": [],
+    "skipped": [],
+    "artifact_sha256": "972e8bfc381f23bf7c6c152716bb218a7583acfb28dde33da607904e307fb3af",
+    "stored_bytes": 32914,
+    "compression": "gzip-mtime0-no-filename"
+  },
+  {
+    "source": "r29-standins-3ebbe6e-race.stderr",
+    "artifact": "logs/r29-standins-3ebbe6e-race.stderr.gz",
+    "bytes": 0,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec",
+    "artifact_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec",
+    "stored_bytes": 20,
+    "compression": "gzip-mtime0-no-filename"
+  },
+  {
+    "source": "r29-standins-3ebbe6e-receipt.json",
+    "artifact": "logs/r29-standins-3ebbe6e-receipt.json.gz",
+    "bytes": 2954,
+    "raw_sha256": "3dc4f8c15eaa67738f6f6edabb674ab1fc2609b5a53b37ba6c548eb1aa617716",
+    "gzip_sha256": "bc1b12fcaa884c88f1b5720917c1f05753eee436285c462b3f9ba8ae567b10b8",
+    "artifact_sha256": "bc1b12fcaa884c88f1b5720917c1f05753eee436285c462b3f9ba8ae567b10b8",
+    "stored_bytes": 883,
+    "compression": "gzip-mtime0-no-filename"
+  },
+  {
+    "source": "verification/release-source-green.log",
+    "artifact": "logs/release-source-green.log.gz",
+    "bytes": 6160,
+    "stored_bytes": 1235,
+    "raw_sha256": "9873fef7a9935e8008a5731df0f7d1d2949f9f8057f5ab0b088a1ad1350d6520",
+    "artifact_sha256": "f55dd799c0fd462bfea0e0f9d61dd68d01bfd746ad66773d4360da08f4ed2504",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "f55dd799c0fd462bfea0e0f9d61dd68d01bfd746ad66773d4360da08f4ed2504"
+  },
+  {
+    "source": "verification/release-source-red.log",
+    "artifact": "logs/release-source-red.log.gz",
+    "bytes": 1261,
+    "stored_bytes": 518,
+    "raw_sha256": "14c92918ccd1ba0ccf9b06fe328266742491f3a7716daa42a1ba6332b2d7dfa1",
+    "artifact_sha256": "e251714496001aace27a73b0ecd15198c07172f5a415dd8505f7ad59df66826b",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "e251714496001aace27a73b0ecd15198c07172f5a415dd8505f7ad59df66826b"
+  },
+  {
+    "source": "r29-p3-cli-files-tests.log",
+    "artifact": "p3/r29-p3-cli-files-tests.log.gz",
+    "bytes": 6352,
+    "stored_bytes": 579,
+    "raw_sha256": "668ec9bd34da3e9be3559215f546b021d908b2573477a2d5dea50433c022e8bc",
+    "artifact_sha256": "396dce1b09b9fa723dbf4a8c8d065496013c0c44fec8c70225f27133ea8e7864",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "396dce1b09b9fa723dbf4a8c8d065496013c0c44fec8c70225f27133ea8e7864",
+    "format": "go-test-verbose",
+    "observed_counts": {
+      "pass": {
+        "tests": 7,
+        "subtests": 8
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "scope": "Named result lines only; no inference of complete suite, immutable source, flags, or process exit."
+  },
+  {
+    "source": "r29-p3-cli-final-tests.log",
+    "artifact": "p3/r29-p3-cli-final-tests.log.gz",
+    "bytes": 7878,
+    "stored_bytes": 999,
+    "raw_sha256": "6e9fd9b755b3d100b817300294b48b7179f1dde9a84dfac597ee91e79dcde6e7",
+    "artifact_sha256": "b73d1c99dfccef3ef6ec3548b54cb2bd53efee76b92a6b4f89f29199203fb832",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "b73d1c99dfccef3ef6ec3548b54cb2bd53efee76b92a6b4f89f29199203fb832",
+    "format": "go-test-verbose",
+    "observed_counts": {
+      "pass": {
+        "tests": 11,
+        "subtests": 10
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "scope": "Named result lines only; no inference of complete suite, immutable source, flags, or process exit."
+  },
+  {
+    "source": "r29-p3-cli-regressions.log",
+    "artifact": "p3/r29-p3-cli-regressions.log.gz",
+    "bytes": 298,
+    "stored_bytes": 163,
+    "raw_sha256": "4a836eb0550ed8106ff5dc4d0b622938573aad925e90ad6a07a149eba084ee3b",
+    "artifact_sha256": "5c97f01d5bc88a9639512dfe05f59f1ba9584fd8e8e7903919ac1f59a8bfc362",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "5c97f01d5bc88a9639512dfe05f59f1ba9584fd8e8e7903919ac1f59a8bfc362"
+  },
+  {
+    "source": "r29-p3-final-focused-tests.log",
+    "artifact": "p3/r29-p3-final-focused-tests.log.gz",
+    "bytes": 60775,
+    "stored_bytes": 6027,
+    "raw_sha256": "786495ef1f5db1b8b2e8600a95e9d3055b043941abde54f5454be1d32a81c765",
+    "artifact_sha256": "618869e4870d556e64be7a3d6ca1eacd642307751d1b48bbe591e30dd6f03543",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "618869e4870d556e64be7a3d6ca1eacd642307751d1b48bbe591e30dd6f03543",
+    "format": "go-test-verbose",
+    "observed_counts": {
+      "pass": {
+        "tests": 82,
+        "subtests": 315
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "scope": "Named result lines only; no inference of complete suite, immutable source, flags, or process exit."
+  },
+  {
+    "source": "r29-p3-manifest-acceptance.log",
+    "artifact": "p3/r29-p3-manifest-acceptance.log.gz",
+    "bytes": 12930,
+    "stored_bytes": 1307,
+    "raw_sha256": "7b5bf91850fe7e6101ac9dc1db75892207fc692f069b53f2c0712c8467f2ed96",
+    "artifact_sha256": "c12b8a8d652274a4952f050678847542fb6cea6d9ae1b8fcaacefed7395a34e8",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "c12b8a8d652274a4952f050678847542fb6cea6d9ae1b8fcaacefed7395a34e8",
+    "format": "go-test-verbose",
+    "observed_counts": {
+      "pass": {
+        "tests": 16,
+        "subtests": 57
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "scope": "Named result lines only; no inference of complete suite, immutable source, flags, or process exit."
+  },
+  {
+    "source": "r29-p3-planner-tests.log",
+    "artifact": "p3/r29-p3-planner-tests.log.gz",
+    "bytes": 57,
+    "stored_bytes": 77,
+    "raw_sha256": "cd757903ba1572096fae096676ce43d480ae8ed73dbf8e4ec915a4fe753f3618",
+    "artifact_sha256": "69a230b23312c7441525abbab19e2f8a0d0db52ee09655e254ac95800467dbee",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "69a230b23312c7441525abbab19e2f8a0d0db52ee09655e254ac95800467dbee"
+  },
+  {
+    "source": "r29-p3-source-method-green.log",
+    "artifact": "p3/r29-p3-source-method-green.log.gz",
+    "bytes": 6403,
+    "stored_bytes": 783,
+    "raw_sha256": "75bfcb85b15d583f259ef6170f2278f392ff0fb7ad7cec461b611d4d9173e031",
+    "artifact_sha256": "b01dd5a4c6020fe6c94e7a7eeaa84517002ec5d94b4d65368d8d96ea119cf88d",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "b01dd5a4c6020fe6c94e7a7eeaa84517002ec5d94b4d65368d8d96ea119cf88d",
+    "format": "go-test-verbose",
+    "observed_counts": {
+      "pass": {
+        "tests": 4,
+        "subtests": 33
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "scope": "Named result lines only; no inference of complete suite, immutable source, flags, or process exit."
+  },
+  {
+    "source": "r29-p3-source-method-red.log",
+    "artifact": "p3/r29-p3-source-method-red.log.gz",
+    "bytes": 2469,
+    "stored_bytes": 641,
+    "raw_sha256": "acbc48d69ec6bfdccf81a13c3aa9a4a208c6e3485ff568e50935f2ba705a3b06",
+    "artifact_sha256": "63a7b9d0facf022c78a00fb9be3096a3ad2455bd2dbf3c8da3407e85a2d1264b",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "63a7b9d0facf022c78a00fb9be3096a3ad2455bd2dbf3c8da3407e85a2d1264b",
+    "format": "go-test-verbose",
+    "observed_counts": {
+      "pass": {
+        "subtests": 7
+      },
+      "fail": {
+        "tests": 2,
+        "subtests": 1
+      },
+      "skip": {}
+    },
+    "scope": "Named result lines only; no inference of complete suite, immutable source, flags, or process exit."
+  },
+  {
+    "source": "r29-p3-vet.log",
+    "artifact": "p3/r29-p3-vet.log.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/prune-planning-message-3662d70/race.jsonl",
+    "artifact": "prune-message/race.jsonl.gz",
+    "bytes": 4335,
+    "stored_bytes": 515,
+    "raw_sha256": "94fe6daba3742051332eb3540fe331facf77a6114efebd655dc683fde3226556",
+    "artifact_sha256": "1ebad929aed880b13a60f8a0f25d12b84a9adced6a60279a4a39303333da6582",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "1ebad929aed880b13a60f8a0f25d12b84a9adced6a60279a4a39303333da6582",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 1,
+        "sub": 3,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Exact unchanged existing Prune planning-conflict regression on immutable3662d70; not a full suite."
+  },
+  {
+    "source": "verification/prune-planning-message-3662d70/race.receipt.json",
+    "artifact": "prune-message/race.receipt.json",
+    "bytes": 2167,
+    "stored_bytes": 2167,
+    "raw_sha256": "d6c39945f19cdcb09ed531569fc49adf4b8ede1eb5993c87cb3c21bae57e6995",
+    "artifact_sha256": "d6c39945f19cdcb09ed531569fc49adf4b8ede1eb5993c87cb3c21bae57e6995",
+    "compression": "none"
+  },
+  {
+    "source": "verification/prune-planning-message-3662d70/race.stderr",
+    "artifact": "prune-message/race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/prune-planning-message-3662d70/source-receipt.json",
+    "artifact": "prune-message/source-receipt.json",
+    "bytes": 2961,
+    "stored_bytes": 2961,
+    "raw_sha256": "068f65b9fa329a2183cafb421782f64b95049af115a194ecc0104de296cc7659",
+    "artifact_sha256": "068f65b9fa329a2183cafb421782f64b95049af115a194ecc0104de296cc7659",
+    "compression": "none"
+  },
+  {
+    "source": "verification/prune-planning-message-3662d70/source.patch",
+    "artifact": "prune-message/source.patch.gz",
+    "bytes": 927,
+    "stored_bytes": 451,
+    "raw_sha256": "02a8c06bbc57cd4666ebb3a09721f4c38922efad2bb146ddba983986eb134463",
+    "artifact_sha256": "2aff8652616a4949dce8ca6bc56de26795cb5dfeebe5b025cd9d3008a83e6b8f",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "2aff8652616a4949dce8ca6bc56de26795cb5dfeebe5b025cd9d3008a83e6b8f"
+  },
+  {
+    "source": "publication/bare-ui-publication.json",
+    "artifact": "publication/bare-ui-publication.json",
+    "bytes": 3329,
+    "stored_bytes": 3329,
+    "raw_sha256": "31c1931d4e0fad7a6b10162f1f214a141473987fe80f8143f4c061efb8ab9c71",
+    "artifact_sha256": "31c1931d4e0fad7a6b10162f1f214a141473987fe80f8143f4c061efb8ab9c71",
+    "compression": "none"
+  },
+  {
+    "source": "publication/boundary-publication.json",
+    "artifact": "publication/boundary-publication.json",
+    "bytes": 9225,
+    "stored_bytes": 9225,
+    "raw_sha256": "343824939b88f19bbc33cb6a49c9aacc81eec287ffe9211810d1be4df16b9858",
+    "artifact_sha256": "343824939b88f19bbc33cb6a49c9aacc81eec287ffe9211810d1be4df16b9858",
+    "compression": "none"
+  },
+  {
+    "source": "publication/error-inventory-publication.json",
+    "artifact": "publication/error-inventory-publication.json",
+    "bytes": 2580,
+    "stored_bytes": 2580,
+    "raw_sha256": "fcba96ad73feca60f23010718dd172db7a284756567d9fe1d93d5418c1f1f90d",
+    "artifact_sha256": "fcba96ad73feca60f23010718dd172db7a284756567d9fe1d93d5418c1f1f90d",
+    "compression": "none"
+  },
+  {
+    "source": "publication/pr109-continuation-body.md",
+    "artifact": "publication/pr109-continuation-body.md",
+    "bytes": 7840,
+    "stored_bytes": 7840,
+    "raw_sha256": "8a6548838c527bbe34010c35693134af746424d281bc986389e8c6189f81d11f",
+    "artifact_sha256": "8a6548838c527bbe34010c35693134af746424d281bc986389e8c6189f81d11f",
+    "compression": "none"
+  },
+  {
+    "source": "publication/pr109-previous-body.md",
+    "artifact": "publication/pr109-previous-body.md",
+    "bytes": 7568,
+    "stored_bytes": 7568,
+    "raw_sha256": "8c71d3702f9c5afc2607026bd081a16983730da2e42c06c3da5760c76f319dbc",
+    "artifact_sha256": "8c71d3702f9c5afc2607026bd081a16983730da2e42c06c3da5760c76f319dbc",
+    "compression": "none"
+  },
+  {
+    "source": "publication/preservation-publication.json",
+    "artifact": "publication/preservation-publication.json",
+    "bytes": 3464,
+    "stored_bytes": 3464,
+    "raw_sha256": "43f2bc7165ad6ec898793cc75ff24d284a206f6a389af9e6943c147da4aac239",
+    "artifact_sha256": "43f2bc7165ad6ec898793cc75ff24d284a206f6a389af9e6943c147da4aac239",
+    "compression": "none"
+  },
+  {
+    "source": "publication/prune-planning-message-publication.json",
+    "artifact": "publication/prune-planning-message-publication.json",
+    "bytes": 3123,
+    "stored_bytes": 3123,
+    "raw_sha256": "82e39b29460c6735693cb47c29a5fa65a58242d3c927e20735fad59ca5b8a5c2",
+    "artifact_sha256": "82e39b29460c6735693cb47c29a5fa65a58242d3c927e20735fad59ca5b8a5c2",
+    "compression": "none"
+  },
+  {
+    "source": "publication/r30-publication.json",
+    "artifact": "publication/r30-publication.json",
+    "bytes": 8354,
+    "stored_bytes": 8354,
+    "raw_sha256": "ce9e30669fac8f67e14c2beacf55fc89519160a3950cc22d7e2d73ecab024ccc",
+    "artifact_sha256": "ce9e30669fac8f67e14c2beacf55fc89519160a3950cc22d7e2d73ecab024ccc",
+    "compression": "none"
+  },
+  {
+    "source": "publication/semantic-publication.json",
+    "artifact": "publication/semantic-publication.json",
+    "bytes": 8957,
+    "stored_bytes": 8957,
+    "raw_sha256": "7aaf84dbdc0c034070db7eb38203d34249d1c7299ef19520e196dcef829e0004",
+    "artifact_sha256": "7aaf84dbdc0c034070db7eb38203d34249d1c7299ef19520e196dcef829e0004",
+    "compression": "none"
+  },
+  {
+    "source": "verification/python-policy-13b28a5/receipt.json",
+    "artifact": "python-policy/receipt.json",
+    "bytes": 1255,
+    "stored_bytes": 1255,
+    "raw_sha256": "4a77abcf6d205abbfc87cea61b0a51832f74b60f3c8ee19ad5acad737e0aad42",
+    "artifact_sha256": "4a77abcf6d205abbfc87cea61b0a51832f74b60f3c8ee19ad5acad737e0aad42",
+    "compression": "none"
+  },
+  {
+    "source": "verification/python-policy-13b28a5/stderr.log",
+    "artifact": "python-policy/stderr.log.gz",
+    "bytes": 14393,
+    "stored_bytes": 2459,
+    "raw_sha256": "e5436ef112fc9323b1544d11bc2a025227354ebfdad068f3100161b7a442c835",
+    "artifact_sha256": "5c9c8929a5414f24743e54d335905a93015978b4878f98e58ee96eddf83174ec",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "5c9c8929a5414f24743e54d335905a93015978b4878f98e58ee96eddf83174ec"
+  },
+  {
+    "source": "verification/python-policy-13b28a5/stdout.log",
+    "artifact": "python-policy/stdout.log.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "r30-ordering-proof/cli-race.jsonl",
+    "artifact": "r30/cli-race.jsonl.gz",
+    "bytes": 10332,
+    "stored_bytes": 1033,
+    "raw_sha256": "8639467da82f0c6de622ee0b73a8186fe655ec3d8c8a54ea6de11214c3eafb64",
+    "artifact_sha256": "6ba66b6e29bfcf3dc5f6e1d8fa8b58edd54a1677aaf267571e89c62dd3d208dc",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "6ba66b6e29bfcf3dc5f6e1d8fa8b58edd54a1677aaf267571e89c62dd3d208dc",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 2,
+        "sub": 5,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "r30-ordering-proof/cli-race.stderr",
+    "artifact": "r30/cli-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "r30-ordering-proof/diagnostic-45ac6ae/module-race.jsonl",
+    "artifact": "r30/diagnostic-45ac6ae/module-race.jsonl.gz",
+    "bytes": 468527,
+    "stored_bytes": 31062,
+    "raw_sha256": "87c694b4eb312cfb5fc6122067e33c73560c2d2129398142939ac133fd0655bf",
+    "artifact_sha256": "602392de3714cef19d56e3878e140da3487b795b66fbceb9e9d2d086b467ad3b",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "602392de3714cef19d56e3878e140da3487b795b66fbceb9e9d2d086b467ad3b",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 84,
+        "sub": 440,
+        "package": 0
+      },
+      "fail": {
+        "top": 4,
+        "sub": 9,
+        "package": 1
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "r30-ordering-proof/diagnostic-45ac6ae/module-race.stderr",
+    "artifact": "r30/diagnostic-45ac6ae/module-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "r30-ordering-proof/diagnostic-45ac6ae/receipt.json",
+    "artifact": "r30/diagnostic-45ac6ae/receipt.json",
+    "bytes": 5563,
+    "stored_bytes": 5563,
+    "raw_sha256": "110d80940f4ee709fc498c00820b44549d0bdd720d0727ad3e46be4f2ac529a3",
+    "artifact_sha256": "110d80940f4ee709fc498c00820b44549d0bdd720d0727ad3e46be4f2ac529a3",
+    "compression": "none"
+  },
+  {
+    "source": "r30-ordering-proof/intermediate-9f0eae5/cli-race.jsonl",
+    "artifact": "r30/intermediate-9f0eae5/cli-race.jsonl.gz",
+    "bytes": 10329,
+    "stored_bytes": 1016,
+    "raw_sha256": "32220214a7a83c24a127006236d7ec9de9b008404833a277268f13b183d4ad8c",
+    "artifact_sha256": "994fb5f8a059a5da7152f45d7a190839c0c0fe813ea18cfe32ce8d5fb98bb03e",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "994fb5f8a059a5da7152f45d7a190839c0c0fe813ea18cfe32ce8d5fb98bb03e",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 2,
+        "sub": 5,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "r30-ordering-proof/intermediate-9f0eae5/cli-race.stderr",
+    "artifact": "r30/intermediate-9f0eae5/cli-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "r30-ordering-proof/intermediate-9f0eae5/module-race.jsonl",
+    "artifact": "r30/intermediate-9f0eae5/module-race.jsonl.gz",
+    "bytes": 463497,
+    "stored_bytes": 30645,
+    "raw_sha256": "291f1d9c2f0b63e8eb181146f21eaabeaf9815de9a3608d2e296b7afb7c8dd0a",
+    "artifact_sha256": "491974681519998f6477155954a23358adab2b74436cd51f4b95a348138dfe41",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "491974681519998f6477155954a23358adab2b74436cd51f4b95a348138dfe41",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 88,
+        "sub": 449,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "r30-ordering-proof/intermediate-9f0eae5/module-race.stderr",
+    "artifact": "r30/intermediate-9f0eae5/module-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "r30-ordering-proof/intermediate-9f0eae5/receipt.json",
+    "artifact": "r30/intermediate-9f0eae5/receipt.json",
+    "bytes": 2875,
+    "stored_bytes": 2875,
+    "raw_sha256": "857346ea3883b10c5341f8bd9c59a2646c6bb50314f8e10f8b987f89802061a5",
+    "artifact_sha256": "857346ea3883b10c5341f8bd9c59a2646c6bb50314f8e10f8b987f89802061a5",
+    "compression": "none"
+  },
+  {
+    "source": "r30-ordering-proof/module-race.jsonl",
+    "artifact": "r30/module-race.jsonl.gz",
+    "bytes": 463489,
+    "stored_bytes": 30569,
+    "raw_sha256": "88d9f33650cb55d1129aa75cc7723b42822a45ce2139dfd6dd2a2ff75d355e26",
+    "artifact_sha256": "b1369988fccfc52bf5a3828d0f1568f58c99d116c98bf8680a8092ada37930af",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "b1369988fccfc52bf5a3828d0f1568f58c99d116c98bf8680a8092ada37930af",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 88,
+        "sub": 449,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "r30-ordering-proof/module-race.stderr",
+    "artifact": "r30/module-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "r30-ordering-proof/receipt.json",
+    "artifact": "r30/receipt.json",
+    "bytes": 5656,
+    "stored_bytes": 5656,
+    "raw_sha256": "8158a40dd6ca2a9ffab626db1594b541ce3a7d7cd9c84f140ac9284db8c98e22",
+    "artifact_sha256": "8158a40dd6ca2a9ffab626db1594b541ce3a7d7cd9c84f140ac9284db8c98e22",
+    "compression": "none"
+  },
+  {
+    "source": "verification/rollback-preservation-85ac385/README.md",
+    "artifact": "rollback-preservation/README.md",
+    "bytes": 3322,
+    "stored_bytes": 3322,
+    "raw_sha256": "16f02f909bfe881253c7a5472f40ea7c5082c814d26c2005a05322ec661f011d",
+    "artifact_sha256": "16f02f909bfe881253c7a5472f40ea7c5082c814d26c2005a05322ec661f011d",
+    "compression": "none"
+  },
+  {
+    "source": "verification/rollback-preservation-85ac385/fixed-source-green.jsonl",
+    "artifact": "rollback-preservation/fixed-source-green.jsonl.gz",
+    "bytes": 20113,
+    "stored_bytes": 1713,
+    "raw_sha256": "0e041acf427a0010b19c86dc11ef41e7c86f4c994a64a4c00e73c4088691d9a9",
+    "artifact_sha256": "bc3efc02ea16252b673b045ee02291dafb8202dcca68acef410a028235be2d63",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "bc3efc02ea16252b673b045ee02291dafb8202dcca68acef410a028235be2d63",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 13,
+        "sub": 8,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "verification/rollback-preservation-85ac385/fixed-source-green.stderr",
+    "artifact": "rollback-preservation/fixed-source-green.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/rollback-preservation-85ac385/old-source-red.jsonl",
+    "artifact": "rollback-preservation/old-source-red.jsonl.gz",
+    "bytes": 4082,
+    "stored_bytes": 547,
+    "raw_sha256": "1721d9645a6c60541bf273ff5ed4c32dee4ce49a66639e4f8e8dc4b853d88440",
+    "artifact_sha256": "658994a530f5b303ac166df0e2841faa21bbde290ec4bc9863517c1f1b4ec817",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "658994a530f5b303ac166df0e2841faa21bbde290ec4bc9863517c1f1b4ec817",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "fail": {
+        "top": 1,
+        "sub": 2,
+        "package": 1
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "verification/rollback-preservation-85ac385/old-source-red.stderr",
+    "artifact": "rollback-preservation/old-source-red.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/rollback-preservation-85ac385/receipt.json",
+    "artifact": "rollback-preservation/receipt.json",
+    "bytes": 6127,
+    "stored_bytes": 6127,
+    "raw_sha256": "7a501e96f7b439adde5818655838e890bdfe213b198144f579622a7917bcf967",
+    "artifact_sha256": "7a501e96f7b439adde5818655838e890bdfe213b198144f579622a7917bcf967",
+    "compression": "none"
+  },
+  {
+    "source": "verification/rollback-preservation-85ac385/run.py",
+    "artifact": "rollback-preservation/run.py",
+    "bytes": 6457,
+    "stored_bytes": 6457,
+    "raw_sha256": "ad76c65702293e27745b48d034419ca8df6fcdd153bb58b8d41c050a508657ad",
+    "artifact_sha256": "ad76c65702293e27745b48d034419ca8df6fcdd153bb58b8d41c050a508657ad",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/README.md",
+    "artifact": "semantics/README.md",
+    "bytes": 3153,
+    "stored_bytes": 3153,
+    "raw_sha256": "ff9b3a3dae5eb72bdce8e514fe248c59e518f85e0ff338b92cc3581f35a9316d",
+    "artifact_sha256": "ff9b3a3dae5eb72bdce8e514fe248c59e518f85e0ff338b92cc3581f35a9316d",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/b1-api-reconciliation.json",
+    "artifact": "semantics/b1-api-reconciliation.json",
+    "bytes": 5002,
+    "stored_bytes": 5002,
+    "raw_sha256": "a4acc69f4617cc7a89701918f287062387951816c7a4851cc833d7c2ddc23727",
+    "artifact_sha256": "a4acc69f4617cc7a89701918f287062387951816c7a4851cc833d7c2ddc23727",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/b1-api-source-report.json",
+    "artifact": "semantics/b1-api-source-report.json",
+    "bytes": 104258,
+    "stored_bytes": 104258,
+    "raw_sha256": "d4daa57fc0adaccbe287b08f2f527ec9fbd623098df5f8e9b7477fa81e13b933",
+    "artifact_sha256": "d4daa57fc0adaccbe287b08f2f527ec9fbd623098df5f8e9b7477fa81e13b933",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/b1-baseline-provenance.json",
+    "artifact": "semantics/b1-baseline-provenance.json",
+    "bytes": 10324,
+    "stored_bytes": 10324,
+    "raw_sha256": "a811fbda0df678c952f1ac8a1d02bac95236be1cc84fcc5242c278104f85b50c",
+    "artifact_sha256": "a811fbda0df678c952f1ac8a1d02bac95236be1cc84fcc5242c278104f85b50c",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/b1-field-rename.jsonl",
+    "artifact": "semantics/b1-field-rename.jsonl.gz",
+    "bytes": 101,
+    "stored_bytes": 108,
+    "raw_sha256": "3aa9ba8b5fe02698bce3d97b5c0d88d313a9428b01d57bb55697431638ecb7c0",
+    "artifact_sha256": "78eb3844f662ee06dbbc13b2c9620bc6ad9083f454f95bd28b763382aad92809",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "78eb3844f662ee06dbbc13b2c9620bc6ad9083f454f95bd28b763382aad92809",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "semantic-guards-proof/b1-field-rename.receipt.json",
+    "artifact": "semantics/b1-field-rename.receipt.json",
+    "bytes": 5319,
+    "stored_bytes": 5319,
+    "raw_sha256": "c9b7dbd0574b686d1fbf741ed37f75675ae9616d956359cefc05db9e54a64477",
+    "artifact_sha256": "c9b7dbd0574b686d1fbf741ed37f75675ae9616d956359cefc05db9e54a64477",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/b1-field-rename.stderr",
+    "artifact": "semantics/b1-field-rename.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "semantic-guards-proof/b1-field-renames.json",
+    "artifact": "semantics/b1-field-renames.json",
+    "bytes": 34549,
+    "stored_bytes": 34549,
+    "raw_sha256": "aaa89a1626b57ed427e10cb101e998383f6fb152616eb612b2c8bdbfd2183ff2",
+    "artifact_sha256": "aaa89a1626b57ed427e10cb101e998383f6fb152616eb612b2c8bdbfd2183ff2",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/b1-focused.jsonl",
+    "artifact": "semantics/b1-focused.jsonl.gz",
+    "bytes": 194688,
+    "stored_bytes": 12696,
+    "raw_sha256": "f3fd799270f6b45ef60867791c5383ddb72214433af55c38015fa5563f87b0d0",
+    "artifact_sha256": "8055c3464b3266805f51113023f346a4f5a54fe335e252eac7ba75f7c308e48c",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "8055c3464b3266805f51113023f346a4f5a54fe335e252eac7ba75f7c308e48c",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 42,
+        "sub": 157,
+        "package": 5
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "semantic-guards-proof/b1-focused.receipt.json",
+    "artifact": "semantics/b1-focused.receipt.json",
+    "bytes": 7332,
+    "stored_bytes": 7332,
+    "raw_sha256": "a844448f7bf1df6fb98edbf80d480b2b31cc7dec20d64339983323cb2f301eaf",
+    "artifact_sha256": "a844448f7bf1df6fb98edbf80d480b2b31cc7dec20d64339983323cb2f301eaf",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/b1-focused.stderr",
+    "artifact": "semantics/b1-focused.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "semantic-guards-proof/b1-source-capture.jsonl",
+    "artifact": "semantics/b1-source-capture.jsonl.gz",
+    "bytes": 3568,
+    "stored_bytes": 815,
+    "raw_sha256": "cebe55c7e80201d160ce76e420e53780b936802deb93e01738c98a2733c99992",
+    "artifact_sha256": "2a33a661df7f970c703d725f245419e55b714f06577759b4e40008eda7e871b4",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "2a33a661df7f970c703d725f245419e55b714f06577759b4e40008eda7e871b4",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 2,
+        "sub": 0,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "semantic-guards-proof/b1-source-capture.receipt.json",
+    "artifact": "semantics/b1-source-capture.receipt.json",
+    "bytes": 7411,
+    "stored_bytes": 7411,
+    "raw_sha256": "0c3e275d3fa6a5713ac655bd87c55de2f77b71ba733bbc5c030e1f11967773a5",
+    "artifact_sha256": "0c3e275d3fa6a5713ac655bd87c55de2f77b71ba733bbc5c030e1f11967773a5",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/b1-source-capture.stderr",
+    "artifact": "semantics/b1-source-capture.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "semantic-guards-proof/b1-source-replay-proof.json",
+    "artifact": "semantics/b1-source-replay-proof.json",
+    "bytes": 6520,
+    "stored_bytes": 6520,
+    "raw_sha256": "ef3977c096c75a454ca315be652d18d5d0329088ef50ef7bb9ed45265ae8cd2f",
+    "artifact_sha256": "ef3977c096c75a454ca315be652d18d5d0329088ef50ef7bb9ed45265ae8cd2f",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/b7-source-provenance.json",
+    "artifact": "semantics/b7-source-provenance.json",
+    "bytes": 1102,
+    "stored_bytes": 1102,
+    "raw_sha256": "368d3192741ed2967e0202455de14c5e30c84b32737058af53f1edbd9e0696d5",
+    "artifact_sha256": "368d3192741ed2967e0202455de14c5e30c84b32737058af53f1edbd9e0696d5",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/d5-boot-source-proof.json",
+    "artifact": "semantics/d5-boot-source-proof.json",
+    "bytes": 7238,
+    "stored_bytes": 7238,
+    "raw_sha256": "c6d00c4cdbcf790904c5b7a44205bb570c7a913da08a13ed7ab74ddce521ae11",
+    "artifact_sha256": "c6d00c4cdbcf790904c5b7a44205bb570c7a913da08a13ed7ab74ddce521ae11",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/d5-green.jsonl",
+    "artifact": "semantics/d5-green.jsonl.gz",
+    "bytes": 28997,
+    "stored_bytes": 2153,
+    "raw_sha256": "9d591cdfac6d12ce4acc3bd2bf61165cf39a6f3c696a1fc072068e53b61ae3f5",
+    "artifact_sha256": "dd608eebf18255ef08a3f4a8687904263243c012d8ec4927bfcd3c0429878ca2",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "dd608eebf18255ef08a3f4a8687904263243c012d8ec4927bfcd3c0429878ca2",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 4,
+        "sub": 29,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "semantic-guards-proof/d5-green.receipt.json",
+    "artifact": "semantics/d5-green.receipt.json",
+    "bytes": 4179,
+    "stored_bytes": 4179,
+    "raw_sha256": "dd6a5729690f878a270a06a5c85c233639ffb3cc490b9f747bd54bf7128282a6",
+    "artifact_sha256": "dd6a5729690f878a270a06a5c85c233639ffb3cc490b9f747bd54bf7128282a6",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/d5-green.stderr",
+    "artifact": "semantics/d5-green.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "semantic-guards-proof/d5-red-overlay.json",
+    "artifact": "semantics/d5-red-overlay.json",
+    "bytes": 373,
+    "stored_bytes": 373,
+    "raw_sha256": "b63c4c3753f9ea6d92c9cca4a69ecf5b9bc9959152a63bc9762c7a407670b2c1",
+    "artifact_sha256": "b63c4c3753f9ea6d92c9cca4a69ecf5b9bc9959152a63bc9762c7a407670b2c1",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/d5-red.jsonl",
+    "artifact": "semantics/d5-red.jsonl.gz",
+    "bytes": 15418,
+    "stored_bytes": 1420,
+    "raw_sha256": "b411f82de9d1243ac178096ea58ada8c77e133309d7e26d92b81fd8d0f5272ac",
+    "artifact_sha256": "b50f7cf4816ef61ab968427724365a096be6c169025ad3f8a48dd42f40ae9f0c",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "b50f7cf4816ef61ab968427724365a096be6c169025ad3f8a48dd42f40ae9f0c",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 1,
+        "sub": 9,
+        "package": 0
+      },
+      "fail": {
+        "top": 1,
+        "sub": 4,
+        "package": 1
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "semantic-guards-proof/d5-red.receipt.json",
+    "artifact": "semantics/d5-red.receipt.json",
+    "bytes": 4183,
+    "stored_bytes": 4183,
+    "raw_sha256": "739b3419e7985ae828db3c6b367a98f5910c0b333cf1903e5c13e4c274e19f15",
+    "artifact_sha256": "739b3419e7985ae828db3c6b367a98f5910c0b333cf1903e5c13e4c274e19f15",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/d5-red.stderr",
+    "artifact": "semantics/d5-red.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "semantic-guards-proof/empty_archtest.go",
+    "artifact": "semantics/empty_archtest.go",
+    "bytes": 17,
+    "stored_bytes": 17,
+    "raw_sha256": "494225827634cf4580066ef3e6d11ea097f1082a83025e4386a0a65519bd392a",
+    "artifact_sha256": "494225827634cf4580066ef3e6d11ea097f1082a83025e4386a0a65519bd392a",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/immutable-focused-race.jsonl",
+    "artifact": "semantics/immutable-focused-race.jsonl.gz",
+    "bytes": 222044,
+    "stored_bytes": 14562,
+    "raw_sha256": "e466add86b1fc56958f3c941bf3e8285a6f39c464d31514b7920442591aa7f08",
+    "artifact_sha256": "735ba1c7b1cd3772678bafad2274958b2df5ea7af58b4e5a90f7eac614da878a",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "735ba1c7b1cd3772678bafad2274958b2df5ea7af58b4e5a90f7eac614da878a",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 45,
+        "sub": 186,
+        "package": 5
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "semantic-guards-proof/immutable-focused-race.receipt.json",
+    "artifact": "semantics/immutable-focused-race.receipt.json",
+    "bytes": 3180,
+    "stored_bytes": 3180,
+    "raw_sha256": "87c76646e012b037dd7c1938ca3f67e63cec102867a56c7acf452728bbef1f86",
+    "artifact_sha256": "87c76646e012b037dd7c1938ca3f67e63cec102867a56c7acf452728bbef1f86",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/immutable-focused-race.stderr",
+    "artifact": "semantics/immutable-focused-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "semantic-guards-proof/immutable-purge-race.jsonl",
+    "artifact": "semantics/immutable-purge-race.jsonl.gz",
+    "bytes": 35868,
+    "stored_bytes": 3013,
+    "raw_sha256": "6a658752e3735cd46398f32c0526a4347f7b35e7add7658e6f83396e808c55a0",
+    "artifact_sha256": "ff2674cef710867eab0c4b27cbf506f6f3fee609e964897eb36c2183917c3430",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "ff2674cef710867eab0c4b27cbf506f6f3fee609e964897eb36c2183917c3430",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 25,
+        "sub": 13,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "semantic-guards-proof/immutable-purge-race.receipt.json",
+    "artifact": "semantics/immutable-purge-race.receipt.json",
+    "bytes": 2522,
+    "stored_bytes": 2522,
+    "raw_sha256": "280b9f4b238567f585679c644b9ab90e6ebc52728b5849f0b89ad9b037d99354",
+    "artifact_sha256": "280b9f4b238567f585679c644b9ab90e6ebc52728b5849f0b89ad9b037d99354",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/immutable-purge-race.stderr",
+    "artifact": "semantics/immutable-purge-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "semantic-guards-proof/immutable-surface-check.jsonl",
+    "artifact": "semantics/immutable-surface-check.jsonl.gz",
+    "bytes": 2773,
+    "stored_bytes": 617,
+    "raw_sha256": "47c8913c72898148baa3dd11d13d6cf5051da8ce018b631caac967c8ce42e92d",
+    "artifact_sha256": "8802295a7423023bef808bace0bc0730a232414e9f981b26168d8394e61dd0d5",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "8802295a7423023bef808bace0bc0730a232414e9f981b26168d8394e61dd0d5",
+    "format": "go-test-jsonl",
+    "observed_counts": {
+      "pass": {
+        "top": 2,
+        "sub": 0,
+        "package": 1
+      },
+      "fail": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      },
+      "skip": {
+        "top": 0,
+        "sub": 0,
+        "package": 0
+      }
+    },
+    "scope": "Result events only; exact source, command, process exit and acceptance scope belong to the accompanying receipt."
+  },
+  {
+    "source": "semantic-guards-proof/immutable-surface-check.receipt.json",
+    "artifact": "semantics/immutable-surface-check.receipt.json",
+    "bytes": 2879,
+    "stored_bytes": 2879,
+    "raw_sha256": "e06f7703b4cedad938cc190640ccdf7afd8d2eed9ce4c7e3c886f9e31a9a69ac",
+    "artifact_sha256": "e06f7703b4cedad938cc190640ccdf7afd8d2eed9ce4c7e3c886f9e31a9a69ac",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/immutable-surface-check.stderr",
+    "artifact": "semantics/immutable-surface-check.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "semantic-guards-proof/receipt.json",
+    "artifact": "semantics/receipt.json",
+    "bytes": 43556,
+    "stored_bytes": 43556,
+    "raw_sha256": "9ccff61f461533f5c647bfeb47ba68a22cac35a5e4827140c942df54384f43a0",
+    "artifact_sha256": "9ccff61f461533f5c647bfeb47ba68a22cac35a5e4827140c942df54384f43a0",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/rename_fields.go",
+    "artifact": "semantics/rename_fields.go",
+    "bytes": 4567,
+    "stored_bytes": 4567,
+    "raw_sha256": "9db86af1224f46293dbe449d87d9e5766871021c354f325a632f30028cfd6c74",
+    "artifact_sha256": "9db86af1224f46293dbe449d87d9e5766871021c354f325a632f30028cfd6c74",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/rules_mechanisms_before.go",
+    "artifact": "semantics/rules_mechanisms_before.go",
+    "bytes": 16397,
+    "stored_bytes": 16397,
+    "raw_sha256": "459b0cb6620a384f41870e98e3fbc769c6fb14a5b82c7ab0925173ef51cb0fde",
+    "artifact_sha256": "459b0cb6620a384f41870e98e3fbc769c6fb14a5b82c7ab0925173ef51cb0fde",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/run_step.py",
+    "artifact": "semantics/run_step.py",
+    "bytes": 3568,
+    "stored_bytes": 3568,
+    "raw_sha256": "774acb41f8148f2863a1489a8f77c60eb15e6b5eb40e754a316ee331e9caffb3",
+    "artifact_sha256": "774acb41f8148f2863a1489a8f77c60eb15e6b5eb40e754a316ee331e9caffb3",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/semantic-architecture-final-report.json",
+    "artifact": "semantics/semantic-architecture-final-report.json",
+    "bytes": 271712,
+    "stored_bytes": 271712,
+    "raw_sha256": "d3ea8976965aeff1e39322cc8feec95fee3845e3af0f891dab549749e9132a2f",
+    "artifact_sha256": "d3ea8976965aeff1e39322cc8feec95fee3845e3af0f891dab549749e9132a2f",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/semantic-architecture-report.json",
+    "artifact": "semantics/semantic-architecture-report.json",
+    "bytes": 271712,
+    "stored_bytes": 271712,
+    "raw_sha256": "d3ea8976965aeff1e39322cc8feec95fee3845e3af0f891dab549749e9132a2f",
+    "artifact_sha256": "d3ea8976965aeff1e39322cc8feec95fee3845e3af0f891dab549749e9132a2f",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/semantic-overlay.json",
+    "artifact": "semantics/semantic-overlay.json",
+    "bytes": 401,
+    "stored_bytes": 401,
+    "raw_sha256": "d4657112c0e668bf027e06342cccc2a8940ea8687699fa434133646411292c3f",
+    "artifact_sha256": "d4657112c0e668bf027e06342cccc2a8940ea8687699fa434133646411292c3f",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/semantic_architecture_test.go",
+    "artifact": "semantics/semantic_architecture_test.go",
+    "bytes": 1835,
+    "stored_bytes": 1835,
+    "raw_sha256": "4cb36091be84faa05d5bad18cb5606420e172507b1bca1374818f8337815ec41",
+    "artifact_sha256": "4cb36091be84faa05d5bad18cb5606420e172507b1bca1374818f8337815ec41",
+    "compression": "none"
+  },
+  {
+    "source": "semantic-guards-proof/surface_final_check.go",
+    "artifact": "semantics/surface_final_check.go",
+    "bytes": 6445,
+    "stored_bytes": 6445,
+    "raw_sha256": "d025cc0395b312c6feb1ef6cf869714228397566c57052579f854bfb676ce2c8",
+    "artifact_sha256": "d025cc0395b312c6feb1ef6cf869714228397566c57052579f854bfb676ce2c8",
+    "compression": "none"
+  },
+  {
+    "source": "testbench-standins-race.jsonl",
+    "artifact": "simulated-major/testbench-standins-race.jsonl.gz",
+    "bytes": 17979,
+    "stored_bytes": 1568,
+    "raw_sha256": "969db0bb216fa990cd420a5759260bdfeec540faf596f17cc4852c530baaeb35",
+    "artifact_sha256": "91d5fb68689bdaa002d2a4d4ffb8a5f687fd5e6a16bbc66664cb30fb39cada40",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "91d5fb68689bdaa002d2a4d4ffb8a5f687fd5e6a16bbc66664cb30fb39cada40",
+    "format": "go-test-json",
+    "events": 76,
+    "first_event": "2026-12-04T09:08:22.134207562Z",
+    "last_event": "2026-12-04T09:08:23.35697649Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 10,
+        "subtests": 8,
+        "packages": 1
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "testbench-standins-race.stderr",
+    "artifact": "simulated-major/testbench-standins-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "source-selection-proof/receipt.json",
+    "artifact": "source-selection/receipt.json",
+    "bytes": 2569,
+    "stored_bytes": 2569,
+    "raw_sha256": "326b76a421ad755f8f09f76e743681913295d32385689aee4c03a792307f83e2",
+    "artifact_sha256": "326b76a421ad755f8f09f76e743681913295d32385689aee4c03a792307f83e2",
+    "compression": "none"
+  },
+  {
+    "source": "source-selection-proof/tests.jsonl",
+    "artifact": "source-selection/tests.jsonl.gz",
+    "bytes": 9794,
+    "stored_bytes": 987,
+    "raw_sha256": "bde4f56667920ef9df08e83891587bf9010b648da3c4db3d0c2db1fe7ea6ab85",
+    "artifact_sha256": "c16ea0a56efeb58f24a6d0a98ed4c640681fa2411a72dd756a914037350fd5a4",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "c16ea0a56efeb58f24a6d0a98ed4c640681fa2411a72dd756a914037350fd5a4",
+    "format": "go-test-json",
+    "events": 44,
+    "first_event": "2026-12-04T10:34:57.571755219Z",
+    "last_event": "2026-12-04T10:34:58.652623572Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 5,
+        "subtests": 5,
+        "packages": 1
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "source-selection-proof/tests.stderr",
+    "artifact": "source-selection/tests.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "r29-standins-3ebbe6e-race.jsonl",
+    "artifact": "standins/r29-standins-3ebbe6e-race.jsonl.gz",
+    "bytes": 475547,
+    "stored_bytes": 32914,
+    "raw_sha256": "d85dea512e298e9c842ec9da84b7f75f3c21a50d78cae5ed4d0492bcf23c2e65",
+    "artifact_sha256": "7f04143522668d11e5b26735874543cd52ed25b1b22f4d2662533e8685f01e62",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "7f04143522668d11e5b26735874543cd52ed25b1b22f4d2662533e8685f01e62",
+    "format": "go-test-json",
+    "events": 2024,
+    "first_event": "2026-12-04T09:38:03.941217429Z",
+    "last_event": "2026-12-04T09:39:19.12162431Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 183,
+        "subtests": 308,
+        "packages": 3
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "r29-standins-3ebbe6e-race.stderr",
+    "artifact": "standins/r29-standins-3ebbe6e-race.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "r29-standins-3ebbe6e-vet.stderr",
+    "artifact": "standins/r29-standins-3ebbe6e-vet.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "r29-standins-3ebbe6e-vet.stdout",
+    "artifact": "standins/r29-standins-3ebbe6e-vet.stdout.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "r29-standins-3ebbe6e-receipt.json",
+    "artifact": "standins/receipt.json",
+    "bytes": 2954,
+    "stored_bytes": 2954,
+    "raw_sha256": "3dc4f8c15eaa67738f6f6edabb674ab1fc2609b5a53b37ba6c548eb1aa617716",
+    "artifact_sha256": "3dc4f8c15eaa67738f6f6edabb674ab1fc2609b5a53b37ba6c548eb1aa617716",
+    "compression": "none"
+  },
+  {
+    "source": "verification/ui-npm-ci.log",
+    "artifact": "ui/ui-npm-ci.log",
+    "bytes": 199,
+    "stored_bytes": 199,
+    "raw_sha256": "cd2b344324463b3dfdcbeebc4a774203fbb441e94eb3e893d82848e66e9b2bad",
+    "artifact_sha256": "cd2b344324463b3dfdcbeebc4a774203fbb441e94eb3e893d82848e66e9b2bad",
+    "compression": "none"
+  },
+  {
+    "source": "verification/fixture-temp-location-cffc5a9.jsonl",
+    "artifact": "vcs/fixture-temp-location-cffc5a9.jsonl.gz",
+    "bytes": 9278,
+    "stored_bytes": 1082,
+    "raw_sha256": "7154101086afb8db14f457a82ecf2710fe277dd8e8a32ddcaf45c4c53bde82ce",
+    "artifact_sha256": "b30d847f58b81601f3ad45e03f1663c1d8b18f62c7f159de216604c840cf13ef",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "b30d847f58b81601f3ad45e03f1663c1d8b18f62c7f159de216604c840cf13ef",
+    "format": "go-test-json",
+    "events": 45,
+    "first_event": "2026-12-04T10:24:20.678033899Z",
+    "last_event": "2026-12-04T10:25:50.731975144Z",
+    "observed_counts": {
+      "pass": {},
+      "fail": {
+        "tests": 3,
+        "subtests": 2,
+        "packages": 1
+      },
+      "skip": {}
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedHostRunsRealBootstrapWithoutStorage"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/first_contextual_logs"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/broken_composition"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestDevRealThreeProcessFixture"
+      }
+    ],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/fixture-temp-location-cffc5a9.receipt.json",
+    "artifact": "vcs/fixture-temp-location-cffc5a9.receipt.json",
+    "bytes": 1101,
+    "stored_bytes": 1101,
+    "raw_sha256": "b0bdd6548bed03cdabc0420bcc63574c57f5157e8576d47a6505fd973e30529b",
+    "artifact_sha256": "b0bdd6548bed03cdabc0420bcc63574c57f5157e8576d47a6505fd973e30529b",
+    "compression": "none"
+  },
+  {
+    "source": "verification/fixture-temp-location-cffc5a9.stderr",
+    "artifact": "vcs/fixture-temp-location-cffc5a9.stderr.gz",
+    "bytes": 0,
+    "stored_bytes": 20,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  {
+    "source": "verification/run_vcs_startup_probe.py",
+    "artifact": "vcs/run_vcs_startup_probe.py",
+    "bytes": 3453,
+    "stored_bytes": 3453,
+    "raw_sha256": "2fcbbbe433d8960983124bd291f3bbff15c44f5423301b142701b44366de8fc0",
+    "artifact_sha256": "2fcbbbe433d8960983124bd291f3bbff15c44f5423301b142701b44366de8fc0",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-diagnosis-cffc5a9.receipt.json",
+    "artifact": "vcs/vcs-diagnosis-cffc5a9.receipt.json",
+    "bytes": 10781,
+    "stored_bytes": 10781,
+    "raw_sha256": "11a89decaacde880388909b059e60e3f7ad29c3f55c1dd7819e21ed17744ab65",
+    "artifact_sha256": "11a89decaacde880388909b059e60e3f7ad29c3f55c1dd7819e21ed17744ab65",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-git-probe-bin/git",
+    "artifact": "vcs/vcs-git-probe-bin/git",
+    "bytes": 1216,
+    "stored_bytes": 1216,
+    "raw_sha256": "1fdbf75f52e6100516513569b688717873474aa9afdb9537444b5ddcd4e086cb",
+    "artifact_sha256": "1fdbf75f52e6100516513569b688717873474aa9afdb9537444b5ddcd4e086cb",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-git-probe-bin/go",
+    "artifact": "vcs/vcs-git-probe-bin/go",
+    "bytes": 828,
+    "stored_bytes": 828,
+    "raw_sha256": "df5ca53232125c8ddd91ecece6e5958d0b68bff30cc6a7e5ba1f6db1f304b3f1",
+    "artifact_sha256": "df5ca53232125c8ddd91ecece6e5958d0b68bff30cc6a7e5ba1f6db1f304b3f1",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-go1.26.11-tempdir-source.txt",
+    "artifact": "vcs/vcs-go1.26.11-tempdir-source.txt",
+    "bytes": 1508,
+    "stored_bytes": 1508,
+    "raw_sha256": "ce091cb3ff7a884209183841d0de415df6e6d2e6b86a50c78e585aa5158d5aeb",
+    "artifact_sha256": "ce091cb3ff7a884209183841d0de415df6e6d2e6b86a50c78e585aa5158d5aeb",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-minimal-probe.log",
+    "artifact": "vcs/vcs-minimal-probe.log.gz",
+    "bytes": 6204,
+    "stored_bytes": 2252,
+    "raw_sha256": "00f6102326c1a49cb66710678bd043aecde9231903bca2d6a0117d25780ce912",
+    "artifact_sha256": "7077d2bed4db79dbc724797d03d1ab1e202b00e131a86af66e413015d5f37060",
+    "compression": "gzip-mtime0-no-filename",
+    "gzip_sha256": "7077d2bed4db79dbc724797d03d1ab1e202b00e131a86af66e413015d5f37060"
+  },
+  {
+    "source": "verification/vcs-overlay/host_test.go",
+    "artifact": "vcs/vcs-overlay/host_test.go",
+    "bytes": 31865,
+    "stored_bytes": 31865,
+    "raw_sha256": "9c009c7a89e1900042bc8a704acf018f7ff8f5d5daad3c321a243bb92483130a",
+    "artifact_sha256": "9c009c7a89e1900042bc8a704acf018f7ff8f5d5daad3c321a243bb92483130a",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-overlay/overlay.json",
+    "artifact": "vcs/vcs-overlay/overlay.json",
+    "bytes": 167,
+    "stored_bytes": 167,
+    "raw_sha256": "e883317f28e2e29c27dc534b9465712521bdb570e26051c02cacccc43f622086",
+    "artifact_sha256": "e883317f28e2e29c27dc534b9465712521bdb570e26051c02cacccc43f622086",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-cwd-cffc5a9.git-cwd.jsonl",
+    "artifact": "vcs/vcs-startup-cwd-cffc5a9.git-cwd.jsonl",
+    "bytes": 1128,
+    "stored_bytes": 1128,
+    "raw_sha256": "daeda9e6f7001feb10eda141797d0c0beb5954836589e25e242760739d568c61",
+    "artifact_sha256": "daeda9e6f7001feb10eda141797d0c0beb5954836589e25e242760739d568c61",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-cwd-cffc5a9.git-trace.jsonl",
+    "artifact": "vcs/vcs-startup-cwd-cffc5a9.git-trace.jsonl",
+    "bytes": 2884,
+    "stored_bytes": 2884,
+    "raw_sha256": "99fe71227872e16d3a5d42fd18ef93bc94c51073d0d53e218a1394a3d5e9d364",
+    "artifact_sha256": "99fe71227872e16d3a5d42fd18ef93bc94c51073d0d53e218a1394a3d5e9d364",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-cwd-cffc5a9.jsonl",
+    "artifact": "vcs/vcs-startup-cwd-cffc5a9.jsonl",
+    "bytes": 4486,
+    "stored_bytes": 4486,
+    "raw_sha256": "5b1de72c0c9f549e764e9bf9405243f57191b1df7ae776ffe0d14c40e7c4cff2",
+    "artifact_sha256": "5b1de72c0c9f549e764e9bf9405243f57191b1df7ae776ffe0d14c40e7c4cff2",
+    "compression": "none",
+    "format": "go-test-json",
+    "events": 22,
+    "first_event": "2026-12-04T10:29:12.245307829Z",
+    "last_event": "2026-12-04T10:29:12.714030375Z",
+    "observed_counts": {
+      "pass": {},
+      "fail": {
+        "subtests": 2,
+        "tests": 1,
+        "packages": 1
+      },
+      "skip": {}
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/first_contextual_logs"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/broken_composition"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": null
+      }
+    ],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/vcs-startup-cwd-cffc5a9.receipt.json",
+    "artifact": "vcs/vcs-startup-cwd-cffc5a9.receipt.json",
+    "bytes": 1927,
+    "stored_bytes": 1927,
+    "raw_sha256": "2ca95050cc56c96200c006f83dea52c19183c8d63ca343fe8538583232f5d1f1",
+    "artifact_sha256": "2ca95050cc56c96200c006f83dea52c19183c8d63ca343fe8538583232f5d1f1",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-cwd-cffc5a9.stderr",
+    "artifact": "vcs/vcs-startup-cwd-cffc5a9.stderr",
+    "bytes": 0,
+    "stored_bytes": 0,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-go-cwd-cffc5a9.git-cwd.jsonl",
+    "artifact": "vcs/vcs-startup-go-cwd-cffc5a9.git-cwd.jsonl",
+    "bytes": 1128,
+    "stored_bytes": 1128,
+    "raw_sha256": "19d0194d7ac2494a961ff53fd66c09ac7be713843a4ddd0b607d3e162f51068b",
+    "artifact_sha256": "19d0194d7ac2494a961ff53fd66c09ac7be713843a4ddd0b607d3e162f51068b",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-go-cwd-cffc5a9.git-cwd.jsonl.go",
+    "artifact": "vcs/vcs-startup-go-cwd-cffc5a9.git-cwd.jsonl.go",
+    "bytes": 2973,
+    "stored_bytes": 2973,
+    "raw_sha256": "9e783e09fcbf15c71df381c2d48405353999ef5bad08009fab5b1ecaa9909c2a",
+    "artifact_sha256": "9e783e09fcbf15c71df381c2d48405353999ef5bad08009fab5b1ecaa9909c2a",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-go-cwd-cffc5a9.git-trace.jsonl",
+    "artifact": "vcs/vcs-startup-go-cwd-cffc5a9.git-trace.jsonl",
+    "bytes": 2884,
+    "stored_bytes": 2884,
+    "raw_sha256": "a674de88472b80aac86e12c7bfefee65739dc0ed9981e9f38d136031bb62272d",
+    "artifact_sha256": "a674de88472b80aac86e12c7bfefee65739dc0ed9981e9f38d136031bb62272d",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-go-cwd-cffc5a9.jsonl",
+    "artifact": "vcs/vcs-startup-go-cwd-cffc5a9.jsonl",
+    "bytes": 4486,
+    "stored_bytes": 4486,
+    "raw_sha256": "ae710886adf1f3706e3e5cb829efc812ce3be821898d6cf8243eb13dd7aa0589",
+    "artifact_sha256": "ae710886adf1f3706e3e5cb829efc812ce3be821898d6cf8243eb13dd7aa0589",
+    "compression": "none",
+    "format": "go-test-json",
+    "events": 22,
+    "first_event": "2026-12-04T10:30:13.223648535Z",
+    "last_event": "2026-12-04T10:30:13.71569047Z",
+    "observed_counts": {
+      "pass": {},
+      "fail": {
+        "subtests": 2,
+        "tests": 1,
+        "packages": 1
+      },
+      "skip": {}
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/first_contextual_logs"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/broken_composition"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": null
+      }
+    ],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/vcs-startup-go-cwd-cffc5a9.receipt.json",
+    "artifact": "vcs/vcs-startup-go-cwd-cffc5a9.receipt.json",
+    "bytes": 1933,
+    "stored_bytes": 1933,
+    "raw_sha256": "c1e07ddcdfd5567cee0374b20b6ec0f4bdff4b9ed30265146ed7e3c5e78645db",
+    "artifact_sha256": "c1e07ddcdfd5567cee0374b20b6ec0f4bdff4b9ed30265146ed7e3c5e78645db",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-go-cwd-cffc5a9.stderr",
+    "artifact": "vcs/vcs-startup-go-cwd-cffc5a9.stderr",
+    "bytes": 0,
+    "stored_bytes": 0,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-overlay-cffc5a9.git-cwd.jsonl",
+    "artifact": "vcs/vcs-startup-overlay-cffc5a9.git-cwd.jsonl",
+    "bytes": 1128,
+    "stored_bytes": 1128,
+    "raw_sha256": "237066f6b3e419189e1ff4db1685b598d833c7af8b773944412ba31b446370d7",
+    "artifact_sha256": "237066f6b3e419189e1ff4db1685b598d833c7af8b773944412ba31b446370d7",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-overlay-cffc5a9.git-cwd.jsonl.go",
+    "artifact": "vcs/vcs-startup-overlay-cffc5a9.git-cwd.jsonl.go",
+    "bytes": 3081,
+    "stored_bytes": 3081,
+    "raw_sha256": "105fb698ee2e69789aa3b93aceee6b763eb53d7507316be95cf32e9637a9af16",
+    "artifact_sha256": "105fb698ee2e69789aa3b93aceee6b763eb53d7507316be95cf32e9637a9af16",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-overlay-cffc5a9.git-trace.jsonl",
+    "artifact": "vcs/vcs-startup-overlay-cffc5a9.git-trace.jsonl",
+    "bytes": 2884,
+    "stored_bytes": 2884,
+    "raw_sha256": "864df41cc1305b0e63dc1a3ec0a5c5a8f9d77fa19bbf39ae92d7d9e915e0060c",
+    "artifact_sha256": "864df41cc1305b0e63dc1a3ec0a5c5a8f9d77fa19bbf39ae92d7d9e915e0060c",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-overlay-cffc5a9.jsonl",
+    "artifact": "vcs/vcs-startup-overlay-cffc5a9.jsonl",
+    "bytes": 6438,
+    "stored_bytes": 6438,
+    "raw_sha256": "ac45853faec5c74cbc538059dabfe6cbf43102edaebf1fdec5fdd0583a65b9c0",
+    "artifact_sha256": "ac45853faec5c74cbc538059dabfe6cbf43102edaebf1fdec5fdd0583a65b9c0",
+    "compression": "none",
+    "format": "go-test-json",
+    "events": 25,
+    "first_event": "2026-12-04T10:30:46.371961216Z",
+    "last_event": "2026-12-04T10:30:46.851098024Z",
+    "observed_counts": {
+      "pass": {},
+      "fail": {
+        "subtests": 2,
+        "tests": 1,
+        "packages": 1
+      },
+      "skip": {}
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/first_contextual_logs"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/broken_composition"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": null
+      }
+    ],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/vcs-startup-overlay-cffc5a9.receipt.json",
+    "artifact": "vcs/vcs-startup-overlay-cffc5a9.receipt.json",
+    "bytes": 2087,
+    "stored_bytes": 2087,
+    "raw_sha256": "b61f39efa84c5451547c0096c7b712d3c66630035c9b2403013fcbdf13398c9e",
+    "artifact_sha256": "b61f39efa84c5451547c0096c7b712d3c66630035c9b2403013fcbdf13398c9e",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-overlay-cffc5a9.stderr",
+    "artifact": "vcs/vcs-startup-overlay-cffc5a9.stderr",
+    "bytes": 0,
+    "stored_bytes": 0,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-trace-cffc5a9.git-trace.jsonl",
+    "artifact": "vcs/vcs-startup-trace-cffc5a9.git-trace.jsonl",
+    "bytes": 2868,
+    "stored_bytes": 2868,
+    "raw_sha256": "49cd9afeb06eb96deb458d46565356acf484b65888d092a858531ec99e5f61a8",
+    "artifact_sha256": "49cd9afeb06eb96deb458d46565356acf484b65888d092a858531ec99e5f61a8",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-trace-cffc5a9.jsonl",
+    "artifact": "vcs/vcs-startup-trace-cffc5a9.jsonl",
+    "bytes": 4485,
+    "stored_bytes": 4485,
+    "raw_sha256": "08d9c86cbd300dbf2272d824187d6a9cb077b321ed878639efa69dfa252f666e",
+    "artifact_sha256": "08d9c86cbd300dbf2272d824187d6a9cb077b321ed878639efa69dfa252f666e",
+    "compression": "none",
+    "format": "go-test-json",
+    "events": 22,
+    "first_event": "2026-12-04T10:27:53.821544619Z",
+    "last_event": "2026-12-04T10:27:54.516463523Z",
+    "observed_counts": {
+      "pass": {},
+      "fail": {
+        "subtests": 2,
+        "tests": 1,
+        "packages": 1
+      },
+      "skip": {}
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/first_contextual_logs"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup/broken_composition"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedApplicationStartup"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": null
+      }
+    ],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/vcs-startup-trace-cffc5a9.receipt.json",
+    "artifact": "vcs/vcs-startup-trace-cffc5a9.receipt.json",
+    "bytes": 1179,
+    "stored_bytes": 1179,
+    "raw_sha256": "d267f30c2b9af6091b2da02da6576c7dad36b8cf8cb75342f622a9d53afae7d8",
+    "artifact_sha256": "d267f30c2b9af6091b2da02da6576c7dad36b8cf8cb75342f622a9d53afae7d8",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-trace-cffc5a9.stderr",
+    "artifact": "vcs/vcs-startup-trace-cffc5a9.stderr",
+    "bytes": 0,
+    "stored_bytes": 0,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-valid-temprepo-cffc5a9.git-trace.jsonl",
+    "artifact": "vcs/vcs-startup-valid-temprepo-cffc5a9.git-trace.jsonl",
+    "bytes": 17428,
+    "stored_bytes": 17428,
+    "raw_sha256": "25a6ee47e799b8c8ea2ed3e6d943647283c36acd80a0bf343ddb292fc1060ef8",
+    "artifact_sha256": "25a6ee47e799b8c8ea2ed3e6d943647283c36acd80a0bf343ddb292fc1060ef8",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-valid-temprepo-cffc5a9.jsonl",
+    "artifact": "vcs/vcs-startup-valid-temprepo-cffc5a9.jsonl",
+    "bytes": 3013,
+    "stored_bytes": 3013,
+    "raw_sha256": "36c7b9946111ae00629d55fccaaabe226d8198fcd25c31827f96decd1510936e",
+    "artifact_sha256": "36c7b9946111ae00629d55fccaaabe226d8198fcd25c31827f96decd1510936e",
+    "compression": "none",
+    "format": "go-test-json",
+    "events": 16,
+    "first_event": "2026-12-04T10:31:50.616091603Z",
+    "last_event": "2026-12-04T10:32:13.054995558Z",
+    "observed_counts": {
+      "pass": {
+        "subtests": 2,
+        "tests": 1,
+        "packages": 1
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/vcs-startup-valid-temprepo-cffc5a9.receipt.json",
+    "artifact": "vcs/vcs-startup-valid-temprepo-cffc5a9.receipt.json",
+    "bytes": 1852,
+    "stored_bytes": 1852,
+    "raw_sha256": "8dd79dc3b80c3a75582b046e26a30e63ba3f068422fc3d95b0e5906a77022e5e",
+    "artifact_sha256": "8dd79dc3b80c3a75582b046e26a30e63ba3f068422fc3d95b0e5906a77022e5e",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-startup-valid-temprepo-cffc5a9.stderr",
+    "artifact": "vcs/vcs-startup-valid-temprepo-cffc5a9.stderr",
+    "bytes": 0,
+    "stored_bytes": 0,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-temp-repository-setup.json",
+    "artifact": "vcs/vcs-temp-repository-setup.json",
+    "bytes": 743,
+    "stored_bytes": 743,
+    "raw_sha256": "8cc9b83929dac3ba0dbc77f4b5893749f7ce17b8bd51591973c05d9b19dcae69",
+    "artifact_sha256": "8cc9b83929dac3ba0dbc77f4b5893749f7ce17b8bd51591973c05d9b19dcae69",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-unversioned-controls-cffc5a9.jsonl",
+    "artifact": "vcs/vcs-unversioned-controls-cffc5a9.jsonl",
+    "bytes": 5986,
+    "stored_bytes": 5986,
+    "raw_sha256": "346a5cb327fb722d555fad7a768c41e56c4a29467334b16d9fea6581750097dc",
+    "artifact_sha256": "346a5cb327fb722d555fad7a768c41e56c4a29467334b16d9fea6581750097dc",
+    "compression": "none",
+    "format": "go-test-json",
+    "events": 32,
+    "first_event": "2026-12-04T10:33:08.843381838Z",
+    "last_event": "2026-12-04T10:33:50.365262521Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 4,
+        "packages": 2,
+        "subtests": 2
+      },
+      "fail": {},
+      "skip": {}
+    },
+    "failed_events": [],
+    "skipped_events": []
+  },
+  {
+    "source": "verification/vcs-unversioned-controls-cffc5a9.receipt.json",
+    "artifact": "vcs/vcs-unversioned-controls-cffc5a9.receipt.json",
+    "bytes": 1250,
+    "stored_bytes": 1250,
+    "raw_sha256": "706744f42aa2fe7b880e52e9c9cd5caf026510e9823f2b749ffa064bfe4c2c3f",
+    "artifact_sha256": "706744f42aa2fe7b880e52e9c9cd5caf026510e9823f2b749ffa064bfe4c2c3f",
+    "compression": "none"
+  },
+  {
+    "source": "verification/vcs-unversioned-controls-cffc5a9.stderr",
+    "artifact": "vcs/vcs-unversioned-controls-cffc5a9.stderr",
+    "bytes": 0,
+    "stored_bytes": 0,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifact_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compression": "none"
+  }
+]

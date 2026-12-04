@@ -1,0 +1,312 @@
+{
+  "source": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+  "tree": "992e3345ddc5d2b977d7c78cee9512d4642b9cbe",
+  "completed_utc": "2026-12-04T10:34:51.867936+00:00",
+  "finding": "Go1.26.11 testing.T.TempDir creates its directories beneath GOTMPDIR when set. Both the original run and the TMPDIR-only comparison still put fixtures beneath /workspace. Go sees the empty /workspace/.git directory and runs git status there; Git correctly rejects that empty marker with status128.",
+  "corrected_hypothesis": "Changing only TMPDIR did not test fixtures outside the workspace at all. The apparent counterexample was explained by the toolchain-specific GOTMPDIR priority; the outer marker was confirmed by tracing, not assumed from location.",
+  "primary_source": {
+    "path": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/src/testing/testing.go",
+    "sha256": "bb48f8fd36ad46a7d67dfe720dd367a25cdac91739f568830d1b0863ae0255ce",
+    "documentation_line": 1420,
+    "implementation_line": 1460,
+    "excerpt": "vcs-go1.26.11-tempdir-source.txt"
+  },
+  "trace_evidence": {
+    "git_cwd": "vcs-startup-cwd-cffc5a9.git-cwd.jsonl",
+    "git_failure": "vcs-startup-trace-cffc5a9.git-trace.jsonl",
+    "actual_fixture_path": "vcs-startup-overlay-cffc5a9.jsonl",
+    "overlay_scope": "Only two t.Logf statements and their local path/working-directory values; all source assertions, command flags and deadlines unchanged"
+  },
+  "experiments": [
+    {
+      "label": "vcs-startup-trace-cffc5a9",
+      "receipt": "vcs-startup-trace-cffc5a9.receipt.json",
+      "counts": {
+        "pass": {},
+        "fail": {
+          "subtests": 2,
+          "tests": 1,
+          "packages": 1
+        },
+        "skip": {}
+      },
+      "disposition": "Diagnostic failing reproduction; not acceptance"
+    },
+    {
+      "label": "vcs-startup-cwd-cffc5a9",
+      "receipt": "vcs-startup-cwd-cffc5a9.receipt.json",
+      "counts": {
+        "pass": {},
+        "fail": {
+          "subtests": 2,
+          "tests": 1,
+          "packages": 1
+        },
+        "skip": {}
+      },
+      "disposition": "Diagnostic failing reproduction; not acceptance"
+    },
+    {
+      "label": "vcs-startup-go-cwd-cffc5a9",
+      "receipt": "vcs-startup-go-cwd-cffc5a9.receipt.json",
+      "counts": {
+        "pass": {},
+        "fail": {
+          "subtests": 2,
+          "tests": 1,
+          "packages": 1
+        },
+        "skip": {}
+      },
+      "disposition": "Diagnostic failing reproduction; not acceptance"
+    },
+    {
+      "label": "vcs-startup-overlay-cffc5a9",
+      "receipt": "vcs-startup-overlay-cffc5a9.receipt.json",
+      "counts": {
+        "pass": {},
+        "fail": {
+          "subtests": 2,
+          "tests": 1,
+          "packages": 1
+        },
+        "skip": {}
+      },
+      "disposition": "Diagnostic failing reproduction; not acceptance"
+    },
+    {
+      "label": "vcs-startup-valid-temprepo-cffc5a9",
+      "receipt": "vcs-startup-valid-temprepo-cffc5a9.receipt.json",
+      "counts": {
+        "pass": {
+          "subtests": 2,
+          "tests": 1,
+          "packages": 1
+        },
+        "fail": {},
+        "skip": {}
+      },
+      "disposition": "Diagnostic only; valid parent repository can alter tests of missing repository/parent discovery and must not be the complete-suite environment"
+    },
+    {
+      "label": "vcs-unversioned-controls-cffc5a9",
+      "receipt": "vcs-unversioned-controls-cffc5a9.receipt.json",
+      "counts": {
+        "pass": {
+          "tests": 4,
+          "packages": 2,
+          "subtests": 2
+        },
+        "fail": {},
+        "skip": {}
+      },
+      "disposition": "Acceptance rerun of four affected controls, source unchanged, no instrumentation"
+    }
+  ],
+  "final_environment": {
+    "TMPDIR": "/tmp/gorazana-c3-go-final-20261204",
+    "GOTMPDIR": "/tmp/gorazana-c3-go-final-20261204",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOFLAGS": "-p=1",
+    "GOMAXPROCS": "2",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*"
+  },
+  "final_result": {
+    "exit_code": 0,
+    "top_level_pass": 4,
+    "subtest_pass": 2,
+    "fail": 0,
+    "skip": 0,
+    "package_elapsed_seconds": {
+      "cmd/gorazana": 2.065,
+      "internal/appui": 37.587
+    },
+    "wall_seconds": 48.658352,
+    "source_clean_before_after": true
+  },
+  "preserved": "No Core source edit, test assertion weakening, deadline increase, -buildvcs=false, global Git config change or workspace-marker mutation. Final rerun has no overlay or command wrapper.",
+  "scope": "Explains the VCS128 failures and proves the four named affected controls only; the separate R29 storage assertion correction and full composed acceptance remain pending.",
+  "artifacts": [
+    {
+      "path": "run_vcs_startup_probe.py",
+      "sha256": "2fcbbbe433d8960983124bd291f3bbff15c44f5423301b142701b44366de8fc0",
+      "bytes": 3453
+    },
+    {
+      "path": "vcs-git-probe-bin/git",
+      "sha256": "1fdbf75f52e6100516513569b688717873474aa9afdb9537444b5ddcd4e086cb",
+      "bytes": 1216
+    },
+    {
+      "path": "vcs-git-probe-bin/go",
+      "sha256": "df5ca53232125c8ddd91ecece6e5958d0b68bff30cc6a7e5ba1f6db1f304b3f1",
+      "bytes": 828
+    },
+    {
+      "path": "vcs-go1.26.11-tempdir-source.txt",
+      "sha256": "ce091cb3ff7a884209183841d0de415df6e6d2e6b86a50c78e585aa5158d5aeb",
+      "bytes": 1508
+    },
+    {
+      "path": "vcs-overlay/host_test.go",
+      "sha256": "9c009c7a89e1900042bc8a704acf018f7ff8f5d5daad3c321a243bb92483130a",
+      "bytes": 31865
+    },
+    {
+      "path": "vcs-overlay/overlay.json",
+      "sha256": "e883317f28e2e29c27dc534b9465712521bdb570e26051c02cacccc43f622086",
+      "bytes": 167
+    },
+    {
+      "path": "vcs-startup-cwd-cffc5a9.git-cwd.jsonl",
+      "sha256": "daeda9e6f7001feb10eda141797d0c0beb5954836589e25e242760739d568c61",
+      "bytes": 1128
+    },
+    {
+      "path": "vcs-startup-cwd-cffc5a9.git-trace.jsonl",
+      "sha256": "99fe71227872e16d3a5d42fd18ef93bc94c51073d0d53e218a1394a3d5e9d364",
+      "bytes": 2884
+    },
+    {
+      "path": "vcs-startup-cwd-cffc5a9.jsonl",
+      "sha256": "5b1de72c0c9f549e764e9bf9405243f57191b1df7ae776ffe0d14c40e7c4cff2",
+      "bytes": 4486
+    },
+    {
+      "path": "vcs-startup-cwd-cffc5a9.receipt.json",
+      "sha256": "2ca95050cc56c96200c006f83dea52c19183c8d63ca343fe8538583232f5d1f1",
+      "bytes": 1927
+    },
+    {
+      "path": "vcs-startup-cwd-cffc5a9.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "vcs-startup-go-cwd-cffc5a9.git-cwd.jsonl",
+      "sha256": "19d0194d7ac2494a961ff53fd66c09ac7be713843a4ddd0b607d3e162f51068b",
+      "bytes": 1128
+    },
+    {
+      "path": "vcs-startup-go-cwd-cffc5a9.git-cwd.jsonl.go",
+      "sha256": "9e783e09fcbf15c71df381c2d48405353999ef5bad08009fab5b1ecaa9909c2a",
+      "bytes": 2973
+    },
+    {
+      "path": "vcs-startup-go-cwd-cffc5a9.git-trace.jsonl",
+      "sha256": "a674de88472b80aac86e12c7bfefee65739dc0ed9981e9f38d136031bb62272d",
+      "bytes": 2884
+    },
+    {
+      "path": "vcs-startup-go-cwd-cffc5a9.jsonl",
+      "sha256": "ae710886adf1f3706e3e5cb829efc812ce3be821898d6cf8243eb13dd7aa0589",
+      "bytes": 4486
+    },
+    {
+      "path": "vcs-startup-go-cwd-cffc5a9.receipt.json",
+      "sha256": "c1e07ddcdfd5567cee0374b20b6ec0f4bdff4b9ed30265146ed7e3c5e78645db",
+      "bytes": 1933
+    },
+    {
+      "path": "vcs-startup-go-cwd-cffc5a9.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "vcs-startup-overlay-cffc5a9.git-cwd.jsonl",
+      "sha256": "237066f6b3e419189e1ff4db1685b598d833c7af8b773944412ba31b446370d7",
+      "bytes": 1128
+    },
+    {
+      "path": "vcs-startup-overlay-cffc5a9.git-cwd.jsonl.go",
+      "sha256": "105fb698ee2e69789aa3b93aceee6b763eb53d7507316be95cf32e9637a9af16",
+      "bytes": 3081
+    },
+    {
+      "path": "vcs-startup-overlay-cffc5a9.git-trace.jsonl",
+      "sha256": "864df41cc1305b0e63dc1a3ec0a5c5a8f9d77fa19bbf39ae92d7d9e915e0060c",
+      "bytes": 2884
+    },
+    {
+      "path": "vcs-startup-overlay-cffc5a9.jsonl",
+      "sha256": "ac45853faec5c74cbc538059dabfe6cbf43102edaebf1fdec5fdd0583a65b9c0",
+      "bytes": 6438
+    },
+    {
+      "path": "vcs-startup-overlay-cffc5a9.receipt.json",
+      "sha256": "b61f39efa84c5451547c0096c7b712d3c66630035c9b2403013fcbdf13398c9e",
+      "bytes": 2087
+    },
+    {
+      "path": "vcs-startup-overlay-cffc5a9.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "vcs-startup-trace-cffc5a9.git-trace.jsonl",
+      "sha256": "49cd9afeb06eb96deb458d46565356acf484b65888d092a858531ec99e5f61a8",
+      "bytes": 2868
+    },
+    {
+      "path": "vcs-startup-trace-cffc5a9.jsonl",
+      "sha256": "08d9c86cbd300dbf2272d824187d6a9cb077b321ed878639efa69dfa252f666e",
+      "bytes": 4485
+    },
+    {
+      "path": "vcs-startup-trace-cffc5a9.receipt.json",
+      "sha256": "d267f30c2b9af6091b2da02da6576c7dad36b8cf8cb75342f622a9d53afae7d8",
+      "bytes": 1179
+    },
+    {
+      "path": "vcs-startup-trace-cffc5a9.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "vcs-startup-valid-temprepo-cffc5a9.git-trace.jsonl",
+      "sha256": "25a6ee47e799b8c8ea2ed3e6d943647283c36acd80a0bf343ddb292fc1060ef8",
+      "bytes": 17428
+    },
+    {
+      "path": "vcs-startup-valid-temprepo-cffc5a9.jsonl",
+      "sha256": "36c7b9946111ae00629d55fccaaabe226d8198fcd25c31827f96decd1510936e",
+      "bytes": 3013
+    },
+    {
+      "path": "vcs-startup-valid-temprepo-cffc5a9.receipt.json",
+      "sha256": "8dd79dc3b80c3a75582b046e26a30e63ba3f068422fc3d95b0e5906a77022e5e",
+      "bytes": 1852
+    },
+    {
+      "path": "vcs-startup-valid-temprepo-cffc5a9.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "vcs-temp-repository-setup.json",
+      "sha256": "8cc9b83929dac3ba0dbc77f4b5893749f7ce17b8bd51591973c05d9b19dcae69",
+      "bytes": 743
+    },
+    {
+      "path": "vcs-unversioned-controls-cffc5a9.jsonl",
+      "sha256": "346a5cb327fb722d555fad7a768c41e56c4a29467334b16d9fea6581750097dc",
+      "bytes": 5986
+    },
+    {
+      "path": "vcs-unversioned-controls-cffc5a9.receipt.json",
+      "sha256": "706744f42aa2fe7b880e52e9c9cd5caf026510e9823f2b749ffa064bfe4c2c3f",
+      "bytes": 1250
+    },
+    {
+      "path": "vcs-unversioned-controls-cffc5a9.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:15:34 UTC",
+  "repository": "gorazana/core",
+  "number": 126,
+  "url": "https://github.com/gorazana/core/pull/126",
+  "title": "fix(module): apply R28 authentication entry ownership",
+  "body": "## Problem and change\nMerged ADR-22 R28.4 (#125, main cf5d257) allows named authentication providers and defaults through the owner-bound Configurer view. The current claim rule still refuses them, blocking the selected identity provider's configuration.\n\nThis change extends the existing three-element claim rule to auth.providers.<name> and auth.defaults.<name>. Case normalization, first-writer ownership, application-owned values, and refusal of whole-map writes remain. No module-specific exception or public API is added.\n\n## Validation\nExact Go 1.26.11 / Goravel v1.18.0. The new allowed-entry and ownership cases failed before the production change. The complete module race suite passes: **82 top-level tests + 435 subtests, zero fail/skip**. Full module vet, gofmt, diff check and independent requirement/source review pass.\n\nPublished tree 36d853e591159454353e1e3d43dbc5f6e9800c9d exactly equals locally tested source a3034c8d7514c605e7007c7a220453938fed5cbe. No declarations changed, so no API/protocol snapshot or new upgrade rule is required for this unreleased behavior completion.\n\n## Cohort status\nPart of #54 / #109, with Defender #2, Tenancy #2, Native #2 and ui-react #3. The complete cohort, testbench compiler closure, coordinated pins, Windows and release remain pending. This PR claims only the focused results above.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "a612408962508757a588a6b3ef3f113eeb63b6cc",
+  "head": "c3/r28-auth-config",
+  "head_sha": "b98c539965f29b9b908c3bb2297d692068420b97",
+  "merge_commit_sha": "e74bb92569402674a6dbbc486cab013f102ef9d3",
+  "created_at": "2026-12-04T09:17:42Z",
+  "updated_at": "2026-12-04T09:22:26Z"
+}

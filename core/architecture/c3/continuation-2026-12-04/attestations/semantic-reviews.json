@@ -1,0 +1,38 @@
+{
+  "kind": "Independent source review; no extra tests run by reviewers",
+  "reviews": [
+    {
+      "reviewer": "/root",
+      "source": "1d94d605aeb01f38b05e3f3474b3277833c32ddd",
+      "result": "PASS",
+      "scope": "Typed receiver keys, exact provider/bootstrap roots, runtime and indirect-chain negatives; all 13 new cases"
+    },
+    {
+      "reviewer": "/root/testbench_recovery",
+      "sources": [
+        "f9a0457945f76ce9344099d75299da489a3efb0e",
+        "c3a750fb232bf59d058f02b541b979c77af803cc"
+      ],
+      "result": "PASS",
+      "scope": "Published field identities, exact JSON/order/schema, retained/purge consumers, unchanged guarded historical bytes, exact migration controls and each baseline relocation/deletion"
+    },
+    {
+      "reviewer": "/root/c3_release_audit",
+      "sources": [
+        "f9cdc83bf0cac1762082e888da3beb9038fe228d",
+        "a7aa66b36c798265b64fe4493cf9f7b0f510b22f"
+      ],
+      "result": "PASS",
+      "scope": "Both neutral path renames preserve blobs; moved baseline helper function text is identical"
+    },
+    {
+      "reviewer": "/root/c3_release_audit",
+      "sources": [
+        "a3e1b9ebb4bac97fa42c0c8c42a905809f3cbc07",
+        "c8e8b4c93d32364a5ae69ea3757c343e2efb21d3"
+      ],
+      "result": "PASS",
+      "scope": "Exact ruled test contexts/docs, runtime A-7 and cycle controls, same-value foundation application reads and nil-app refusal"
+    }
+  ]
+}
