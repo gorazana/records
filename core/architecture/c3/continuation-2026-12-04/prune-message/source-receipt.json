@@ -1,0 +1,68 @@
+{
+  "status": "SOURCE_CHECKS_AND_INDEPENDENT_REVIEW_PASS_RUNTIME_NOT_RUN",
+  "checked_utc": "2026-12-04T11:41:40.954633+00:00",
+  "worktree": "/workspace/scratch/1df10443455f/prune-planning-message-work",
+  "branch": "c3/prune-planning-message",
+  "base": "13b28a5b61a332652736faaf63c460015fff2f03",
+  "base_tree": "fb539154edf8440affca7214fceddb833c7583f1",
+  "source": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+  "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+  "clean": true,
+  "changed_paths": [
+    "console/moduletools/moduleops/prune.go"
+  ],
+  "change": "One safe authored error-message literal; no logic, helper, code, classification, test or API changes.",
+  "old_message": "module state changed or became invalid before pruning; run module:doctor",
+  "new_message": "modules.lock.json changed while this command was planning or is no longer valid; run module:doctor",
+  "source_sha256": "50fe6d4499f82d8e98c4389d0b81921a78f76864ea973c76140fc4053c72edbe",
+  "patch_sha256": "02a8c06bbc57cd4666ebb3a09721f4c38922efad2bb146ddba983986eb134463",
+  "source_checks": {
+    "git_diff_check": "PASS",
+    "exact_one_literal_replacement": "PASS",
+    "changed_path_count": 1,
+    "preserved_files": [
+      {
+        "path": "console/moduletools/moduleops/move_add_test.go",
+        "sha256": "29f51ff8593670b6a6c21442e578e7eba2c939a3d97e9b1aee0ab0e4784ea323",
+        "byte_identical_to_base": true
+      },
+      {
+        "path": "console/moduletools/moduleops/session.go",
+        "sha256": "4861486ffa7dc016b31de5fa2fbb2156f29d75bb8bea6e34d1dbe89442801dcd",
+        "byte_identical_to_base": true
+      }
+    ]
+  },
+  "behavior_preserved": [
+    "errs.Conflict",
+    "core.module.prune_failed",
+    "original private cause and errors.Is/As",
+    "pruneFailure structured metadata preservation",
+    "rollback/undo/notes/close order",
+    "existing planning-conflict assertion",
+    "safe redaction of lock parse errors"
+  ],
+  "independent_review": {
+    "reviewer": "/root/tooling_drift_audit",
+    "source": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+    "result": "PASS",
+    "scope": "Verified exact one-literal diff and byte-identical test/session; accurate planning-conflict or DecodeLock invalidity text with private cause preserved; no builds/tests."
+  },
+  "runtime_tests": {
+    "state": "NOT_RUN",
+    "reason": "Parent Go session58224 owns execution slot; no Go/build/type load authorized for this source task.",
+    "queued_existing_regression": [
+      "go",
+      "test",
+      "-race",
+      "-count=1",
+      "./console/moduletools/moduleops",
+      "-run",
+      "^TestRemoveAndMoveRefuseALockChangedWhilePlanning$"
+    ]
+  },
+  "full_run_boundary": "An assertion/package failure was observed in the earlier source; no final overall race result is inferred while the parent receipt remains active.",
+  "root_or_companion_source_modified": false,
+  "remote_writes": false
+}

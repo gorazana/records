@@ -1,0 +1,32 @@
+{"Time":"2026-12-04T10:33:08.843381838Z","Action":"start","Package":"github.com/gorazana/core/cmd/gorazana"}
+{"Time":"2026-12-04T10:33:08.902325905Z","Action":"run","Package":"github.com/gorazana/core/cmd/gorazana","Test":"TestDevRealThreeProcessFixture"}
+{"Time":"2026-12-04T10:33:08.902387806Z","Action":"output","Package":"github.com/gorazana/core/cmd/gorazana","Test":"TestDevRealThreeProcessFixture","Output":"=== RUN   TestDevRealThreeProcessFixture\n"}
+{"Time":"2026-12-04T10:33:09.755238321Z","Action":"output","Package":"github.com/gorazana/core/cmd/gorazana","Test":"TestDevRealThreeProcessFixture","Output":"--- PASS: TestDevRealThreeProcessFixture (0.85s)\n"}
+{"Time":"2026-12-04T10:33:09.755704248Z","Action":"pass","Package":"github.com/gorazana/core/cmd/gorazana","Test":"TestDevRealThreeProcessFixture","Elapsed":0.85}
+{"Time":"2026-12-04T10:33:09.75571235Z","Action":"run","Package":"github.com/gorazana/core/cmd/gorazana","Test":"TestDevelopKeepsProcessFailureWhenCancellationArrives"}
+{"Time":"2026-12-04T10:33:09.755714243Z","Action":"output","Package":"github.com/gorazana/core/cmd/gorazana","Test":"TestDevelopKeepsProcessFailureWhenCancellationArrives","Output":"=== RUN   TestDevelopKeepsProcessFailureWhenCancellationArrives\n"}
+{"Time":"2026-12-04T10:33:09.904432741Z","Action":"output","Package":"github.com/gorazana/core/cmd/gorazana","Test":"TestDevelopKeepsProcessFailureWhenCancellationArrives","Output":"--- PASS: TestDevelopKeepsProcessFailureWhenCancellationArrives (0.15s)\n"}
+{"Time":"2026-12-04T10:33:09.904476245Z","Action":"pass","Package":"github.com/gorazana/core/cmd/gorazana","Test":"TestDevelopKeepsProcessFailureWhenCancellationArrives","Elapsed":0.15}
+{"Time":"2026-12-04T10:33:09.904719869Z","Action":"output","Package":"github.com/gorazana/core/cmd/gorazana","Output":"PASS\n"}
+{"Time":"2026-12-04T10:33:10.90872518Z","Action":"output","Package":"github.com/gorazana/core/cmd/gorazana","Output":"ok  \tgithub.com/gorazana/core/cmd/gorazana\t2.064s\n"}
+{"Time":"2026-12-04T10:33:10.908777547Z","Action":"pass","Package":"github.com/gorazana/core/cmd/gorazana","Elapsed":2.065}
+{"Time":"2026-12-04T10:33:12.778396771Z","Action":"start","Package":"github.com/gorazana/core/internal/appui"}
+{"Time":"2026-12-04T10:33:12.815796101Z","Action":"run","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedHostRunsRealBootstrapWithoutStorage"}
+{"Time":"2026-12-04T10:33:12.815836711Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedHostRunsRealBootstrapWithoutStorage","Output":"=== RUN   TestGeneratedHostRunsRealBootstrapWithoutStorage\n"}
+{"Time":"2026-12-04T10:33:31.660849178Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedHostRunsRealBootstrapWithoutStorage","Output":"--- PASS: TestGeneratedHostRunsRealBootstrapWithoutStorage (18.84s)\n"}
+{"Time":"2026-12-04T10:33:31.661713911Z","Action":"pass","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedHostRunsRealBootstrapWithoutStorage","Elapsed":18.84}
+{"Time":"2026-12-04T10:33:31.661731597Z","Action":"run","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup"}
+{"Time":"2026-12-04T10:33:31.661734912Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup","Output":"=== RUN   TestGeneratedApplicationStartup\n"}
+{"Time":"2026-12-04T10:33:31.733790291Z","Action":"run","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/first_contextual_logs"}
+{"Time":"2026-12-04T10:33:31.733829249Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/first_contextual_logs","Output":"=== RUN   TestGeneratedApplicationStartup/first_contextual_logs\n"}
+{"Time":"2026-12-04T10:33:44.793277548Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/first_contextual_logs","Output":"--- PASS: TestGeneratedApplicationStartup/first_contextual_logs (13.06s)\n"}
+{"Time":"2026-12-04T10:33:44.793377565Z","Action":"pass","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/first_contextual_logs","Elapsed":13.06}
+{"Time":"2026-12-04T10:33:44.793385507Z","Action":"run","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/broken_composition"}
+{"Time":"2026-12-04T10:33:44.793388812Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/broken_composition","Output":"=== RUN   TestGeneratedApplicationStartup/broken_composition\n"}
+{"Time":"2026-12-04T10:33:49.338071863Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/broken_composition","Output":"--- PASS: TestGeneratedApplicationStartup/broken_composition (4.54s)\n"}
+{"Time":"2026-12-04T10:33:49.338126654Z","Action":"pass","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup/broken_composition","Elapsed":4.54}
+{"Time":"2026-12-04T10:33:49.341278651Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup","Output":"--- PASS: TestGeneratedApplicationStartup (17.68s)\n"}
+{"Time":"2026-12-04T10:33:49.341444577Z","Action":"pass","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedApplicationStartup","Elapsed":17.68}
+{"Time":"2026-12-04T10:33:49.341452929Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Output":"PASS\n"}
+{"Time":"2026-12-04T10:33:50.358375715Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Output":"ok  \tgithub.com/gorazana/core/internal/appui\t37.576s\n"}
+{"Time":"2026-12-04T10:33:50.365262521Z","Action":"pass","Package":"github.com/gorazana/core/internal/appui","Elapsed":37.587}

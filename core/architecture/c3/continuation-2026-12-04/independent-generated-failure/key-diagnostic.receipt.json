@@ -1,0 +1,108 @@
+{
+  "source": {
+    "core": {
+      "path": "/workspace/scratch/1df10443455f/core",
+      "head": "f19d852558ea1b15dedea4bba75344d133d76553",
+      "tree": "2ececd4fbf73ba2a899385d534312706228bc713",
+      "status": "clean"
+    },
+    "defender": {
+      "path": "/workspace/scratch/e24dd2817ba7/defender",
+      "head": "5dec932780757b9b69afd22cd7c174d7c42bfc00",
+      "tree": "601e3c0ca15a9b94514908235a98f1fff47ea7c1",
+      "status": "clean"
+    },
+    "tenancy": {
+      "path": "/workspace/scratch/e24dd2817ba7/tenancy",
+      "head": "f426c4020b4da6018c652bb83f07005a773cf187",
+      "tree": "5851302fe00a790b6fcdf21bd8d70678dd68a25f",
+      "status": "clean"
+    }
+  },
+  "fixture": "/tmp/gorazana-c3-independent-key-diagnostic-20261204",
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/21f5df764368/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOWORK": "off",
+    "GOTOOLCHAIN": "local",
+    "TMPDIR": "/tmp/gorazana-c3-independent-20261204",
+    "GOTMPDIR": "/tmp/gorazana-c3-independent-20261204",
+    "GOPRIVATE": "github.com/gorazana/*",
+    "GIT_TERMINAL_PROMPT": "0",
+    "TESTBENCH_WORKERS": "1",
+    "npm_config_cache": "/workspace/scratch/1df10443455f/verification/independent-npm-cache",
+    "npm_config_fetch_retries": "1",
+    "npm_config_fetch_timeout": "30000"
+  },
+  "status": "DIAGNOSTIC ONLY; original scenario FAIL; no acceptance",
+  "steps": [
+    {
+      "stage": "diagnostic-cli-build",
+      "command_argv": [
+        "go",
+        "build",
+        "-o",
+        "/tmp/gorazana-c3-independent-key-diagnostic-20261204/gorazana",
+        "./cmd/gorazana"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "started_utc": "2026-12-04T10:58:04.487954+00:00",
+      "timeout_seconds": 180,
+      "exit_code": 0,
+      "finished_utc": "2026-12-04T10:58:07.713122+00:00",
+      "log": "/workspace/scratch/1df10443455f/verification/independent-generated-f19d852/diagnostic-cli-build.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "stage": "diagnostic-package",
+      "command_argv": [
+        "/tmp/gorazana-c3-independent-key-diagnostic-20261204/gorazana",
+        "new-package",
+        "invoices"
+      ],
+      "cwd": "/tmp/gorazana-c3-independent-key-diagnostic-20261204",
+      "started_utc": "2026-12-04T10:58:07.713736+00:00",
+      "timeout_seconds": 180,
+      "exit_code": 0,
+      "finished_utc": "2026-12-04T10:58:07.745704+00:00",
+      "log": "/workspace/scratch/1df10443455f/verification/independent-generated-f19d852/diagnostic-package.log",
+      "log_sha256": "0ade02913fce01150493c31c3a72099ab57ccc955613e462e3dc2f0fc5fa730d"
+    },
+    {
+      "stage": "diagnostic-init",
+      "command_argv": [
+        "/tmp/gorazana-c3-independent-key-diagnostic-20261204/gorazana",
+        "testbench",
+        "init",
+        "--core",
+        "/workspace/scratch/1df10443455f/core"
+      ],
+      "cwd": "/tmp/gorazana-c3-independent-key-diagnostic-20261204/invoices",
+      "started_utc": "2026-12-04T10:58:07.746036+00:00",
+      "timeout_seconds": 180,
+      "exit_code": 1,
+      "finished_utc": "2026-12-04T10:58:19.205016+00:00",
+      "log": "/workspace/scratch/1df10443455f/verification/independent-generated-f19d852/diagnostic-init.log",
+      "log_sha256": "ea558ec6daa87146f2ddaa067b5dc4401daa51a474f33b6f75f5bfd77e998586"
+    },
+    {
+      "stage": "diagnostic-app-build",
+      "command_argv": [
+        "go",
+        "build",
+        "-o",
+        "/tmp/gorazana-c3-independent-key-diagnostic-20261204/generated-app",
+        "."
+      ],
+      "cwd": "/tmp/gorazana-c3-independent-key-diagnostic-20261204/invoices/.testbench/app",
+      "started_utc": "2026-12-04T10:58:19.205712+00:00",
+      "timeout_seconds": 180,
+      "exit_code": 1,
+      "finished_utc": "2026-12-04T10:58:19.620988+00:00",
+      "log": "/workspace/scratch/1df10443455f/verification/independent-generated-f19d852/diagnostic-app-build.log",
+      "log_sha256": "13263a5ce759c8fc27984de6b9cf8dc781cbaa4351f37f19331009ccfe936829"
+    }
+  ]
+}

@@ -1,0 +1,1118 @@
+{
+  "source": {
+    "commit": "b4c73d6f33730d1d7140a38be08e6b437324779b",
+    "tree": "7affa079cca87c067403251cb7b991598b19f908",
+    "parents": [
+      "2ceaf97b40323cd4b6190d8542b676dfdc995729",
+      "0d6d3e7b9f2cc86b49a12fdb661c6aeb5840b9b5"
+    ],
+    "worktree": "/workspace/scratch/f71682a25aad/core-resumed-verify2",
+    "detached": true,
+    "status_before": ""
+  },
+  "command": {
+    "command": [
+      "go",
+      "test",
+      "-count=1",
+      "-json",
+      "./..."
+    ],
+    "cwd": "/workspace/scratch/f71682a25aad/core-resumed-verify2",
+    "started_utc": "2026-12-03T21:19:54.375364+00:00",
+    "go": "/workspace/scratch/f71682a25aad/c3-work/toolchain/go1.26.11/bin/go",
+    "go_version": "go version go1.26.11 linux/amd64",
+    "environment": {
+      "GORAZANA_ARCHTEST_BASE": "b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f",
+      "GOROOT": "/workspace/scratch/f71682a25aad/c3-work/toolchain/go1.26.11",
+      "GOPATH": "/workspace/scratch/f71682a25aad/c3-work/env/gopath",
+      "GOMODCACHE": "/workspace/scratch/f71682a25aad/c3-work/env/gopath/pkg/mod",
+      "GOCACHE": "/workspace/scratch/f71682a25aad/c3-work/env/gocache",
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOFLAGS": "-p=2",
+      "GOMAXPROCS": "2"
+    },
+    "stdout": "/workspace/scratch/f71682a25aad/c3-work/resumed-verify-b4c73d6/stdout.jsonl",
+    "stderr": "/workspace/scratch/f71682a25aad/c3-work/resumed-verify-b4c73d6/stderr.log"
+  },
+  "result": {
+    "exit_code": 1,
+    "started_utc": "2026-12-03T21:19:54.375364+00:00",
+    "finished_utc": "2026-12-03T21:22:11.470157+00:00",
+    "elapsed_seconds": 137.08820666199972,
+    "commit_after": "b4c73d6f33730d1d7140a38be08e6b437324779b",
+    "status_after": ""
+  },
+  "packages_total": 100,
+  "package_outcomes": {
+    "skip": 19,
+    "pass": 78,
+    "fail": 3
+  },
+  "test_outcomes": {
+    "top_level": {
+      "pass": 1858,
+      "skip": 5,
+      "fail": 1
+    },
+    "subtests": {
+      "pass": 4373
+    }
+  },
+  "failed_packages": {
+    "github.com/gorazana/core/cmd/gorazana": {
+      "status": "fail",
+      "elapsed": 0,
+      "failed_build": "github.com/gorazana/core/testbench",
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/testbench": {
+      "status": "fail",
+      "elapsed": 0,
+      "failed_build": "github.com/gorazana/core/testbench",
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/testing/archtest": {
+      "status": "fail",
+      "elapsed": 15.083,
+      "failed_build": null,
+      "top_level": {
+        "pass": 184,
+        "fail": 1
+      },
+      "subtests": {
+        "pass": 715
+      }
+    }
+  },
+  "failed_tests": [
+    {
+      "package": "github.com/gorazana/core/testing/archtest",
+      "test": "TestCore",
+      "status": "fail",
+      "elapsed": 5.51,
+      "output": "=== RUN   TestCore\n    core_test.go:15: architecture package loading failed (never baselined):\n        -: # github.com/gorazana/core/testbench\n        testbench/fixtures.go:30:38: real.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)\n        testbench/fixtures.go:33:29: real.Permissions undefined (type localPackage has no field or method Permissions)\n        testbench/fixtures.go:39:49: real.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)\n        testbench/fixtures.go:39:65: real.RuntimeRequires undefined (type localPackage has no field or method RuntimeRequires)\n        testbench/fixtures.go:41:43: real.Routes undefined (type localPackage has no field or method Routes)\n        testbench/fixtures.go:43:23: undefined: module.ValidateOwnedRoutePath\n        testbench/fixtures.go:43:64: real.LegacyNames undefined (type localPackage has no field or method LegacyNames)\n        testbench/fixtures.go:75:19: unknown field Key in struct literal of type localPackage\n        testbench/fixtures.go:75:38: unknown field Group in struct literal of type localPackage\n        testbench/fixtures.go:75:80: undefined: catalogue.Provides\n        testbench/fixtures.go:75:80: too many errors\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:30:38: real.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:33:29: real.Permissions undefined (type localPackage has no field or method Permissions)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:39:49: real.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:39:65: real.RuntimeRequires undefined (type localPackage has no field or method RuntimeRequires)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:41:43: real.Routes undefined (type localPackage has no field or method Routes)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:41:60: real.Routes undefined (type localPackage has no field or method Routes)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:41:77: real.Routes undefined (type localPackage has no field or method Routes)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:43:23: undefined: module.ValidateOwnedRoutePath\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:43:64: real.LegacyNames undefined (type localPackage has no field or method LegacyNames)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:19: unknown field Key in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:38: unknown field Group in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:80: undefined: catalogue.Provides\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:60: unknown field Provides in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:112: unknown field Permissions in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:140: unknown field mod in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:166: unknown field name in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:82:48: p.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:82:73: p.Permissions undefined (type localPackage has no field or method Permissions)\n        -: # github.com/gorazana/core/testbench [github.com/gorazana/core/testbench.test]\n        testbench/fixtures.go:30:38: real.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)\n        testbench/fixtures.go:33:29: real.Permissions undefined (type localPackage has no field or method Permissions)\n        testbench/fixtures.go:39:49: real.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)\n        testbench/fixtures.go:39:65: real.RuntimeRequires undefined (type localPackage has no field or method RuntimeRequires)\n        testbench/fixtures.go:41:43: real.Routes undefined (type localPackage has no field or method Routes)\n        testbench/fixtures.go:43:23: undefined: module.ValidateOwnedRoutePath\n        testbench/fixtures.go:43:64: real.LegacyNames undefined (type localPackage has no field or method LegacyNames)\n        testbench/fixtures.go:75:19: unknown field Key in struct literal of type localPackage\n        testbench/fixtures.go:75:38: unknown field Group in struct literal of type localPackage\n        testbench/fixtures.go:75:80: undefined: catalogue.Provides\n        testbench/fixtures.go:75:80: too many errors\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:30:38: real.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:33:29: real.Permissions undefined (type localPackage has no field or method Permissions)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:39:49: real.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:39:65: real.RuntimeRequires undefined (type localPackage has no field or method RuntimeRequires)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:41:43: real.Routes undefined (type localPackage has no field or method Routes)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:41:60: real.Routes undefined (type localPackage has no field or method Routes)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:41:77: real.Routes undefined (type localPackage has no field or method Routes)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:43:23: undefined: module.ValidateOwnedRoutePath\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:43:64: real.LegacyNames undefined (type localPackage has no field or method LegacyNames)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:19: unknown field Key in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:38: unknown field Group in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:80: undefined: catalogue.Provides\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:60: unknown field Provides in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:112: unknown field Permissions in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:140: unknown field mod in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:75:166: unknown field name in struct literal of type localPackage\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:82:48: p.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixtures.go:82:73: p.Permissions undefined (type localPackage has no field or method Permissions)\n        /workspace/scratch/f71682a25aad/core-resumed-verify2/testbench/fixture_rollback_test.go:108:15: cfg.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)\n--- FAIL: TestCore (5.51s)\n"
+    }
+  ],
+  "skipped_tests": [
+    {
+      "package": "github.com/gorazana/core/console/moduletools/catalogue",
+      "test": "TestSingleStorePostgresAcceptance",
+      "status": "skip",
+      "elapsed": 0,
+      "output": "=== RUN   TestSingleStorePostgresAcceptance\n    doctor_default_postgres_test.go:30: STARTER_INIT_TEST_PG_ADMIN is not set; real PostgreSQL acceptance was not run\n--- SKIP: TestSingleStorePostgresAcceptance (0.00s)\n"
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/scaffold",
+      "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature",
+      "status": "skip",
+      "elapsed": 0,
+      "output": "=== RUN   TestGeneratedModuleBuildsAndRunsTwoTenantFeature\n    generator_test.go:100: set GORAZANA_SCAFFOLD_TEST_APP to an app with Defender and Tenancy\n--- SKIP: TestGeneratedModuleBuildsAndRunsTwoTenantFeature (0.00s)\n"
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/setup",
+      "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode",
+      "status": "skip",
+      "elapsed": 0,
+      "output": "=== RUN   TestInspectPostgresSchemaPrivilegesAndSSLMode\n    database_test.go:270: STARTER_INIT_TEST_PG_ADMIN is not set\n--- SKIP: TestInspectPostgresSchemaPrivilegesAndSSLMode (0.00s)\n"
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/setup",
+      "test": "TestWizardEndToEnd",
+      "status": "skip",
+      "elapsed": 0,
+      "output": "=== RUN   TestWizardEndToEnd\n    e2e_test.go:25: STARTER_INIT_E2E_ROOT is not set\n--- SKIP: TestWizardEndToEnd (0.00s)\n"
+    },
+    {
+      "package": "github.com/gorazana/core/database",
+      "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation",
+      "status": "skip",
+      "elapsed": 0,
+      "output": "=== RUN   TestDetachAccountForeignKeysPostgresSchemaIsolation\n    account_foreign_keys_postgres_test.go:18: set GORAZANA_TEST_POSTGRES_DSN for the PostgreSQL migration gate\n--- SKIP: TestDetachAccountForeignKeysPostgresSchemaIsolation (0.00s)\n"
+    }
+  ],
+  "packages": {
+    "github.com/gorazana/core": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/authz": {
+      "status": "pass",
+      "elapsed": 0.026,
+      "failed_build": null,
+      "top_level": {
+        "pass": 14
+      },
+      "subtests": {
+        "pass": 4
+      }
+    },
+    "github.com/gorazana/core/authz/permissionset": {
+      "status": "pass",
+      "elapsed": 0.014,
+      "failed_build": null,
+      "top_level": {
+        "pass": 23
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/blocks/fields": {
+      "status": "pass",
+      "elapsed": 0.005,
+      "failed_build": null,
+      "top_level": {
+        "pass": 7
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/blocks/labels": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 10
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/blocks/money": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 8
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/blocks/rules": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 7
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/brand": {
+      "status": "pass",
+      "elapsed": 0.275,
+      "failed_build": null,
+      "top_level": {
+        "pass": 17
+      },
+      "subtests": {
+        "pass": 91
+      }
+    },
+    "github.com/gorazana/core/cmd/gorazana": {
+      "status": "fail",
+      "elapsed": 0,
+      "failed_build": "github.com/gorazana/core/testbench",
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/cmd/gorazana/internal/cliterm": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/cmd/internal/exportmodulenames": {
+      "status": "pass",
+      "elapsed": 0.003,
+      "failed_build": null,
+      "top_level": {
+        "pass": 3
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/console": {
+      "status": "pass",
+      "elapsed": 2.238,
+      "failed_build": null,
+      "top_level": {
+        "pass": 83
+      },
+      "subtests": {
+        "pass": 60
+      }
+    },
+    "github.com/gorazana/core/console/moduletools/catalogue": {
+      "status": "pass",
+      "elapsed": 21.97,
+      "failed_build": null,
+      "top_level": {
+        "pass": 214,
+        "skip": 1
+      },
+      "subtests": {
+        "pass": 595
+      }
+    },
+    "github.com/gorazana/core/console/moduletools/moduleops": {
+      "status": "pass",
+      "elapsed": 6.34,
+      "failed_build": null,
+      "top_level": {
+        "pass": 62
+      },
+      "subtests": {
+        "pass": 17
+      }
+    },
+    "github.com/gorazana/core/console/moduletools/purge": {
+      "status": "pass",
+      "elapsed": 0.017,
+      "failed_build": null,
+      "top_level": {
+        "pass": 25
+      },
+      "subtests": {
+        "pass": 13
+      }
+    },
+    "github.com/gorazana/core/console/moduletools/scaffold": {
+      "status": "pass",
+      "elapsed": 6.211,
+      "failed_build": null,
+      "top_level": {
+        "pass": 41,
+        "skip": 1
+      },
+      "subtests": {
+        "pass": 86
+      }
+    },
+    "github.com/gorazana/core/console/moduletools/setup": {
+      "status": "pass",
+      "elapsed": 2.092,
+      "failed_build": null,
+      "top_level": {
+        "pass": 86,
+        "skip": 2
+      },
+      "subtests": {
+        "pass": 10
+      }
+    },
+    "github.com/gorazana/core/console/supervise": {
+      "status": "pass",
+      "elapsed": 0.767,
+      "failed_build": null,
+      "top_level": {
+        "pass": 11
+      },
+      "subtests": {
+        "pass": 9
+      }
+    },
+    "github.com/gorazana/core/contracts": {
+      "status": "pass",
+      "elapsed": 0.007,
+      "failed_build": null,
+      "top_level": {
+        "pass": 15
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/contracts/audit": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 2
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/contracts/entitlement": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 2
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/contracts/notify": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 2
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/contracts/search": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 2
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/contracts/security": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 3
+      },
+      "subtests": {
+        "pass": 5
+      }
+    },
+    "github.com/gorazana/core/contracts/settings": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 9
+      },
+      "subtests": {
+        "pass": 28
+      }
+    },
+    "github.com/gorazana/core/contracts/tenancy": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/database": {
+      "status": "pass",
+      "elapsed": 1.601,
+      "failed_build": null,
+      "top_level": {
+        "skip": 1,
+        "pass": 74
+      },
+      "subtests": {
+        "pass": 13
+      }
+    },
+    "github.com/gorazana/core/database/migrations": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/domain": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 2
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/events": {
+      "status": "pass",
+      "elapsed": 0.003,
+      "failed_build": null,
+      "top_level": {
+        "pass": 7
+      },
+      "subtests": {
+        "pass": 3
+      }
+    },
+    "github.com/gorazana/core/facades": {
+      "status": "pass",
+      "elapsed": 0.016,
+      "failed_build": null,
+      "top_level": {
+        "pass": 5
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/filesystem": {
+      "status": "pass",
+      "elapsed": 0.014,
+      "failed_build": null,
+      "top_level": {
+        "pass": 5
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/http": {
+      "status": "pass",
+      "elapsed": 0.139,
+      "failed_build": null,
+      "top_level": {
+        "pass": 125
+      },
+      "subtests": {
+        "pass": 119
+      }
+    },
+    "github.com/gorazana/core/http/featuretest": {
+      "status": "pass",
+      "elapsed": 0.019,
+      "failed_build": null,
+      "top_level": {
+        "pass": 4
+      },
+      "subtests": {
+        "pass": 11
+      }
+    },
+    "github.com/gorazana/core/http/inertiatest": {
+      "status": "pass",
+      "elapsed": 0.003,
+      "failed_build": null,
+      "top_level": {
+        "pass": 2
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/http/pipeline": {
+      "status": "pass",
+      "elapsed": 0.018,
+      "failed_build": null,
+      "top_level": {
+        "pass": 10
+      },
+      "subtests": {
+        "pass": 22
+      }
+    },
+    "github.com/gorazana/core/http/server": {
+      "status": "pass",
+      "elapsed": 0.312,
+      "failed_build": null,
+      "top_level": {
+        "pass": 10
+      },
+      "subtests": {
+        "pass": 5
+      }
+    },
+    "github.com/gorazana/core/i18n": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/installer": {
+      "status": "pass",
+      "elapsed": 1.222,
+      "failed_build": null,
+      "top_level": {
+        "pass": 8
+      },
+      "subtests": {
+        "pass": 13
+      }
+    },
+    "github.com/gorazana/core/internal/appinit": {
+      "status": "pass",
+      "elapsed": 0.027,
+      "failed_build": null,
+      "top_level": {
+        "pass": 23
+      },
+      "subtests": {
+        "pass": 23
+      }
+    },
+    "github.com/gorazana/core/internal/apppackages": {
+      "status": "pass",
+      "elapsed": 69.639,
+      "failed_build": null,
+      "top_level": {
+        "pass": 109
+      },
+      "subtests": {
+        "pass": 177
+      }
+    },
+    "github.com/gorazana/core/internal/appui": {
+      "status": "pass",
+      "elapsed": 38.259,
+      "failed_build": null,
+      "top_level": {
+        "pass": 59
+      },
+      "subtests": {
+        "pass": 88
+      }
+    },
+    "github.com/gorazana/core/internal/appupgrade": {
+      "status": "pass",
+      "elapsed": 0.798,
+      "failed_build": null,
+      "top_level": {
+        "pass": 26
+      },
+      "subtests": {
+        "pass": 21
+      }
+    },
+    "github.com/gorazana/core/internal/clioutput": {
+      "status": "pass",
+      "elapsed": 0.658,
+      "failed_build": null,
+      "top_level": {
+        "pass": 12
+      },
+      "subtests": {
+        "pass": 3
+      }
+    },
+    "github.com/gorazana/core/internal/corecompat": {
+      "status": "pass",
+      "elapsed": 0.005,
+      "failed_build": null,
+      "top_level": {
+        "pass": 1
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/internal/corepublication": {
+      "status": "pass",
+      "elapsed": 1.625,
+      "failed_build": null,
+      "top_level": {
+        "pass": 2
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/internal/filemerge": {
+      "status": "skip",
+      "elapsed": 0.001,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/internal/goenv": {
+      "status": "pass",
+      "elapsed": 0.012,
+      "failed_build": null,
+      "top_level": {
+        "pass": 8
+      },
+      "subtests": {
+        "pass": 17
+      }
+    },
+    "github.com/gorazana/core/internal/modulelayout": {
+      "status": "pass",
+      "elapsed": 0.025,
+      "failed_build": null,
+      "top_level": {
+        "pass": 9
+      },
+      "subtests": {
+        "pass": 107
+      }
+    },
+    "github.com/gorazana/core/internal/packagemanager": {
+      "status": "pass",
+      "elapsed": 0.145,
+      "failed_build": null,
+      "top_level": {
+        "pass": 17
+      },
+      "subtests": {
+        "pass": 69
+      }
+    },
+    "github.com/gorazana/core/internal/packageownership": {
+      "status": "pass",
+      "elapsed": 0.022,
+      "failed_build": null,
+      "top_level": {
+        "pass": 12
+      },
+      "subtests": {
+        "pass": 92
+      }
+    },
+    "github.com/gorazana/core/internal/privateaccess": {
+      "status": "pass",
+      "elapsed": 0.008,
+      "failed_build": null,
+      "top_level": {
+        "pass": 1
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/internal/upgradepkg": {
+      "status": "pass",
+      "elapsed": 0.29,
+      "failed_build": null,
+      "top_level": {
+        "pass": 92
+      },
+      "subtests": {
+        "pass": 436
+      }
+    },
+    "github.com/gorazana/core/jobs": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 3
+      },
+      "subtests": {
+        "pass": 7
+      }
+    },
+    "github.com/gorazana/core/kernel/errs": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 7
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/kernel/extension": {
+      "status": "pass",
+      "elapsed": 0.003,
+      "failed_build": null,
+      "top_level": {
+        "pass": 10
+      },
+      "subtests": {
+        "pass": 20
+      }
+    },
+    "github.com/gorazana/core/kernel/scope": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 5
+      },
+      "subtests": {
+        "pass": 16
+      }
+    },
+    "github.com/gorazana/core/kernel/subject": {
+      "status": "pass",
+      "elapsed": 0.003,
+      "failed_build": null,
+      "top_level": {
+        "pass": 7
+      },
+      "subtests": {
+        "pass": 9
+      }
+    },
+    "github.com/gorazana/core/module": {
+      "status": "pass",
+      "elapsed": 0.087,
+      "failed_build": null,
+      "top_level": {
+        "pass": 80
+      },
+      "subtests": {
+        "pass": 420
+      }
+    },
+    "github.com/gorazana/core/module/manifest": {
+      "status": "pass",
+      "elapsed": 0.184,
+      "failed_build": null,
+      "top_level": {
+        "pass": 41
+      },
+      "subtests": {
+        "pass": 597
+      }
+    },
+    "github.com/gorazana/core/outbox": {
+      "status": "pass",
+      "elapsed": 0.745,
+      "failed_build": null,
+      "top_level": {
+        "pass": 3
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/profiles": {
+      "status": "pass",
+      "elapsed": 0.006,
+      "failed_build": null,
+      "top_level": {
+        "pass": 1
+      },
+      "subtests": {
+        "pass": 1
+      }
+    },
+    "github.com/gorazana/core/providers": {
+      "status": "pass",
+      "elapsed": 0.023,
+      "failed_build": null,
+      "top_level": {
+        "pass": 15
+      },
+      "subtests": {
+        "pass": 9
+      }
+    },
+    "github.com/gorazana/core/readsource": {
+      "status": "pass",
+      "elapsed": 0.007,
+      "failed_build": null,
+      "top_level": {
+        "pass": 1
+      },
+      "subtests": {
+        "pass": 8
+      }
+    },
+    "github.com/gorazana/core/requestcontext": {
+      "status": "pass",
+      "elapsed": 0.066,
+      "failed_build": null,
+      "top_level": {
+        "pass": 6
+      },
+      "subtests": {
+        "pass": 7
+      }
+    },
+    "github.com/gorazana/core/requestmemo": {
+      "status": "pass",
+      "elapsed": 0.003,
+      "failed_build": null,
+      "top_level": {
+        "pass": 4
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/resources/brand/styles": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/resources/lang": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/routes": {
+      "status": "pass",
+      "elapsed": 0.021,
+      "failed_build": null,
+      "top_level": {
+        "pass": 6
+      },
+      "subtests": {
+        "pass": 8
+      }
+    },
+    "github.com/gorazana/core/session": {
+      "status": "pass",
+      "elapsed": 0.88,
+      "failed_build": null,
+      "top_level": {
+        "pass": 6
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/settings": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/subjects": {
+      "status": "pass",
+      "elapsed": 0.013,
+      "failed_build": null,
+      "top_level": {
+        "pass": 14
+      },
+      "subtests": {
+        "pass": 71
+      }
+    },
+    "github.com/gorazana/core/support/media": {
+      "status": "pass",
+      "elapsed": 0.195,
+      "failed_build": null,
+      "top_level": {
+        "pass": 9
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/support/qr": {
+      "status": "pass",
+      "elapsed": 0.01,
+      "failed_build": null,
+      "top_level": {
+        "pass": 1
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/target": {
+      "status": "pass",
+      "elapsed": 0.479,
+      "failed_build": null,
+      "top_level": {
+        "pass": 23
+      },
+      "subtests": {
+        "pass": 32
+      }
+    },
+    "github.com/gorazana/core/testbench": {
+      "status": "fail",
+      "elapsed": 0,
+      "failed_build": "github.com/gorazana/core/testbench",
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/testbench/standins": {
+      "status": "pass",
+      "elapsed": 0.022,
+      "failed_build": null,
+      "top_level": {
+        "pass": 10
+      },
+      "subtests": {
+        "pass": 8
+      }
+    },
+    "github.com/gorazana/core/testing/archtest": {
+      "status": "fail",
+      "elapsed": 15.083,
+      "failed_build": null,
+      "top_level": {
+        "pass": 184,
+        "fail": 1
+      },
+      "subtests": {
+        "pass": 715
+      }
+    },
+    "github.com/gorazana/core/testing/fakes": {
+      "status": "pass",
+      "elapsed": 0.018,
+      "failed_build": null,
+      "top_level": {
+        "pass": 16
+      },
+      "subtests": {
+        "pass": 24
+      }
+    },
+    "github.com/gorazana/core/ui": {
+      "status": "pass",
+      "elapsed": 0.361,
+      "failed_build": null,
+      "top_level": {
+        "pass": 26
+      },
+      "subtests": {
+        "pass": 123
+      }
+    },
+    "github.com/gorazana/core/ui/codegen": {
+      "status": "pass",
+      "elapsed": 0.036,
+      "failed_build": null,
+      "top_level": {
+        "pass": 5
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/ui/examples": {
+      "status": "pass",
+      "elapsed": 0.02,
+      "failed_build": null,
+      "top_level": {
+        "pass": 2
+      },
+      "subtests": {
+        "pass": 17
+      }
+    },
+    "github.com/gorazana/core/ui/examples/cmd/generate": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/ui/examples/cmd/roundtrip": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/ui/examples/editor": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/ui/examples/generated": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/ui/examples/kit": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/ui/examples/phone": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/uihttp": {
+      "status": "pass",
+      "elapsed": 0.1,
+      "failed_build": null,
+      "top_level": {
+        "pass": 37
+      },
+      "subtests": {
+        "pass": 39
+      }
+    },
+    "github.com/gorazana/core/workspace": {
+      "status": "pass",
+      "elapsed": 0.009,
+      "failed_build": null,
+      "top_level": {
+        "pass": 18
+      },
+      "subtests": {
+        "pass": 26
+      }
+    },
+    "github.com/gorazana/core/workspace/database/entities": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/workspace/database/mappers": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/workspace/database/migrations": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    },
+    "github.com/gorazana/core/workspace/database/migrations/tenant": {
+      "status": "pass",
+      "elapsed": 0.012,
+      "failed_build": null,
+      "top_level": {
+        "pass": 3
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/workspace/database/repositories": {
+      "status": "pass",
+      "elapsed": 0.944,
+      "failed_build": null,
+      "top_level": {
+        "pass": 9
+      },
+      "subtests": {
+        "pass": 12
+      }
+    },
+    "github.com/gorazana/core/workspace/domain": {
+      "status": "pass",
+      "elapsed": 0.002,
+      "failed_build": null,
+      "top_level": {
+        "pass": 2
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/workspace/http/controllers": {
+      "status": "pass",
+      "elapsed": 0.035,
+      "failed_build": null,
+      "top_level": {
+        "pass": 9
+      },
+      "subtests": {
+        "pass": 44
+      }
+    },
+    "github.com/gorazana/core/workspace/providers": {
+      "status": "pass",
+      "elapsed": 0.019,
+      "failed_build": null,
+      "top_level": {
+        "pass": 4
+      },
+      "subtests": {
+        "pass": 23
+      }
+    },
+    "github.com/gorazana/core/workspace/usecases": {
+      "status": "pass",
+      "elapsed": 0.008,
+      "failed_build": null,
+      "top_level": {
+        "pass": 22
+      },
+      "subtests": {}
+    },
+    "github.com/gorazana/core/workspace/workspacetest": {
+      "status": "skip",
+      "elapsed": 0,
+      "failed_build": null,
+      "top_level": {},
+      "subtests": {}
+    }
+  },
+  "non_json_stdout": [],
+  "build_diagnostics": {
+    "github.com/gorazana/core/testbench": "# github.com/gorazana/core/testbench\ntestbench/fixtures.go:30:38: real.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)\ntestbench/fixtures.go:33:29: real.Permissions undefined (type localPackage has no field or method Permissions)\ntestbench/fixtures.go:39:49: real.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)\ntestbench/fixtures.go:39:65: real.RuntimeRequires undefined (type localPackage has no field or method RuntimeRequires)\ntestbench/fixtures.go:41:43: real.Routes undefined (type localPackage has no field or method Routes)\ntestbench/fixtures.go:43:23: undefined: module.ValidateOwnedRoutePath\ntestbench/fixtures.go:43:64: real.LegacyNames undefined (type localPackage has no field or method LegacyNames)\ntestbench/fixtures.go:75:19: unknown field Key in struct literal of type localPackage\ntestbench/fixtures.go:75:38: unknown field Group in struct literal of type localPackage\ntestbench/fixtures.go:75:80: undefined: catalogue.Provides\ntestbench/fixtures.go:75:80: too many errors\n"
+  },
+  "logs": {
+    "stdout.jsonl": {
+      "bytes": 5796086,
+      "sha256": "29d741828f28d91630fccf75c2a26e386ffe7825de0cf2002f5a69f218b4e4db"
+    },
+    "stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

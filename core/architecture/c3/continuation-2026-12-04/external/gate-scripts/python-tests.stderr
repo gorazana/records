@@ -1,0 +1,10 @@
+test_manifest_refuses_removed_or_changed_contracts (test_verify_real_packages.RealPackageGateTests.test_manifest_refuses_removed_or_changed_contracts) ... ok
+test_retired_lock_keeps_tenant_wire_names (test_verify_real_packages.RealPackageGateTests.test_retired_lock_keeps_tenant_wire_names) ... ok
+test_schema2_neutral_capabilities_and_scoped_storage_pass (test_verify_real_packages.RealPackageGateTests.test_schema2_neutral_capabilities_and_scoped_storage_pass) ... ok
+test_selection_refuses_missing_or_wrong_runtime_capture (test_verify_real_packages.RealPackageGateTests.test_selection_refuses_missing_or_wrong_runtime_capture) ... ok
+test_selection_uses_captured_migration_and_explicit_group (test_verify_real_packages.RealPackageGateTests.test_selection_uses_captured_migration_and_explicit_group) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.021s
+
+OK

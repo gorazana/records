@@ -1,0 +1,33 @@
+{
+  "source": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+  "command": [
+    "go",
+    "test",
+    "-json",
+    "-race",
+    "-count=1",
+    "-timeout=180s",
+    "-run",
+    "^(TestDevRealThreeProcessFixture|TestDevelopKeepsProcessFailureWhenCancellationArrives|TestGeneratedHostRunsRealBootstrapWithoutStorage|TestGeneratedApplicationStartup)$",
+    "./cmd/gorazana",
+    "./internal/appui"
+  ],
+  "environment": {
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOFLAGS": "-p=2",
+    "GOMAXPROCS": "2",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "TMPDIR": "/tmp/gorazana-c3-fixtures-20261204",
+    "GOTMPDIR": "/workspace/scratch/1df10443455f/verification/compiler-tmp"
+  },
+  "start_utc": "2026-12-04T10:24:17.096061+00:00",
+  "status": "interrupted",
+  "exit_code": 130,
+  "reason": "Moving TMPDIR outside /workspace did not resolve VCS status128. This comparison disproves a simple fixture-location explanation; further diagnosis required. No source changed."
+}

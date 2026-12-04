@@ -1,0 +1,6 @@
+--- FAIL: TestSetupChecksSelectedDescriptorsAndKeepsProviderChoiceExplicit (0.05s)
+    modules_test.go:482: explicit replacement must satisfy kept consumer; problems [cannot keep this selection:
+          core.capability.missing payroll: capability="fixtures.lookup", module="payroll": core.capability.missing: core.capability.missing], advice []
+FAIL
+FAIL	github.com/gorazana/core/console/moduletools/setup	0.066s
+FAIL

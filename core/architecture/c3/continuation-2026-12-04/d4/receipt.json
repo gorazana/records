@@ -1,0 +1,110 @@
+{
+  "sha": "c32a199076d20c10d64617504495abfcc9711a3b",
+  "tree": "06cf24b07fefddf510032fcd2a4e00ef5f88d89e",
+  "worktree": "/workspace/scratch/1df10443455f/d4-errors-work",
+  "command": [
+    "go",
+    "test",
+    "-race",
+    "-count=1",
+    "-json",
+    "-run",
+    "^(TestCatalogue.*|TestDecodeDescriptions.*|TestDeclarations.*|TestDescribeLive.*|TestObserve.*|TestSourceDeclarations.*|TestPrune.*|TestRemoveComposition.*|TestComposition.*|TestScaffold(MaintainsExplicitKeys|RejectsUnknownOrInconsistentKeys|CreatesOnlyKnownKeys|RefusesCreatingKeysWithShadowedString)|TestPackageRendering.*|TestRender(StagesDeclaredSchema2ManifestWithItsDescriptor|Golden|GroupedChangesOnlyImportPath|UsesCatalogueNameRules)|TestSetupChecksSelectedDescriptorsAndKeepsProviderChoiceExplicit|TestWriteRoutes.*|TestReplaceRouteOutput.*|TestRenderRoutes.*|TestRoutes.*|TestTarget.*|TestOptionsValidate.*|TestZeroOptionsKeepWebConfigurationAndPaths)$",
+    "./console/moduletools/catalogue",
+    "./console/moduletools/moduleops",
+    "./console/moduletools/scaffold",
+    "./console/moduletools/setup",
+    "./console",
+    "./target"
+  ],
+  "go_version": "go version go1.26.11 linux/amd64",
+  "started_utc": "2026-12-04T11:18:31.492719+00:00",
+  "environment": {
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "TMPDIR": "/tmp/gorazana-c3-d4-errors-20261204",
+    "GOTMPDIR": "/tmp/gorazana-c3-d4-errors-20261204",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOVCS": "*:off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": ""
+  },
+  "exit_code": 0,
+  "finished_utc": "2026-12-04T11:19:19.486192+00:00",
+  "final_sha": "c32a199076d20c10d64617504495abfcc9711a3b",
+  "final_tree": "06cf24b07fefddf510032fcd2a4e00ef5f88d89e",
+  "final_status": "",
+  "counts": {
+    "pass_subtests": 185,
+    "pass_tests": 99,
+    "pass_packages": 6
+  },
+  "package_counts": {
+    "github.com/gorazana/core/console/moduletools/catalogue": {
+      "pass_subtests": 82,
+      "pass_tests": 35
+    },
+    "github.com/gorazana/core/console/moduletools/moduleops": {
+      "pass_tests": 9,
+      "pass_subtests": 3
+    },
+    "github.com/gorazana/core/console/moduletools/scaffold": {
+      "pass_tests": 17,
+      "pass_subtests": 41
+    },
+    "github.com/gorazana/core/console/moduletools/setup": {
+      "pass_tests": 1
+    },
+    "github.com/gorazana/core/console": {
+      "pass_subtests": 27,
+      "pass_tests": 19
+    },
+    "github.com/gorazana/core/target": {
+      "pass_tests": 18,
+      "pass_subtests": 32
+    }
+  },
+  "stderr_bytes": 0,
+  "source_unchanged": true,
+  "independent_review": {
+    "agent": "/root/tooling_drift_audit",
+    "result": "PASS",
+    "sha": "c32a199076d20c10d64617504495abfcc9711a3b",
+    "tree": "06cf24b07fefddf510032fcd2a4e00ef5f88d89e",
+    "mode": "source-only; no independent build"
+  },
+  "new_error_codes": [
+    "core.module.check_failed",
+    "core.module.command_failed",
+    "core.module.command_invalid",
+    "core.module.composition_invalid",
+    "core.module.describe_failed",
+    "core.module.describe_invalid",
+    "core.module.descriptions_invalid",
+    "core.module.descriptions_read",
+    "core.module.manifest_missing",
+    "core.module.observation_missing",
+    "core.module.observation_unavailable",
+    "core.module.observations_invalid",
+    "core.module.prune_failed",
+    "core.module.prune_invalid",
+    "core.module.prune_verification",
+    "core.module.scaffold_failed",
+    "core.module.scaffold_invalid",
+    "core.module.source_invalid",
+    "core.module.source_output_limit",
+    "core.module.source_unavailable",
+    "core.routes.output_failed",
+    "core.routes.publication_invalid",
+    "core.routes.render_invalid",
+    "core.target.selection_invalid"
+  ],
+  "public_signature_changes": false,
+  "architecture_acceptance": "Not asserted; final composed D4/G4 checks and error-code snapshot are owned by root.",
+  "known_inherited_limit": "Prune uses the existing undo/close sequence. The old session cleanup limitation on staged originals after a restore conflict is separate; this proof claims truthful error reporting and preservation of the independent obstruction, not staged-original recoverability."
+}

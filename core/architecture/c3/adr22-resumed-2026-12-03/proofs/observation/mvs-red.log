@@ -1,0 +1,12 @@
+--- FAIL: TestLinkedActivationUsesGoSelectionAndLeavesTheHostUnchanged (0.03s)
+    --- FAIL: TestLinkedActivationUsesGoSelectionAndLeavesTheHostUnchanged/replace_without_requirement (0.01s)
+        inventory_linked_test.go:208: activation = [{Key:payroll Path:modules/business/payroll Alias:pay}], want selected checkout false; diagnostics = []
+    --- FAIL: TestLinkedActivationUsesGoSelectionAndLeavesTheHostUnchanged/transitive_winner_overrides_fallback (0.01s)
+        inventory_linked_test.go:208: activation = [{Key:payroll Path:modules/business/payroll Alias:pay}], want selected checkout false; diagnostics = []
+    --- FAIL: TestLinkedActivationUsesGoSelectionAndLeavesTheHostUnchanged/transitive_winner_selects_checkout (0.01s)
+        inventory_linked_test.go:208: activation = [], want selected checkout true; diagnostics = [{Code:inventory.activation Module: Path:bootstrap/modules.go Message:descriptor 1: import "example.test/payroll" selects a different source directory}]
+    --- FAIL: TestLinkedActivationUsesGoSelectionAndLeavesTheHostUnchanged/stale_textual_lower_requirement (0.01s)
+        inventory_linked_test.go:208: activation = [{Key:payroll Path:modules/business/payroll Alias:pay}], want selected checkout false; diagnostics = []
+FAIL
+FAIL	github.com/gorazana/core/console/moduletools/catalogue	0.040s
+FAIL

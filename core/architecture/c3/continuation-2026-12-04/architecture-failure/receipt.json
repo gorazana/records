@@ -1,0 +1,39 @@
+{
+  "source": "a85314201f51e2a9a232d36b12c02378032a470d",
+  "tree": "5c3297544426f50f5fc07faf898159959239d6be",
+  "command": [
+    "go",
+    "test",
+    "-json",
+    "-count=1",
+    "-timeout=20m",
+    "./testing/archtest/..."
+  ],
+  "go": "go version go1.26.11 linux/amd64",
+  "environment": {
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "GORAZANA_ARCHTEST_BASE": "916e35fb1548cd051475a1ff9541d8063a3262f1",
+    "TMPDIR": "/tmp/gorazana-c3-architecture-20261204",
+    "GOTMPDIR": "/tmp/gorazana-c3-architecture-20261204"
+  },
+  "start_utc": "2026-12-04T10:35:39.913145+00:00",
+  "status": "completed",
+  "exit_code": 1,
+  "elapsed_seconds": 83.49,
+  "end_utc": "2026-12-04T10:37:03.403963+00:00",
+  "final_source": "a85314201f51e2a9a232d36b12c02378032a470d",
+  "final_status": "",
+  "artifacts": {
+    ".jsonl": "4a9183199ef3f0f491f103bda0d4232fb18cc113ebb2000104a25fcca0a58872",
+    ".stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

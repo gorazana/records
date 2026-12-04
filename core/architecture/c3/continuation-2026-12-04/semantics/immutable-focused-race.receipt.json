@@ -1,0 +1,81 @@
+{
+  "command": [
+    "go",
+    "test",
+    "-race",
+    "-json",
+    "-count=1",
+    "-timeout=180s",
+    "-run",
+    "^(TestV080StorageField|TestLock|TestDecodeLock|TestObserved|TestRetained|TestRenderRetired|TestCheckRetiredSource|TestRemoveRetired|TestUpgradeRecognizesReleasedV072RetainedSource|TestUpgradePreservesUnverifiedHistoricalRetainedSource|TestUpgradeRestoresReleasedV072RetainedSourceWhenCaptureFails|TestUpgradeProjectsRetainedLockDataIntoTheNewBootstrap|TestPurge|TestReadPurge|TestMechanismBootPanicReachability|TestMustHelperCalledAfterBootStillReportsPanic|TestMechanismRulesRejectViolations|TestMechanismExceptionsAreNarrow)",
+    "./internal/upgradepkg",
+    "./internal/appupgrade",
+    "./console/moduletools/catalogue",
+    "./console",
+    "./testing/archtest"
+  ],
+  "cwd": "/workspace/scratch/1df10443455f/semantic-guards-work",
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "GOTMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204",
+    "TMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204"
+  },
+  "extra_environment": [],
+  "started_unix": 1796382852.6698322,
+  "elapsed_seconds": 17.002515077590942,
+  "exit_code": 0,
+  "counts": {
+    "pass": {
+      "top": 45,
+      "sub": 186,
+      "package": 5
+    },
+    "fail": {
+      "top": 0,
+      "sub": 0,
+      "package": 0
+    },
+    "skip": {
+      "top": 0,
+      "sub": 0,
+      "package": 0
+    }
+  },
+  "before": {
+    "head": "c3a750fb232bf59d058f02b541b979c77af803cc",
+    "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+    "status": "",
+    "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "untracked_files": {}
+  },
+  "after": {
+    "head": "c3a750fb232bf59d058f02b541b979c77af803cc",
+    "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+    "status": "",
+    "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "untracked_files": {}
+  },
+  "source_unchanged": true,
+  "logs": [
+    {
+      "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/immutable-focused-race.jsonl",
+      "bytes": 222044,
+      "sha256": "e466add86b1fc56958f3c941bf3e8285a6f39c464d31514b7920442591aa7f08"
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/immutable-focused-race.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+packages:
+  - path: github.com/gorazana/core/http
+    output_path: /tmp/c3-acquisition-help/http.generated.ts

@@ -1,0 +1,8 @@
+--- FAIL: TestGeneratedApplicationStartup (7.66s)
+    --- FAIL: TestGeneratedApplicationStartup/first_contextual_logs (7.57s)
+        startup_test.go:119: expected exactly one native migrations registration for 20261107020000_create_sessions_table in []
+        startup_test.go:119: expected exactly one native migrations registration for startup_install in []
+        startup_test.go:119: expected exactly one native seeders registration for startup_seed in []
+FAIL
+FAIL	github.com/gorazana/core/internal/appui	7.671s
+FAIL

@@ -1,0 +1,11 @@
+{
+  "source_head": "ad383c45a6e0f960c70a6c16be0d61cdc505f980",
+  "verified_checkout": "30adb41ecf80a846e0863b126c3e3c4bdc621fb3",
+  "verified_tree": "92658c3c0a865684ce097fffae80adb9336437ee",
+  "observation_date": "2026-12-03",
+  "runs": [
+    {"id": 47200606615, "name": "core verification", "status": "completed", "conclusion": "failure"},
+    {"id": 47200606429, "name": "CLI verification", "status": "completed", "conclusion": "failure"}
+  ],
+  "notes": "The final statuses were independently fetched after the earlier in-progress runs.json. Complete job metadata and selected complete failing logs are retained. The Windows jobs and release job were skipped. The ui_contract job passed."
+}

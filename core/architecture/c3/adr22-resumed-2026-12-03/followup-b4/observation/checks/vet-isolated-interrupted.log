@@ -1,0 +1,5 @@
+2026-12-03T21:51:24Z
+3c058b7b8c9457b80534581c1f9ad7f50f6c549d
+go version go1.26.11 linux/amd64
+GOCACHE=/workspace/scratch/350868054380/c3-b4-observation-vet-cache
+go vet ./module ./http/pipeline ./ui ./workspace/http/controllers ./workspace/providers ./internal/appui

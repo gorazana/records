@@ -1,0 +1,944 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "timezone": "Africa/Lome",
+  "status": "Focused passes; full integration FAIL/PENDING; no release",
+  "recovered_source": "bc0b95e13f8b1ecf3bc1401ec5faeb05cc467da2",
+  "checkpoint_1": {
+    "published_commit": "ad383c45a6e0f960c70a6c16be0d61cdc505f980",
+    "authored_commit": "f25b5ae5d65f62eba53ed615e19ac588c5c2766a",
+    "local_verification_commit": "7bb78cb9b35fb876f7ecc0fea2c7312624ddd7fc",
+    "tree": "92658c3c0a865684ce097fffae80adb9336437ee",
+    "hosted_merge_commit": "30adb41ecf80a846e0863b126c3e3c4bdc621fb3",
+    "hosted_merge_tree": "92658c3c0a865684ce097fffae80adb9336437ee"
+  },
+  "toolchain": {
+    "go": "1.26.11",
+    "goravel": "1.18.0",
+    "wails": "3.0.0",
+    "node": "22.23.5",
+    "staticcheck": "2026.2.2 (0.8.2)"
+  },
+  "comparisons": {
+    "main": "1ea0e811ee096c77a08da8f50e36b662b67f20e3",
+    "pr_base": "b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f",
+    "latest_published_tag": "v0.7.2",
+    "tag_commit": "c3fd50a3f501c1532a0b109e79135748fc35e06b"
+  },
+  "verification": [
+    {
+      "file": "proofs/checkpoint-1-packages.jsonl.gz",
+      "source_commit": "7bb78cb9b35fb876f7ecc0fea2c7312624ddd7fc",
+      "command": "go test -count=1 -json ./console ./testbench/standins ./contracts/settings ./module ./uihttp ./internal/appui ./console/moduletools/catalogue ./console/moduletools/moduleops ./internal/apppackages ./internal/appupgrade ./providers ./database ./console/moduletools/purge ./http/featuretest ./console/moduletools/setup ./installer",
+      "scope": "16 actual complete packages at tree 92658c3c0a865684ce097fffae80adb9336437ee, identical to published ad383c45a6e0f960c70a6c16be0d61cdc505f980. Four documented external-environment skips. Not a full repository pass.",
+      "raw_sha256": "9299cae6808c947cd303d122c135cb62077f15ecf34d9221245f6cc142d4f28d",
+      "raw_bytes": 2250453,
+      "exit_code": 0,
+      "package_events": {
+        "github.com/gorazana/core/console": {
+          "pass_test": 143,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/testbench/standins": {
+          "pass_test": 18,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/contracts/settings": {
+          "pass_test": 37,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/module": {
+          "pass_test": 500,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/uihttp": {
+          "pass_test": 76,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/appui": {
+          "pass_test": 147,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/console/moduletools/catalogue": {
+          "pass_test": 802,
+          "skip_test": 1,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/console/moduletools/moduleops": {
+          "pass_test": 79,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/apppackages": {
+          "pass_test": 286,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/appupgrade": {
+          "pass_test": 41,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/providers": {
+          "pass_test": 24,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/database": {
+          "skip_test": 1,
+          "pass_test": 87,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/console/moduletools/purge": {
+          "pass_test": 38,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/http/featuretest": {
+          "pass_test": 15,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/console/moduletools/setup": {
+          "pass_test": 96,
+          "skip_test": 2,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/installer": {
+          "pass_test": 21,
+          "pass_package": 1
+        }
+      },
+      "start": "2026-12-03T20:54:02.563191922Z",
+      "end": "2026-12-03T20:54:41.831285213Z"
+    },
+    {
+      "file": "proofs/checkpoint-1-packages.stderr",
+      "source_commit": "7bb78cb9b35fb876f7ecc0fea2c7312624ddd7fc",
+      "command": "go test -count=1 -json ./console ./testbench/standins ./contracts/settings ./module ./uihttp ./internal/appui ./console/moduletools/catalogue ./console/moduletools/moduleops ./internal/apppackages ./internal/appupgrade ./providers ./database ./console/moduletools/purge ./http/featuretest ./console/moduletools/setup ./installer",
+      "scope": "Complete stderr for the same run.",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_bytes": 0,
+      "exit_code": 0
+    },
+    {
+      "file": "proofs/earlier-full-repository.jsonl.gz",
+      "source_commit": "be94a2be3a86295d52bb834b90e4a14fd2acc252",
+      "command": "go test -count=1 -json ./...",
+      "scope": "Earlier integration diagnostic, FAIL. Later fixes supersede several failures; this is retained as chronology and is not the final source gate.",
+      "raw_sha256": "3d644a792ada683857d2920967a33a07ee68a30f7261b78830deab89ecc39fb2",
+      "raw_bytes": 5726631,
+      "exit_code": 1,
+      "package_events": {
+        "github.com/gorazana/core": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/authz": {
+          "pass_test": 18,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/authz/permissionset": {
+          "pass_test": 23,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/blocks/fields": {
+          "pass_test": 7,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/blocks/labels": {
+          "pass_test": 10,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/blocks/money": {
+          "pass_test": 8,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/blocks/rules": {
+          "pass_test": 7,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/brand": {
+          "pass_test": 108,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/cmd/gorazana": {
+          "fail_package": 1
+        },
+        "github.com/gorazana/core/cmd/gorazana/internal/cliterm": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/cmd/internal/exportmodulenames": {
+          "pass_test": 3,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/console": {
+          "pass_test": 101,
+          "fail_test": 6,
+          "fail_package": 1
+        },
+        "github.com/gorazana/core/console/moduletools/catalogue": {
+          "pass_test": 787,
+          "skip_test": 1,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/console/moduletools/moduleops": {
+          "pass_test": 55,
+          "fail_test": 24,
+          "fail_package": 1
+        },
+        "github.com/gorazana/core/console/moduletools/purge": {
+          "pass_test": 38,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/console/moduletools/scaffold": {
+          "pass_test": 127,
+          "skip_test": 1,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/console/moduletools/setup": {
+          "pass_test": 96,
+          "skip_test": 2,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/console/supervise": {
+          "pass_test": 20,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/contracts": {
+          "pass_test": 15,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/contracts/audit": {
+          "pass_test": 2,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/contracts/entitlement": {
+          "pass_test": 2,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/contracts/notify": {
+          "pass_test": 2,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/contracts/search": {
+          "pass_test": 2,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/contracts/security": {
+          "pass_test": 8,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/contracts/tenancy": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/contracts/settings": {
+          "pass_test": 19,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/database": {
+          "skip_test": 1,
+          "pass_test": 87,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/database/migrations": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/domain": {
+          "pass_test": 2,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/events": {
+          "pass_test": 10,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/facades": {
+          "pass_test": 5,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/filesystem": {
+          "pass_test": 5,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/http": {
+          "pass_test": 244,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/http/featuretest": {
+          "fail_test": 2,
+          "pass_test": 13,
+          "fail_package": 1
+        },
+        "github.com/gorazana/core/http/inertiatest": {
+          "pass_test": 2,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/http/pipeline": {
+          "pass_test": 32,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/http/server": {
+          "pass_test": 15,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/i18n": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/installer": {
+          "pass_test": 21,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/appinit": {
+          "pass_test": 46,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/apppackages": {
+          "pass_test": 286,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/appui": {
+          "pass_test": 143,
+          "fail_test": 4,
+          "fail_package": 1
+        },
+        "github.com/gorazana/core/internal/appupgrade": {
+          "pass_test": 41,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/clioutput": {
+          "pass_test": 15,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/corecompat": {
+          "pass_test": 1,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/corepublication": {
+          "pass_test": 2,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/filemerge": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/internal/goenv": {
+          "pass_test": 25,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/modulelayout": {
+          "pass_test": 116,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/packagemanager": {
+          "pass_test": 86,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/packageownership": {
+          "pass_test": 104,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/privateaccess": {
+          "pass_test": 1,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/internal/upgradepkg": {
+          "pass_test": 528,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/jobs": {
+          "pass_test": 10,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/kernel/errs": {
+          "pass_test": 7,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/kernel/extension": {
+          "pass_test": 30,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/kernel/scope": {
+          "pass_test": 21,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/kernel/subject": {
+          "pass_test": 16,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/module": {
+          "pass_test": 500,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/module/manifest": {
+          "pass_test": 638,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/profiles": {
+          "fail_test": 2,
+          "fail_package": 1
+        },
+        "github.com/gorazana/core/providers": {
+          "fail_package": 1
+        },
+        "github.com/gorazana/core/outbox": {
+          "pass_test": 3,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/readsource": {
+          "pass_test": 9,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/requestcontext": {
+          "pass_test": 13,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/requestmemo": {
+          "pass_test": 4,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/resources/brand/styles": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/resources/lang": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/routes": {
+          "pass_test": 14,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/settings": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/session": {
+          "pass_test": 6,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/subjects": {
+          "pass_test": 85,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/support/media": {
+          "pass_test": 9,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/support/qr": {
+          "pass_test": 1,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/target": {
+          "pass_test": 55,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/testbench": {
+          "fail_package": 1
+        },
+        "github.com/gorazana/core/testbench/standins": {
+          "pass_test": 11,
+          "fail_test": 7,
+          "fail_package": 1
+        },
+        "github.com/gorazana/core/testing/archtest": {
+          "pass_test": 899,
+          "fail_test": 1,
+          "fail_package": 1
+        },
+        "github.com/gorazana/core/testing/fakes": {
+          "pass_test": 40,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/ui": {
+          "pass_test": 149,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/ui/codegen": {
+          "pass_test": 5,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/ui/examples": {
+          "pass_test": 19,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/ui/examples/cmd/generate": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/ui/examples/cmd/roundtrip": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/ui/examples/editor": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/ui/examples/generated": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/ui/examples/kit": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/ui/examples/phone": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/uihttp": {
+          "pass_test": 76,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/workspace": {
+          "pass_test": 44,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/workspace/database/entities": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/workspace/database/mappers": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/workspace/database/migrations": {
+          "skip_package": 1
+        },
+        "github.com/gorazana/core/workspace/database/migrations/tenant": {
+          "pass_test": 3,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/workspace/database/repositories": {
+          "pass_test": 21,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/workspace/domain": {
+          "pass_test": 2,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/workspace/http/controllers": {
+          "pass_test": 53,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/workspace/providers": {
+          "pass_test": 27,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/workspace/usecases": {
+          "pass_test": 22,
+          "pass_package": 1
+        },
+        "github.com/gorazana/core/workspace/workspacetest": {
+          "skip_package": 1
+        }
+      },
+      "start": "2026-12-03T20:38:59.333786925Z",
+      "end": "2026-12-03T20:40:13.691418241Z"
+    },
+    {
+      "file": "proofs/g2-composed-package.jsonl.gz",
+      "source_commit": "b9724ec908e01987bd8b91e7ee9e13c7a0ec1fb1",
+      "command": "go test -count=1 -json ./internal/upgradepkg",
+      "scope": "Actual complete upgradepkg package after merging reviewed fixture and G2 concerns. 528 passing test events.",
+      "raw_sha256": "063b605f97f1d5b5d1f835705313f580665c1127c895d82df60788eb26bed0fc",
+      "raw_bytes": 511443,
+      "exit_code": 0,
+      "package_events": {
+        "github.com/gorazana/core/internal/upgradepkg": {
+          "pass_test": 528,
+          "pass_package": 1
+        }
+      },
+      "start": "2026-12-03T20:59:43.28048833Z",
+      "end": "2026-12-03T20:59:43.669450312Z"
+    },
+    {
+      "file": "proofs/bench-held-build.jsonl.gz",
+      "source_commit": "67bafed8de7a19a49ac27fb75de5aae32da6a7a2",
+      "command": "go test -json -gcflags=github.com/gorazana/core/testbench=-e ./testbench -count=1",
+      "scope": "Actual testbench package FAIL at held automatic fixture projection; zero tests ran.",
+      "raw_sha256": "db3d27ef00092af778f1ebf6495e84a56428c057dc9d43897e4ee6f236e3c1d8",
+      "raw_bytes": 5861,
+      "exit_code": 1,
+      "package_events": {
+        "github.com/gorazana/core/testbench": {
+          "fail_package": 1
+        }
+      },
+      "start": "2026-12-03T20:54:06.362340165Z",
+      "end": "2026-12-03T20:54:06.36242983Z"
+    },
+    {
+      "file": "proofs/bench-source-closure-race.jsonl.gz",
+      "source_commit": "67bafed8de7a19a49ac27fb75de5aae32da6a7a2",
+      "command": "Extracted production source/command-gate closure, go test -race -count=1 -json (see closure-source.tar.gz)",
+      "scope": "Bounded file closure only: excludes addPackages/Run and held fixture projection consumers; 74 passing events. Does not establish a full testbench package or transaction pass.",
+      "raw_sha256": "57fc4f9992b1491c74009b48d7298261701c61bfdfc4af855ba4b58837961cc9",
+      "raw_bytes": 73263,
+      "exit_code": 0,
+      "package_events": {
+        "github.com/gorazana/core/testbench/_verification": {
+          "pass_test": 74,
+          "pass_package": 1
+        }
+      },
+      "start": "2026-12-03T20:56:27.586466706Z",
+      "end": "2026-12-03T20:56:28.846904923Z"
+    },
+    {
+      "file": "proofs/g2-independent-package.jsonl.gz",
+      "source_commit": "15e09227aad4539265fc2f913b24e24297df7b49",
+      "command": "go test -json ./internal/upgradepkg -count=1",
+      "scope": "Independent review run of actual complete upgradepkg: 528 passing events.",
+      "raw_sha256": "00614baa8b95324404222914c5a0fae9df7b92330e4374d510a942cb4cad2bbd",
+      "raw_bytes": 511464,
+      "exit_code": 0,
+      "package_events": {
+        "github.com/gorazana/core/internal/upgradepkg": {
+          "pass_test": 528,
+          "pass_package": 1
+        }
+      },
+      "start": "2026-12-03T20:58:36.345150883Z",
+      "end": "2026-12-03T20:58:36.64332323Z"
+    },
+    {
+      "file": "proofs/g2/g2-bounded-report.json",
+      "source_commit": "9302e2f8e3bf604a7ebe12b6bb145cfa2b9cab52",
+      "command": "GORAZANA_ARCHTEST_BASE=<base> C3_GO_API_REPORT=<report> go test -overlay <overlay> -count=1 -run ^TestC3LocalBoundedG2$ -v ./testing/archtest",
+      "scope": "Original bounded diagnostic before rule additions: 489 published changes, 352 missing records. Used only to prove the exact delta of new mappings; not a final-source acceptance run.",
+      "raw_sha256": "d4a4dc67c1e6531342e25a847c32b075e467c437f209c130688c5ff812e69458",
+      "raw_bytes": 53689,
+      "exit_code": null
+    },
+    {
+      "file": "proofs/g2/g2-published-changes-fulfilled.json",
+      "source_commit": "15e09227aad4539265fc2f913b24e24297df7b49",
+      "command": "GORAZANA_ARCHTEST_BASE=<base> C3_GO_API_REPORT=<report> go test -overlay <overlay> -count=1 -run ^TestC3LocalBoundedG2$ -v ./testing/archtest",
+      "scope": "Temporary read-only diagnostic invoking actual checker internals. 98/100 current packages typed; testbench and transitive cmd/gorazana excluded with matching historical records. Main comparison: 489 published changes/0 missing; PR-base comparison: 394 published changes/0 missing. Full G-2 still pending.",
+      "raw_sha256": "9d14fc0de8963b9a1b355692e6d09c0640d0dd3056d9577ae3ef4a6738be797a",
+      "raw_bytes": 4306,
+      "exit_code": null
+    },
+    {
+      "file": "proofs/g2/g2-c3-pr-base.json",
+      "source_commit": "15e09227aad4539265fc2f913b24e24297df7b49",
+      "command": "GORAZANA_ARCHTEST_BASE=<base> C3_GO_API_REPORT=<report> go test -overlay <overlay> -count=1 -run ^TestC3LocalBoundedG2$ -v ./testing/archtest",
+      "scope": "Temporary read-only diagnostic invoking actual checker internals. 98/100 current packages typed; testbench and transitive cmd/gorazana excluded with matching historical records. Main comparison: 489 published changes/0 missing; PR-base comparison: 394 published changes/0 missing. Full G-2 still pending.",
+      "raw_sha256": "8c3fa3585693de0b783b579ff8870ecf4711bd115cba5cc97837cc8722ef09d3",
+      "raw_bytes": 4306,
+      "exit_code": null
+    },
+    {
+      "file": "proofs/g2/g2-published-changes-fulfilled.command.json",
+      "source_commit": "15e09227aad4539265fc2f913b24e24297df7b49",
+      "command": "GORAZANA_ARCHTEST_BASE=<base> C3_GO_API_REPORT=<report> go test -overlay <overlay> -count=1 -run ^TestC3LocalBoundedG2$ -v ./testing/archtest",
+      "scope": "Temporary read-only diagnostic invoking actual checker internals. 98/100 current packages typed; testbench and transitive cmd/gorazana excluded with matching historical records. Main comparison: 489 published changes/0 missing; PR-base comparison: 394 published changes/0 missing. Full G-2 still pending.",
+      "raw_sha256": "78d5be1baff42f8b70f949fbda5801f9bbc8afb244343e399dc9cbdbfed83993",
+      "raw_bytes": 467,
+      "exit_code": null
+    },
+    {
+      "file": "proofs/g2/g2-c3-pr-base.command.json",
+      "source_commit": "15e09227aad4539265fc2f913b24e24297df7b49",
+      "command": "GORAZANA_ARCHTEST_BASE=<base> C3_GO_API_REPORT=<report> go test -overlay <overlay> -count=1 -run ^TestC3LocalBoundedG2$ -v ./testing/archtest",
+      "scope": "Temporary read-only diagnostic invoking actual checker internals. 98/100 current packages typed; testbench and transitive cmd/gorazana excluded with matching historical records. Main comparison: 489 published changes/0 missing; PR-base comparison: 394 published changes/0 missing. Full G-2 still pending.",
+      "raw_sha256": "0ac47d80d8c9e7e12cb788fc756c6d457006b1ff3f5d579f471baf0696089c1c",
+      "raw_bytes": 467,
+      "exit_code": null
+    },
+    {
+      "file": "proofs/g2/g2-published-changes-fulfilled.stdout",
+      "source_commit": "15e09227aad4539265fc2f913b24e24297df7b49",
+      "command": "GORAZANA_ARCHTEST_BASE=<base> C3_GO_API_REPORT=<report> go test -overlay <overlay> -count=1 -run ^TestC3LocalBoundedG2$ -v ./testing/archtest",
+      "scope": "Temporary read-only diagnostic invoking actual checker internals. 98/100 current packages typed; testbench and transitive cmd/gorazana excluded with matching historical records. Main comparison: 489 published changes/0 missing; PR-base comparison: 394 published changes/0 missing. Full G-2 still pending.",
+      "raw_sha256": "a4579c0e1752fde708d1678c2ca7e0938c7f1c9f2ab0129679af9212fd79c8fe",
+      "raw_bytes": 300,
+      "exit_code": null
+    },
+    {
+      "file": "proofs/g2/g2-c3-pr-base.stdout",
+      "source_commit": "15e09227aad4539265fc2f913b24e24297df7b49",
+      "command": "GORAZANA_ARCHTEST_BASE=<base> C3_GO_API_REPORT=<report> go test -overlay <overlay> -count=1 -run ^TestC3LocalBoundedG2$ -v ./testing/archtest",
+      "scope": "Temporary read-only diagnostic invoking actual checker internals. 98/100 current packages typed; testbench and transitive cmd/gorazana excluded with matching historical records. Main comparison: 489 published changes/0 missing; PR-base comparison: 394 published changes/0 missing. Full G-2 still pending.",
+      "raw_sha256": "2d965b0e47c3dc0fdc1fbb1299300f7d928120fcb3359943c0a37dcf56b35e48",
+      "raw_bytes": 300,
+      "exit_code": null
+    },
+    {
+      "file": "proofs/g2/g2_overlay_test.go",
+      "source_commit": "15e09227aad4539265fc2f913b24e24297df7b49",
+      "command": "GORAZANA_ARCHTEST_BASE=<base> C3_GO_API_REPORT=<report> go test -overlay <overlay> -count=1 -run ^TestC3LocalBoundedG2$ -v ./testing/archtest",
+      "scope": "Temporary read-only diagnostic invoking actual checker internals. 98/100 current packages typed; testbench and transitive cmd/gorazana excluded with matching historical records. Main comparison: 489 published changes/0 missing; PR-base comparison: 394 published changes/0 missing. Full G-2 still pending.",
+      "raw_sha256": "3dc7586282d6ef56c03401e8c180e4f55b02aeabb8ed4cc1fee2b11a88f8f58c",
+      "raw_bytes": 3955,
+      "exit_code": null
+    },
+    {
+      "file": "proofs/g2/g2_overlay.json",
+      "source_commit": "15e09227aad4539265fc2f913b24e24297df7b49",
+      "command": "GORAZANA_ARCHTEST_BASE=<base> C3_GO_API_REPORT=<report> go test -overlay <overlay> -count=1 -run ^TestC3LocalBoundedG2$ -v ./testing/archtest",
+      "scope": "Temporary read-only diagnostic invoking actual checker internals. 98/100 current packages typed; testbench and transitive cmd/gorazana excluded with matching historical records. Main comparison: 489 published changes/0 missing; PR-base comparison: 394 published changes/0 missing. Full G-2 still pending.",
+      "raw_sha256": "9eb4d4696528208a799bcc55f9cc74320909aacbd79ea021e6e1930367a515ed",
+      "raw_bytes": 185,
+      "exit_code": null
+    }
+  ],
+  "hosted": {
+    "checkpoint_1": {
+      "core_run": 47200606615,
+      "cli_run": 47200606429,
+      "core_status": "failure",
+      "cli_status": "failure",
+      "windows": "skipped",
+      "scope": "All hosted jobs tested the PR merge tree, verified identical to the published head tree. Full logs for the captured failing Go, architecture, Staticcheck, vulnerability, profile, CLI/npm and Native jobs are retained."
+    },
+    "checkpoint_2": {
+      "core_run": 47206180697,
+      "cli_run": 47206180743,
+      "cli_status": "failure",
+      "core_status_at_capture": "in_progress with failed architecture/staticcheck/profile and other gating jobs",
+      "windows": "skipped",
+      "merge_commit": "7f9131feabf3de1d6ac7241fef80980a0a074611",
+      "source_head": "9fcff66b8132f3c38b571607d58063010ff16e46",
+      "scope": "Latest head. Profile verifier regression tests and Core pin pass before CLI build stops on held testbench projection. Job status snapshots and complete selected failing logs retained.",
+      "merge_tree": "af0a5fd790460717680970b2a968a5dd67716c54",
+      "final_core_status": "failure",
+      "final_cli_status": "failure",
+      "final_go_test_summary": {
+        "pass": 6242,
+        "fail": 1,
+        "skip": 5
+      },
+      "go_job": 144610855804,
+      "final_results": "hosted/checkpoint-2/final-results.json"
+    }
+  },
+  "checkpoint_2": {
+    "published_commit": "9fcff66b8132f3c38b571607d58063010ff16e46",
+    "parent": "ad383c45a6e0f960c70a6c16be0d61cdc505f980",
+    "tree": "af0a5fd790460717680970b2a968a5dd67716c54",
+    "authored_commit": "64a1716a4044baaf2dd1928763c36c690c6ad32f",
+    "force": false,
+    "ref_result": {
+      "success": true
+    },
+    "local_after_fetch_commit": "11bf266c83c538bcea7ddd3fdd84aebf32e43365",
+    "draft": true,
+    "branch": "c3/adr22-tooling",
+    "pr": 109
+  },
+  "complete_composition": {
+    "source_commit": "b4c73d6f33730d1d7140a38be08e6b437324779b",
+    "receipt_directory": "proofs/complete-composition",
+    "exit_code": 1,
+    "test_events": {
+      "pass": 6231,
+      "fail": 1,
+      "skip": 5
+    },
+    "package_outcomes": {
+      "pass": 78,
+      "fail": 3,
+      "no_test_files": 19
+    },
+    "remaining_failures": [
+      "github.com/gorazana/core/testbench",
+      "github.com/gorazana/core/cmd/gorazana",
+      "github.com/gorazana/core/testing/archtest"
+    ],
+    "scope": "Complete repository run before the last historical-retained fix. Every failure is explained by held testbench projection; full architecture validation stops at package loading.",
+    "stdout_raw_sha256": "29d741828f28d91630fccf75c2a26e386ffe7825de0cf2002f5a69f218b4e4db"
+  },
+  "final_delta": {
+    "source_commit": "64a1716a4044baaf2dd1928763c36c690c6ad32f",
+    "tree": "af0a5fd790460717680970b2a968a5dd67716c54",
+    "command": "go test -count=1 -json ./internal/appupgrade",
+    "exit_code": 0,
+    "pass_test_events": 58,
+    "file": "proofs/final-appupgrade-package.jsonl.gz",
+    "scope": "Complete appupgrade package on the final source tree, after the isolated v0.7.2 retained-source fix. Four-package race results and independent review are separately recorded in proofs/observation.",
+    "stdout_raw_sha256": "f01087b5c781f3f3891e41237b267f3bf020834e757cd79c033504661ed7af1e"
+  },
+  "observation_receipt": "proofs/observation/verification.md",
+  "pending_mixed_setup": "proofs/mixed-setup-pending/mixed-setup-pending.md",
+  "source_reconstruction": "source/trees.json",
+  "checkpoint_3": {
+    "published_commit": "7f4657b2502af2738e9d89d6eb8cc1d97db68c37",
+    "tree": "32c738e09a889947b914ee7bb13eae79428cf053",
+    "authored_commit": "cc03d47bc671dd80a8cc7a4b99c49e6634c40e58",
+    "local_integration_commit": "c8c87a6330fc278c1a2fdd66bd31fd71aad870c4",
+    "previous_published_commit": "9fcff66b8132f3c38b571607d58063010ff16e46",
+    "full_local_verification_commit": "34e3f40f42803adec7f1439c3990be974dd7d408",
+    "full_local_verification_tree": "a261f0d86f47a8db571f2d1276221b1680348c8e",
+    "full_local_result": {
+      "exit_code": 1,
+      "started_utc": "2026-12-03T21:51:03.913480+00:00",
+      "finished_utc": "2026-12-03T21:53:17.406328+00:00",
+      "elapsed_seconds": 133.48859878599978,
+      "commit_after": "34e3f40f42803adec7f1439c3990be974dd7d408",
+      "status_after": ""
+    },
+    "full_local_package_outcomes": {
+      "skip": 20,
+      "pass": 79,
+      "fail": 3
+    },
+    "full_local_test_outcomes": {
+      "top_level": {
+        "pass": 1878,
+        "skip": 5,
+        "fail": 1
+      },
+      "subtests": {
+        "pass": 4464
+      }
+    },
+    "final_delta": "Four Help controller source files formatted by gofmt; no behavior change. Complete controller package rerun under race at authored final source.",
+    "formatted_controller_result": {
+      "source": "cc03d47bc671dd80a8cc7a4b99c49e6634c40e58",
+      "tree": "32c738e09a889947b914ee7bb13eae79428cf053",
+      "command": [
+        "go",
+        "test",
+        "-count=1",
+        "-race",
+        "-json",
+        "./workspace/http/controllers"
+      ],
+      "go_version": "go version go1.26.11 linux/amd64",
+      "started_utc": "2026-12-03T21:53:52.295738+00:00",
+      "finished_utc": "2026-12-03T21:54:03.010479+00:00",
+      "exit_code": 0,
+      "counts": {
+        "pass": 82,
+        "fail": 0,
+        "skip": 0
+      },
+      "format_files": [
+        "console/demo_seed.go",
+        "console/demo_seed_fixture_test.go",
+        "console/demo_seed_runtime_test.go",
+        "contracts/settings/length.go",
+        "contracts/settings/length_test.go",
+        "contracts/tenancy/contracttest/store_purges.go",
+        "contracts/tenancy/fake/store_purges.go",
+        "contracts/tenancy/fake/store_purges_test.go",
+        "database/owned.go",
+        "database/owned_rows_test.go",
+        "database/seeders_test.go",
+        "http/pipeline/runtime_readiness_test.go",
+        "http/product_labels_test.go",
+        "module/entitlements.go",
+        "module/named_routes.go",
+        "module/route_capture.go",
+        "module/runtime_readiness_test.go",
+        "providers/core_provider.go",
+        "providers/product_settings.go",
+        "target/run_test.go",
+        "ui/help_test.go",
+        "ui/points.go",
+        "workspace/http/controllers/help_article.go",
+        "workspace/http/controllers/help_article_test.go",
+        "workspace/http/controllers/help_controller_test.go",
+        "workspace/http/controllers/help_markdown.go",
+        "workspace/http/controllers/help_markdown_test.go",
+        "workspace/http/controllers/help_reader_test.go",
+        "workspace/providers/routes.go",
+        "workspace/providers/routes_test.go"
+      ],
+      "unformatted": [],
+      "status_after": "",
+      "logs": {
+        "stdout.jsonl": {
+          "bytes": 79721,
+          "sha256": "3ae756e31a1d20674c574dc8457e5769ef6d4921454d52b896d5aec79429442d"
+        },
+        "stderr.log": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "additional_published_parents": [
+      "1badc08a5930c8e8062b924f263ec31d692d6ba7",
+      "f1f4148eb12f50e753489b64451bef59307f1e52",
+      "9d7bc47695c236c97adfe53c973c8f3ebd1c67ce",
+      "6781c7401785d7da6e0c3c25b03e9e8629e10c93",
+      "2ea471791b01b4ec4430e8be59da59064558136c",
+      "5e793807ad0a3ccc7f9cab20e95347fc2c8e307b"
+    ],
+    "status": "Published draft integration; full acceptance remains held. No tag or release.",
+    "hosted_source": {
+      "published_source": "7f4657b2502af2738e9d89d6eb8cc1d97db68c37",
+      "hosted_merge": "e52c5cc058a3ce8ea1aa1f634bd6d3d3d47a3289",
+      "tree": "32c738e09a889947b914ee7bb13eae79428cf053",
+      "same_tree": true
+    },
+    "hosted_status_snapshot": {
+      "workflow_runs": [
+        {
+          "id": 47211722308,
+          "name": "CLI verification",
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 389,
+          "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722308/jobs",
+          "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722308/logs",
+          "workflow_id": 436011767
+        },
+        {
+          "id": 47211722568,
+          "name": "core verification",
+          "status": "completed",
+          "conclusion": "failure",
+          "run_number": 323,
+          "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722568/jobs",
+          "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722568/logs",
+          "workflow_id": 435052710
+        }
+      ]
+    },
+    "hosted_go_result": {
+      "published_source": "7f4657b2502af2738e9d89d6eb8cc1d97db68c37",
+      "hosted_source": {
+        "published_source": "7f4657b2502af2738e9d89d6eb8cc1d97db68c37",
+        "hosted_merge": "e52c5cc058a3ce8ea1aa1f634bd6d3d3d47a3289",
+        "tree": "32c738e09a889947b914ee7bb13eae79428cf053",
+        "same_tree": true
+      },
+      "go_job": 144630586385,
+      "go_test_summary": {
+        "fail": 1,
+        "pass": 6342,
+        "skip": 5
+      },
+      "failed_packages": [
+        "github.com/gorazana/core/cmd/gorazana",
+        "github.com/gorazana/core/testbench",
+        "github.com/gorazana/core/testing/archtest"
+      ],
+      "runs": {
+        "workflow_runs": [
+          {
+            "id": 47211722308,
+            "name": "CLI verification",
+            "status": "completed",
+            "conclusion": "failure",
+            "run_number": 389,
+            "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722308/jobs",
+            "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722308/logs",
+            "workflow_id": 436011767
+          },
+          {
+            "id": 47211722568,
+            "name": "core verification",
+            "status": "completed",
+            "conclusion": "failure",
+            "run_number": 323,
+            "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722568/jobs",
+            "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722568/logs",
+            "workflow_id": 435052710
+          }
+        ]
+      },
+      "retained_failed_job_logs": [
+        "144630585132.log.gz",
+        "144630585553.log.gz",
+        "144630585650.log.gz",
+        "144630585804.log.gz",
+        "144630586307.log.gz",
+        "144630586377.log.gz",
+        "144630586385.log.gz",
+        "144630586420.log.gz",
+        "144630586530.log.gz",
+        "144630586626.log.gz",
+        "144630586844.log.gz",
+        "144630586854.log.gz"
+      ],
+      "go_job_log_sha256": "99f56b48f586e613bb98995e1c150af6c4af097491cf5b3ff925a15de881ec51"
+    }
+  },
+  "latest_supplement": "followup-b4/README.md"
+}

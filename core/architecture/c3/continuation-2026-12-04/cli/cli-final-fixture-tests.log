@@ -1,0 +1,38 @@
+=== RUN   TestCLIHelpGolden
+=== RUN   TestCLIHelpGolden/root/pipe
+=== RUN   TestCLIHelpGolden/root/flag
+=== RUN   TestCLIHelpGolden/root/environment
+=== RUN   TestCLIHelpGolden/new/pipe
+=== RUN   TestCLIHelpGolden/new/flag
+=== RUN   TestCLIHelpGolden/new/environment
+--- PASS: TestCLIHelpGolden (0.01s)
+    --- PASS: TestCLIHelpGolden/root/pipe (0.00s)
+    --- PASS: TestCLIHelpGolden/root/flag (0.00s)
+    --- PASS: TestCLIHelpGolden/root/environment (0.00s)
+    --- PASS: TestCLIHelpGolden/new/pipe (0.00s)
+    --- PASS: TestCLIHelpGolden/new/flag (0.00s)
+    --- PASS: TestCLIHelpGolden/new/environment (0.00s)
+=== RUN   TestStandalonePackageManifestDescribesItsDependenciesAndData
+Wrote 28 files to /tmp/TestStandalonePackageManifestDescribesItsDependenciesAndData3398940682/001/inventory (github.com/example/inventory).
+Next: git init, then use the core testbench:
+  gorazana testbench init --version v0.8.0
+  gorazana testbench add /tmp/TestStandalonePackageManifestDescribesItsDependenciesAndData3398940682/001/inventory
+  gorazana testbench test /tmp/TestStandalonePackageManifestDescribesItsDependenciesAndData3398940682/001/inventory
+--- PASS: TestStandalonePackageManifestDescribesItsDependenciesAndData (0.04s)
+=== RUN   TestGeneratedPackageAcceptsEitherSecurityProvider
+Wrote 28 files to /tmp/TestGeneratedPackageAcceptsEitherSecurityProvider4218441937/001/inventory (github.com/gorazana/inventory).
+Next: git init, then use the core testbench:
+  gorazana testbench init --version v0.8.0
+  gorazana testbench add /tmp/TestGeneratedPackageAcceptsEitherSecurityProvider4218441937/001/inventory
+  gorazana testbench test /tmp/TestGeneratedPackageAcceptsEitherSecurityProvider4218441937/001/inventory
+=== RUN   TestGeneratedPackageAcceptsEitherSecurityProvider/Defender_with_tenant_stand-ins
+=== RUN   TestGeneratedPackageAcceptsEitherSecurityProvider/Fakeauth_with_tenant_stand-ins
+=== RUN   TestGeneratedPackageAcceptsEitherSecurityProvider/Fakeauth_with_published_Tenancy
+=== RUN   TestGeneratedPackageAcceptsEitherSecurityProvider/published_Defender_and_Tenancy_cycle
+--- PASS: TestGeneratedPackageAcceptsEitherSecurityProvider (0.06s)
+    --- PASS: TestGeneratedPackageAcceptsEitherSecurityProvider/Defender_with_tenant_stand-ins (0.00s)
+    --- PASS: TestGeneratedPackageAcceptsEitherSecurityProvider/Fakeauth_with_tenant_stand-ins (0.00s)
+    --- PASS: TestGeneratedPackageAcceptsEitherSecurityProvider/Fakeauth_with_published_Tenancy (0.00s)
+    --- PASS: TestGeneratedPackageAcceptsEitherSecurityProvider/published_Defender_and_Tenancy_cycle (0.00s)
+PASS
+ok  	github.com/gorazana/core/cmd/gorazana	1.315s

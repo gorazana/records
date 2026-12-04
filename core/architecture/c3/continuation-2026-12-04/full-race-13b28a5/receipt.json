@@ -1,0 +1,212 @@
+{
+  "source_before": {
+    "sha": "13b28a5b61a332652736faaf63c460015fff2f03",
+    "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+    "status": ""
+  },
+  "command_argv": [
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=30s",
+    "45m",
+    "go",
+    "test",
+    "-json",
+    "-race",
+    "-count=1",
+    "-timeout=20m",
+    "./..."
+  ],
+  "cwd": "/workspace/scratch/1df10443455f/core",
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/21f5df764368/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "TMPDIR": "/tmp/gorazana-c3-core-final-13b28a5",
+    "GOTMPDIR": "/tmp/gorazana-c3-core-final-13b28a5",
+    "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc"
+  },
+  "started_utc": "2026-12-04T11:33:08.756408+00:00",
+  "status": "FAIL",
+  "scope": "Complete unchanged Core package selection with race, no overlay/exclusions/buildvcs override. Known unresolved A-rule findings remain enforced.",
+  "finished_utc": "2026-12-04T11:42:30.949576+00:00",
+  "exit_code": 1,
+  "source_after": {
+    "sha": "13b28a5b61a332652736faaf63c460015fff2f03",
+    "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+    "status": ""
+  },
+  "counts": {
+    "pass": {
+      "top_tests": 1935,
+      "subtests": 4416,
+      "packages": 80
+    },
+    "fail": {
+      "subtests": 1,
+      "top_tests": 1,
+      "packages": 2
+    },
+    "skip": {
+      "packages": 20,
+      "top_tests": 9
+    }
+  },
+  "failed_events": [
+    {
+      "package": "github.com/gorazana/core/console/moduletools/moduleops",
+      "test": "TestRemoveAndMoveRefuseALockChangedWhilePlanning/prune"
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/moduleops",
+      "test": "TestRemoveAndMoveRefuseALockChangedWhilePlanning"
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/moduleops",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/testing/archtest",
+      "test": ""
+    }
+  ],
+  "skipped_events": [
+    {
+      "package": "github.com/gorazana/core",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/cmd/gorazana",
+      "test": "TestNativeManagerRealBuild"
+    },
+    {
+      "package": "github.com/gorazana/core/cmd/gorazana",
+      "test": "TestNativeManagerRealBuildFailureCleansAdapter"
+    },
+    {
+      "package": "github.com/gorazana/core/cmd/gorazana",
+      "test": "TestNativeManagerRealDevCleansAdapterOnCancel"
+    },
+    {
+      "package": "github.com/gorazana/core/cmd/gorazana",
+      "test": "TestNativePackagingRealTaskCancellation"
+    },
+    {
+      "package": "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/catalogue",
+      "test": "TestSingleStorePostgresAcceptance"
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/scaffold",
+      "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature"
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/setup",
+      "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode"
+    },
+    {
+      "package": "github.com/gorazana/core/console/moduletools/setup",
+      "test": "TestWizardEndToEnd"
+    },
+    {
+      "package": "github.com/gorazana/core/contracts/tenancy",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/contracts/tenancy/contracttest",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/database",
+      "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation"
+    },
+    {
+      "package": "github.com/gorazana/core/database/migrations",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/i18n",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/internal/filemerge",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/resources/brand/styles",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/resources/lang",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/settings",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/ui/examples/cmd/generate",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/ui/examples/cmd/roundtrip",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/ui/examples/editor",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/ui/examples/generated",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/ui/examples/kit",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/ui/examples/phone",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/workspace/database/entities",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/workspace/database/mappers",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/workspace/database/migrations",
+      "test": ""
+    },
+    {
+      "package": "github.com/gorazana/core/workspace/workspacetest",
+      "test": ""
+    }
+  ],
+  "source_unchanged": true,
+  "logs": [
+    {
+      "file": "race.jsonl",
+      "bytes": 5977388,
+      "sha256": "1481b19d8c4a3c4d77b42391e3907f81883b2839f59b8580659c756a42c46ae4"
+    },
+    {
+      "file": "race.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

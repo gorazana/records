@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:18:45 UTC",
+  "repository": "gorazana/core",
+  "number": 140,
+  "url": "https://github.com/gorazana/core/pull/140",
+  "title": "docs: explain R29 historical table baseline selection",
+  "body": "## Why\nSchema-1 conversion must preserve exact historical table names while writing canonical P-3 records to the baseline directory selected by the caller. The migration guide did not yet explain that selection and retry boundary.\n\n## Changes\nDocument default/custom baseline resolution, choosing --baseline-dir before conversion, exact historical records, transactional preservation and recovery, and stale-record cleanup. Explain that schema-2 retries do not recreate historical exemptions.\n\n## Validation\nDocumentation checked against the implemented R29 writer, CLI options and P-3 matching rules. Independent review passed. No runtime, checker or release input changed.\n\nAuthored d8d4c003a10954dab8ba83597ab76e3000bb9453; composed source 0bb4a44609a777b35d90d69504451c30599042ed.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "6cac89613a4f1c4b93d089273ac7faf8b366f810",
+  "head": "c3/r29-baseline-guide",
+  "head_sha": "01479c77204c8b665e10f81ee3c93baf10c3bb82",
+  "merge_commit_sha": "01479c77204c8b665e10f81ee3c93baf10c3bb82",
+  "created_at": "2026-12-04T10:17:15Z",
+  "updated_at": "2026-12-04T10:17:19Z"
+}

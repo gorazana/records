@@ -1,0 +1,12 @@
+test_explicit_inputs_use_capabilities_and_package_keys (test_verify_independent_packages.IndependentPackageGateTests.test_explicit_inputs_use_capabilities_and_package_keys) ... ok
+test_old_schema_wrong_identity_and_runtime_metadata_fail (test_verify_independent_packages.IndependentPackageGateTests.test_old_schema_wrong_identity_and_runtime_metadata_fail) ... ok
+test_pass_receipt_cannot_be_satisfied_by_skip_or_another_test (test_verify_independent_packages.IndependentPackageGateTests.test_pass_receipt_cannot_be_satisfied_by_skip_or_another_test) ... ok
+test_plain_and_tenant_schema2_storage_and_neutral_requirements (test_verify_independent_packages.IndependentPackageGateTests.test_plain_and_tenant_schema2_storage_and_neutral_requirements) ... ok
+test_probe_uses_real_template_and_refuses_deleted_json_configuration (test_verify_independent_packages.IndependentPackageGateTests.test_probe_uses_real_template_and_refuses_deleted_json_configuration) ... ok
+test_provider_specific_missing_repeated_or_optional_capabilities_fail (test_verify_independent_packages.IndependentPackageGateTests.test_provider_specific_missing_repeated_or_optional_capabilities_fail) ... ok
+test_real_provider_failure_is_not_replaced_by_standin_success (test_verify_independent_packages.IndependentPackageGateTests.test_real_provider_failure_is_not_replaced_by_standin_success) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK

@@ -1,0 +1,49 @@
+{
+  "kind": "owning agent attestation of preserved raw logs",
+  "author": "tooling_drift_audit",
+  "source_commit": "53403ccd7936d3db4d007f36065025c3a3fc1a8b",
+  "followup_commit": "dcb9f73f617907a1b85a9a4ff4d92118844421e3",
+  "associations": {
+    "r29-p3-final-focused-tests.log": {
+      "top_level_pass": 82,
+      "subtest_pass": 315,
+      "scope": "archtest, manifest planner and scaffold focused selection"
+    },
+    "r29-p3-cli-final-tests.log": {
+      "top_level_pass": 11,
+      "subtest_pass": 10,
+      "scope": "file-selected CLI source set, including new-package; not the whole CLI package"
+    },
+    "r29-p3-manifest-acceptance.log": {
+      "top_level_pass": 16,
+      "subtest_pass": 57
+    },
+    "r29-p3-vet.log": {
+      "reported_exit_code": 0,
+      "scope": "archtest, upgradepkg and scaffold; silent output"
+    },
+    "r29-p3-source-method-green.log": {
+      "top_level_pass": 4,
+      "subtest_pass": 33,
+      "source": "dcb9f73f617907a1b85a9a4ff4d92118844421e3"
+    },
+    "r29-p3-source-method-red.log": {
+      "status": "expected genuine failing regression control"
+    },
+    "r29-p3-cli-regressions.log": {
+      "status": "FAIL: command-line-arguments build failed; incomplete selected source set omitted executableName; not a successful gate"
+    },
+    "r29-p3-cli-files-tests.log": {
+      "top_level_pass": 7,
+      "package_elapsed_seconds": 0.119,
+      "scope": "Earlier selected CLI source set; exact source-file list and flags not retained"
+    },
+    "r29-p3-planner-tests.log": {
+      "package": "github.com/gorazana/core/internal/upgradepkg",
+      "package_elapsed_seconds": 0.035,
+      "status": "PASS observed in raw log; exact historical invocation not retained"
+    }
+  },
+  "environment": "Go1.26.11, shared workspace GOCACHE, GOMAXPROCS=2, -p=2.",
+  "limitation": "No adjacent historical command/SHA sidecars survived. The exact -run regex and CLI file list cannot be recovered, and race flags cannot be attested for these older logs. Do not label these logs as a complete or race gate. Earlier planner/source-set attempts are retained with their raw observed outcomes."
+}

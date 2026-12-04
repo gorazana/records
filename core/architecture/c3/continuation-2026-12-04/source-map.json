@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-04",
+  "repository": "gorazana/core",
+  "recovered": {
+    "pr": 109,
+    "sha": "7f4657b2502af2738e9d89d6eb8cc1d97db68c37"
+  },
+  "first_concerns": [
+    {
+      "pr": 126,
+      "sha": "b98c539965f29b9b908c3bb2297d692068420b97",
+      "authored": "a3034c8d7514c605e7007c7a220453938fed5cbe",
+      "tree": "36d853e591159454353e1e3d43dbc5f6e9800c9d",
+      "concern": "R28 Core auth provider/default claims"
+    },
+    {
+      "pr": 127,
+      "sha": "c6aec34e46243d3b4e0e7e11e9d4c09f76075a1e",
+      "authored": "0d77011804b6e96eb60a6e007326023f14651116",
+      "tree": "c623f0ab7a7b541c94bd8f2c5b3b6911458e40d7",
+      "concern": "Release version reader"
+    },
+    {
+      "pr": 128,
+      "sha": "60c4b75668f1baf9e87495192fd73cc160a23dd7",
+      "authored": "16d179f29859fb524522f483514ca2040acdf441",
+      "tree": "01af42b4672e51036871dfa0fc0b6e95b29874ea",
+      "concern": "Simulated-major generator fixture"
+    },
+    {
+      "pr": 129,
+      "sha": "93475c855ea3f14517f2d3d990ab2579c458d012",
+      "authored": "3cb4bda39b5eef1c89c7d4a8e63d74e2cc0e6db0",
+      "tree": "4714c97ba306ce56d576445d74a97db2c6b54e4e",
+      "concern": "Source-checked upgrade guide"
+    },
+    {
+      "pr": 130,
+      "sha": "c7cfa813bda40579b7c40becde48f3d4289fde6d",
+      "authored": "c6e60b7dbc7e90e62ddd28eaf9b53865b26ace52",
+      "tree": "1bcf609308f7793981d96f524b3939a8f9a48565",
+      "concern": "Generated browser test consumers"
+    }
+  ],
+  "first_composition": {
+    "sha": "e74bb92569402674a6dbbc486cab013f102ef9d3",
+    "authored": "88830f5cdd678b8cfdd5dc303ee9518f356044e9",
+    "tree": "041983079fa459a02b54ce1a59f30338c072574e"
+  },
+  "d2_merge": {
+    "pr": 132,
+    "head": "adf20ae9315105b740b059ddee7dea56481ef398",
+    "merge_sha": "916e35fb1548cd051475a1ff9541d8063a3262f1",
+    "checks": [
+      {
+        "name": "tag_minor_release",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144954565277"
+      },
+      {
+        "name": "cli_acceptance",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948084808"
+      },
+      {
+        "name": "windows",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948084692"
+      },
+      {
+        "name": "govulncheck",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948083144"
+      },
+      {
+        "name": "Linux packages (fakeauth-tenancy)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948083005"
+      },
+      {
+        "name": "staticcheck",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948082954"
+      },
+      {
+        "name": "ui_contract",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948082886"
+      },
+      {
+        "name": "Linux packages (generated)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948082825"
+      },
+      {
+        "name": "Linux packages (lifecycle)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948082796"
+      },
+      {
+        "name": "Linux packages (profiles)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948082792"
+      },
+      {
+        "name": "architecture",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948082732"
+      },
+      {
+        "name": "Linux packages (defender-signin)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948082603"
+      },
+      {
+        "name": "go",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305720932/job/144948082358"
+      },
+      {
+        "name": "Windows Native task cancellation",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/gorazana/core/actions/runs/47305673409/job/144947931695"
+      },
+      {
+        "name": "native",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305673409/job/144947930277"
+      },
+      {
+        "name": "cli (ubuntu-24.04, npm)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305673409/job/144947930142"
+      },
+      {
+        "name": "cli (ubuntu-24.04, pnpm)",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/gorazana/core/actions/runs/47305673409/job/144947929769"
+      }
+    ]
+  },
+  "ruled_concerns": {
+    "storage": {
+      "sha": "3dbcd5649dd40c77b38e58e373c136b8d1dc4ccb",
+      "tree": "71b23ee71f97d3a691d23963a19ba0ace629da0b",
+      "authored": "04d53a50f2fec22eb0e811a048f8b4e1e3af28f5",
+      "branch": "c3/r29-storage-ownership",
+      "pr": 133,
+      "url": "https://github.com/gorazana/core/pull/133"
+    },
+    "destination": {
+      "sha": "d84fd0332622ed185210f35fdb2c4e76823d6124",
+      "tree": "7a3fd7e31697189bfdf0fd5dafec18253d48ea91",
+      "authored": "acd53d7177910821b037315d8a0718656d8fdbc0",
+      "branch": "c3/r13-target-destination",
+      "pr": 134,
+      "url": "https://github.com/gorazana/core/pull/134"
+    },
+    "taggate": {
+      "sha": "ca1580054d8323ca95f17e04ae982a107c44c87c",
+      "tree": "2e7e9c3f90e34e616830b7c33c40f7a3a89b4b93",
+      "authored": "a31be7537eabc6687962b094ece4d65ef4405b2d",
+      "branch": "c3/r26-release-tag-verification",
+      "pr": 135,
+      "url": "https://github.com/gorazana/core/pull/135"
+    },
+    "standins": {
+      "sha": "5c0987e57db4d18b72ad1d2fb84f52d8451ae2f4",
+      "tree": "3a4ded0594d2b6e438b0d027c92bfb6c1c61d5ea",
+      "authored": "3ebbe6e979d66ef8a43df6099000d2a57905b854",
+      "branch": "c3/r29-standins",
+      "pr": 136,
+      "url": "https://github.com/gorazana/core/pull/136"
+    }
+  },
+  "ruled_composition": {
+    "sha": "25e96ee88414c0046e84c4c887674694929022cb",
+    "tree": "178186579bc4620696aa5b4fe7ae9a8b447eeea3",
+    "authored": "521c7da73d150d2f8eef7856a17cd091ed756708"
+  },
+  "completion_concerns": [
+    {
+      "pr": 137,
+      "sha": "ba71abe6548cfc60f040601a1af02493ef654a21",
+      "tree": "2a82e09c1f6baf5e7c6ddfe51bbd80616de709c1",
+      "authored_commits": [
+        "100eaa8f7ca57f4e651cb8f7449baaa56f5cd8b5",
+        "829eb3a6b1977e03a9cbfb7e6d58fb6fc9293ed4"
+      ],
+      "concern": "Published standins migration, 508 Core changes, exact API/protocol snapshots"
+    },
+    {
+      "pr": 138,
+      "sha": "b60d391f3c01465e7f29f85c922740f0b304c1bc",
+      "tree": "c1fbf1ad064cf53237f6934a5d177a29c63f2ad5",
+      "authored_commits": [
+        "53403ccd7936d3db4d007f36065025c3a3fc1a8b",
+        "dcb9f73f617907a1b85a9a4ff4d92118844421e3"
+      ],
+      "composed_commits": [
+        "a2fef3a8987a98673b074786506d61228501c517",
+        "d0843f0d7957f6bbcbbb909a222fcb53090c6500"
+      ],
+      "concern": "Historical P3 baselines, schema1 upgrade and source-receiver preservation"
+    }
+  ],
+  "followup_concerns": [
+    {
+      "pr": 139,
+      "authored": "f5af94cdbb87784359d5f98efe3b3bcc5954e133",
+      "composed": "0ab425992461012104763a6c6c8c3d587d330baa",
+      "sha": "6cac89613a4f1c4b93d089273ac7faf8b366f810",
+      "tree": "de1caaf5b1272acaf65d42a637a7fe83c8c15fc5",
+      "concern": "CLI help and unchanged provider-neutral fixture controls"
+    },
+    {
+      "pr": 140,
+      "authored": "d8d4c003a10954dab8ba83597ab76e3000bb9453",
+      "composed": "0bb4a44609a777b35d90d69504451c30599042ed",
+      "sha": "01479c77204c8b665e10f81ee3c93baf10c3bb82",
+      "tree": "e65b85b6f6f7d6a86eea0b86fb04edb04d18ba75",
+      "concern": "Historical baseline directory guide"
+    },
+    {
+      "pr": 141,
+      "authored": "d4ec75af001799514c1a01ba8ed12e26752f1258",
+      "composed": "2a8420e62ff3ee889c5449061083cf69182985ed",
+      "sha": "d6400a3ac0bd4fa401e85993867609fab90845ab",
+      "tree": "6d4f89d993e5ae84689f81c6c688f45ed25139bb",
+      "concern": "Four published Defender caller migration records"
+    },
+    {
+      "pr": 142,
+      "authored": "40308c1836fbe2494c657cd9095d281c9867dcea",
+      "composed": "b16b402ff5b8c4ef44b82c7031fb615c89d9aa12",
+      "sha": "d52bd3555f4a991c22c57f6179956f91b6808a18",
+      "tree": "f97cf61321ea823c775e475227bea2be455484dc",
+      "concern": "Ruled job handler and runner migration guidance"
+    }
+  ],
+  "followup_composition": {
+    "sha": "d52bd3555f4a991c22c57f6179956f91b6808a18",
+    "authored": "b16b402ff5b8c4ef44b82c7031fb615c89d9aa12",
+    "tree": "f97cf61321ea823c775e475227bea2be455484dc"
+  },
+  "offline_fixture_followup": {
+    "authored": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+    "tree": "992e3345ddc5d2b977d7c78cee9512d4642b9cbe",
+    "publication": "Merged into C3 integration branch, not main",
+    "focused_result": "1 top-level +6 subtests race PASS; no original assertion changed",
+    "pr": 143,
+    "sha": "4e29068d0f6fbcf9141a008c03345e0a5f72910f",
+    "url": "https://github.com/gorazana/core/pull/143"
+  },
+  "mapping_note": "Authored/source SHAs and published PR heads are distinct where commits were transported onto common integration ancestry. Tree equality is asserted only for named composition pairs and explicit verified source/publication trees. Concern source-tree IDs can differ from publication-tree IDs because their bases differ.",
+  "latest_composition": {
+    "sha": "e510e0d7538d426b631c569490ce3f28c93c0ce6",
+    "authored": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae"
+  },
+  "d2_authorities": [
+    {
+      "pr": 125,
+      "head": "5e36fb09a19efb893442ad1e27c78ba3c67e8816",
+      "merge_sha": "cf5d2573f941e20f6cb733ecaf27defb7b662451",
+      "branch": "main",
+      "authority": "Captured PR metadata"
+    },
+    {
+      "pr": 131,
+      "head": "7ee1635f4d7a5e53067d27e2a8ebbdf6bd9ee301",
+      "merge_sha": "1a6c33810624918292b98a95308f4d58de655063",
+      "branch": "main",
+      "authority": "Captured PR metadata"
+    },
+    {
+      "pr": 148,
+      "head": "b12919997473e571f6195391be25ea572ce23459",
+      "merge_sha": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+      "branch": "main",
+      "authority": "Direct captured PR metadata; merged R30 docs-only ruling"
+    }
+  ],
+  "acceptance_tooling_followups": [
+    {
+      "pr": 144,
+      "concern": "Schema2 real-package lifecycle gate",
+      "authored": "f64da615bbfeeaccd8a106676a71bd536ecba103",
+      "composed": "104ea10016f1579efc274f8a1683e0183211bbc0",
+      "sha": "197e0425683f1f3496a591d321ee41724e7d10df",
+      "tree": "16c387de23607703b3c532eaf14f6189857134d3"
+    },
+    {
+      "pr": 145,
+      "concern": "Windows scaffold final CLI option",
+      "authored": "189f5b06d4cd42ea5f1aa58f4ae3355f06e3ed98",
+      "composed": "853173732329de0696f9cdc6049812206f3af09f",
+      "sha": "96e07f0c2b7c0adeede5aadf76dce34cfb8c2a77",
+      "tree": "fb58318ebe171ef70de1003a376b04783b9a8e5b"
+    },
+    {
+      "pr": 146,
+      "concern": "Independent package gate explicit inputs and generated application probe",
+      "authored": "fc3f7adfbc89a0ae114c70f3ebaf60c47d808fcf",
+      "composed": "b57a889b6a1fb68d23495d7c0a780e449850379b",
+      "sha": "7e9d5d0421503f4164f44bd6e43addc51239a578",
+      "tree": "a72e53692a221153b682150847053784c8c8c209"
+    },
+    {
+      "pr": 147,
+      "concern": "Source selection test follows R29 cross-owner table ownership",
+      "authored": "6ba76fa92bab25eed682dab18c2b80eb2f269a46",
+      "composed": "a85314201f51e2a9a232d36b12c02378032a470d",
+      "sha": "a12d60127bd6b1770da68606e21c8a48a0793074",
+      "tree": "5c3297544426f50f5fc07faf898159959239d6be"
+    }
+  ],
+  "r30_docs_merge": {
+    "key": "r30-docs",
+    "sha": "e2b96934ddeca907539837c4757bc754843b8975",
+    "tree": "63e2adc872d9bd601b058e32a0e131ddf76ff372",
+    "local_sha": "9d67db38449d5cf0b5a3734ef0bc611a334e3e3a"
+  },
+  "architecture_followups": [
+    {
+      "pr": 149,
+      "concern": "Preserve captured fixture bytes under neutral paths",
+      "authored": "f9cdc83bf0cac1762082e888da3beb9038fe228d",
+      "composed": "f9cdc83bf0cac1762082e888da3beb9038fe228d",
+      "sha": "e1ce82e8bf3cd04a38a9aafa6d6a1e89119b4ebb",
+      "tree": "ae9f2d59b36b847a1e07619bfbe5f66eeb958ec3",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 150,
+      "concern": "Move the unchanged historical-table baseline helper below the file limit",
+      "authored": "a7aa66b36c798265b64fe4493cf9f7b0f510b22f",
+      "composed": "a7aa66b36c798265b64fe4493cf9f7b0f510b22f",
+      "sha": "1238fbc66c0618f2f904f55acac624450cf175f1",
+      "tree": "54fc5870854bde520b91c48652aaf735555dda16",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 151,
+      "concern": "R30 required-only capability order and exact cycle membership",
+      "authored": "3e1be774103c43d7ae3dfb4f83068deb724acd32",
+      "composed": "f19d852558ea1b15dedea4bba75344d133d76553",
+      "sha": "9b3bc8b6e3c3ba4ed8aa1c17c65716cd9233d941",
+      "tree": "2ececd4fbf73ba2a899385d534312706228bc713",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 152,
+      "concern": "Pure no-kit UI hook in published application bootstrap",
+      "authored": "1fe2a9b51078a057bbd5462d266dcb5771119f9c",
+      "composed": "15772983468b7dfcb4ec3bf2091083848b401536",
+      "sha": "9db236afd3cad20893859d46d460e50a3f2eaa95",
+      "tree": "2a0355288450433af32589ae1487078e69abca57",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 153,
+      "concern": "Receiver-aware provider/bootstrap panic reachability",
+      "authored": "1d94d605aeb01f38b05e3f3474b3277833c32ddd",
+      "composed": "f1329680307c1c0dc92b899c506b9bd828c54c1c",
+      "sha": "b069ff34728f9039c4c67fa13f6e48798eed7aeb",
+      "tree": "1e828a2aa29a07cb83eafab64e200a8e950647fd",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 154,
+      "concern": "Three installation Go fields with unchanged wire and exact upgrade evidence",
+      "authored": "f9a0457945f76ce9344099d75299da489a3efb0e",
+      "composed": "14ee748e2a33730d7b28a994920ddf68b9fb63ea",
+      "sha": "60411743a89eb9ac6d9f012582acb24298f87948",
+      "tree": "a193666a307af9284ca9102ddb1001e610a64526",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 155,
+      "concern": "Neutral new purge message and proven historical literal relocation",
+      "authored": "c3a750fb232bf59d058f02b541b979c77af803cc",
+      "composed": "5db67977207e97067eae1ec1148765d33a12ecea",
+      "sha": "e4a02dab64d6c96072f299ebc10d136cd8019af0",
+      "tree": "4c2004b800bf54f9e4647a068572653df0b2a957",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 156,
+      "concern": "Exact ruled port-testing contexts and package documentation",
+      "authored": "a3e1b9ebb4bac97fa42c0c8c42a905809f3cbc07",
+      "composed": "b37febf61ea91f48d9af8aa1b5bec466be5c2140",
+      "sha": "5a17b30ffcc085b169041b2336c42dd66b8814ab",
+      "tree": "73bfeca7452e88da2a9d8d1c038b9a7e94f622fd",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 157,
+      "concern": "Direct reads from the same foundation application",
+      "authored": "c8e8b4c93d32364a5ae69ea3757c343e2efb21d3",
+      "composed": "09d2148a48e0403e22400c093f59bed7d704b5bd",
+      "sha": "0255f7f000813bc1f01a83649b62eef67452239a",
+      "tree": "d570bfc69595754d51170da110fad63f35c85b1c",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 158,
+      "concern": "Typed errors at module, scaffold, route and target boundaries",
+      "authored": "c32a199076d20c10d64617504495abfcc9711a3b",
+      "composed": "1f9767257fea717c04e5568160be56ade446af1c",
+      "sha": "fb16792acc4f97892f44e837aecfb15f542b6a38",
+      "tree": "52e01d071ab5bcf85c7ef8af40ff4158e2379d15",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 159,
+      "concern": "Generated exact error inventory after typed boundary changes",
+      "authored": "31bda133c146c6e93d875ff5987d106e1e128bb2",
+      "composed": "31bda133c146c6e93d875ff5987d106e1e128bb2",
+      "sha": "202aee9204d85737df0bff09e8a2db4989d4dac2",
+      "tree": "b51769164c9225f801ab1d6c3f5befb49ce37b92",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 160,
+      "concern": "Retain original source and journal after incomplete rollback",
+      "authored": "85ac3855e6a37edebce3ff7a4bc24b9ed14aa8d1",
+      "composed": "13b28a5b61a332652736faaf63c460015fff2f03",
+      "sha": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+      "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+      "composed_publication_tree_match": true
+    },
+    {
+      "pr": 161,
+      "concern": "Preserve exact Prune planning-conflict diagnostic",
+      "authored": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+      "composed": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+      "sha": "e510e0d7538d426b631c569490ce3f28c93c0ce6",
+      "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+      "composed_publication_tree_match": true
+    }
+  ],
+  "pending_architecture_question": {
+    "id": 7409487820,
+    "url": "https://github.com/gorazana/core/pull/54#issuecomment-7409487820",
+    "findings": 53,
+    "rules": {
+      "A-1": 21,
+      "A-3": 2,
+      "A-5": 26,
+      "A-6": 4
+    },
+    "state": "Pending binding owner ruling or approved source boundary; all findings remain enforced"
+  }
+}

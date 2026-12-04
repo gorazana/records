@@ -1,0 +1,11 @@
+Source: 8b8fccc56a9ad93fb0ff8a50d3ce96cd63934bc8
+Working directory: /workspace/scratch/f71682a25aad/core-observation22
+Tools: source /workspace/scratch/f71682a25aad/c3-work/c3-env.sh
+Go 1.26.11, Goravel v1.18.0, Node v22.23.5, staticcheck 2026.2.2.
+Original shell sequence in command session 49648, with set -e:
+  go test -race -count=1 -json ./module ./http/pipeline ./ui ./workspace/http/controllers ./workspace/providers ./internal/appui > /tmp/c3obs-b4-final.json
+  go vet ./module ./http/pipeline ./ui ./workspace/http/controllers ./workspace/providers ./internal/appui
+  staticcheck ./module ./http/pipeline ./ui ./workspace/http/controllers ./workspace/providers ./internal/appui
+Observed terminal completion: exit code 0, no terminal output.
+The race JSON is included byte-for-byte under gzip. The original vet and staticcheck receipts are shell exit status only. There were no separate raw vet/staticcheck log files.
+Supplementary during packaging: a later shared-cache vet exited 1 on a missing build-cache analysis fact during concurrent cache eviction. A private-cache repeat was interrupted by request (exit 130). Neither was part of the successful original sequence. No further checks were run.

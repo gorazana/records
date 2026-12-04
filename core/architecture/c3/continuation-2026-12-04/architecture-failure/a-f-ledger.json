@@ -1,0 +1,1180 @@
+{
+  "source": "a85314201f51e2a9a232d36b12c02378032a470d",
+  "findings": [
+    {
+      "rule": "A-1",
+      "path": "console/module_purge_target.go",
+      "line": 11,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+      "origin_commit": "ad383c45a6e0f960c70a6c16be0d61cdc505f980",
+      "origin_subject": "Continue C3 ADR22 tooling from the recovered integration checkpoint",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "console/module_purge_target.go",
+      "line": 12,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/console/moduletools/purge",
+      "origin_commit": "ad383c45a6e0f960c70a6c16be0d61cdc505f980",
+      "origin_subject": "Continue C3 ADR22 tooling from the recovered integration checkpoint",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "console/module_purge_target.go",
+      "line": 15,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/facades",
+      "origin_commit": "ad383c45a6e0f960c70a6c16be0d61cdc505f980",
+      "origin_subject": "Continue C3 ADR22 tooling from the recovered integration checkpoint",
+      "group": "foundation-read",
+      "disposition": "prepared_narrow_fix_unvalidated",
+      "authority": [
+        "docs/architecture/architecture-tests.md:A-1",
+        "facades/app.go:8-9",
+        "facades/config.go:7-8",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "console/moduletools/moduleops/observation.go",
+      "line": 9,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+      "origin_commit": "ad383c45a6e0f960c70a6c16be0d61cdc505f980",
+      "origin_subject": "Continue C3 ADR22 tooling from the recovered integration checkpoint",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "console/moduletools/moduleops/toolchain.go",
+      "line": 11,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+      "origin_commit": "ad383c45a6e0f960c70a6c16be0d61cdc505f980",
+      "origin_subject": "Continue C3 ADR22 tooling from the recovered integration checkpoint",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "contracts/access.go",
+      "line": 24,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/contracts/security",
+      "origin_commit": "286253391be92b26906129133639a930da09ee2c",
+      "origin_subject": "refactor(contracts): replace registration items with final points",
+      "group": "retained-security-ports",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/architecture-tests.md:A-1,A-3",
+        "docs/architecture/adr/22-step5-rulings.md:R24",
+        "docs/architecture/migration-plan.md:step 14"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "contracts/api.go",
+      "line": 11,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/contracts/security",
+      "origin_commit": "286253391be92b26906129133639a930da09ee2c",
+      "origin_subject": "refactor(contracts): replace registration items with final points",
+      "group": "retained-security-ports",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/architecture-tests.md:A-1,A-3",
+        "docs/architecture/adr/22-step5-rulings.md:R24",
+        "docs/architecture/migration-plan.md:step 14"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "contracts/tenancy/contracttest/store_purges.go",
+      "line": 14,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/contracts/tenancy",
+      "origin_commit": "6781c7401785d7da6e0c3c25b03e9e8629e10c93",
+      "origin_subject": "feat(tenancy)!: replace scoped-store purge contracts and preserve failure invariants",
+      "group": "testing-context",
+      "disposition": "prepared_narrow_fix_unvalidated",
+      "authority": [
+        "docs/architecture/architecture-tests.md:28,52",
+        "docs/architecture/proposed-structure.md:356",
+        "docs/architecture/adr/22-step5-rulings.md:R27.3"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "contracts/tenancy/fake/store_purges.go",
+      "line": 7,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/contracts/tenancy",
+      "origin_commit": "6781c7401785d7da6e0c3c25b03e9e8629e10c93",
+      "origin_subject": "feat(tenancy)!: replace scoped-store purge contracts and preserve failure invariants",
+      "group": "testing-context",
+      "disposition": "prepared_narrow_fix_unvalidated",
+      "authority": [
+        "docs/architecture/architecture-tests.md:28,52",
+        "docs/architecture/proposed-structure.md:356",
+        "docs/architecture/adr/22-step5-rulings.md:R27.3"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "http/featuretest/browser.go",
+      "line": 22,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/console",
+      "origin_commit": "6eabf6df18cd9a76bd449ee5ffbf3c0c4feeea02",
+      "origin_subject": "refactor: prepare application-owned integration fixtures",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "http/inertia.go",
+      "line": 18,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/facades",
+      "origin_commit": "4fcced57525b2078eda5b942c0289006ff36584f",
+      "origin_subject": "Cut over HTTP and permission consumers to application registries",
+      "group": "foundation-read",
+      "disposition": "prepared_narrow_fix_unvalidated",
+      "authority": [
+        "docs/architecture/architecture-tests.md:A-1",
+        "facades/app.go:8-9",
+        "facades/config.go:7-8",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "http/pipeline/validation.go",
+      "line": 9,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/http",
+      "origin_commit": "4fcced57525b2078eda5b942c0289006ff36584f",
+      "origin_subject": "Cut over HTTP and permission consumers to application registries",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "module/capabilities.go",
+      "line": 10,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/module/manifest",
+      "origin_commit": "74c5a04fceca367e5a1a5790edcf39b1d7f93ff4",
+      "origin_subject": "WIP: replace module registry with application-local final API",
+      "group": "module-manifest",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/22-step5-rulings.md:R13",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 4,Decision 6",
+        "docs/architecture/target-architecture.md:24,33"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "module/core_version.go",
+      "line": 9,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/module/manifest",
+      "origin_commit": "42c763fa68ef425f214c47c895835f53fc976f0e",
+      "origin_subject": "feat(module): share static manifest validation",
+      "group": "module-manifest",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/22-step5-rulings.md:R13",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 4,Decision 6",
+        "docs/architecture/target-architecture.md:24,33"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "module/module.go",
+      "line": 10,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/module/manifest",
+      "origin_commit": "74c5a04fceca367e5a1a5790edcf39b1d7f93ff4",
+      "origin_subject": "WIP: replace module registry with application-local final API",
+      "group": "module-manifest",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/22-step5-rulings.md:R13",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 4,Decision 6",
+        "docs/architecture/target-architecture.md:24,33"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "module/registry.go",
+      "line": 13,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/module/manifest",
+      "origin_commit": "74c5a04fceca367e5a1a5790edcf39b1d7f93ff4",
+      "origin_subject": "WIP: replace module registry with application-local final API",
+      "group": "module-manifest",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/22-step5-rulings.md:R13",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 4,Decision 6",
+        "docs/architecture/target-architecture.md:24,33"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "module/version.go",
+      "line": 9,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/module/manifest",
+      "origin_commit": "4964bd30cfdea2d63d3abbdcfce3314a736704ca",
+      "origin_subject": "feat(module): unify version ranges under ADR-22",
+      "group": "module-manifest",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/22-step5-rulings.md:R13",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 4,Decision 6",
+        "docs/architecture/target-architecture.md:24,33"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "providers/module.go",
+      "line": 5,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/workspace/providers",
+      "origin_commit": "d6a2aa9cc46fbff53d30b6656c36666d5083bb18",
+      "origin_subject": "feat(providers): compose core module and workspace purge hook",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "uihttp/startup.go",
+      "line": 20,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/http/pipeline",
+      "origin_commit": "f707e3a1c2d8c59fc9f8a5a530fb0e86d3a7b38a",
+      "origin_subject": "Bind UI transport to the owning application",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/database/migrations/tenant/workspace.go",
+      "line": 6,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/database",
+      "origin_commit": "7143a125f0a34e9da505f75b4e43878f50b77c99",
+      "origin_subject": "refactor: contribute workspace migrations through the scoped point",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/http/controllers/help_article.go",
+      "line": 14,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/http",
+      "origin_commit": "1c35ef73ebdec21d872bef6dc6b945feaca3bc95",
+      "origin_subject": "feat(help): serve authorized articles with the established renderer",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/http/controllers/help_markdown.go",
+      "line": 11,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/http",
+      "origin_commit": "1c35ef73ebdec21d872bef6dc6b945feaca3bc95",
+      "origin_subject": "feat(help): serve authorized articles with the established renderer",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/http/controllers/help_reader.go",
+      "line": 12,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/http",
+      "origin_commit": "ea97351480d0eddc0c0f9dde40e71781cc3512da",
+      "origin_subject": "feat(help)!: list app-owned content through route authorization",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/http/controllers/help_reader.go",
+      "line": 13,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/http/pipeline",
+      "origin_commit": "ea97351480d0eddc0c0f9dde40e71781cc3512da",
+      "origin_subject": "feat(help)!: list app-owned content through route authorization",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/http/controllers/sign_in.go",
+      "line": 6,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/facades",
+      "origin_commit": "2f6d6f7f1fc55addf1b65817fac7be78d0874d18",
+      "origin_subject": "Resolve workspace sign-in responses through auth.login",
+      "group": "foundation-read",
+      "disposition": "prepared_narrow_fix_unvalidated",
+      "authority": [
+        "docs/architecture/architecture-tests.md:A-1",
+        "facades/app.go:8-9",
+        "facades/config.go:7-8",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-1",
+      "path": "workspace/http/controllers/sign_in.go",
+      "line": 7,
+      "symbol": "imports",
+      "detail": "layer direction forbids import github.com/gorazana/core/http",
+      "origin_commit": "2f6d6f7f1fc55addf1b65817fac7be78d0874d18",
+      "origin_subject": "Resolve workspace sign-in responses through auth.login",
+      "group": "same-layer-edges",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/target-architecture.md:33",
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 6",
+        "testing/archtest/layers.yaml:peers"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-3",
+      "path": "contracts/access.go",
+      "line": 24,
+      "symbol": "imports",
+      "detail": "port dependency is outside L0: github.com/gorazana/core/contracts/security",
+      "origin_commit": "286253391be92b26906129133639a930da09ee2c",
+      "origin_subject": "refactor(contracts): replace registration items with final points",
+      "group": "retained-security-ports",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/architecture-tests.md:A-1,A-3",
+        "docs/architecture/adr/22-step5-rulings.md:R24",
+        "docs/architecture/migration-plan.md:step 14"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-3",
+      "path": "contracts/api.go",
+      "line": 11,
+      "symbol": "imports",
+      "detail": "port dependency is outside L0: github.com/gorazana/core/contracts/security",
+      "origin_commit": "286253391be92b26906129133639a930da09ee2c",
+      "origin_subject": "refactor(contracts): replace registration items with final points",
+      "group": "retained-security-ports",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/architecture-tests.md:A-1,A-3",
+        "docs/architecture/adr/22-step5-rulings.md:R24",
+        "docs/architecture/migration-plan.md:step 14"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-3",
+      "path": "contracts/tenancy/contracttest/store_purges.go",
+      "line": 14,
+      "symbol": "imports",
+      "detail": "port dependency is outside L0: github.com/gorazana/core/contracts/tenancy",
+      "origin_commit": "6781c7401785d7da6e0c3c25b03e9e8629e10c93",
+      "origin_subject": "feat(tenancy)!: replace scoped-store purge contracts and preserve failure invariants",
+      "group": "testing-context",
+      "disposition": "prepared_narrow_fix_unvalidated",
+      "authority": [
+        "docs/architecture/architecture-tests.md:28,52",
+        "docs/architecture/proposed-structure.md:356",
+        "docs/architecture/adr/22-step5-rulings.md:R27.3"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-3",
+      "path": "contracts/tenancy/fake/store_purges.go",
+      "line": 7,
+      "symbol": "imports",
+      "detail": "port dependency is outside L0: github.com/gorazana/core/contracts/tenancy",
+      "origin_commit": "6781c7401785d7da6e0c3c25b03e9e8629e10c93",
+      "origin_subject": "feat(tenancy)!: replace scoped-store purge contracts and preserve failure invariants",
+      "group": "testing-context",
+      "disposition": "prepared_narrow_fix_unvalidated",
+      "authority": [
+        "docs/architecture/architecture-tests.md:28,52",
+        "docs/architecture/proposed-structure.md:356",
+        "docs/architecture/adr/22-step5-rulings.md:R27.3"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "authz/permission_registration_test.go",
+      "line": 14,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: authz -> testing",
+      "origin_commit": "4fcced57525b2078eda5b942c0289006ff36584f",
+      "origin_subject": "Cut over HTTP and permission consumers to application registries",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/module_purge.go",
+      "line": 17,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: console -> authz",
+      "origin_commit": "48e9d7141283964807f0ce26586fb1c9eb9bd882",
+      "origin_subject": "Gorazana core v0.1: core extracted from enterprise-starter, installer, package generator",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/demo_seed.go",
+      "line": 16,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: console -> contracts",
+      "origin_commit": "48e9d7141283964807f0ce26586fb1c9eb9bd882",
+      "origin_subject": "Gorazana core v0.1: core extracted from enterprise-starter, installer, package generator",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/demo_seed.go",
+      "line": 17,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: console -> database",
+      "origin_commit": "697219fd36acaf03351784baa4618789c8184f9c",
+      "origin_subject": "feat: use scoped demo seeders from the owning application",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/module_describe.go",
+      "line": 10,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: console -> facades",
+      "origin_commit": "48e9d7141283964807f0ce26586fb1c9eb9bd882",
+      "origin_subject": "Gorazana core v0.1: core extracted from enterprise-starter, installer, package generator",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/routes_generate_test.go",
+      "line": 19,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: console -> http",
+      "origin_commit": "3902699680c5a1993c9701094854f707448a135d",
+      "origin_subject": "refactor(console)!: bind commands and route publications to app inputs",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/demo_seed.go",
+      "line": 19,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: console -> module",
+      "origin_commit": "48e9d7141283964807f0ce26586fb1c9eb9bd882",
+      "origin_subject": "Gorazana core v0.1: core extracted from enterprise-starter, installer, package generator",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "console/demo_seed_fixture_test.go",
+      "line": 19,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: console -> testing",
+      "origin_commit": "697219fd36acaf03351784baa4618789c8184f9c",
+      "origin_subject": "feat: use scoped demo seeders from the owning application",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "database/owned.go",
+      "line": 8,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: database -> module",
+      "origin_commit": "d6a2aa9cc46fbff53d30b6656c36666d5083bb18",
+      "origin_subject": "feat(providers): compose core module and workspace purge hook",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "facades/modules.go",
+      "line": 3,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: facades -> module",
+      "origin_commit": "8540b6732b875845cfc1c2991572889f5f6f8b87",
+      "origin_subject": "feat(subjects): add registry service and isolated app fixture",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "facades/subjects.go",
+      "line": 5,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: facades -> subjects",
+      "origin_commit": "8540b6732b875845cfc1c2991572889f5f6f8b87",
+      "origin_subject": "feat(subjects): add registry service and isolated app fixture",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "http/featuretest/browser.go",
+      "line": 22,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: http -> console",
+      "origin_commit": "6eabf6df18cd9a76bd449ee5ffbf3c0c4feeea02",
+      "origin_subject": "refactor: prepare application-owned integration fixtures",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "http/client_registry_test.go",
+      "line": 15,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: http -> testing",
+      "origin_commit": "4fcced57525b2078eda5b942c0289006ff36584f",
+      "origin_subject": "Cut over HTTP and permission consumers to application registries",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "http/client_registry_test.go",
+      "line": 16,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: http -> ui",
+      "origin_commit": "4fcced57525b2078eda5b942c0289006ff36584f",
+      "origin_subject": "Cut over HTTP and permission consumers to application registries",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "installer/installer.go",
+      "line": 26,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: installer -> module",
+      "origin_commit": "bc0b95e13f8b1ecf3bc1401ec5faeb05cc467da2",
+      "origin_subject": "Compose ADR-22 tooling and runtime prerequisites for step-5 validation",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "internal/apppackages/composition_keys.go",
+      "line": 12,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: internal -> module",
+      "origin_commit": "bc0b95e13f8b1ecf3bc1401ec5faeb05cc467da2",
+      "origin_subject": "Compose ADR-22 tooling and runtime prerequisites for step-5 validation",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "internal/appui/config.go",
+      "line": 10,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: internal -> ui",
+      "origin_commit": "278a4ef26b41749e870207235fdec1b3da8e7b53",
+      "origin_subject": "Install the pinned React kit through transactional CLI commands",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "module/config_test.go",
+      "line": 15,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: module -> testing",
+      "origin_commit": "5cb73d52d4f1fe24fbf522cb5b2df515971695b8",
+      "origin_subject": "module: enforce owner-bound configurer writes",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "profiles/profiles_test.go",
+      "line": 8,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: profiles -> module",
+      "origin_commit": "bc0b95e13f8b1ecf3bc1401ec5faeb05cc467da2",
+      "origin_subject": "Compose ADR-22 tooling and runtime prerequisites for step-5 validation",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "subjects/binding.go",
+      "line": 7,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: subjects -> module",
+      "origin_commit": "8540b6732b875845cfc1c2991572889f5f6f8b87",
+      "origin_subject": "feat(subjects): add registry service and isolated app fixture",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "testing/archtest/rules_package_manifest.go",
+      "line": 16,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: testing -> module",
+      "origin_commit": "a2802c844eb3af080a46518abc841b55f63dcf10",
+      "origin_subject": "feat(archtest): validate schema-2 and declared provider inventories",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "testing/fakes/app.go",
+      "line": 14,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: testing -> subjects",
+      "origin_commit": "8540b6732b875845cfc1c2991572889f5f6f8b87",
+      "origin_subject": "feat(subjects): add registry service and isolated app fixture",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "ui/help_test.go",
+      "line": 17,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: ui -> module",
+      "origin_commit": "1c35ef73ebdec21d872bef6dc6b945feaca3bc95",
+      "origin_subject": "feat(help): serve authorized articles with the established renderer",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "ui/help_test.go",
+      "line": 19,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: ui -> testing",
+      "origin_commit": "1c35ef73ebdec21d872bef6dc6b945feaca3bc95",
+      "origin_subject": "feat(help): serve authorized articles with the established renderer",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "workspace/http/controllers/help_reader_fixture_test.go",
+      "line": 17,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: workspace -> testing",
+      "origin_commit": "ea97351480d0eddc0c0f9dde40e71781cc3512da",
+      "origin_subject": "feat(help)!: list app-owned content through route authorization",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-5",
+      "path": "workspace/http/controllers/help_article_test.go",
+      "line": 27,
+      "symbol": "imports",
+      "detail": "top-level import participates in cycle: workspace -> ui",
+      "origin_commit": "1c35ef73ebdec21d872bef6dc6b945feaca3bc95",
+      "origin_subject": "feat(help): serve authorized articles with the established renderer",
+      "group": "cycle-pairs",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/adr/19-phase-b-shapes.md:Decision 5,Decision 6",
+        "testing/archtest/helpers.go:239",
+        "testing/archtest/rules_layers.go:213",
+        "testing/archtest/cycle_baseline_test.go"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-6",
+      "path": "cmd/gorazana/doctor_observation.go",
+      "line": 15,
+      "symbol": "imports",
+      "detail": "runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "origin_commit": "ad383c45a6e0f960c70a6c16be0d61cdc505f980",
+      "origin_subject": "Continue C3 ADR22 tooling from the recovered integration checkpoint",
+      "group": "tooling-catalogue",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/architecture-tests.md:A-6",
+        "docs/architecture/adr/22-step5-rulings.md:R13",
+        "docs/architecture/target-architecture.md:28"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-6",
+      "path": "cmd/gorazana/utilities.go",
+      "line": 15,
+      "symbol": "imports",
+      "detail": "runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "origin_commit": "ad383c45a6e0f960c70a6c16be0d61cdc505f980",
+      "origin_subject": "Continue C3 ADR22 tooling from the recovered integration checkpoint",
+      "group": "tooling-catalogue",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/architecture-tests.md:A-6",
+        "docs/architecture/adr/22-step5-rulings.md:R13",
+        "docs/architecture/target-architecture.md:28"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-6",
+      "path": "internal/appupgrade/release.go",
+      "line": 15,
+      "symbol": "imports",
+      "detail": "runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "origin_commit": "ad383c45a6e0f960c70a6c16be0d61cdc505f980",
+      "origin_subject": "Continue C3 ADR22 tooling from the recovered integration checkpoint",
+      "group": "tooling-catalogue",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/architecture-tests.md:A-6",
+        "docs/architecture/adr/22-step5-rulings.md:R13",
+        "docs/architecture/target-architecture.md:28"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-6",
+      "path": "internal/appupgrade/retained_v072.go",
+      "line": 12,
+      "symbol": "imports",
+      "detail": "runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+      "origin_commit": "9fcff66b8132f3c38b571607d58063010ff16e46",
+      "origin_subject": "Continue C3 ADR-22 integration and published API migration",
+      "group": "tooling-catalogue",
+      "disposition": "retained_pending_owner_design_or_ruling",
+      "authority": [
+        "docs/architecture/architecture-tests.md:A-6",
+        "docs/architecture/adr/22-step5-rulings.md:R13",
+        "docs/architecture/target-architecture.md:28"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "A-7",
+      "path": "contracts/tenancy/contracttest/store_purges.go",
+      "line": 12,
+      "symbol": "imports",
+      "detail": "production code imports testing package testing",
+      "origin_commit": "6781c7401785d7da6e0c3c25b03e9e8629e10c93",
+      "origin_subject": "feat(tenancy)!: replace scoped-store purge contracts and preserve failure invariants",
+      "group": "testing-context",
+      "disposition": "prepared_narrow_fix_unvalidated",
+      "authority": [
+        "docs/architecture/architecture-tests.md:28,52",
+        "docs/architecture/proposed-structure.md:356",
+        "docs/architecture/adr/22-step5-rulings.md:R27.3"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "F-5",
+      "path": "contracts/tenancy/contracttest/doc.go",
+      "line": 0,
+      "symbol": "package",
+      "detail": "package requires doc.go with its package sentence and layer",
+      "origin_commit": "",
+      "origin_subject": "",
+      "group": "package-docs",
+      "disposition": "prepared_narrow_fix_unvalidated",
+      "authority": [
+        "docs/architecture/architecture-tests.md:F-5",
+        "testing/archtest/rules_layers.go:checkFolders"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "F-5",
+      "path": "contracts/tenancy/doc.go",
+      "line": 0,
+      "symbol": "package",
+      "detail": "package requires doc.go with its package sentence and layer",
+      "origin_commit": "",
+      "origin_subject": "",
+      "group": "package-docs",
+      "disposition": "prepared_narrow_fix_unvalidated",
+      "authority": [
+        "docs/architecture/architecture-tests.md:F-5",
+        "testing/archtest/rules_layers.go:checkFolders"
+      ],
+      "severity": "error"
+    },
+    {
+      "rule": "F-5",
+      "path": "contracts/tenancy/fake/doc.go",
+      "line": 0,
+      "symbol": "package",
+      "detail": "package requires doc.go with its package sentence and layer",
+      "origin_commit": "",
+      "origin_subject": "",
+      "group": "package-docs",
+      "disposition": "prepared_narrow_fix_unvalidated",
+      "authority": [
+        "docs/architecture/architecture-tests.md:F-5",
+        "testing/archtest/rules_layers.go:checkFolders"
+      ],
+      "severity": "error"
+    }
+  ],
+  "source_scope": "64 A-1/A-3/A-5/A-6/A-7/F-5 findings from the 139-finding actual Core architecture gate",
+  "candidate_worktree": "/workspace/scratch/1df10443455f/architecture-policy-work",
+  "candidate_branch": "c3/architecture-policy-rulings",
+  "candidate_commit": "c8e8b4c93d32364a5ae69ea3757c343e2efb21d3",
+  "validation": {
+    "source_review": "PASS by c3_release_audit on a3e1b9e+c8e8b4c, no builds",
+    "gofmt_and_diff_check": "PASS",
+    "go_execution": "NOT RUN for architecture candidate; root prioritizes actual generated integration on separate immutable f19d852",
+    "gate_delta": "Expected from source analysis only, not observed",
+    "focused_plan": "/workspace/scratch/1df10443455f/verification/architecture-policy-focused.plan.json"
+  },
+  "expected_fixed_by_rule": {
+    "A-1": 5,
+    "A-3": 2,
+    "A-7": 1,
+    "F-5": 3
+  },
+  "expected_remaining_by_rule": {
+    "A-1": 21,
+    "A-3": 2,
+    "A-5": 26,
+    "A-6": 4
+  },
+  "group_counts": {
+    "cycle-pairs": 26,
+    "foundation-read": 3,
+    "module-manifest": 5,
+    "package-docs": 3,
+    "retained-security-ports": 4,
+    "same-layer-edges": 14,
+    "testing-context": 5,
+    "tooling-catalogue": 4
+  },
+  "unchanged_guards": [
+    "No architecture baseline edits",
+    "No peer allow-list edits",
+    "No production test exclusion",
+    "No public API changes",
+    "No module/manifest reclassification"
+  ],
+  "surface_effect": {
+    "errors.txt_removed": [
+      "sample.cleanup.unavailable",
+      "sample.store.unavailable"
+    ],
+    "reason": "Existing surfaceInventory already excludes testing-context helper code; these are fixture-only literals. Root owns exact snapshot reconciliation."
+  },
+  "severity": {
+    "all_64": "enforced hard failures",
+    "remaining_53": "enforced hard failures; zero advisory",
+    "evidence": [
+      "testing/archtest/helpers.go:47-86 (add leaves Warning false)",
+      "testing/archtest/doc.go:68-74 (nonwarning findings call t.Error)",
+      "architecture-a853142-findings.txt (A-1/A-3/A-5/A-6/A-7/F-5 all report zero advisory)"
+    ]
+  },
+  "candidate_commits": [
+    "a3e1b9ebb4bac97fa42c0c8c42a905809f3cbc07",
+    "c8e8b4c93d32364a5ae69ea3757c343e2efb21d3"
+  ],
+  "candidate_tree": "fb3234aa1648160c8b58c4e9f1af6ade49aea8bb"
+}

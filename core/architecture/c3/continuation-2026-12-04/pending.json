@@ -1,0 +1,205 @@
+{
+  "state": "PENDING_COMPLETE_COMPOSED_VERIFICATION",
+  "latest_published_source": "e510e0d7538d426b631c569490ce3f28c93c0ce6",
+  "latest_local_followup": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+  "full_race": {
+    "source": "13b28a5b61a332652736faaf63c460015fff2f03",
+    "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+    "state": "COMPLETE FAIL",
+    "exit_code": 1,
+    "receipt": "full-race-13b28a5/receipt.json",
+    "source_clean_unchanged": true,
+    "counts": {
+      "pass": {
+        "top_tests": 1935,
+        "subtests": 4416,
+        "packages": 80
+      },
+      "fail": {
+        "top_tests": 1,
+        "subtests": 1,
+        "packages": 2
+      },
+      "skip": {
+        "top_tests": 9,
+        "packages_without_tests": 20
+      }
+    },
+    "named_failure": "TestRemoveAndMoveRefuseALockChangedWhilePlanning/prune",
+    "architecture_package_failure": "TestCore started and emitted signal: killed; package elapsed 17.55 seconds, no rule findings or named TestCore failure event. This run does not establish the previous 53 findings as current emitted results.",
+    "prune_message_followup": {
+      "source": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+      "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+      "receipt": "prune-message/race.receipt.json",
+      "state": "PASS unchanged existing regression: one top and three subtests under race, clean source; published PR161. Full suite not rerun by this proof.",
+      "source_review_receipt": "prune-message/source-receipt.json",
+      "published": "e510e0d7538d426b631c569490ce3f28c93c0ce6"
+    }
+  },
+  "external_scripts": {
+    "real_and_windows": {
+      "source_commits": [
+        "f64da615bbfeeaccd8a106676a71bd536ecba103",
+        "189f5b06d4cd42ea5f1aa58f4ae3355f06e3ed98"
+      ],
+      "independent_source_review": "PASS",
+      "python_tests": 5,
+      "receipt": "external/gate-scripts/receipt.json",
+      "limits": "Shell syntax and embedded Python parsing checked; PowerShell unavailable; no live Go/npm or platform execution at this checkpoint"
+    },
+    "independent_package": {
+      "source_commit": "fc3f7adfbc89a0ae114c70f3ebaf60c47d808fcf",
+      "independent_source_review": "PASS; reviewer reran all seven Python controls",
+      "python_tests": 7,
+      "receipt": "external/independent/independent-gate-python-final.receipt.json",
+      "limits": "Go template parsed/formatted only; generated helper/Go/npm/companion integration not executed at this checkpoint",
+      "later_live_attempt": {
+        "source": "f19d852558ea1b15dedea4bba75344d133d76553",
+        "status": "FAIL",
+        "receipt": "independent-generated-failure/receipt.json",
+        "cause": "The first generated bench cannot build because published bootstrap references configureUI without a no-kit hook.",
+        "not_executed": "Remaining generated/helper/feature/companion-pair stages; no full acceptance"
+      },
+      "bare_bootstrap_fix": {
+        "source": "1fe2a9b51078a057bbd5462d266dcb5771119f9c",
+        "published": "9db236afd3cad20893859d46d460e50a3f2eaa95",
+        "receipt": "bare-ui/receipt.json",
+        "status": "Focused PASS 6 top/8 sub, ordinary child builds under race outer tests; full unchanged scenario acceptance pending; later rerun below failed at frontend build"
+      },
+      "composed_rerun": {
+        "source": "13b28a5b61a332652736faaf63c460015fff2f03",
+        "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+        "state": "COMPLETE FAIL",
+        "exit_code": 1,
+        "receipt": "independent-generated-second-failure/receipt.json",
+        "cause": "The first bench npm build reports 33 TypeScript diagnostics: stale Help consumers against regenerated Core HTTP types.",
+        "passed_initialization": "CLI build, package schema2 scaffold, bare bench installation/key/migrations, npm dependency installation, type generation and glyph generation.",
+        "not_run": "New Go helper, standalone/mixed HTTP feature tests, actual Defender/Tenancy add and provider replacement.",
+        "limit": "No network, pin or provider failure is inferred; these later stages were not reached."
+      }
+    },
+    "publication": "Source concerns through PR160 are recorded; publication does not certify complete generated-helper, companion, platform or release acceptance."
+  },
+  "remaining": "Full immutable composed Go/vet/architecture/staticcheck/vulnerability/external-script and hosted/Windows/cohort gates; companion source and coordinated pins; lockstep merge and gated release.",
+  "publication": "Local Records checkpoint on c3/adr22-resumed-20261203; remote publication remains parent-owned and has not been performed by the packaging agent.",
+  "fixture_temp_followup": {
+    "state": "RESOLVED_FOR_FOUR_AFFECTED_CONTROLS",
+    "source": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+    "receipt": "vcs/vcs-diagnosis-cffc5a9.receipt.json",
+    "top_level_pass": 4,
+    "subtest_pass": 2,
+    "fail": 0,
+    "skip": 0,
+    "full_suite": "PENDING; focused success does not certify the entire composition"
+  },
+  "storage_fixture_followup": {
+    "source": "6ba76fa92bab25eed682dab18c2b80eb2f269a46",
+    "receipt": "source-selection/receipt.json",
+    "result": "5 top-level +5 subtests race PASS, zero failure/skip; test-only correction, no production or checker change"
+  },
+  "ui": {
+    "dependency_installation": "PASS: Node22.23.5 npm ci --ignore-scripts installed 53 packages in 7 seconds",
+    "log": "ui/ui-npm-ci.log",
+    "contract_gate": "PENDING: package installation is not a UI contract or application acceptance result."
+  },
+  "previous_full_race": {
+    "session": 53738,
+    "source": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+    "state": "INTERRUPTED_NOT_ACCEPTED",
+    "exit_code": 130,
+    "receipt": "interrupted/cffc5a9-receipt.json",
+    "followup": "The complete replacement run remains pending after environment and stale-assertion corrections."
+  },
+  "architecture": {
+    "source": "a85314201f51e2a9a232d36b12c02378032a470d",
+    "tree": "5c3297544426f50f5fc07faf898159959239d6be",
+    "session": 65062,
+    "state": "COMPLETE FAIL",
+    "exit_code": 1,
+    "base": "916e35fb1548cd051475a1ff9541d8063a3262f1",
+    "top_level_pass": 189,
+    "subtest_pass": 738,
+    "top_level_fail": 1,
+    "fail_test": "TestCore",
+    "skip": 0,
+    "new_findings": 139,
+    "receipt": "architecture-failure/receipt.json",
+    "subsequent_scope": "Semantic source c3a750f passes actual checkSurface plus B-1/B-7/D-5, not the complete architecture gate. D4/A/F focus is separate. The complete remaining 53 A-rule question is pending."
+  },
+  "latest_local_state": "Source concerns through PR161 are published on C3; the unchanged Prune regression now passes on3662d70. The complete13b28a5 race remains FAIL; complete latest architecture and cohort acceptance remain pending.",
+  "architecture_question": {
+    "id": 7409487820,
+    "url": "https://github.com/gorazana/core/pull/54#issuecomment-7409487820",
+    "findings": 53,
+    "rules": {
+      "A-1": 21,
+      "A-3": 2,
+      "A-5": 26,
+      "A-6": 4
+    },
+    "state": "Pending binding owner ruling or approved source boundary; all findings remain enforced"
+  },
+  "semantic_followup": {
+    "source": "c3a750fb232bf59d058f02b541b979c77af803cc",
+    "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+    "receipt": "semantics/receipt.json",
+    "status": "PASS exact scoped checks; final composed acceptance pending",
+    "core_api_changes": 511,
+    "core_rules": 511,
+    "companion_rules": 4,
+    "total_rules": 515
+  },
+  "r30_followup": {
+    "source": "3e1be774103c43d7ae3dfb4f83068deb724acd32",
+    "receipt": "r30/receipt.json",
+    "status": "PASS module 88 top/449 sub and CLI 2 top/5 sub, race; captured pair planner and lifecycle fixtures are not full live feature acceptance"
+  },
+  "d4_followup": {
+    "source": "c32a199076d20c10d64617504495abfcc9711a3b",
+    "receipt": "d4/receipt.json",
+    "status": "Focused race PASS 99 top/185 sub, six packages; final composed D4/G4 acceptance not claimed"
+  },
+  "a_f_followup": {
+    "source": "1f9767257fea717c04e5568160be56ade446af1c",
+    "receipt": "architecture-focused/receipt.json",
+    "status": "Focused PASS 36 top/66 sub, four packages; all 53 A-rule findings remain enforced pending the owner question"
+  },
+  "composed_surface": {
+    "input_source": "1f9767257fea717c04e5568160be56ade446af1c",
+    "input_tree": "52e01d071ab5bcf85c7ef8af40ff4158e2379d15",
+    "generated_commit": "31bda133c146c6e93d875ff5987d106e1e128bb2",
+    "published": "202aee9204d85737df0bff09e8a2db4989d4dac2",
+    "receipt": "composed-surface/receipt.json",
+    "status": "PASS actual typed snapshot generation and checkSurface, zero findings; this is not full TestCore",
+    "package_variants": 274,
+    "public_packages": 86,
+    "source_files": 1069,
+    "expected_source_mutation": "Only testing/archtest/surfaces/errors.txt changed: exact set of 24 new boundary codes and two removed fixture-only codes. API, policy, baseline and budget files unchanged."
+  },
+  "rollback_preservation": {
+    "source": "85ac3855e6a37edebce3ff7a4bc24b9ed14aa8d1",
+    "tree": "b295fcbe536cc56076f6b51c6ee560650107e54e",
+    "published": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+    "receipt": "rollback-preservation/receipt.json",
+    "status": "PASS focused race, 13 top/8 sub; original-source control fails both new operation regressions; independent source review PASS; complete composition remains pending"
+  },
+  "companion_readiness": {
+    "report": "companions/readiness.md",
+    "data": "companions/readiness.json",
+    "status": "NOT RELEASE READY; read-only exact-head source and hosted-result audit, no new execution",
+    "outstanding": "B5 R28.1-4 changes, application-bound Tenancy readers, 29 exact P3 records, A4 Help content-only clients, coordinated pins and complete application/platform acceptance.",
+    "resolved": "Core R28.4 claims, R30 ordering, R21 hook source, Help article authority and Core article route key, four Defender caller records, standins and P3 checker/upgrader support."
+  },
+  "python_policy": {
+    "source": "13b28a5b61a332652736faaf63c460015fff2f03",
+    "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+    "receipt": "python-policy/receipt.json",
+    "status": "PASS six Python script suites, 90 tests, exit zero; source clean and unchanged",
+    "scope": "Policy/helper controls only; no Go build, network dependency resolution or complete application/Core acceptance."
+  },
+  "format_current": {
+    "source": "13b28a5b61a332652736faaf63c460015fff2f03",
+    "receipt": "format-current/receipt.json",
+    "status": "PASS exact CI formatting selection, 175 files, exit zero, source clean and unchanged"
+  }
+}

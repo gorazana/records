@@ -1,0 +1,42 @@
+{
+  "name": "formatted-fake",
+  "argv": [
+    "go",
+    "test",
+    "-count=1",
+    "-race",
+    "-json",
+    "./contracts/tenancy/fake"
+  ],
+  "cwd": "/workspace/scratch/f71682a25aad/core-r27-followups22",
+  "commit": "31493c6f22f4f463a64680e5a400e1a6f1196390",
+  "tree": "330acd37374c0f6ac683d1100c38ca6c59b516be",
+  "status_before": "",
+  "go_version": "go version go1.26.11 linux/amd64",
+  "environment": {
+    "GOROOT": "/workspace/scratch/f71682a25aad/c3-work/toolchain/go1.26.11",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOFLAGS": "-p=2",
+    "GOMAXPROCS": "2",
+    "GORAZANA_ARCHTEST_BASE": "b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f"
+  },
+  "started_utc": "2026-12-03T21:44:12.189489+00:00",
+  "exit_code": 0,
+  "elapsed_seconds": 1.2886873349998496,
+  "finished_utc": "2026-12-03T21:44:13.479045+00:00",
+  "commit_after": "31493c6f22f4f463a64680e5a400e1a6f1196390",
+  "status_after": "",
+  "logs": {
+    "formatted-fake.stdout.log": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/r27-followups-verification/formatted-fake.stdout.log",
+      "bytes": 14334,
+      "sha256": "20c36bb0f2510124165acbcea3e74b6bac212bfa243a12c4718cdcc2fc762cd7"
+    },
+    "formatted-fake.stderr.log": {
+      "path": "/workspace/scratch/f71682a25aad/c3-work/r27-followups-verification/formatted-fake.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

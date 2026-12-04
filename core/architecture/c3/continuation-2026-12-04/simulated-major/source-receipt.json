@@ -1,0 +1,14 @@
+{
+  "commit": "16d179f29859fb524522f483514ca2040acdf441",
+  "fixture_tree": "26ef0fed31bc3cba08fdd92f94d1d6ad37c3e536",
+  "original_files": {
+    "newpackage.go": "de7a7edf9a0bc31343c5c92bfbfafc159dc56ee9bb06752917326116635e7730",
+    "upgradepackage_test.go": "51d84ee5a28d561e45cd6425e3424479122ba7da3e8de65141109a896162186e",
+    "newpackage_manifest.go": "867826992ad8d0d9726f7699e32bece2f864050ed6d59d8940b6225d6558d388",
+    "package_facades.go": "61808d720c1cd3275fdfee0a742b8e2b02cc95b15f9f8bd62daea6cf5a0aab83",
+    "upgradepackage.go": "4b7c7b192935ba0db9212ec5627c7658b21f3a991e9520c57b107054c7d7dbcc",
+    "new.go": "776cc48eb9281e3f1651269bf5fc6c606aa332a547e332f995d8c28c8ddab27f",
+    "upgradepackage_manifest.go": "f0a1cf02419625057774c6d04f0ad78b7b5ef8c80b91e507e9a5a54157549f90"
+  },
+  "helpers": "helpers_test.go contains the exact executableName function from run.go and exact writeReleaseTestFile function from upgradepackage_minor_test.go, with only the necessary imports."
+}

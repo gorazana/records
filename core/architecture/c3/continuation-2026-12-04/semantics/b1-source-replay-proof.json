@@ -1,0 +1,166 @@
+{
+  "base": "1d94d60",
+  "renamed_identifier_count": 130,
+  "all_typed_edits_replayed": true,
+  "formatted_files_equal_to_typed_replay": [
+    {
+      "path": "cmd/gorazana/doctor_observation.go",
+      "sha256": "356493dc9e0309fc897e283dbcff72f3dc217b361cbe2ce83e37c34faab83c41"
+    },
+    {
+      "path": "cmd/gorazana/doctor_observation_test.go",
+      "sha256": "ce73d5c8b9753a9eb070847feebafbf59cea48a6448036a3d20df9e0260d6b35"
+    },
+    {
+      "path": "console/module_purge_target.go",
+      "sha256": "039ae7c6a132216861fcc8ea52f309b8d9a74312c35e1c7121a3149d5be00e46"
+    },
+    {
+      "path": "console/module_purge_target_test.go",
+      "sha256": "e4b5f6bcdcf985dc923b6028160b9635b85e5d1efdded17d77c74d142d817be9"
+    },
+    {
+      "path": "console/moduletools/catalogue/doctor_observation_review_test.go",
+      "sha256": "8482e4f6e56af44acbc5ed795b379e88f57fc408bbd906009c0d7d33aa0e6467"
+    },
+    {
+      "path": "console/moduletools/catalogue/doctor_result.go",
+      "sha256": "e437401fafebd4d541ccf6e4e6e8f5b2f82a36b0bf6f3afd3666301b225fcb41"
+    },
+    {
+      "path": "console/moduletools/catalogue/doctor_test.go",
+      "sha256": "129d16dbefbf03b7df9cea4cd464af8a3d17316185d0a2389edffcf31772619b"
+    },
+    {
+      "path": "console/moduletools/catalogue/lock_test.go",
+      "sha256": "881bc0564b63b0272b6e2ce34e52f4540b264821c70abbf03d19f94510fabf46"
+    },
+    {
+      "path": "console/moduletools/catalogue/modules_doc.go",
+      "sha256": "98bb0813b33d1db10c62169243380e0cc41f36be14199de0b4b3e8ca6d508e9d"
+    },
+    {
+      "path": "console/moduletools/catalogue/observed.go",
+      "sha256": "eab3c1a467c301aa2f0d20418c218dcc637d5d66bc8a5cb559c26104eee335a4"
+    },
+    {
+      "path": "console/moduletools/catalogue/observed_test.go",
+      "sha256": "bf0614c0a04082b22143080899d192dc99a1a0271fb47531b3a1f1b1e42e46db"
+    },
+    {
+      "path": "console/moduletools/catalogue/retained.go",
+      "sha256": "7bf4fb3b987915e532671df28d8abe3fe0df3c18719ef969fc0cf256ac108d9a"
+    },
+    {
+      "path": "console/moduletools/catalogue/retained_test.go",
+      "sha256": "009ef7edef87fe7646ec089961f863b3ddf73b94a54d052a845bb8b0d06fd712"
+    },
+    {
+      "path": "console/moduletools/catalogue/retired_test.go",
+      "sha256": "a2a13a6a0206cbbcb146151fa3095da8075995ca18c06943e1d726d203a6a51f"
+    },
+    {
+      "path": "console/moduletools/catalogue/retirement.go",
+      "sha256": "b8dade3b073e89884c9ee53a8d6cbcad5adee81a0cd9899533af550a1141e19b"
+    },
+    {
+      "path": "console/moduletools/moduleops/fixture_test.go",
+      "sha256": "ee68054149c0adc7fd9fc32b4d146b0ba09daaf3ef27778143c484a12be01031"
+    },
+    {
+      "path": "console/moduletools/moduleops/move_add_test.go",
+      "sha256": "29f51ff8593670b6a6c21442e578e7eba2c939a3d97e9b1aee0ab0e4784ea323"
+    },
+    {
+      "path": "console/moduletools/moduleops/observation_test.go",
+      "sha256": "29c81c5f9e058ee915617ff29671e066706a9f6f1277608708b77f6a4b50775c"
+    },
+    {
+      "path": "console/moduletools/moduleops/prune_test.go",
+      "sha256": "d591d33ff62e65a361a0b9b55654032d5da9713be108d2bd08c07223f07cc788"
+    },
+    {
+      "path": "console/moduletools/moduleops/remove_test.go",
+      "sha256": "01d3229781304e8f399abb30b29e58197d51fa8aa179484d99174ed412b627df"
+    },
+    {
+      "path": "console/moduletools/moduleops/upgrade.go",
+      "sha256": "2db9e04a4a906e9a29298afa2c91d3795dc4518701684f8f40c6e84a0e66ab0d"
+    },
+    {
+      "path": "console/moduletools/moduleops/upgrade_test.go",
+      "sha256": "30476c025b162323341960e25ec88789746442941b2de9115cd9ef28d5e8fb37"
+    },
+    {
+      "path": "console/moduletools/purge/purge.go",
+      "sha256": "f1035cb5bd7a3fecebf7f8eaa08a1c0b83dfd8d6965b79f5d014e2cf5ce8dcbf"
+    },
+    {
+      "path": "console/moduletools/purge/purge_test.go",
+      "sha256": "db3ac1c346907c59d0d0f095ab25cf1ae5b7a91480459f374ab91c4951b81ee2"
+    },
+    {
+      "path": "console/moduletools/scaffold/manifest_generation_test.go",
+      "sha256": "a207a73b2735c488c8bcaea5a75e8d1a6a787060d30968caf5ba6b305a6ea803"
+    },
+    {
+      "path": "internal/apppackages/manager_observation_test.go",
+      "sha256": "7b701da366e8dcd5cfea68b887ed8c5e45980ff92bf42d7c629d5c439e3ad98c"
+    },
+    {
+      "path": "internal/apppackages/manager_reactivation_test.go",
+      "sha256": "0e1653014b7f84b9a63ec6ea33aeb3922b329560dafad40378ea41fc16ee58ff"
+    },
+    {
+      "path": "internal/apppackages/manager_test.go",
+      "sha256": "d6b02ee4e4224814253b1195637aeb909be958ecc6f96dfa61ac4f06b29dc6b8"
+    },
+    {
+      "path": "internal/apppackages/retired_test.go",
+      "sha256": "38901dd9d2f5b4ece6e20beb8fd31547441227e9ff36db6387d536bfa3fa8a46"
+    },
+    {
+      "path": "internal/appui/startup_test.go",
+      "sha256": "1f6893c31010aa084c2bfa67b789f55127d383e40f9a2e600fe737b445d1fa00"
+    },
+    {
+      "path": "internal/appupgrade/manifest_check_test.go",
+      "sha256": "a3c344e107154d02aa25c31215fbaaebd75868f9d70ba2bd9edcc519bb7f5975"
+    },
+    {
+      "path": "internal/appupgrade/retained_v072.go",
+      "sha256": "ad21c20b2b1e7c14c4d2f598dd2ca854e0ea04e89b709345c8cd3ff4dd6b9625"
+    },
+    {
+      "path": "internal/appupgrade/retained_v072_test.go",
+      "sha256": "3213bcc7de614b6d5442b7794339acd14c2c309d0104d532daac15739c548711"
+    },
+    {
+      "path": "internal/appupgrade/upgrade_test.go",
+      "sha256": "c78909004bdee65f97571dba2184048a1d5de0b2da050420e7f2d1e4b6697c85"
+    }
+  ],
+  "separate_reviewed_changes": [
+    "catalogue/lock.go shares the existing wire labels through validateScopedNames; exact bytes and diagnostic path tests passed",
+    "purge/purge.go adjusts its field comment and the separately owned B-7 overflow word"
+  ],
+  "historical_encoder_guard_body_unchanged_except_two_typed_field_reads": true,
+  "unchanged_historical_fixtures": [
+    {
+      "path": "internal/appupgrade/testdata/retained-v0.7.2/catalogue.golden",
+      "sha256": "a854995e155ea5e8644474746dd737cc54ace278d8cc6426f5fd651078db5ad5"
+    },
+    {
+      "path": "internal/appupgrade/testdata/retained-v0.7.2/initial.stub",
+      "sha256": "bd84973e8def7922ea12e7b9a72e704ec3b7924f0ca0c7906f51ed614c5e39e5"
+    },
+    {
+      "path": "internal/appupgrade/testdata/retained-v0.7.2/lock.json",
+      "sha256": "0d38488ffe89732a27d1388f1cc324c057b0a63d0370e025dd46a30a395c1ca8"
+    },
+    {
+      "path": "internal/appupgrade/testdata/retained-v0.7.2/package.golden",
+      "sha256": "6c96feac382ae052bfb5e6165cac3f61ee939972c9a122b09b6adbb76978caa7"
+    }
+  ]
+}

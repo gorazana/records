@@ -1,0 +1,26 @@
+{
+  "command": [
+    "go",
+    "test",
+    "-count=1",
+    "-json",
+    "./..."
+  ],
+  "cwd": "/workspace/scratch/f71682a25aad/core-resumed-verify2",
+  "started_utc": "2026-12-03T21:19:54.375364+00:00",
+  "go": "/workspace/scratch/f71682a25aad/c3-work/toolchain/go1.26.11/bin/go",
+  "go_version": "go version go1.26.11 linux/amd64",
+  "environment": {
+    "GORAZANA_ARCHTEST_BASE": "b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f",
+    "GOROOT": "/workspace/scratch/f71682a25aad/c3-work/toolchain/go1.26.11",
+    "GOPATH": "/workspace/scratch/f71682a25aad/c3-work/env/gopath",
+    "GOMODCACHE": "/workspace/scratch/f71682a25aad/c3-work/env/gopath/pkg/mod",
+    "GOCACHE": "/workspace/scratch/f71682a25aad/c3-work/env/gocache",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOFLAGS": "-p=2",
+    "GOMAXPROCS": "2"
+  },
+  "stdout": "/workspace/scratch/f71682a25aad/c3-work/resumed-verify-b4c73d6/stdout.jsonl",
+  "stderr": "/workspace/scratch/f71682a25aad/c3-work/resumed-verify-b4c73d6/stderr.log"
+}

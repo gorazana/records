@@ -1,0 +1,59 @@
+{
+  "published_source": "7f4657b2502af2738e9d89d6eb8cc1d97db68c37",
+  "hosted_source": {
+    "published_source": "7f4657b2502af2738e9d89d6eb8cc1d97db68c37",
+    "hosted_merge": "e52c5cc058a3ce8ea1aa1f634bd6d3d3d47a3289",
+    "tree": "32c738e09a889947b914ee7bb13eae79428cf053",
+    "same_tree": true
+  },
+  "go_job": 144630586385,
+  "go_test_summary": {
+    "fail": 1,
+    "pass": 6342,
+    "skip": 5
+  },
+  "failed_packages": [
+    "github.com/gorazana/core/cmd/gorazana",
+    "github.com/gorazana/core/testbench",
+    "github.com/gorazana/core/testing/archtest"
+  ],
+  "runs": {
+    "workflow_runs": [
+      {
+        "id": 47211722308,
+        "name": "CLI verification",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_number": 389,
+        "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722308/jobs",
+        "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722308/logs",
+        "workflow_id": 436011767
+      },
+      {
+        "id": 47211722568,
+        "name": "core verification",
+        "status": "completed",
+        "conclusion": "failure",
+        "run_number": 323,
+        "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722568/jobs",
+        "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47211722568/logs",
+        "workflow_id": 435052710
+      }
+    ]
+  },
+  "retained_failed_job_logs": [
+    "144630585132.log.gz",
+    "144630585553.log.gz",
+    "144630585650.log.gz",
+    "144630585804.log.gz",
+    "144630586307.log.gz",
+    "144630586377.log.gz",
+    "144630586385.log.gz",
+    "144630586420.log.gz",
+    "144630586530.log.gz",
+    "144630586626.log.gz",
+    "144630586844.log.gz",
+    "144630586854.log.gz"
+  ],
+  "go_job_log_sha256": "99f56b48f586e613bb98995e1c150af6c4af097491cf5b3ff925a15de881ec51"
+}

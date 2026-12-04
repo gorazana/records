@@ -1,0 +1,49 @@
+{
+  "source": "1fe2a9b51078a057bbd5462d266dcb5771119f9c",
+  "tree": "2a0355288450433af32589ae1487078e69abca57",
+  "cwd": "/workspace/scratch/1df10443455f/bare-bootstrap-ui-work",
+  "command_argv": [
+    "go",
+    "test",
+    "-race",
+    "-count=1",
+    "-json",
+    "-run",
+    "^(TestGeneratedBareApplicationStartup|TestBareUIHookKeepsOwnershipAndRollbackProtection|TestUseStagesOneManagerAndIsIdempotent|TestCreateShowsProgressWithoutSubprocessNoise|TestCreateFailureIncludesCapturedDiagnostics|TestCreateKeyFailureNeverExposesKeyOutput)$",
+    "./internal/appui",
+    "./internal/appinit"
+  ],
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOWORK": "off",
+    "GOTOOLCHAIN": "local",
+    "TMPDIR": "/tmp/gorazana-c3-bare-ui-20261204",
+    "GOTMPDIR": "/tmp/gorazana-c3-bare-ui-20261204"
+  },
+  "started_utc": "2026-12-04T11:05:04.984928+00:00",
+  "status": "PASS",
+  "scope": "Focused bootstrap/key and real generated-app runtime tests; UI transaction uses published kit fixture with subprocesses controlled, not actual remote kit acceptance.",
+  "exit_code": 0,
+  "finished_utc": "2026-12-04T11:05:54.514690+00:00",
+  "log_sha256": "6b844a5e42d348430cde5ae0fa6073140c7a2eef6e7ddd6d2521067de2307dcf",
+  "counts": {
+    "pass_subtest": 8,
+    "pass_top_test": 6,
+    "pass_package": 2
+  },
+  "source_after": {
+    "head": "1fe2a9b51078a057bbd5462d266dcb5771119f9c",
+    "status": ""
+  },
+  "limits": "The outer focused tests use -race. Child generated applications are compiled with ordinary go build and executed in separate processes; no claim of child race instrumentation. UI installer transaction proof uses real Use/template/file logic with controlled external commands, not a remote kit acceptance run.",
+  "independent_source_review": {
+    "reviewer": "/root/testbench_recovery",
+    "status": "PASS",
+    "source": "1fe2a9b51078a057bbd5462d266dcb5771119f9c",
+    "executed_tests": false,
+    "scope": "Pure no-kit hook, actual published-bootstrap tests, exact Core/UI digest replacement, refusal of edited/unrecorded source, late-preparation preservation; no runtime policy redesign."
+  }
+}

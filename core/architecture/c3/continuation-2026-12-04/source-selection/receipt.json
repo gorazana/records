@@ -1,0 +1,69 @@
+{
+  "worktree": "/workspace/scratch/1df10443455f/source-selection-work",
+  "source": "6ba76fa92bab25eed682dab18c2b80eb2f269a46",
+  "tree": "423b5e8a7ae44bf3857a53f25ce2a0150f1676b5",
+  "base": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+  "clean": true,
+  "changed_files": [
+    "testbench/source_selection_test.go"
+  ],
+  "file_sha256": "61733e2f4c0df45ad36392dfd61caac1bf75c8295fa05180fdb1890ff7e6d330",
+  "authority": "docs/architecture/adr/22-step5-rulings.md R29.2",
+  "controls": [
+    "Sole historical users owner passes without host spelling advice",
+    "Two selected owners in the same scope fail core.storage.duplicate_table",
+    "Two selected owners across scopes fail core.storage.duplicate_table",
+    "Core and a selected package claiming users fail core.storage.duplicate_table",
+    "Capability ambiguity is advice and cannot hide the duplicate-table failure"
+  ],
+  "source_checks": {
+    "gofmt": "PASS (Go 1.26.11 formatter; no build)",
+    "git_diff_check": "PASS",
+    "independent_review": "PASS by /root/tooling_drift_audit against exact file SHA256"
+  },
+  "go_execution": {
+    "status": "PASS",
+    "command": [
+      "go",
+      "test",
+      "-json",
+      "-race",
+      "-count=1",
+      "-run",
+      "^TestSourceSelection",
+      "-timeout=90s",
+      "./testbench"
+    ],
+    "environment": {
+      "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+      "GOMAXPROCS": "2",
+      "GOFLAGS": "-p=1",
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "TMPDIR": "/workspace/scratch/1df10443455f/source-selection-proof/tmp",
+      "GOTMPDIR": "/workspace/scratch/1df10443455f/source-selection-proof/tmp",
+      "GOPROXY": "off",
+      "GOSUMDB": "off",
+      "GOVCS": "*:off"
+    },
+    "go_version": "go version go1.26.11 linux/amd64",
+    "exit_code": 0,
+    "wall_seconds": 25.346,
+    "passed_top_level": 5,
+    "passed_subtests": 5,
+    "failures_or_skips": [],
+    "stdout": "/workspace/scratch/1df10443455f/source-selection-proof/tests.jsonl",
+    "stderr": "/workspace/scratch/1df10443455f/source-selection-proof/tests.stderr"
+  },
+  "scope_limit": "Test-only migration; no production or checker changes. Not a full architecture gate receipt.",
+  "postrun": {
+    "source": "6ba76fa92bab25eed682dab18c2b80eb2f269a46",
+    "tree": "423b5e8a7ae44bf3857a53f25ce2a0150f1676b5",
+    "clean": true
+  },
+  "log_sha256": {
+    "tests.jsonl": "bde4f56667920ef9df08e83891587bf9010b648da3c4db3d0c2db1fe7ea6ab85",
+    "tests.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr_bytes": 0
+}

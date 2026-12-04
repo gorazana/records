@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:15:34 UTC",
+  "repository": "gorazana/core",
+  "number": 127,
+  "url": "https://github.com/gorazana/core/pull/127",
+  "title": "fix(ci): read CoreVersion in the minor release guard",
+  "body": "## Problem and change\nThe minor-release script reads internal/corecompat/range.go and DevelopmentVersion, both removed by ADR-22 R14. A fully green step-5 verification would therefore still fail before creating its release tag.\n\nRead module/core_version.go's final CoreVersion and require a matching schema-2 Core descriptor in providers/module.json. Missing, malformed, inconsistent or retired-only sources fail before a GitHub client is constructed. Preserve manual-dispatch, main-commit, actual release-marker, next-minor, race and immutable-tag checks.\n\n## Validation\nThe entrypoint regression failed against the old reader. The complete Python release guard suite now passes **44 tests**. Independent source review and an AST comparison confirm that the release authorization and transport functions remain unchanged. git diff --check passes.\n\nPublished tree c623f0ab7a7b541c94bd8f2c5b3b6911458e40d7 exactly equals locally tested source 0d77011804b6e96eb60a6e007326023f14651116. No release API was called by these tests. No public Go API, upgrade rule or companion source change is involved.\n\nThis concern targets the unreleased #54 / #109 cohort. Full Core/companion/Windows acceptance remains pending; no tag or release is claimed.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "a612408962508757a588a6b3ef3f113eeb63b6cc",
+  "head": "c3/release-core-version",
+  "head_sha": "c6aec34e46243d3b4e0e7e11e9d4c09f76075a1e",
+  "merge_commit_sha": "e74bb92569402674a6dbbc486cab013f102ef9d3",
+  "created_at": "2026-12-04T09:17:44Z",
+  "updated_at": "2026-12-04T09:22:25Z"
+}

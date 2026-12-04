@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:15:34 UTC",
+  "repository": "gorazana/core",
+  "number": 128,
+  "url": "https://github.com/gorazana/core/pull/128",
+  "title": "test: align simulated major fixture with step-5 declarations",
+  "body": "## Problem and change\nThe current generated-package major-migration test uses a nested synthetic /v2 module. That fixture still aliases nine declarations removed in step 5, outside ordinary root-module compilation, so the unchanged migration test cannot build its generated package.\n\nReplace those obsolete fixture aliases with only the final module.New/For and typed security, database, pipeline and i18n declarations used by the current plain scaffold. Align the fixture's Core requirement to v0.8.0 and document its testing-only purpose. Historical schema-1 source fixtures and all original migration assertions stay intact. No production API or migration rule changes.\n\n## Validation\nExact Go 1.26.11. The immutable pre-fix fixture fails on the removed aliases. All nine updated nested packages compile and their complete vet passes. The unchanged TestGeneratedPackageMigratesToSimulatedMajor passes, including actual generated-package build, vet, tests and the existing import/range assertions, using a bounded harness with byte-identical production functions and test source.\n\nThe harness is necessary because the unrelated automatic stand-in projection still prevents cmd/gorazana from loading. This is **not complete CLI acceptance**. Source receipt and harness evidence are retained for the Records continuation.\n\nPublished tree 01af42b4672e51036871dfa0fc0b6e95b29874ea exactly equals locally tested source 16d179f29859fb524522f483514ca2040acdf441. Independent root diff review passes. Part of #54 / #109; full cohort, companion, npm/pnpm, Windows and release gates remain pending.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "a612408962508757a588a6b3ef3f113eeb63b6cc",
+  "head": "c3/step5-major-fixture",
+  "head_sha": "60c4b75668f1baf9e87495192fd73cc160a23dd7",
+  "merge_commit_sha": "e74bb92569402674a6dbbc486cab013f102ef9d3",
+  "created_at": "2026-12-04T09:17:46Z",
+  "updated_at": "2026-12-04T09:22:25Z"
+}

@@ -1,0 +1,764 @@
+{
+  "status": "PASS for the exact scoped checks on immutable c3a750f; composed release acceptance remains pending",
+  "worktree": "/workspace/scratch/1df10443455f/semantic-guards-work",
+  "branch": "c3/architecture-semantic-guards",
+  "base": "f9cdc83bf0cac1762082e888da3beb9038fe228d",
+  "commits": [
+    {
+      "concern": "D-5 receiver-aware boot/runtime reachability",
+      "sha": "1d94d605aeb01f38b05e3f3474b3277833c32ddd",
+      "tree": "a6cf548b7d07f5aa676d2e25a3a68e12e8f21478"
+    },
+    {
+      "concern": "B-1 three Go fields, unchanged wire contract, exact API migrations",
+      "sha": "f9a0457945f76ce9344099d75299da489a3efb0e",
+      "tree": "5e17773998a422268137540ecabfade222238ea4"
+    },
+    {
+      "concern": "B-7 new tenant diagnostic and proven literal relocation",
+      "sha": "c3a750fb232bf59d058f02b541b979c77af803cc",
+      "tree": "e1870406037d6ed25b47ad9525dd743ebb686462"
+    }
+  ],
+  "toolchain": {
+    "go": "go1.26.11 linux/amd64",
+    "node": "v22.23.5"
+  },
+  "source_reviews": [
+    {
+      "reviewer": "/root",
+      "scope": "D-5 implementation and all 13 cases",
+      "result": "PASS source-only"
+    },
+    {
+      "reviewer": "/root/testbench_recovery",
+      "scope": "B-1/B-7 immutable source, published field identities, typed edit flow, exact JSON/guard preservation, API records, tests and baseline provenance",
+      "result": "PASS source-only"
+    },
+    {
+      "reviewer": "/root",
+      "scope": "wire validation order, migration records and composed concerns",
+      "result": "PASS source-only"
+    }
+  ],
+  "upgrade_evidence": {
+    "required_core_changes": 511,
+    "core_records": 511,
+    "unchanged_companion_records": 4,
+    "total_records": 515,
+    "preexisting_512_rules_unchanged": true,
+    "new_core_records": 3,
+    "snapshots_changed": [
+      "testing/archtest/api/console/moduletools/catalogue.txt",
+      "testing/archtest/api/console/moduletools/purge.txt"
+    ],
+    "source_package_variants": 274,
+    "public_packages": 86,
+    "source_files": 1054,
+    "source_load_exclusions": [],
+    "supplementary_report_scope_note": "See b1-api-reconciliation.json; the reused Core-only supplemental helper has two external companion flags, not missing Core evidence."
+  },
+  "baseline_evidence": {
+    "B-1": {
+      "before": 815,
+      "after": 779,
+      "paid_identifier_debt_deleted": 35,
+      "duplicate_existing_literal_consolidated": 1,
+      "proven_literal_relocations": 7,
+      "new_allowances": 0
+    },
+    "B-7": {
+      "before": 210,
+      "after": 210,
+      "proven_literal_relocations": 1,
+      "new_allowances": 0
+    },
+    "D-5": "No baseline or exception changed"
+  },
+  "checks": {
+    "d5-red": {
+      "command": [
+        "go",
+        "test",
+        "-overlay=/workspace/scratch/1df10443455f/semantic-guards-proof/d5-red-overlay.json",
+        "-json",
+        "-count=1",
+        "-timeout=120s",
+        "-run",
+        "^(TestMechanismBootPanicReachability|TestMustHelperCalledAfterBootStillReportsPanic)$",
+        "./testing/archtest"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/semantic-guards-work",
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOTMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204",
+        "TMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204"
+      },
+      "extra_environment": [],
+      "started_unix": 1796382430.2766058,
+      "elapsed_seconds": 2.694126844406128,
+      "exit_code": 1,
+      "counts": {
+        "pass": {
+          "top": 1,
+          "sub": 9,
+          "package": 0
+        },
+        "fail": {
+          "top": 1,
+          "sub": 4,
+          "package": 1
+        },
+        "skip": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        }
+      },
+      "before": {
+        "head": "f9cdc83bf0cac1762082e888da3beb9038fe228d",
+        "tree": "ae9f2d59b36b847a1e07619bfbe5f66eeb958ec3",
+        "status": "M CHANGELOG.md\n M console/moduletools/purge/purge.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/baseline/B-7.json\n M testing/archtest/rules_mechanisms.go\n M testing/archtest/rules_mechanisms_test.go\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go\n?? testing/archtest/mechanism_boot.go",
+        "diff_sha256": "0a852ae1726100b5845b7a56bc167f57f7aba993659e3ae8dfa678efd076d658",
+        "untracked_files": {
+          "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+          "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a",
+          "testing/archtest/mechanism_boot.go": "dbb92777840d74066dc1a742145c204f55e65f805593d6ea4c93330a7bdfe903"
+        }
+      },
+      "after": {
+        "head": "f9cdc83bf0cac1762082e888da3beb9038fe228d",
+        "tree": "ae9f2d59b36b847a1e07619bfbe5f66eeb958ec3",
+        "status": "M CHANGELOG.md\n M console/moduletools/purge/purge.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/baseline/B-7.json\n M testing/archtest/rules_mechanisms.go\n M testing/archtest/rules_mechanisms_test.go\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go\n?? testing/archtest/mechanism_boot.go",
+        "diff_sha256": "0a852ae1726100b5845b7a56bc167f57f7aba993659e3ae8dfa678efd076d658",
+        "untracked_files": {
+          "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+          "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a",
+          "testing/archtest/mechanism_boot.go": "dbb92777840d74066dc1a742145c204f55e65f805593d6ea4c93330a7bdfe903"
+        }
+      },
+      "source_unchanged": true,
+      "logs": [
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/d5-red.jsonl",
+          "bytes": 15418,
+          "sha256": "b411f82de9d1243ac178096ea58ada8c77e133309d7e26d92b81fd8d0f5272ac"
+        },
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/d5-red.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "d5-green": {
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "-json",
+        "-count=1",
+        "-timeout=120s",
+        "-run",
+        "^(TestMechanismBootPanicReachability|TestMustHelperCalledAfterBootStillReportsPanic|TestMechanismRulesRejectViolations|TestMechanismExceptionsAreNarrow)$",
+        "./testing/archtest"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/semantic-guards-work",
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOTMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204",
+        "TMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204"
+      },
+      "extra_environment": [],
+      "started_unix": 1796382469.7919385,
+      "elapsed_seconds": 4.556439638137817,
+      "exit_code": 0,
+      "counts": {
+        "pass": {
+          "top": 4,
+          "sub": 29,
+          "package": 1
+        },
+        "fail": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        },
+        "skip": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        }
+      },
+      "before": {
+        "head": "f9cdc83bf0cac1762082e888da3beb9038fe228d",
+        "tree": "ae9f2d59b36b847a1e07619bfbe5f66eeb958ec3",
+        "status": "M CHANGELOG.md\n M console/moduletools/purge/purge.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/baseline/B-7.json\n M testing/archtest/rules_mechanisms.go\n M testing/archtest/rules_mechanisms_test.go\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go\n?? testing/archtest/mechanism_boot.go",
+        "diff_sha256": "0a852ae1726100b5845b7a56bc167f57f7aba993659e3ae8dfa678efd076d658",
+        "untracked_files": {
+          "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+          "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a",
+          "testing/archtest/mechanism_boot.go": "dbb92777840d74066dc1a742145c204f55e65f805593d6ea4c93330a7bdfe903"
+        }
+      },
+      "after": {
+        "head": "f9cdc83bf0cac1762082e888da3beb9038fe228d",
+        "tree": "ae9f2d59b36b847a1e07619bfbe5f66eeb958ec3",
+        "status": "M CHANGELOG.md\n M console/moduletools/purge/purge.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/baseline/B-7.json\n M testing/archtest/rules_mechanisms.go\n M testing/archtest/rules_mechanisms_test.go\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go\n?? testing/archtest/mechanism_boot.go",
+        "diff_sha256": "0a852ae1726100b5845b7a56bc167f57f7aba993659e3ae8dfa678efd076d658",
+        "untracked_files": {
+          "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+          "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a",
+          "testing/archtest/mechanism_boot.go": "dbb92777840d74066dc1a742145c204f55e65f805593d6ea4c93330a7bdfe903"
+        }
+      },
+      "source_unchanged": true,
+      "logs": [
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/d5-green.jsonl",
+          "bytes": 28997,
+          "sha256": "9d591cdfac6d12ce4acc3bd2bf61165cf39a6f3c696a1fc072068e53b61ae3f5"
+        },
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/d5-green.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "b1-field-rename": {
+      "command": [
+        "go",
+        "run",
+        "/workspace/scratch/1df10443455f/semantic-guards-proof/rename_fields.go",
+        "-dir",
+        "/workspace/scratch/1df10443455f/semantic-guards-work",
+        "-report",
+        "/workspace/scratch/1df10443455f/semantic-guards-proof/b1-field-renames.json",
+        "-write"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/semantic-guards-work",
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOTMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204",
+        "TMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204"
+      },
+      "extra_environment": [],
+      "started_unix": 1796382510.039808,
+      "elapsed_seconds": 51.94103121757507,
+      "exit_code": 0,
+      "counts": {
+        "pass": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        },
+        "fail": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        },
+        "skip": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        }
+      },
+      "before": {
+        "head": "1d94d605aeb01f38b05e3f3474b3277833c32ddd",
+        "tree": "a6cf548b7d07f5aa676d2e25a3a68e12e8f21478",
+        "status": "M CHANGELOG.md\n M console/moduletools/purge/purge.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/baseline/B-7.json\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go",
+        "diff_sha256": "32316f42b5df28e88d02531dffaeec81f46a79117702b1a872aefbaca9a185c7",
+        "untracked_files": {
+          "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+          "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a"
+        }
+      },
+      "after": {
+        "head": "1d94d605aeb01f38b05e3f3474b3277833c32ddd",
+        "tree": "a6cf548b7d07f5aa676d2e25a3a68e12e8f21478",
+        "status": "M CHANGELOG.md\n M cmd/gorazana/doctor_observation.go\n M cmd/gorazana/doctor_observation_test.go\n M console/module_purge_target.go\n M console/module_purge_target_test.go\n M console/moduletools/catalogue/doctor_observation_review_test.go\n M console/moduletools/catalogue/doctor_result.go\n M console/moduletools/catalogue/doctor_test.go\n M console/moduletools/catalogue/lock.go\n M console/moduletools/catalogue/lock_test.go\n M console/moduletools/catalogue/modules_doc.go\n M console/moduletools/catalogue/observed.go\n M console/moduletools/catalogue/observed_test.go\n M console/moduletools/catalogue/retained.go\n M console/moduletools/catalogue/retained_test.go\n M console/moduletools/catalogue/retired_test.go\n M console/moduletools/catalogue/retirement.go\n M console/moduletools/moduleops/fixture_test.go\n M console/moduletools/moduleops/move_add_test.go\n M console/moduletools/moduleops/observation_test.go\n M console/moduletools/moduleops/prune_test.go\n M console/moduletools/moduleops/remove_test.go\n M console/moduletools/moduleops/upgrade.go\n M console/moduletools/moduleops/upgrade_test.go\n M console/moduletools/purge/purge.go\n M console/moduletools/purge/purge_test.go\n M console/moduletools/scaffold/manifest_generation_test.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/apppackages/manager_observation_test.go\n M internal/apppackages/manager_reactivation_test.go\n M internal/apppackages/manager_test.go\n M internal/apppackages/retired_test.go\n M internal/appui/startup_test.go\n M internal/appupgrade/manifest_check_test.go\n M internal/appupgrade/retained_v072.go\n M internal/appupgrade/retained_v072_test.go\n M internal/appupgrade/upgrade_test.go\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/baseline/B-7.json\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go",
+        "diff_sha256": "33a41cae00cbffebf22e9d7709bf3e668be009f5770d98db0113b0296e845e75",
+        "untracked_files": {
+          "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+          "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a"
+        }
+      },
+      "source_unchanged": false,
+      "logs": [
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/b1-field-rename.jsonl",
+          "bytes": 101,
+          "sha256": "3aa9ba8b5fe02698bce3d97b5c0d88d313a9428b01d57bb55697431638ecb7c0"
+        },
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/b1-field-rename.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "b1-focused": {
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "-json",
+        "-count=1",
+        "-timeout=180s",
+        "-run",
+        "^(TestV080StorageField|TestLock|TestDecodeLock|TestObserved|TestRetained|TestRenderRetired|TestCheckRetiredSource|TestRemoveRetired|TestUpgradeRecognizesReleasedV072RetainedSource|TestUpgradePreservesUnverifiedHistoricalRetainedSource|TestUpgradeRestoresReleasedV072RetainedSourceWhenCaptureFails|TestUpgradeProjectsRetainedLockDataIntoTheNewBootstrap|TestPurge)",
+        "./internal/upgradepkg",
+        "./internal/appupgrade",
+        "./console/moduletools/catalogue",
+        "./console/moduletools/purge",
+        "./console"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/semantic-guards-work",
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOTMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204",
+        "TMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204"
+      },
+      "extra_environment": [],
+      "started_unix": 1796382647.8706532,
+      "elapsed_seconds": 39.51849293708801,
+      "exit_code": 0,
+      "counts": {
+        "pass": {
+          "top": 42,
+          "sub": 157,
+          "package": 5
+        },
+        "fail": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        },
+        "skip": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        }
+      },
+      "before": {
+        "head": "1d94d605aeb01f38b05e3f3474b3277833c32ddd",
+        "tree": "a6cf548b7d07f5aa676d2e25a3a68e12e8f21478",
+        "status": "M CHANGELOG.md\n M cmd/gorazana/doctor_observation.go\n M cmd/gorazana/doctor_observation_test.go\n M console/module_purge_target.go\n M console/module_purge_target_test.go\n M console/moduletools/catalogue/doctor_observation_review_test.go\n M console/moduletools/catalogue/doctor_result.go\n M console/moduletools/catalogue/doctor_test.go\n M console/moduletools/catalogue/lock.go\n M console/moduletools/catalogue/lock_test.go\n M console/moduletools/catalogue/modules_doc.go\n M console/moduletools/catalogue/observed.go\n M console/moduletools/catalogue/observed_test.go\n M console/moduletools/catalogue/retained.go\n M console/moduletools/catalogue/retained_test.go\n M console/moduletools/catalogue/retired_test.go\n M console/moduletools/catalogue/retirement.go\n M console/moduletools/moduleops/fixture_test.go\n M console/moduletools/moduleops/move_add_test.go\n M console/moduletools/moduleops/observation_test.go\n M console/moduletools/moduleops/prune_test.go\n M console/moduletools/moduleops/remove_test.go\n M console/moduletools/moduleops/upgrade.go\n M console/moduletools/moduleops/upgrade_test.go\n M console/moduletools/purge/purge.go\n M console/moduletools/purge/purge_test.go\n M console/moduletools/scaffold/manifest_generation_test.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/apppackages/manager_observation_test.go\n M internal/apppackages/manager_reactivation_test.go\n M internal/apppackages/manager_test.go\n M internal/apppackages/retired_test.go\n M internal/appui/startup_test.go\n M internal/appupgrade/manifest_check_test.go\n M internal/appupgrade/retained_v072.go\n M internal/appupgrade/retained_v072_test.go\n M internal/appupgrade/upgrade_test.go\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/baseline/B-1.json\n M testing/archtest/baseline/B-7.json\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go",
+        "diff_sha256": "ee50a53aadb16310a623d2a24baf8adb6e0577836180de20dedd55184391d356",
+        "untracked_files": {
+          "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+          "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a"
+        }
+      },
+      "after": {
+        "head": "1d94d605aeb01f38b05e3f3474b3277833c32ddd",
+        "tree": "a6cf548b7d07f5aa676d2e25a3a68e12e8f21478",
+        "status": "M CHANGELOG.md\n M cmd/gorazana/doctor_observation.go\n M cmd/gorazana/doctor_observation_test.go\n M console/module_purge_target.go\n M console/module_purge_target_test.go\n M console/moduletools/catalogue/doctor_observation_review_test.go\n M console/moduletools/catalogue/doctor_result.go\n M console/moduletools/catalogue/doctor_test.go\n M console/moduletools/catalogue/lock.go\n M console/moduletools/catalogue/lock_test.go\n M console/moduletools/catalogue/modules_doc.go\n M console/moduletools/catalogue/observed.go\n M console/moduletools/catalogue/observed_test.go\n M console/moduletools/catalogue/retained.go\n M console/moduletools/catalogue/retained_test.go\n M console/moduletools/catalogue/retired_test.go\n M console/moduletools/catalogue/retirement.go\n M console/moduletools/moduleops/fixture_test.go\n M console/moduletools/moduleops/move_add_test.go\n M console/moduletools/moduleops/observation_test.go\n M console/moduletools/moduleops/prune_test.go\n M console/moduletools/moduleops/remove_test.go\n M console/moduletools/moduleops/upgrade.go\n M console/moduletools/moduleops/upgrade_test.go\n M console/moduletools/purge/purge.go\n M console/moduletools/purge/purge_test.go\n M console/moduletools/scaffold/manifest_generation_test.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/apppackages/manager_observation_test.go\n M internal/apppackages/manager_reactivation_test.go\n M internal/apppackages/manager_test.go\n M internal/apppackages/retired_test.go\n M internal/appui/startup_test.go\n M internal/appupgrade/manifest_check_test.go\n M internal/appupgrade/retained_v072.go\n M internal/appupgrade/retained_v072_test.go\n M internal/appupgrade/upgrade_test.go\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/baseline/B-1.json\n M testing/archtest/baseline/B-7.json\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go",
+        "diff_sha256": "ee50a53aadb16310a623d2a24baf8adb6e0577836180de20dedd55184391d356",
+        "untracked_files": {
+          "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+          "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a"
+        }
+      },
+      "source_unchanged": true,
+      "logs": [
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/b1-focused.jsonl",
+          "bytes": 194688,
+          "sha256": "f3fd799270f6b45ef60867791c5383ddb72214433af55c38015fa5563f87b0d0"
+        },
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/b1-focused.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "b1-source-capture": {
+      "command": [
+        "go",
+        "test",
+        "-overlay=/workspace/scratch/1df10443455f/semantic-guards-proof/semantic-overlay.json",
+        "-json",
+        "-count=1",
+        "-timeout=15m",
+        "-run",
+        "^(TestC3FinalSurface|TestC3SemanticArchitecture)$",
+        "./testing/archtest"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/semantic-guards-work",
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOTMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204",
+        "TMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204"
+      },
+      "extra_environment": [
+        "C3_SURFACE_WRITE=1",
+        "C3_GO_API_REPORT=/workspace/scratch/1df10443455f/semantic-guards-proof/b1-api-source-report.json",
+        "C3_ARCH_REPORT=/workspace/scratch/1df10443455f/semantic-guards-proof/semantic-architecture-report.json",
+        "GORAZANA_ARCHTEST_BASE=916e35fb1548cd051475a1ff9541d8063a3262f1"
+      ],
+      "started_unix": 1796382711.8194091,
+      "elapsed_seconds": 57.64753246307373,
+      "exit_code": 0,
+      "counts": {
+        "pass": {
+          "top": 2,
+          "sub": 0,
+          "package": 1
+        },
+        "fail": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        },
+        "skip": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        }
+      },
+      "before": {
+        "head": "1d94d605aeb01f38b05e3f3474b3277833c32ddd",
+        "tree": "a6cf548b7d07f5aa676d2e25a3a68e12e8f21478",
+        "status": "M CHANGELOG.md\n M cmd/gorazana/doctor_observation.go\n M cmd/gorazana/doctor_observation_test.go\n M console/module_purge_target.go\n M console/module_purge_target_test.go\n M console/moduletools/catalogue/doctor_observation_review_test.go\n M console/moduletools/catalogue/doctor_result.go\n M console/moduletools/catalogue/doctor_test.go\n M console/moduletools/catalogue/lock.go\n M console/moduletools/catalogue/lock_test.go\n M console/moduletools/catalogue/modules_doc.go\n M console/moduletools/catalogue/observed.go\n M console/moduletools/catalogue/observed_test.go\n M console/moduletools/catalogue/retained.go\n M console/moduletools/catalogue/retained_test.go\n M console/moduletools/catalogue/retired_test.go\n M console/moduletools/catalogue/retirement.go\n M console/moduletools/moduleops/fixture_test.go\n M console/moduletools/moduleops/move_add_test.go\n M console/moduletools/moduleops/observation_test.go\n M console/moduletools/moduleops/prune_test.go\n M console/moduletools/moduleops/remove_test.go\n M console/moduletools/moduleops/upgrade.go\n M console/moduletools/moduleops/upgrade_test.go\n M console/moduletools/purge/purge.go\n M console/moduletools/purge/purge_test.go\n M console/moduletools/scaffold/manifest_generation_test.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/apppackages/manager_observation_test.go\n M internal/apppackages/manager_reactivation_test.go\n M internal/apppackages/manager_test.go\n M internal/apppackages/retired_test.go\n M internal/appui/startup_test.go\n M internal/appupgrade/manifest_check_test.go\n M internal/appupgrade/retained_v072.go\n M internal/appupgrade/retained_v072_test.go\n M internal/appupgrade/upgrade_test.go\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/baseline/B-1.json\n M testing/archtest/baseline/B-7.json\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go",
+        "diff_sha256": "ee50a53aadb16310a623d2a24baf8adb6e0577836180de20dedd55184391d356",
+        "untracked_files": {
+          "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+          "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a"
+        }
+      },
+      "after": {
+        "head": "1d94d605aeb01f38b05e3f3474b3277833c32ddd",
+        "tree": "a6cf548b7d07f5aa676d2e25a3a68e12e8f21478",
+        "status": "M CHANGELOG.md\n M cmd/gorazana/doctor_observation.go\n M cmd/gorazana/doctor_observation_test.go\n M console/module_purge_target.go\n M console/module_purge_target_test.go\n M console/moduletools/catalogue/doctor_observation_review_test.go\n M console/moduletools/catalogue/doctor_result.go\n M console/moduletools/catalogue/doctor_test.go\n M console/moduletools/catalogue/lock.go\n M console/moduletools/catalogue/lock_test.go\n M console/moduletools/catalogue/modules_doc.go\n M console/moduletools/catalogue/observed.go\n M console/moduletools/catalogue/observed_test.go\n M console/moduletools/catalogue/retained.go\n M console/moduletools/catalogue/retained_test.go\n M console/moduletools/catalogue/retired_test.go\n M console/moduletools/catalogue/retirement.go\n M console/moduletools/moduleops/fixture_test.go\n M console/moduletools/moduleops/move_add_test.go\n M console/moduletools/moduleops/observation_test.go\n M console/moduletools/moduleops/prune_test.go\n M console/moduletools/moduleops/remove_test.go\n M console/moduletools/moduleops/upgrade.go\n M console/moduletools/moduleops/upgrade_test.go\n M console/moduletools/purge/purge.go\n M console/moduletools/purge/purge_test.go\n M console/moduletools/scaffold/manifest_generation_test.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/apppackages/manager_observation_test.go\n M internal/apppackages/manager_reactivation_test.go\n M internal/apppackages/manager_test.go\n M internal/apppackages/retired_test.go\n M internal/appui/startup_test.go\n M internal/appupgrade/manifest_check_test.go\n M internal/appupgrade/retained_v072.go\n M internal/appupgrade/retained_v072_test.go\n M internal/appupgrade/upgrade_test.go\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/api/console/moduletools/catalogue.txt\n M testing/archtest/api/console/moduletools/purge.txt\n M testing/archtest/baseline/B-1.json\n M testing/archtest/baseline/B-7.json\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go",
+        "diff_sha256": "b963a72874f7f751f25dc722bccaa0238a24b3c5cee2021bda810eabe00baeeb",
+        "untracked_files": {
+          "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+          "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a"
+        }
+      },
+      "source_unchanged": false,
+      "logs": [
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/b1-source-capture.jsonl",
+          "bytes": 3568,
+          "sha256": "cebe55c7e80201d160ce76e420e53780b936802deb93e01738c98a2733c99992"
+        },
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/b1-source-capture.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "immutable-focused-race": {
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "-json",
+        "-count=1",
+        "-timeout=180s",
+        "-run",
+        "^(TestV080StorageField|TestLock|TestDecodeLock|TestObserved|TestRetained|TestRenderRetired|TestCheckRetiredSource|TestRemoveRetired|TestUpgradeRecognizesReleasedV072RetainedSource|TestUpgradePreservesUnverifiedHistoricalRetainedSource|TestUpgradeRestoresReleasedV072RetainedSourceWhenCaptureFails|TestUpgradeProjectsRetainedLockDataIntoTheNewBootstrap|TestPurge|TestReadPurge|TestMechanismBootPanicReachability|TestMustHelperCalledAfterBootStillReportsPanic|TestMechanismRulesRejectViolations|TestMechanismExceptionsAreNarrow)",
+        "./internal/upgradepkg",
+        "./internal/appupgrade",
+        "./console/moduletools/catalogue",
+        "./console",
+        "./testing/archtest"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/semantic-guards-work",
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOTMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204",
+        "TMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204"
+      },
+      "extra_environment": [],
+      "started_unix": 1796382852.6698322,
+      "elapsed_seconds": 17.002515077590942,
+      "exit_code": 0,
+      "counts": {
+        "pass": {
+          "top": 45,
+          "sub": 186,
+          "package": 5
+        },
+        "fail": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        },
+        "skip": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        }
+      },
+      "before": {
+        "head": "c3a750fb232bf59d058f02b541b979c77af803cc",
+        "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+        "status": "",
+        "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "untracked_files": {}
+      },
+      "after": {
+        "head": "c3a750fb232bf59d058f02b541b979c77af803cc",
+        "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+        "status": "",
+        "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "untracked_files": {}
+      },
+      "source_unchanged": true,
+      "logs": [
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/immutable-focused-race.jsonl",
+          "bytes": 222044,
+          "sha256": "e466add86b1fc56958f3c941bf3e8285a6f39c464d31514b7920442591aa7f08"
+        },
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/immutable-focused-race.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "immutable-purge-race": {
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "-json",
+        "-count=1",
+        "-timeout=120s",
+        "./console/moduletools/purge"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/semantic-guards-work",
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOTMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204",
+        "TMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204"
+      },
+      "extra_environment": [],
+      "started_unix": 1796382887.1899116,
+      "elapsed_seconds": 2.453446865081787,
+      "exit_code": 0,
+      "counts": {
+        "pass": {
+          "top": 25,
+          "sub": 13,
+          "package": 1
+        },
+        "fail": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        },
+        "skip": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        }
+      },
+      "before": {
+        "head": "c3a750fb232bf59d058f02b541b979c77af803cc",
+        "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+        "status": "",
+        "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "untracked_files": {}
+      },
+      "after": {
+        "head": "c3a750fb232bf59d058f02b541b979c77af803cc",
+        "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+        "status": "",
+        "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "untracked_files": {}
+      },
+      "source_unchanged": true,
+      "logs": [
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/immutable-purge-race.jsonl",
+          "bytes": 35868,
+          "sha256": "6a658752e3735cd46398f32c0526a4347f7b35e7add7658e6f83396e808c55a0"
+        },
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/immutable-purge-race.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "immutable-surface-check": {
+      "command": [
+        "go",
+        "test",
+        "-overlay=/workspace/scratch/1df10443455f/semantic-guards-proof/semantic-overlay.json",
+        "-json",
+        "-count=1",
+        "-timeout=15m",
+        "-run",
+        "^(TestC3FinalSurface|TestC3SemanticArchitecture)$",
+        "./testing/archtest"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/semantic-guards-work",
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOTMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204",
+        "TMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204"
+      },
+      "extra_environment": [
+        "C3_SURFACE_VERIFY=1",
+        "C3_ARCH_REPORT=/workspace/scratch/1df10443455f/semantic-guards-proof/semantic-architecture-final-report.json",
+        "GORAZANA_ARCHTEST_BASE=916e35fb1548cd051475a1ff9541d8063a3262f1"
+      ],
+      "started_unix": 1796382913.0729759,
+      "elapsed_seconds": 66.60180473327637,
+      "exit_code": 0,
+      "counts": {
+        "pass": {
+          "top": 2,
+          "sub": 0,
+          "package": 1
+        },
+        "fail": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        },
+        "skip": {
+          "top": 0,
+          "sub": 0,
+          "package": 0
+        }
+      },
+      "before": {
+        "head": "c3a750fb232bf59d058f02b541b979c77af803cc",
+        "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+        "status": "",
+        "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "untracked_files": {}
+      },
+      "after": {
+        "head": "c3a750fb232bf59d058f02b541b979c77af803cc",
+        "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+        "status": "",
+        "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "untracked_files": {}
+      },
+      "source_unchanged": true,
+      "logs": [
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/immutable-surface-check.jsonl",
+          "bytes": 2773,
+          "sha256": "47c8913c72898148baa3dd11d13d6cf5051da8ce018b631caac967c8ce42e92d"
+        },
+        {
+          "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/immutable-surface-check.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  },
+  "limits": [
+    "This is not the complete composed C3 branch or full repository race/architecture acceptance.",
+    "Only actual B-1/B-7/D-5 and surface rules are claimed by the diagnostic overlays; other architecture rules were not accepted by this work.",
+    "Initial green/source capture ran with explicitly recorded worktree changes. The final immutable receipts identify clean c3a750f.",
+    "No companion implementation, release tag, remote branch or published upgrade table was changed by this agent."
+  ],
+  "final_surface_result": {
+    "actual_checkSurface_findings": 0,
+    "selected_B1_B7_D5_unbaselined": 0,
+    "scope": "G-1/G-2/G-4 and applicable surface policy via actual audit.checkSurface, plus actual B-1/B-7/D-5; not full architecture acceptance",
+    "source_package_variants": 274,
+    "public_packages": 86,
+    "source_files": 1054,
+    "source_unchanged": true
+  },
+  "final_source": {
+    "commit": "c3a750fb232bf59d058f02b541b979c77af803cc",
+    "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+    "clean": true
+  }
+}

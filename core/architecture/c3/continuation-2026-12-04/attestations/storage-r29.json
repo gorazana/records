@@ -1,0 +1,13 @@
+{
+  "kind": "agent attestation; not a reconstructed test log",
+  "author": "c3_release_audit",
+  "source_commit": "04d53a50f2fec22eb0e811a048f8b4e1e3af28f5",
+  "reported_red_session": 55026,
+  "reported_green_session": 54063,
+  "raw_file_logs_available": false,
+  "reported_red": "Duplicate-owner cases returned nil; real Defender host preflight rejected20 preserved unprefixed names.",
+  "reported_green": "Focused module, catalogue, and apppackages checks passed after the shared ownership change.",
+  "green_command": "go test -count=1 -run 'TestCheckManifestsStorageOwnership|TestCheckManifestsReportsEveryTableAndDistinctOwnerStably|TestPackagePreflightKeepsPublishedDefenderTablesAndRejectsOtherOwners|TestCheckManifestsPreservesCoreCapabilityAndHostOwnershipEvidence|TestDeclaredChecksPreserveStorageEnvironmentAndNPMScopeCollisionControls' ./module ./console/moduletools/catalogue ./internal/apppackages",
+  "environment": "Go1.26.11, GOTOOLCHAIN=local, GOWORK=off, GOMAXPROCS=2, GOFLAGS=-p=2; green used shared workspace GOCACHE.",
+  "limitation": "Original tool outputs were not saved as files. No raw red/green file has been reconstructed. Exact ordering of the reported regex alternatives is not material and is not asserted as a byte-for-byte invocation transcript."
+}
