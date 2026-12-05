@@ -1,0 +1,29 @@
+=== RUN   TestUpgradeRecognizesReleasedV072RetainedSource
+=== RUN   TestUpgradeRecognizesReleasedV072RetainedSource/catalogue
+    retained_v072_test.go:72: resolve 1 conflicts using .orig (app) and .rej (incoming; empty for a deletion); remove each .rej to accept the app copy, then rerun; migrations run: 0
+=== RUN   TestUpgradeRecognizesReleasedV072RetainedSource/package
+    retained_v072_test.go:72: resolve 1 conflicts using .orig (app) and .rej (incoming; empty for a deletion); remove each .rej to accept the app copy, then rerun; migrations run: 0
+=== RUN   TestUpgradeRecognizesReleasedV072RetainedSource/empty_catalogue
+    retained_v072_test.go:72: resolve 1 conflicts using .orig (app) and .rej (incoming; empty for a deletion); remove each .rej to accept the app copy, then rerun; migrations run: 0
+--- FAIL: TestUpgradeRecognizesReleasedV072RetainedSource (0.01s)
+    --- FAIL: TestUpgradeRecognizesReleasedV072RetainedSource/catalogue (0.00s)
+    --- FAIL: TestUpgradeRecognizesReleasedV072RetainedSource/package (0.00s)
+    --- FAIL: TestUpgradeRecognizesReleasedV072RetainedSource/empty_catalogue (0.00s)
+=== RUN   TestUpgradePreservesUnverifiedHistoricalRetainedSource
+=== RUN   TestUpgradePreservesUnverifiedHistoricalRetainedSource/edit_under_generated_header
+=== RUN   TestUpgradePreservesUnverifiedHistoricalRetainedSource/unrecognized_release
+=== RUN   TestUpgradePreservesUnverifiedHistoricalRetainedSource/changed_prior_stub
+=== RUN   TestUpgradePreservesUnverifiedHistoricalRetainedSource/different_recorded_baseline
+=== RUN   TestUpgradePreservesUnverifiedHistoricalRetainedSource/lock_and_generated_source_disagree
+--- PASS: TestUpgradePreservesUnverifiedHistoricalRetainedSource (0.01s)
+    --- PASS: TestUpgradePreservesUnverifiedHistoricalRetainedSource/edit_under_generated_header (0.00s)
+    --- PASS: TestUpgradePreservesUnverifiedHistoricalRetainedSource/unrecognized_release (0.00s)
+    --- PASS: TestUpgradePreservesUnverifiedHistoricalRetainedSource/changed_prior_stub (0.00s)
+    --- PASS: TestUpgradePreservesUnverifiedHistoricalRetainedSource/different_recorded_baseline (0.00s)
+    --- PASS: TestUpgradePreservesUnverifiedHistoricalRetainedSource/lock_and_generated_source_disagree (0.00s)
+=== RUN   TestUpgradeRestoresReleasedV072RetainedSourceWhenCaptureFails
+    retained_v072_test.go:155: expected capture failure, got resolve 1 conflicts using .orig (app) and .rej (incoming; empty for a deletion); remove each .rej to accept the app copy, then rerun; migrations run: 0
+--- FAIL: TestUpgradeRestoresReleasedV072RetainedSourceWhenCaptureFails (0.00s)
+FAIL
+FAIL	github.com/gorazana/core/internal/appupgrade	0.029s
+FAIL

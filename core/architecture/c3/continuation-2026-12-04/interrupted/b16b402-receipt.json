@@ -1,0 +1,36 @@
+{
+  "source": "b16b402ff5b8c4ef44b82c7031fb615c89d9aa12",
+  "tree": "f97cf61321ea823c775e475227bea2be455484dc",
+  "command": [
+    "go",
+    "test",
+    "-json",
+    "-race",
+    "-count=1",
+    "-timeout=20m",
+    "./..."
+  ],
+  "cwd": "/workspace/scratch/1df10443455f/core",
+  "go": "go version go1.26.11 linux/amd64",
+  "node": "v22.23.5",
+  "environment": {
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=2",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GORAZANA_ARCHTEST_BASE": "916e35fb1548cd051475a1ff9541d8063a3262f1",
+    "TMPDIR": "/workspace/scratch/1df10443455f/verification/composed-tmp-b16b402",
+    "GOTMPDIR": "/workspace/scratch/1df10443455f/verification/composed-gotmp-b16b402"
+  },
+  "start_utc": "2026-12-04T10:13:59.155367+00:00",
+  "status": "stopped_by_automatic_approval_review",
+  "exit_code": null,
+  "reason": "Automatic approval review rejected a synthetic fixture request to example.test. The runner session was terminated by the platform; no final Go status is available. This run is incomplete, not a passing receipt.",
+  "last_observed_test": "github.com/gorazana/core/console/moduletools/catalogue TestInventoryActivationResolvesManagedPackageImportsByVerifiedSource/missing_replacement",
+  "observed_counts": {
+    "top_level_pass": 297,
+    "subtest_pass": 512,
+    "top_level_skip": 1
+  }
+}

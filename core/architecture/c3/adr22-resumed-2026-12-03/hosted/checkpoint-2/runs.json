@@ -1,0 +1,26 @@
+{
+  "source_head": "9fcff66b8132f3c38b571607d58063010ff16e46",
+  "observed_at": "2026-12-03",
+  "workflow_runs": [
+    {
+      "id": 47206180697,
+      "name": "core verification",
+      "status": "in_progress",
+      "conclusion": null,
+      "run_number": 319,
+      "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47206180697/jobs",
+      "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47206180697/logs",
+      "workflow_id": 435052710
+    },
+    {
+      "id": 47206180743,
+      "name": "CLI verification",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_number": 384,
+      "jobs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47206180743/jobs",
+      "logs_url": "https://api.github.com/repos/gorazana/core/actions/runs/47206180743/logs",
+      "workflow_id": 436011767
+    }
+  ]
+}

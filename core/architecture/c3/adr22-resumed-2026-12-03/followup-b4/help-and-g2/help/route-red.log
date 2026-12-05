@@ -1,0 +1,107 @@
+(node:27) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> test
+> vitest run core/resources/js/components/Help/Help.test.tsx -t opens the four-field article
+
+(node:40) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+ RUN  v3.2.7 /tmp/c3-acquisition-help/app
+
+(node:77) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:83) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:69) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:70) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:76) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:84) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:85) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:96) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+stderr | core/resources/js/components/Help/Help.test.tsx > shared Help > opens the four-field article via its published semantic route and key parameter
+React does not recognize the `preserveState` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservestate` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+React does not recognize the `preserveScroll` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservescroll` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+
+ ❯ core/resources/js/components/Help/Help.test.tsx (47 tests | 1 failed | 46 skipped) 115ms
+   ↓ shared Help > shows unavailable Help without fetching the current page when the module is absent
+   ↓ shared Help > loads lazily once, shows server completion and offers fallback without a fake support tab
+   ↓ shared Help > shows unavailable completion as pending and saves task hiding rather than completion with CSRF
+   ↓ shared Help > suppresses the previous account response and cancels requests on scope changes
+   ↓ shared Help > reports failed progress, deduplicates activation, and retries before hiding
+   ↓ shared Help > debounces IME search, clears immediately and ignores superseded results
+   × shared Help > opens the four-field article via its published semantic route and key parameter 114ms
+     → expected '/api/help/checklist' to be '/api/help/articles/access.invitation' // Object.is equality
+   ↓ shared Help > opens on F1 but leaves editable and composition shortcuts alone
+   ↓ shared Help > has no axe violations in the open checklist panel
+   ↓ coach lifetime > persists each step, blocks Next for submit, and keeps target fields keyboard reachable
+   ↓ coach lifetime > skips missing targets with a bounded note and does not assert completion
+   ↓ coach lifetime > resumes the stored server step and respects account reduced motion
+   ↓ keeps external form submit buttons in the coach keyboard boundary inside an existing Drawer
+   ↓ offers a real Help centre fallback when the optional Help API is unavailable
+   ↓ submits explicit search immediately and lets a failed search retry the same query
+   ↓ retries the same Help query when Enter is pressed again after a failure
+   ↓ ignores stale article responses after closing and returns focus to the Help link
+   ↓ applies system reduced motion and removes its listener on unmount
+   ↓ refreshes authoritative checklist completion after an Inertia visit, without reloading for shell renders
+   ↓ retries the failed initial guide start and opens its requested step
+   ↓ retries final completion with the same panel, announcement and authoritative refresh as direct success
+   ↓ does not replay a failed guide start after a newer panel session supersedes it
+   ↓ restarts missing-target recovery when the same step anchor appears then disappears
+   ↓ cancels pending article on 'ArrowRight' tab selection and ignores its late response
+   ↓ cancels pending article on 'End' tab selection and ignores its late response
+   ↓ cancels pending article on 'Home' tab selection and ignores its late response
+   ↓ cancels pending article on 'Pointer' tab selection and ignores its late response
+   ↓ leaves failed article state through ArrowRight tab selection
+   ↓ leaves failed article state through End tab selection
+   ↓ leaves failed article state through Home tab selection
+   ↓ leaves failed article state through Pointer tab selection
+   ↓ reserves flow space before a narrow/tall guided form and keeps its external Save usable with details collapsed
+   ↓ retries the same article after a failed load without writing read progress
+   ↓ reloads after an overlapping progress write instead of deduplicating completion onto stale work (200)
+   ↓ reloads after an overlapping progress write instead of deduplicating completion onto stale work (503)
+   ↓ local guide exit and edit handoff > releases the owning Drawer immediately on Escape while dismissal is unresolved, then retries a rejection without reopening
+   ↓ local guide exit and edit handoff > releases the owning Drawer immediately on Exit guide while dismissal is unresolved, then retries a rejection without reopening
+   ↓ local guide exit and edit handoff > supersedes an unresolved move on Escape and never applies its late completion
+   ↓ local guide exit and edit handoff > supersedes an unresolved move on Exit guide and never applies its late completion
+   ↓ local guide exit and edit handoff > supersedes an unresolved move on Pause guide and never applies its late completion
+   ↓ local guide exit and edit handoff > pauses at the saved publication step, allows editing, resumes that same step, and keeps Skip a dismissal
+   ↓ ignores an old move response (200) and its retry after a newer guide opens; the old Skip (200) stays out of the new session
+   ↓ ignores an old move response (503) and its retry after a newer guide opens; the old Skip (200) stays out of the new session
+   ↓ ignores an old move response (200) and its retry after a newer guide opens; the old Skip (503) stays out of the new session
+   ↓ ignores an old move response (503) and its retry after a newer guide opens; the old Skip (503) stays out of the new session
+   ↓ stores a superseded move response (200) as server truth without reviving its coach state or retry
+   ↓ stores a superseded move response (503) as server truth without reviving its coach state or retry
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  core/resources/js/components/Help/Help.test.tsx > shared Help > opens the four-field article via its published semantic route and key parameter
+AssertionError: expected '/api/help/checklist' to be '/api/help/articles/access.invitation' // Object.is equality
+
+Expected: "/api/help/articles/access.invitation"
+Received: "/api/help/checklist"
+
+ ❯ core/resources/js/components/Help/Help.test.tsx:125:44
+    123|     expect(link).toHaveAttribute('href', '/help/access.invitation')
+    124|     await act(async () => { fireEvent.click(link) })
+    125|     expect(fetcher.mock.calls.at(-1)?.[0]).toBe('/api/help/articles/ac…
+       |                                            ^
+    126|     expect(screen.getByText('Safe server copy.')).toBeVisible()
+    127|     const heading = screen.getByRole('heading', { name: 'Invitations' …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 46 skipped (47)
+   Start at  21:44:06
+   Duration  2.07s (transform 382ms, setup 121ms, collect 733ms, tests 115ms, environment 829ms, prepare 64ms)
+
+(node:239) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

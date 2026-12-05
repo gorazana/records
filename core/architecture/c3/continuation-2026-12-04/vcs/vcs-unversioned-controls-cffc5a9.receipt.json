@@ -1,0 +1,39 @@
+{
+  "source": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+  "tree": "992e3345ddc5d2b977d7c78cee9512d4642b9cbe",
+  "command": [
+    "go",
+    "test",
+    "-json",
+    "-race",
+    "-count=1",
+    "-timeout=180s",
+    "-run",
+    "^(TestDevRealThreeProcessFixture|TestDevelopKeepsProcessFailureWhenCancellationArrives|TestGeneratedHostRunsRealBootstrapWithoutStorage|TestGeneratedApplicationStartup)$",
+    "./cmd/gorazana",
+    "./internal/appui"
+  ],
+  "environment": {
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOFLAGS": "-p=1",
+    "GOMAXPROCS": "2",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "TMPDIR": "/tmp/gorazana-c3-go-final-20261204",
+    "GOTMPDIR": "/tmp/gorazana-c3-go-final-20261204"
+  },
+  "instrumentation": "none; no overlay, Git/Go wrapper, version-stamping flag, source assertion or timeout change",
+  "go": "go version go1.26.11 linux/amd64",
+  "node": "v22.23.5",
+  "start_utc": "2026-12-04T10:33:01.740732+00:00",
+  "status": "passed",
+  "exit_code": 0,
+  "end_utc": "2026-12-04T10:33:50.399084+00:00",
+  "source_after": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+  "clean_after": true
+}

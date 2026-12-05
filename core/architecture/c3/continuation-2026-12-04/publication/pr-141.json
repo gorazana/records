@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:18:45 UTC",
+  "repository": "gorazana/core",
+  "number": 141,
+  "url": "https://github.com/gorazana/core/pull/141",
+  "title": "fix(upgrade): cover the four published Defender caller migrations",
+  "body": "## Why\nDefender #2 explicitly hands four published API changes to C3. Core's own API comparison cannot establish companion migration coverage.\n\n## Changes\nAdd exact records and Breaking/guide entries for AccountPersonalData, MemberPermissions.Registered, InstallRegisteredPermissions and UsersSearchKind. Keep application selection, permission policy and subject-kind changes manual. Add planner controls for exact import and member identity, aliases/dot imports, locations, already adapted callers, unrelated lookalikes and unchanged source bytes. Preserve all 508 Core record objects and order; the release table now has 508 Core plus four Defender records. Published v0.7.0 rules remain byte-identical.\n\n## Validation\nSource-checked against Defender v0.4.0 ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b and current 5dec932780757b9b69afd22cd7c174d7c42bfc00. Independent review passed. Exact Go 1.26.11 focused actual-planner tests passed 5 top-level plus 26 subtests, zero failures/skips and empty stderr. This is not a whole-companion API audit or paired runtime acceptance.\n\nAuthored d4ec75af001799514c1a01ba8ed12e26752f1258; composed source 2a8420e62ff3ee889c5449061083cf69182985ed.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "01479c77204c8b665e10f81ee3c93baf10c3bb82",
+  "head": "c3/defender-caller-migrations",
+  "head_sha": "d6400a3ac0bd4fa401e85993867609fab90845ab",
+  "merge_commit_sha": "d6400a3ac0bd4fa401e85993867609fab90845ab",
+  "created_at": "2026-12-04T10:17:22Z",
+  "updated_at": "2026-12-04T10:17:25Z"
+}

@@ -1,0 +1,311 @@
+{
+  "schema": 1,
+  "date": "2026-12-04",
+  "result": "not_release_ready",
+  "scope": {
+    "read_only_audit": true,
+    "builds": false,
+    "tests": false,
+    "type_loads": false,
+    "external_writes": false,
+    "source_mutations": false,
+    "local_companion_checkouts_clean": true,
+    "core_observation": "31bda133c146c6e93d875ff5987d106e1e128bb2",
+    "approval_inferred": false
+  },
+  "heads": [
+    {
+      "repository": "gorazana/defender",
+      "head": "5dec932780757b9b69afd22cd7c174d7c42bfc00",
+      "tree": "601e3c0ca15a9b94514908235a98f1fff47ea7c1",
+      "pr": 2,
+      "state": "open",
+      "draft": true,
+      "pr_url": "https://github.com/gorazana/defender/pull/2"
+    },
+    {
+      "repository": "gorazana/tenancy",
+      "head": "f426c4020b4da6018c652bb83f07005a773cf187",
+      "tree": "5851302fe00a790b6fcdf21bd8d70678dd68a25f",
+      "pr": 2,
+      "state": "open",
+      "draft": true,
+      "pr_url": "https://github.com/gorazana/tenancy/pull/2"
+    },
+    {
+      "repository": "gorazana/native",
+      "head": "5277c34dc14454d932bd14ea229ec07d829bf0f3",
+      "tree": "0b1a77f8080048bd96fac02b7abc2d4e7b57308d",
+      "pr": 2,
+      "state": "open",
+      "draft": true,
+      "pr_url": "https://github.com/gorazana/native/pull/2"
+    },
+    {
+      "repository": "gorazana/ui-react",
+      "head": "15a08f8cbd4a24dce795f45ae18b31e5da51ca85",
+      "tree": "c13e32d04141835ab6dae0cac03fba67c09f301c",
+      "pr": 3,
+      "state": "open",
+      "draft": true,
+      "pr_url": "https://github.com/gorazana/ui-react/pull/3"
+    }
+  ],
+  "findings": [
+    {
+      "id": "R28.1",
+      "owner": "B5",
+      "repository": "gorazana/tenancy",
+      "status": "source_change_required",
+      "paths": [
+        "database/storage/manager.go:115-161,542",
+        "database/storage/adopt.go:119-125"
+      ],
+      "observed": "Per-migration Tables association controls adoption replay.",
+      "required": "Owner-based ScopedMigrations.ByOwner replay and all four ruled controls."
+    },
+    {
+      "id": "R28.2",
+      "owner": "B5",
+      "repository": "gorazana/tenancy",
+      "status": "source_change_required",
+      "paths": [
+        "providers/transfer_job.go:41,60-68"
+      ],
+      "observed": "Rejects every zero-ID actor; authorizes restored worker through request Gate.",
+      "required": "Direct PermissionChecker; System bypass; Forbidden permanent; checker errors retried; ruled real dispatch controls."
+    },
+    {
+      "id": "R28.3",
+      "owner": "B5",
+      "repository": "gorazana/tenancy",
+      "status": "source_change_required",
+      "paths": [
+        "diagnostics.go:47-48",
+        "config/config.go:42,140",
+        "diagnostics_test.go:205-225"
+      ],
+      "observed": "Inspector invokes ConfigFor and mutating Register; test expects inserted connection profile.",
+      "required": "Pure Resolve plus provider-only Apply; no diagnostic config writes; retained passive controls."
+    },
+    {
+      "id": "R28.4",
+      "owner": "B5",
+      "repository": "gorazana/defender",
+      "status": "source_change_required",
+      "paths": [
+        "config/config.go:7",
+        "providers/access_provider.go:90-94"
+      ],
+      "observed": "Whole auth root write and unconditional default.",
+      "required": "Four named claims, default only if unset; equality and preset-default tests."
+    },
+    {
+      "id": "tenancy_registry_consumers",
+      "owner": "B5",
+      "repository": "gorazana/tenancy",
+      "status": "source_change_required",
+      "paths": [
+        "providers/tenancy_provider.go:76,84,94,101,108",
+        "_testbench/integration/calendar_series_transfer/transfer_test.go:93"
+      ],
+      "observed": "Five production module.Current calls and one fixture call remain."
+    },
+    {
+      "id": "P3_historical_baselines",
+      "owner": "B5",
+      "status": "package_records_required",
+      "records_expected": {
+        "defender": 20,
+        "tenancy": 9,
+        "native": 0
+      },
+      "published_authorities": {
+        "defender": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b",
+        "tenancy": "80d81317f5c257f2a6ebcd0ffc72369efeb0ed32"
+      },
+      "storage_lists_equal_published": true,
+      "baseline_files_present": false,
+      "required": "Exact package-owned records under Options.BaselineDir; physical names unchanged; actual package gate."
+    },
+    {
+      "id": "A4_help_clients",
+      "owner": "A4",
+      "status": "source_change_required",
+      "paths": [
+        "ui-react/src/components/Help/HelpProvider.tsx:6,174,207,262,332",
+        "core/resources/js/components/Help/HelpProvider.tsx:6,174,207,262",
+        "core/resources/js/types/generated.ts:136,162,167"
+      ],
+      "observed": "Removed completion DTOs and routes remain. UI article key old; Core article key already fixed.",
+      "required": "Content-only list/article clients, regenerated DTOs and retained safety/visibility controls."
+    },
+    {
+      "id": "R21",
+      "owner": "A4/C3",
+      "status": "source_present_acceptance_pending",
+      "paths": [
+        "ui-react/install/templates/ui.go.tmpl",
+        "core/stubs/bootstrap/app.go.stub:62-80",
+        "core/stubs/bootstrap/ui.go.stub"
+      ],
+      "observed": "Application-bound hook and Bind/hook/provider/finalize order present."
+    },
+    {
+      "id": "help_article_authority",
+      "status": "resolved",
+      "route": "GET /api/help/articles/{key}",
+      "semantic_key": "core.help.article",
+      "actual_name": "core.workspace.help.article",
+      "handoff": "https://github.com/gorazana/core/pull/54#issuecomment-7392469971",
+      "focused_receipt": "https://github.com/gorazana/core/pull/54#issuecomment-7393150530"
+    },
+    {
+      "id": "native",
+      "owner": "B5",
+      "status": "acceptance_pending",
+      "observed": "No additional source defect identified in bounded audit; generated real-login/platform proof pending."
+    }
+  ],
+  "runs": [
+    {
+      "repository": "gorazana/defender",
+      "id": 47295200726,
+      "event": "pull_request",
+      "conclusion": "failure",
+      "detail": "Two independent-package jobs fail; generated feature/login and Windows skipped.",
+      "url": "https://github.com/gorazana/defender/actions/runs/47295200726"
+    },
+    {
+      "repository": "gorazana/defender",
+      "id": 47295194475,
+      "event": "push",
+      "conclusion": "failure",
+      "url": "https://github.com/gorazana/defender/actions/runs/47295194475"
+    },
+    {
+      "repository": "gorazana/tenancy",
+      "id": 47294906696,
+      "event": "pull_request",
+      "conclusion": "failure",
+      "detail": "Two independent-package jobs fail; generated Defender/Fakeauth and Windows skipped.",
+      "url": "https://github.com/gorazana/tenancy/actions/runs/47294906696"
+    },
+    {
+      "repository": "gorazana/tenancy",
+      "id": 47294900623,
+      "event": "push",
+      "conclusion": "failure",
+      "url": "https://github.com/gorazana/tenancy/actions/runs/47294900623"
+    },
+    {
+      "repository": "gorazana/native",
+      "id": 47189764794,
+      "event": "pull_request",
+      "conclusion": "failure",
+      "detail": "Headless fails; generated target/login, Windows and packaging skipped.",
+      "url": "https://github.com/gorazana/native/actions/runs/47189764794"
+    },
+    {
+      "repository": "gorazana/native",
+      "id": 47189750954,
+      "event": "push",
+      "conclusion": "failure",
+      "url": "https://github.com/gorazana/native/actions/runs/47189750954"
+    },
+    {
+      "repository": "gorazana/ui-react",
+      "id": 47163197431,
+      "event": "pull_request",
+      "conclusion": "failure",
+      "detail": "Kit/renderers success; installation failure.",
+      "url": "https://github.com/gorazana/ui-react/actions/runs/47163197431"
+    },
+    {
+      "repository": "gorazana/ui-react",
+      "id": 47163173990,
+      "event": "push",
+      "conclusion": "failure",
+      "workflow": "ui-react verification",
+      "url": "https://github.com/gorazana/ui-react/actions/runs/47163173990"
+    },
+    {
+      "repository": "gorazana/ui-react",
+      "id": 47163174075,
+      "event": "push",
+      "conclusion": "failure",
+      "workflow": "Phase 4 generated application acceptance",
+      "detail": "npm and pnpm application jobs both fail.",
+      "url": "https://github.com/gorazana/ui-react/actions/runs/47163174075"
+    }
+  ],
+  "pending_pins": [
+    {
+      "repositories": [
+        "gorazana/defender",
+        "gorazana/tenancy",
+        "gorazana/native"
+      ],
+      "path": "go.mod",
+      "current_core": "v0.6.3-0.20261202081911-c8146c6dbc63"
+    },
+    {
+      "repositories": [
+        "gorazana/defender",
+        "gorazana/tenancy",
+        "gorazana/native"
+      ],
+      "path": ".github/workflows/ci.yml",
+      "current_core": "8c610a1288d5522272a0c72e206573a5f4b46ed8"
+    },
+    {
+      "repository": "gorazana/defender",
+      "path": ".github/workflows/ci.yml",
+      "current_tenancy": "7e1c8e7d4be5714f2c74bec014ce4b8a15eeb79a"
+    },
+    {
+      "repositories": [
+        "gorazana/tenancy",
+        "gorazana/native"
+      ],
+      "path": ".github/workflows/ci.yml",
+      "current_defender": "0a95fb09ae96a57f81c9ff9bb4815b91c695e7d4"
+    },
+    {
+      "repository": "gorazana/ui-react",
+      "paths": [
+        "go.mod",
+        "fixtures/described-module/go.mod"
+      ],
+      "current_core": "v0.7.0"
+    },
+    {
+      "repository": "gorazana/ui-react",
+      "path": "scripts/phase4/revisions.json",
+      "current_core_release": "v0.7.2",
+      "current_core": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+      "current_defender": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b",
+      "current_kit": "b216d7202cede706406aff8d38e17519a9f546e6"
+    },
+    {
+      "repository": "gorazana/core",
+      "path": "profiles/education.json",
+      "current_core": "v0.8.0",
+      "current_defender": "v0.4.0",
+      "current_tenancy": "v0.4.0"
+    },
+    {
+      "repository": "gorazana/core",
+      "path": ".github/workflows/cli.yml:150,166",
+      "current_kit": "b216d7202cede706406aff8d38e17519a9f546e6"
+    }
+  ],
+  "prerequisites": [
+    "B5 R28 source and regression controls",
+    "B5 package-owned historical P3 records and gates",
+    "A4 content-only clients and generated DTOs",
+    "Complete exact-candidate generated npm/pnpm/real-provider/login/Windows/native-platform gates",
+    "Coordinated immutable dependency/workflow/profile/composition pins",
+    "Lockstep green cohort before release; no approval inferred"
+  ]
+}

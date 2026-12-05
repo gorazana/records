@@ -1,0 +1,604 @@
+[
+  {
+    "log": "logs/composed-go-race.jsonl.gz",
+    "stderr": "logs/composed-go-race.stderr.gz",
+    "source": "88830f5cdd678b8cfdd5dc303ee9518f356044e9",
+    "published_equivalent": "e74bb92569402674a6dbbc486cab013f102ef9d3",
+    "tree": "041983079fa459a02b54ce1a59f30338c072574e",
+    "session": 48427,
+    "status": "INTERRUPTED_NOT_ACCEPTED",
+    "exit_code": 130,
+    "source_and_exit_authority": "Root explicitly confirmed both immutable source mapping and closed interrupted session.",
+    "format": "go-test-json",
+    "events": 19302,
+    "first_event": "2026-12-04T09:20:10.9468646Z",
+    "last_event": "2026-12-04T09:30:20.75761347Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 1411,
+        "subtests": 3220,
+        "packages": 57
+      },
+      "fail": {
+        "packages": 1,
+        "subtests": 2,
+        "tests": 1
+      },
+      "skip": {
+        "packages": 7,
+        "tests": 5
+      }
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserProviderLifecycle/reversed_table_declaration_control"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserProviderLifecycle/unscoped_foreign_key_control"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserProviderLifecycle"
+      }
+    ],
+    "skipped_events": [
+      {
+        "package": "github.com/gorazana/core",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/catalogue",
+        "test": "TestSingleStorePostgresAcceptance"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/scaffold",
+        "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/setup",
+        "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/setup",
+        "test": "TestWizardEndToEnd"
+      },
+      {
+        "package": "github.com/gorazana/core/contracts/tenancy",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/contracts/tenancy/contracttest",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/database",
+        "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation"
+      },
+      {
+        "package": "github.com/gorazana/core/database/migrations",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/i18n",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/internal/filemerge",
+        "test": null
+      }
+    ]
+  },
+  {
+    "log": "logs/final-go-race.jsonl.gz",
+    "stderr": "logs/final-go-race.stderr.gz",
+    "source": "d0843f0d7957f6bbcbbb909a222fcb53090c6500",
+    "published_equivalent": "b60d391f3c01465e7f29f85c922740f0b304c1bc",
+    "tree": "c1fbf1ad064cf53237f6934a5d177a29c63f2ad5",
+    "session": 52082,
+    "status": "INTERRUPTED_NOT_ACCEPTED",
+    "exit_code": 130,
+    "source_and_exit_authority": "Root explicitly confirmed both immutable source mapping and closed interrupted session.",
+    "format": "go-test-json",
+    "events": 12562,
+    "first_event": "2026-12-04T09:50:28.939410574Z",
+    "last_event": "2026-12-04T09:58:56.744618307Z",
+    "observed_counts": {
+      "pass": {
+        "tests": 1162,
+        "subtests": 1717,
+        "packages": 36
+      },
+      "fail": {
+        "subtests": 5,
+        "tests": 3,
+        "packages": 1
+      },
+      "skip": {
+        "packages": 6,
+        "tests": 9
+      }
+    },
+    "failed_events": [
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestCLIHelpGolden/root/pipe"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestCLIHelpGolden/root/flag"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestCLIHelpGolden/root/environment"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestCLIHelpGolden"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestGeneratedPackageAcceptsEitherSecurityProvider"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserTestsCompile"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserProviderLifecycle/schedule_absent_control"
+      },
+      {
+        "package": "github.com/gorazana/core/internal/appui",
+        "test": "TestGeneratedBrowserProviderLifecycle/schedule_from_provider_Boot"
+      }
+    ],
+    "skipped_events": [
+      {
+        "package": "github.com/gorazana/core",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativeManagerRealBuild"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativeManagerRealBuildFailureCleansAdapter"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativeManagerRealDevCleansAdapterOnCancel"
+      },
+      {
+        "package": "github.com/gorazana/core/cmd/gorazana",
+        "test": "TestNativePackagingRealTaskCancellation"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/catalogue",
+        "test": "TestSingleStorePostgresAcceptance"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/scaffold",
+        "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/setup",
+        "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode"
+      },
+      {
+        "package": "github.com/gorazana/core/console/moduletools/setup",
+        "test": "TestWizardEndToEnd"
+      },
+      {
+        "package": "github.com/gorazana/core/contracts/tenancy",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/contracts/tenancy/contracttest",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/database/migrations",
+        "test": null
+      },
+      {
+        "package": "github.com/gorazana/core/database",
+        "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation"
+      },
+      {
+        "package": "github.com/gorazana/core/i18n",
+        "test": null
+      }
+    ]
+  },
+  {
+    "source": "b16b402ff5b8c4ef44b82c7031fb615c89d9aa12",
+    "tree": "f97cf61321ea823c775e475227bea2be455484dc",
+    "command": [
+      "go",
+      "test",
+      "-json",
+      "-race",
+      "-count=1",
+      "-timeout=20m",
+      "./..."
+    ],
+    "cwd": "/workspace/scratch/1df10443455f/core",
+    "go": "go version go1.26.11 linux/amd64",
+    "node": "v22.23.5",
+    "environment": {
+      "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+      "GOMAXPROCS": "2",
+      "GOFLAGS": "-p=2",
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GORAZANA_ARCHTEST_BASE": "916e35fb1548cd051475a1ff9541d8063a3262f1",
+      "TMPDIR": "/workspace/scratch/1df10443455f/verification/composed-tmp-b16b402",
+      "GOTMPDIR": "/workspace/scratch/1df10443455f/verification/composed-gotmp-b16b402"
+    },
+    "start_utc": "2026-12-04T10:13:59.155367+00:00",
+    "status": "stopped_by_automatic_approval_review",
+    "exit_code": null,
+    "reason": "Automatic approval review rejected a synthetic fixture request to example.test. The runner session was terminated by the platform; no final Go status is available. This run is incomplete, not a passing receipt.",
+    "last_observed_test": "github.com/gorazana/core/console/moduletools/catalogue TestInventoryActivationResolvesManagedPackageImportsByVerifiedSource/missing_replacement",
+    "observed_counts": {
+      "top_level_pass": 297,
+      "subtest_pass": 512,
+      "top_level_skip": 1
+    },
+    "log": "logs/composed-b16b402-race.jsonl.gz",
+    "stderr": "logs/composed-b16b402-race.stderr.gz",
+    "raw_observations": {
+      "format": "go-test-json",
+      "events": 3301,
+      "first_event": "2026-12-04T10:13:59.999178377Z",
+      "last_event": "2026-12-04T10:14:31.38253558Z",
+      "observed_counts": {
+        "pass": {
+          "tests": 297,
+          "subtests": 512,
+          "packages": 9
+        },
+        "fail": {},
+        "skip": {
+          "packages": 2,
+          "tests": 1
+        }
+      },
+      "failed_events": [],
+      "skipped_events": [
+        {
+          "package": "github.com/gorazana/core",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStorePostgresAcceptance"
+        }
+      ]
+    }
+  },
+  {
+    "source": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+    "tree": "992e3345ddc5d2b977d7c78cee9512d4642b9cbe",
+    "command": [
+      "go",
+      "test",
+      "-json",
+      "-race",
+      "-count=1",
+      "-timeout=20m",
+      "./..."
+    ],
+    "cwd": "/workspace/scratch/1df10443455f/core",
+    "go": "go version go1.26.11 linux/amd64",
+    "node": "v22.23.5",
+    "environment": {
+      "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+      "GOMAXPROCS": "2",
+      "GOFLAGS": "-p=2",
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GORAZANA_ARCHTEST_BASE": "916e35fb1548cd051475a1ff9541d8063a3262f1",
+      "GOPROXY": "off",
+      "GOSUMDB": "off",
+      "GOPRIVATE": "",
+      "GONOPROXY": "",
+      "GONOSUMDB": "*",
+      "TMPDIR": "/workspace/scratch/1df10443455f/verification/composed-tmp-cffc5a9",
+      "GOTMPDIR": "/workspace/scratch/1df10443455f/verification/composed-gotmp-cffc5a9"
+    },
+    "start_utc": "2026-12-04T10:18:11.504186+00:00",
+    "status": "interrupted",
+    "exit_code": 130,
+    "reason": "Temporary fixtures under /workspace inherited an outer VCS marker that git could not resolve. Generated go builds failed VCS status128; the dev failure-reporting fixture waited for an executable that was never built. Interrupted after establishing the shared environment cause; no assertion, timeout or version-stamping rule changed.",
+    "observed_counts": {
+      "test_pass": 1672,
+      "sub_pass": 3877,
+      "test_skip": 9,
+      "test_fail": 4,
+      "sub_fail": 2
+    },
+    "observed_failures": [
+      {
+        "Package": "github.com/gorazana/core/cmd/gorazana",
+        "Test": "TestDevRealThreeProcessFixture",
+        "Elapsed": 90
+      },
+      {
+        "Package": "github.com/gorazana/core/internal/appui",
+        "Test": "TestGeneratedHostRunsRealBootstrapWithoutStorage",
+        "Elapsed": 6.54
+      },
+      {
+        "Package": "github.com/gorazana/core/internal/appui",
+        "Test": "TestGeneratedApplicationStartup/first_contextual_logs",
+        "Elapsed": 0.15
+      },
+      {
+        "Package": "github.com/gorazana/core/internal/appui",
+        "Test": "TestGeneratedApplicationStartup/broken_composition",
+        "Elapsed": 0.13
+      },
+      {
+        "Package": "github.com/gorazana/core/internal/appui",
+        "Test": "TestGeneratedApplicationStartup",
+        "Elapsed": 0.42
+      },
+      {
+        "Package": "github.com/gorazana/core/internal/appui",
+        "Elapsed": 58.772
+      },
+      {
+        "Package": "github.com/gorazana/core/testbench",
+        "Test": "TestSourceSelectionPreservesStorageOwnershipChecks",
+        "Elapsed": 0
+      },
+      {
+        "Package": "github.com/gorazana/core/testbench",
+        "Elapsed": 1.176
+      }
+    ],
+    "session": 53738,
+    "published_equivalent": "4e29068d0f6fbcf9141a008c03345e0a5f72910f",
+    "log": "logs/composed-cffc5a9-race.jsonl.gz",
+    "stderr": "logs/composed-cffc5a9-race.stderr.gz",
+    "raw_observations": {
+      "format": "go-test-json",
+      "events": 23134,
+      "first_event": "2026-12-04T10:18:12.293433125Z",
+      "last_event": "2026-12-04T10:23:28.506962844Z",
+      "observed_counts": {
+        "pass": {
+          "tests": 1672,
+          "subtests": 3877,
+          "packages": 65
+        },
+        "fail": {
+          "tests": 4,
+          "subtests": 2,
+          "packages": 2
+        },
+        "skip": {
+          "packages": 10,
+          "tests": 9
+        }
+      },
+      "failed_events": [
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestDevRealThreeProcessFixture"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedHostRunsRealBootstrapWithoutStorage"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedApplicationStartup/first_contextual_logs"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedApplicationStartup/broken_composition"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedApplicationStartup"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/testbench",
+          "test": "TestSourceSelectionPreservesStorageOwnershipChecks"
+        },
+        {
+          "package": "github.com/gorazana/core/testbench",
+          "test": null
+        }
+      ],
+      "skipped_events": [
+        {
+          "package": "github.com/gorazana/core",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStorePostgresAcceptance"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/scaffold",
+          "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode"
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestWizardEndToEnd"
+        },
+        {
+          "package": "github.com/gorazana/core/contracts/tenancy",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/contracts/tenancy/contracttest",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/database",
+          "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuild"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuildFailureCleansAdapter"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealDevCleansAdapterOnCancel"
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativePackagingRealTaskCancellation"
+        },
+        {
+          "package": "github.com/gorazana/core/database/migrations",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/i18n",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/internal/filemerge",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/resources/brand/styles",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/resources/lang",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/settings",
+          "test": null
+        }
+      ]
+    },
+    "additional_failure_scope": "The testbench storage-ownership test also retained an obsolete host namespace rejection. Its correction to the merged R29 cross-owner ownership rule is a separate pending source change; it is not explained away as a VCS environment failure.",
+    "hypothesis_correction": "Exact Go1.26.11 testing.T.TempDir uses GOTMPDIR, so changing TMPDIR alone never moved the generated fixtures. Git tracing and the logging-only overlay confirm the empty /workspace marker was reached from the disk GOTMPDIR. The source-identical normal unversioned GOTMPDIR rerun passes all four affected controls; see vcs/vcs-diagnosis-cffc5a9.receipt.json."
+  },
+  {
+    "source": "cffc5a9e02d451e648849278c9d714f18aef41b3",
+    "command": [
+      "go",
+      "test",
+      "-json",
+      "-race",
+      "-count=1",
+      "-timeout=180s",
+      "-run",
+      "^(TestDevRealThreeProcessFixture|TestDevelopKeepsProcessFailureWhenCancellationArrives|TestGeneratedHostRunsRealBootstrapWithoutStorage|TestGeneratedApplicationStartup)$",
+      "./cmd/gorazana",
+      "./internal/appui"
+    ],
+    "environment": {
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off",
+      "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+      "GOFLAGS": "-p=2",
+      "GOMAXPROCS": "2",
+      "GOPROXY": "off",
+      "GOSUMDB": "off",
+      "GOPRIVATE": "",
+      "GONOPROXY": "",
+      "GONOSUMDB": "*",
+      "TMPDIR": "/tmp/gorazana-c3-fixtures-20261204",
+      "GOTMPDIR": "/workspace/scratch/1df10443455f/verification/compiler-tmp"
+    },
+    "start_utc": "2026-12-04T10:24:17.096061+00:00",
+    "status": "interrupted",
+    "exit_code": 130,
+    "reason": "Moving TMPDIR outside /workspace did not resolve VCS status128. This comparison disproves a simple fixture-location explanation; further diagnosis required. No source changed.",
+    "session": 61508,
+    "log": "vcs/fixture-temp-location-cffc5a9.jsonl.gz",
+    "stderr": "vcs/fixture-temp-location-cffc5a9.stderr.gz",
+    "raw_observations": {
+      "format": "go-test-json",
+      "events": 45,
+      "first_event": "2026-12-04T10:24:20.678033899Z",
+      "last_event": "2026-12-04T10:25:50.731975144Z",
+      "observed_counts": {
+        "pass": {},
+        "fail": {
+          "tests": 3,
+          "subtests": 2,
+          "packages": 1
+        },
+        "skip": {}
+      },
+      "failed_events": [
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedHostRunsRealBootstrapWithoutStorage"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedApplicationStartup/first_contextual_logs"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedApplicationStartup/broken_composition"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": "TestGeneratedApplicationStartup"
+        },
+        {
+          "package": "github.com/gorazana/core/internal/appui",
+          "test": null
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestDevRealThreeProcessFixture"
+        }
+      ],
+      "skipped_events": []
+    },
+    "interpretation": "This comparison moved TMPDIR only. The later exact toolchain/source trace shows testing.T.TempDir follows GOTMPDIR; generated fixtures remained beneath /workspace. The original reason is retained as the historical interim interpretation, superseded by vcs/vcs-diagnosis-cffc5a9.receipt.json."
+  }
+]

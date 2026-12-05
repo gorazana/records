@@ -1,0 +1,65 @@
+{
+  "label": "staticcheck",
+  "kind": "gate",
+  "status": "PASS",
+  "argv": [
+    "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin/staticcheck",
+    "./..."
+  ],
+  "cwd": "/workspace/scratch/1df10443455f/core",
+  "source_before": {
+    "head": "241c1f34df324048ec7111342c13d91d1532831d",
+    "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+    "status": ""
+  },
+  "started_utc": "2026-12-04T12:03:13.951651+00:00",
+  "timeout_seconds": 1800,
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-241c1f3/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "GOVCS": "*:off",
+    "GOGC": "10",
+    "GOMEMLIMIT": "900MiB",
+    "TMPDIR": "/tmp/gorazana-c3-gates-241c1f3-v2qqa63z",
+    "GOTMPDIR": "/tmp/gorazana-c3-gates-241c1f3-v2qqa63z",
+    "GIT_TERMINAL_PROMPT": "0",
+    "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+    "npm_config_offline": "true",
+    "npm_config_audit": "false",
+    "npm_config_fund": "false"
+  },
+  "pid": 19261,
+  "finished_utc": "2026-12-04T12:03:19.931645+00:00",
+  "duration_seconds": 5.979194646999531,
+  "exit_code": 0,
+  "timed_out": false,
+  "interrupted": false,
+  "cleanup": {
+    "signals": [],
+    "group_still_exists": false
+  },
+  "source_after": {
+    "head": "241c1f34df324048ec7111342c13d91d1532831d",
+    "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+    "status": ""
+  },
+  "stdout": {
+    "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-241c1f3/staticcheck.stdout.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-241c1f3/staticcheck.stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

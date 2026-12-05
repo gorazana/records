@@ -1,0 +1,35 @@
+{
+  "Base": "b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f",
+  "Tag": "v0.7.2",
+  "CurrentPackages": 102,
+  "CurrentPublic": 84,
+  "BasePublic": 86,
+  "Changes": 398,
+  "PublishedChanges": 394,
+  "Excluded": {
+    "github.com/gorazana/core/cmd/gorazana": [],
+    "github.com/gorazana/core/testbench": [
+      "-: # github.com/gorazana/core/testbench\ntestbench/fixtures.go:30:38: real.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)\ntestbench/fixtures.go:33:29: real.Permissions undefined (type localPackage has no field or method Permissions)\ntestbench/fixtures.go:39:49: real.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)\ntestbench/fixtures.go:39:65: real.RuntimeRequires undefined (type localPackage has no field or method RuntimeRequires)\ntestbench/fixtures.go:41:43: real.Routes undefined (type localPackage has no field or method Routes)\ntestbench/fixtures.go:43:23: undefined: module.ValidateOwnedRoutePath\ntestbench/fixtures.go:43:64: real.LegacyNames undefined (type localPackage has no field or method LegacyNames)\ntestbench/fixtures.go:75:19: unknown field Key in struct literal of type localPackage\ntestbench/fixtures.go:75:38: unknown field Group in struct literal of type localPackage\ntestbench/fixtures.go:75:80: undefined: catalogue.Provides\ntestbench/fixtures.go:75:80: too many errors",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:30:38: real.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:33:29: real.Permissions undefined (type localPackage has no field or method Permissions)",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:39:49: real.Requires.Bindings undefined (type []manifest.Requirement has no field or method Bindings)",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:39:65: real.RuntimeRequires undefined (type localPackage has no field or method RuntimeRequires)",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:41:43: real.Routes undefined (type localPackage has no field or method Routes)",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:41:60: real.Routes undefined (type localPackage has no field or method Routes)",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:41:77: real.Routes undefined (type localPackage has no field or method Routes)",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:43:23: undefined: module.ValidateOwnedRoutePath",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:43:64: real.LegacyNames undefined (type localPackage has no field or method LegacyNames)",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:75:19: unknown field Key in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:75:38: unknown field Group in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:75:80: undefined: catalogue.Provides",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:75:60: unknown field Provides in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:75:112: unknown field Permissions in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:75:140: unknown field mod in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:75:166: unknown field name in struct literal of type localPackage",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:82:48: p.Provides.Bindings undefined (type []manifest.Capability has no field or method Bindings)",
+      "/workspace/scratch/f71682a25aad/core-tooling22/testbench/fixtures.go:82:73: p.Permissions undefined (type localPackage has no field or method Permissions)"
+    ]
+  },
+  "Gaps": null,
+  "CohortOnly": null
+}

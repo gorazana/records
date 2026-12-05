@@ -1,0 +1,21 @@
+{
+  "base": "916e35fb1548cd051475a1ff9541d8063a3262f1",
+  "baseline_before": {
+    "rule": "B-7",
+    "path": "providers/core_provider.go",
+    "symbol": "*CoreProvider.Register",
+    "detail": "unit-kind literal word: organisation"
+  },
+  "baseline_after": {
+    "rule": "B-7",
+    "path": "providers/product_settings.go",
+    "symbol": "registerProductSettings",
+    "detail": "unit-kind literal word: organisation"
+  },
+  "existing_product_default": "cfg.GetString(\"app.tenant_label\", \"Organisation\")",
+  "historical_product_default": "config.GetString(\"app.tenant_label\", \"Organisation\")",
+  "product_default_value_changed": false,
+  "new_overflow_message_before": "organisation %d cannot be represented by the backup port; nothing was deleted",
+  "new_overflow_message_after": "tenant %d cannot be represented by the backup port; nothing was deleted",
+  "validation": "Exact source review plus immutable full purge package race PASS (25 top,13 sub) and actual B-7 checker zero unbaselined findings. The overflow expression and guard are unchanged; only its new diagnostic word changes."
+}

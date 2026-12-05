@@ -1,0 +1,8 @@
+--- FAIL: TestIndependentHistoricalRenderingIsRecognized (0.00s)
+    --- FAIL: TestIndependentHistoricalRenderingIsRecognized/catalogue (0.00s)
+        retained_independent_review_test.go:27: resolve 1 conflicts using .orig (app) and .rej (incoming; empty for a deletion); remove each .rej to accept the app copy, then rerun; migrations run: 0
+    --- FAIL: TestIndependentHistoricalRenderingIsRecognized/package (0.00s)
+        retained_independent_review_test.go:27: resolve 1 conflicts using .orig (app) and .rej (incoming; empty for a deletion); remove each .rej to accept the app copy, then rerun; migrations run: 0
+FAIL
+FAIL	github.com/gorazana/core/internal/appupgrade	0.021s
+FAIL

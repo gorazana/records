@@ -1,0 +1,66 @@
+{
+  "source": "13b28a5b61a332652736faaf63c460015fff2f03",
+  "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+  "diagnosed_at_utc": "2026-12-04T11:44:23.428257+00:00",
+  "raw_log_sha256": "1481b19d8c4a3c4d77b42391e3907f81883b2839f59b8580659c756a42c46ae4",
+  "all_action_counts": {
+    "start": 102,
+    "output": 13491,
+    "skip": 29,
+    "run": 6363,
+    "pass": 6431,
+    "fail": 4,
+    "pause": 78,
+    "cont": 78
+  },
+  "all_build_fail_events": [],
+  "all_build_output_count": 0,
+  "archtest_counts": {
+    "subtest_pass": 2,
+    "top_test_pass": 6,
+    "package_fail": 1
+  },
+  "test_core_events": [
+    {
+      "Time": "2026-12-04T11:41:25.467107172Z",
+      "Action": "run",
+      "Package": "github.com/gorazana/core/testing/archtest",
+      "Test": "TestCore"
+    },
+    {
+      "Time": "2026-12-04T11:41:25.467109316Z",
+      "Action": "output",
+      "Package": "github.com/gorazana/core/testing/archtest",
+      "Test": "TestCore",
+      "Output": "=== RUN   TestCore\n"
+    },
+    {
+      "Time": "2026-12-04T11:41:43.002502679Z",
+      "Action": "output",
+      "Package": "github.com/gorazana/core/testing/archtest",
+      "Test": "TestCore",
+      "Output": "signal: killed\n"
+    }
+  ],
+  "classification": "Test process killed before it emitted a checker verdict; TestCore has no named completion event.",
+  "termination": "signal: killed",
+  "timeout_assessment": "No timeout message/stack was emitted; package elapsed17.550s is below configured -timeout=20m and outer45m.",
+  "compiler_assessment": "No build-fail or build-output event exists in the complete JSON stream; archtest executed six preceding top tests and two subtests successfully.",
+  "architecture_findings_emitted": [],
+  "architecture_acceptance": "INCOMPLETE; no residual finding list is attributed to this run. Earlier53 findings remain evidence from their original source only.",
+  "resource_assessment": {
+    "oom_confirmed": false,
+    "cgroup_memory_event_files": "Unavailable in /sys/fs/cgroup",
+    "kernel_log": "dmesg denied: Operation not permitted",
+    "after_run_meminfo_kb": {
+      "MemTotal": 10206448,
+      "MemAvailable": 2973708,
+      "SwapTotal": 0,
+      "SwapFree": 0
+    },
+    "inference": "Resource termination is plausible, but the logs and available counters cannot attribute SIGKILL to an OOM event."
+  },
+  "source_edits": "None; read-only diagnosis, no Go/build/type-load command run.",
+  "extraction_sha256": "87dcdad7aedb84da9d6c0800e80f248f1fe288bfb8b8431f0e588db13768aa36",
+  "output_sha256": "a951714d1c6b976d36f10d70614c25649ddcc6d6dc70fbfaf042a00185b9b3cd"
+}

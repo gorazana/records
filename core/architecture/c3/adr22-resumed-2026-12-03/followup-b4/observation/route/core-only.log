@@ -1,0 +1,10 @@
+=== RUN   TestGeneratedPublishedHelpRoute
+    help_route_composition_test.go:47: [30;107m[30;107m  INFO   [0m[0m [39;49m[39;49mGenerated routes are current[0m[0m
+        
+    help_route_composition_test.go:47: [30;107m[30;107m  INFO   [0m[0m [39;49m[39;49mGenerated routes are current[0m[0m
+        
+    help_route_composition_test.go:47: [30;107m[30;107m  INFO   [0m[0m [39;49m[39;49mGenerated routes are current[0m[0m
+        
+--- PASS: TestGeneratedPublishedHelpRoute (6.33s)
+PASS
+ok  	github.com/gorazana/core/internal/appui	6.343s

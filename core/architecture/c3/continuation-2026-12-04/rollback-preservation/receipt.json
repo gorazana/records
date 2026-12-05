@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "independent_source_review": {
+    "status": "PASS",
+    "reviewer": "/root/c3_release_audit",
+    "source": "85ac3855e6a37edebce3ff7a4bc24b9ed14aa8d1",
+    "scope": "undo, both rollback and Prune callers, close, begin, recoverHeld, forced collision refusal and both public regression scenarios; no journal/API/path-check change or actionable issue found",
+    "reviewer_execution": "Read-only; no builds run"
+  },
+  "started": "2026-12-04T11:25:41.112715+00:00",
+  "baseline": "c32a199076d20c10d64617504495abfcc9711a3b",
+  "source_before": {
+    "/workspace/scratch/1df10443455f/rollback-preservation-red-work": {
+      "head": "98a49dae27c4f3438be4730b465ce6674762acf1",
+      "tree": "7832b04587ee20434abc3c57319988e714861115",
+      "status": ""
+    },
+    "/workspace/scratch/1df10443455f/rollback-preservation-work": {
+      "head": "85ac3855e6a37edebce3ff7a4bc24b9ed14aa8d1",
+      "tree": "b295fcbe536cc56076f6b51c6ee560650107e54e",
+      "status": ""
+    }
+  },
+  "identical_regression_file": "console/moduletools/moduleops/session_recovery_test.go",
+  "test_sha256": "99561a19c7683268db8cfc604a7801aeb15d6556115c8ab3a6cf22b60c2a716c",
+  "original_session_sha256": "ea2b7814133751891588a37c7daf64f4e2a8cdbc5bec39fbf502167a7e31bc3c",
+  "fixed_session_sha256": "4861486ffa7dc016b31de5fa2fbb2156f29d75bb8bea6e34d1dbe89442801dcd",
+  "control_comparison": "The regression test is byte-identical in both clean commits; their only difference is session.go. The red session.go is byte-identical to the D4 parent c32a199.",
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOWORK": "off",
+    "GOTOOLCHAIN": "local",
+    "TMPDIR": "/tmp/gorazana-c3-rollback-preservation-20261204",
+    "GOTMPDIR": "/tmp/gorazana-c3-rollback-preservation-20261204"
+  },
+  "go_version": "go version go1.26.11 linux/amd64",
+  "node_version": "v22.23.5",
+  "commands": [
+    {
+      "label": "old-source-red",
+      "cwd": "/workspace/scratch/1df10443455f/rollback-preservation-red-work",
+      "argv": [
+        "go",
+        "test",
+        "-race",
+        "-count=1",
+        "-json",
+        "-run",
+        "^TestModuleRollbackKeepsConflictingSourceRecoverable$",
+        "./console/moduletools/moduleops"
+      ],
+      "started": "2026-12-04T11:25:41.124483+00:00",
+      "stdout": "/workspace/scratch/1df10443455f/verification/rollback-preservation-85ac385/old-source-red.jsonl",
+      "stderr": "/workspace/scratch/1df10443455f/verification/rollback-preservation-85ac385/old-source-red.stderr",
+      "finished": "2026-12-04T11:25:52.017376+00:00",
+      "exit_code": 1,
+      "counts": {
+        "subtest_fail": 2,
+        "top_test_fail": 1,
+        "package_fail": 1
+      },
+      "failed": [
+        "TestModuleRollbackKeepsConflictingSourceRecoverable/prune",
+        "TestModuleRollbackKeepsConflictingSourceRecoverable/remove",
+        "TestModuleRollbackKeepsConflictingSourceRecoverable",
+        "github.com/gorazana/core/console/moduletools/moduleops"
+      ],
+      "stdout_sha256": "1721d9645a6c60541bf273ff5ed4c32dee4ce49a66639e4f8e8dc4b853d88440",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    },
+    {
+      "label": "fixed-source-green",
+      "cwd": "/workspace/scratch/1df10443455f/rollback-preservation-work",
+      "argv": [
+        "go",
+        "test",
+        "-race",
+        "-count=1",
+        "-json",
+        "-run",
+        "^(TestModuleRollbackKeepsConflictingSourceRecoverable|TestPruneRemovesCodeOnlyAndMovesInOneSession|TestPruneRollsBackWhenVerificationFails|TestPruneReportsIncompleteRollbackWithoutExposingCause|TestPruneRollsBackWhenInterrupted|TestPruneRecoversAnInterruptedCommandFirst|TestRemoveKeepsDataAndRecordsEveryName|TestRemoveRollsBackWhenVerificationFails|TestRemoveInterruptedDuringVerifyRollsBack|TestInterruptedRemovalIsRecoveredFromItsJournal|TestRecoverRestoresTheTreeExactly|TestRecoverRefusesAnotherHostAndLaterEdits|TestUpdateRollbackKeepsEditsMadeDuringVerification)$",
+        "./console/moduletools/moduleops"
+      ],
+      "started": "2026-12-04T11:25:52.017757+00:00",
+      "stdout": "/workspace/scratch/1df10443455f/verification/rollback-preservation-85ac385/fixed-source-green.jsonl",
+      "stderr": "/workspace/scratch/1df10443455f/verification/rollback-preservation-85ac385/fixed-source-green.stderr",
+      "finished": "2026-12-04T11:26:06.304636+00:00",
+      "exit_code": 0,
+      "counts": {
+        "top_test_pass": 13,
+        "subtest_pass": 8,
+        "package_pass": 1
+      },
+      "failed": [],
+      "stdout_sha256": "0e041acf427a0010b19c86dc11ef41e7c86f4c994a64a4c00e73c4088691d9a9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    }
+  ],
+  "limits": "Focused moduleops race controls only. No generated applications, actual TestCore or full suite. No overlay, wrapper or buildvcs change. One Go build slot.",
+  "old_source_failure_reproduced": true,
+  "source_after": {
+    "/workspace/scratch/1df10443455f/rollback-preservation-red-work": {
+      "head": "98a49dae27c4f3438be4730b465ce6674762acf1",
+      "tree": "7832b04587ee20434abc3c57319988e714861115",
+      "status": ""
+    },
+    "/workspace/scratch/1df10443455f/rollback-preservation-work": {
+      "head": "85ac3855e6a37edebce3ff7a4bc24b9ed14aa8d1",
+      "tree": "b295fcbe536cc56076f6b51c6ee560650107e54e",
+      "status": ""
+    }
+  },
+  "finished": "2026-12-04T11:26:06.326805+00:00"
+}

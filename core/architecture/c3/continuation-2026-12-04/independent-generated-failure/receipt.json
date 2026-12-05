@@ -1,0 +1,148 @@
+{
+  "source_before": {
+    "core": {
+      "path": "/workspace/scratch/1df10443455f/core",
+      "head": "f19d852558ea1b15dedea4bba75344d133d76553",
+      "tree": "2ececd4fbf73ba2a899385d534312706228bc713",
+      "status": "clean"
+    },
+    "defender": {
+      "path": "/workspace/scratch/e24dd2817ba7/defender",
+      "head": "5dec932780757b9b69afd22cd7c174d7c42bfc00",
+      "tree": "601e3c0ca15a9b94514908235a98f1fff47ea7c1",
+      "status": "clean"
+    },
+    "tenancy": {
+      "path": "/workspace/scratch/e24dd2817ba7/tenancy",
+      "head": "f426c4020b4da6018c652bb83f07005a773cf187",
+      "tree": "5851302fe00a790b6fcdf21bd8d70678dd68a25f",
+      "status": "clean"
+    }
+  },
+  "source_sha256": {
+    ".github/scripts/verify-independent-packages.py": "db6f7ff54912bfe396a72e003dfc24a5d70a228124c79ba9aad528fadd146400",
+    ".github/scripts/independent-bench_test.go.tmpl": "a90c529caa202dd532aadb37f67fc6802276e5b639434c90873f5eadbbe3380b",
+    ".github/scripts/test_verify_independent_packages.py": "67a2c24ad2ffb2852a792bc2eafe680ffcb36d80c47ab22e413a29694a073bc5"
+  },
+  "started_utc": "2026-12-04T10:55:52.746029+00:00",
+  "cwd": "/workspace/scratch/1df10443455f/core",
+  "command_argv": [
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=30s",
+    "30m",
+    "env",
+    "PATH=/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/21f5df764368/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOCACHE=/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS=2",
+    "GOFLAGS=-p=1",
+    "GOWORK=off",
+    "GOTOOLCHAIN=local",
+    "TMPDIR=/tmp/gorazana-c3-independent-20261204",
+    "GOTMPDIR=/tmp/gorazana-c3-independent-20261204",
+    "GOPRIVATE=github.com/gorazana/*",
+    "GIT_TERMINAL_PROMPT=0",
+    "TESTBENCH_WORKERS=1",
+    "npm_config_cache=/workspace/scratch/1df10443455f/verification/independent-npm-cache",
+    "npm_config_fetch_retries=1",
+    "npm_config_fetch_timeout=30000",
+    "python3",
+    "-u",
+    ".github/scripts/verify-independent-packages.py",
+    "generated",
+    "--core",
+    "/workspace/scratch/1df10443455f/core",
+    "--defender",
+    "/workspace/scratch/e24dd2817ba7/defender",
+    "--tenancy",
+    "/workspace/scratch/e24dd2817ba7/tenancy"
+  ],
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/21f5df764368/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOWORK": "off",
+    "GOTOOLCHAIN": "local",
+    "TMPDIR": "/tmp/gorazana-c3-independent-20261204",
+    "GOTMPDIR": "/tmp/gorazana-c3-independent-20261204",
+    "GOPRIVATE": "github.com/gorazana/*",
+    "GIT_TERMINAL_PROMPT": "0",
+    "TESTBENCH_WORKERS": "1",
+    "npm_config_cache": "/workspace/scratch/1df10443455f/verification/independent-npm-cache",
+    "npm_config_fetch_retries": "1",
+    "npm_config_fetch_timeout": "30000"
+  },
+  "status": "FAIL",
+  "limits": "One Go package build at a time, GOMAXPROCS=2, one Vitest worker, sequential scenarios, outer 30m plus 30s termination grace. No buildvcs override, overlay, temporary Git parent, skip mode or companion mutation.",
+  "finished_utc": "2026-12-04T10:56:53.898827+00:00",
+  "exit_code": 1,
+  "source_after": {
+    "core": {
+      "path": "/workspace/scratch/1df10443455f/core",
+      "head": "f19d852558ea1b15dedea4bba75344d133d76553",
+      "tree": "2ececd4fbf73ba2a899385d534312706228bc713",
+      "status": "clean"
+    },
+    "defender": {
+      "path": "/workspace/scratch/e24dd2817ba7/defender",
+      "head": "5dec932780757b9b69afd22cd7c174d7c42bfc00",
+      "tree": "601e3c0ca15a9b94514908235a98f1fff47ea7c1",
+      "status": "clean"
+    },
+    "tenancy": {
+      "path": "/workspace/scratch/e24dd2817ba7/tenancy",
+      "head": "f426c4020b4da6018c652bb83f07005a773cf187",
+      "tree": "5851302fe00a790b6fcdf21bd8d70678dd68a25f",
+      "status": "clean"
+    }
+  },
+  "log_sha256": "128dc55a333890674afb6bb60c825475684d44bb78ceb76862707766fcea04b5",
+  "log_bytes": 3869,
+  "stages": [
+    {
+      "stage": "Python gate regression suite",
+      "status": "PASS",
+      "tests": 7
+    },
+    {
+      "stage": "Exact Go1.26.11, Node22 and companion module identity checks",
+      "status": "PASS"
+    },
+    {
+      "stage": "CLI build at immutable Core source",
+      "status": "PASS"
+    },
+    {
+      "stage": "Plain invoices package scaffold and schema2 assertions",
+      "status": "PASS"
+    },
+    {
+      "stage": "Plain bench clone pinned Goravel v1.18.0 and install Core",
+      "status": "PASS",
+      "evidence": "Unchanged initialization advanced to Generating application key"
+    },
+    {
+      "stage": "Plain bench application key generation",
+      "status": "FAIL",
+      "error": "Child exit status 1; streams intentionally discarded to protect application key"
+    },
+    {
+      "stage": "New Go helper compilation and execution",
+      "status": "NOT RUN"
+    },
+    {
+      "stage": "Standalone plain and tenant HTTP feature tests",
+      "status": "NOT RUN"
+    },
+    {
+      "stage": "Mixed helper and both HTTP feature tests",
+      "status": "NOT RUN"
+    },
+    {
+      "stage": "Actual Defender/Tenancy add and provider replacement",
+      "status": "NOT RUN"
+    }
+  ],
+  "acceptance": "Overall scenario FAIL. Template execution and all standalone/mixed/paired acceptance remain pending. No UI or companion failure inferred from this earlier initialization failure."
+}

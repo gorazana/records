@@ -1,0 +1,85 @@
+{
+  "command": [
+    "go",
+    "test",
+    "-race",
+    "-json",
+    "-count=1",
+    "-timeout=120s",
+    "-run",
+    "^(TestMechanismBootPanicReachability|TestMustHelperCalledAfterBootStillReportsPanic|TestMechanismRulesRejectViolations|TestMechanismExceptionsAreNarrow)$",
+    "./testing/archtest"
+  ],
+  "cwd": "/workspace/scratch/1df10443455f/semantic-guards-work",
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "GOTMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204",
+    "TMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204"
+  },
+  "extra_environment": [],
+  "started_unix": 1796382469.7919385,
+  "elapsed_seconds": 4.556439638137817,
+  "exit_code": 0,
+  "counts": {
+    "pass": {
+      "top": 4,
+      "sub": 29,
+      "package": 1
+    },
+    "fail": {
+      "top": 0,
+      "sub": 0,
+      "package": 0
+    },
+    "skip": {
+      "top": 0,
+      "sub": 0,
+      "package": 0
+    }
+  },
+  "before": {
+    "head": "f9cdc83bf0cac1762082e888da3beb9038fe228d",
+    "tree": "ae9f2d59b36b847a1e07619bfbe5f66eeb958ec3",
+    "status": "M CHANGELOG.md\n M console/moduletools/purge/purge.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/baseline/B-7.json\n M testing/archtest/rules_mechanisms.go\n M testing/archtest/rules_mechanisms_test.go\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go\n?? testing/archtest/mechanism_boot.go",
+    "diff_sha256": "0a852ae1726100b5845b7a56bc167f57f7aba993659e3ae8dfa678efd076d658",
+    "untracked_files": {
+      "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+      "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a",
+      "testing/archtest/mechanism_boot.go": "dbb92777840d74066dc1a742145c204f55e65f805593d6ea4c93330a7bdfe903"
+    }
+  },
+  "after": {
+    "head": "f9cdc83bf0cac1762082e888da3beb9038fe228d",
+    "tree": "ae9f2d59b36b847a1e07619bfbe5f66eeb958ec3",
+    "status": "M CHANGELOG.md\n M console/moduletools/purge/purge.go\n M docs/guide/upgrade-v0.8.0.md\n M internal/upgradepkg/rules/v0.8.0.json\n M testing/archtest/baseline/B-7.json\n M testing/archtest/rules_mechanisms.go\n M testing/archtest/rules_mechanisms_test.go\n?? console/moduletools/catalogue/lock_storage_test.go\n?? internal/upgradepkg/storage_fields_test.go\n?? testing/archtest/mechanism_boot.go",
+    "diff_sha256": "0a852ae1726100b5845b7a56bc167f57f7aba993659e3ae8dfa678efd076d658",
+    "untracked_files": {
+      "console/moduletools/catalogue/lock_storage_test.go": "97a63090542ea42a8fbd19cfdb90ecebcc4b36b147e11eaa91a082276440649d",
+      "internal/upgradepkg/storage_fields_test.go": "a2b9ff45fa6049b783b3220424d72fc599dd6074b724f5cdbb19a40d1119201a",
+      "testing/archtest/mechanism_boot.go": "dbb92777840d74066dc1a742145c204f55e65f805593d6ea4c93330a7bdfe903"
+    }
+  },
+  "source_unchanged": true,
+  "logs": [
+    {
+      "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/d5-green.jsonl",
+      "bytes": 28997,
+      "sha256": "9d591cdfac6d12ce4acc3bd2bf61165cf39a6f3c696a1fc072068e53b61ae3f5"
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/d5-green.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

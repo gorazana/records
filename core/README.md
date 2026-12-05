@@ -169,3 +169,19 @@ a new dated collection instead of overwriting these imported records.
 | [docs/ui/phase1/REPORT.md](docs/ui/phase1/REPORT.md) | 14,551 | [source](https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase1/REPORT.md) |
 | [docs/ui/phase1/verification-summary.json](docs/ui/phase1/verification-summary.json) | 5,014 | [source](https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase1/verification-summary.json) |
 | [docs/ui/phase2/AUTHORIZATION.md](docs/ui/phase2/AUTHORIZATION.md) | 2,036 | [source](https://github.com/gorazana/core/blob/a8f0dbfb2058114e74062fc8b6d88e7da58f7cca/docs/ui/phase2/AUTHORIZATION.md) |
+
+## C3 resumed ADR-22 integration
+
+See the [3 December 2026 resumed C3 checkpoint](architecture/c3/adr22-resumed-2026-12-03/README.md) for exact source identities, bounded verification, preserved hosted failures, and outstanding release prerequisites.
+
+The [4 December 2026 continuation](architecture/c3/continuation-2026-12-04/README.md)
+records the R28/R29/R30 and R13/R26 source mappings through PR161, 511 Core and
+four separate companion migration records, browser/VCS environment diagnoses,
+the complete architecture failure and scoped corrections, preserved interrupted
+runs, the 53-finding owner question, and pending complete composed/cohort acceptance.
+
+The separate [4 December gate follow-up](architecture/c3/gates-2026-12-04/README.md)
+preserves the completed immutable gate sequence, PR162–163 corrections, exact
+53 remaining architecture findings, and hosted CLI/Core and vulnerability
+evidence. It leaves the earlier checkpoint unchanged and keeps each result
+bound to the source that was actually checked.

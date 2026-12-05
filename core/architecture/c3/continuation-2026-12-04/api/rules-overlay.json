@@ -1,0 +1,5 @@
+{
+  "Replace": {
+    "/workspace/scratch/1df10443455f/core/internal/upgradepkg/manual_test.go": "/workspace/scratch/1df10443455f/api-final/standin_rules_test.go"
+  }
+}

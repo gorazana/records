@@ -1,0 +1,30 @@
+{
+  "status": "PASS packaging integrity only",
+  "date": "2026-12-04",
+  "latest_published_composition": {
+    "sha": "e510e0d7538d426b631c569490ce3f28c93c0ce6",
+    "authored": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae"
+  },
+  "indexed_input_artifacts": 254,
+  "source_patch_hashes_and_trees": 37,
+  "jsonl_event_count_checks": 24,
+  "deterministic_gzip_files": 150,
+  "parsed_json_files_excluding_this_report": 132,
+  "local_narrative_links": 242,
+  "verified_composed_publication_tree_mappings": 13,
+  "artifact_files_excluding_this_report_and_checksum": 360,
+  "artifact_bytes_excluding_this_report_and_checksum": 3714379,
+  "git_diff_check": {
+    "edited_and_other_archived_files": "PASS",
+    "raw_evidence_result": "Four expected whitespace notices in three byte-preserved inputs",
+    "raw_paths": [
+      "core/architecture/c3/continuation-2026-12-04/publication/pr109-continuation-body.md",
+      "core/architecture/c3/continuation-2026-12-04/publication/pr109-previous-body.md",
+      "core/architecture/c3/continuation-2026-12-04/vcs/vcs-go1.26.11-tempdir-source.txt"
+    ],
+    "full_check_output": "core/architecture/c3/continuation-2026-12-04/publication/pr109-continuation-body.md:65: new blank line at EOF.\ncore/architecture/c3/continuation-2026-12-04/publication/pr109-previous-body.md:48: new blank line at EOF.\ncore/architecture/c3/continuation-2026-12-04/vcs/vcs-go1.26.11-tempdir-source.txt:21: trailing whitespace.\n+1453: \ncore/architecture/c3/continuation-2026-12-04/vcs/vcs-go1.26.11-tempdir-source.txt:27: trailing whitespace.\n+1459: \n",
+    "reason": "Original captured PR bodies and numbered toolchain source excerpt retain exact bytes; original/stored hashes are verified in log-index.json."
+  },
+  "limits": "Checksums, decompression, JSON syntax, copied-byte identities, JSONL result events, narrative local links and local Git tree identities only; no Go or application tests, no remote writes, no release acceptance. Independent metadata review has its own scope and later-result exclusions."
+}

@@ -1,0 +1,108 @@
+{
+  "generated-and-capture": {
+    "source_commit": "bb9bdcb009b7786d4e2d8b3f56bcc267ffa85002",
+    "packages": {
+      "github.com/gorazana/core/internal/appupgrade": {
+        "result": "pass",
+        "top_level": 24,
+        "including_subtests": 41
+      },
+      "github.com/gorazana/core/internal/apppackages": {
+        "result": "pass",
+        "top_level": 109,
+        "including_subtests": 286
+      },
+      "github.com/gorazana/core/console/moduletools/moduleops": {
+        "result": "pass",
+        "top_level": 62,
+        "including_subtests": 79
+      },
+      "github.com/gorazana/core/internal/appui": {
+        "result": "pass",
+        "top_level": 59,
+        "including_subtests": 147
+      }
+    }
+  },
+  "linked-mvs-race": {
+    "source_commit": "2a48bf58124d13731258796419a16a61e658dba9",
+    "packages": {
+      "github.com/gorazana/core/internal/appupgrade": {
+        "result": "pass",
+        "top_level": 26,
+        "including_subtests": 47
+      },
+      "github.com/gorazana/core/internal/goenv": {
+        "result": "pass",
+        "top_level": 8,
+        "including_subtests": 25
+      },
+      "github.com/gorazana/core/console/moduletools/catalogue": {
+        "result": "pass",
+        "top_level": 212,
+        "including_subtests": 807
+      }
+    }
+  },
+  "registry-ui-settings-race": {
+    "source_commit": "9639e4db25c4e1a013987e060caa1429a071fab0",
+    "packages": {
+      "github.com/gorazana/core/contracts/settings": {
+        "result": "pass",
+        "top_level": 9,
+        "including_subtests": 37
+      },
+      "github.com/gorazana/core/providers": {
+        "result": "pass",
+        "top_level": 15,
+        "including_subtests": 24
+      },
+      "github.com/gorazana/core/module": {
+        "result": "pass",
+        "top_level": 80,
+        "including_subtests": 500
+      },
+      "github.com/gorazana/core/uihttp": {
+        "result": "pass",
+        "top_level": 37,
+        "including_subtests": 76
+      }
+    }
+  },
+  "final-observer-and-selection-race": {
+    "source_commit": "34a7008be97bd2a51b36461575776da699e7c88e",
+    "packages": {
+      "github.com/gorazana/core/console/moduletools/catalogue": {
+        "result": "pass",
+        "top_level": 214,
+        "including_subtests": 809,
+        "skipped": 1
+      },
+      "github.com/gorazana/core/internal/appupgrade": {
+        "result": "pass",
+        "top_level": 26,
+        "including_subtests": 47
+      },
+      "github.com/gorazana/core/internal/apppackages": {
+        "result": "pass",
+        "top_level": 109,
+        "including_subtests": 286
+      },
+      "github.com/gorazana/core/internal/appui": {
+        "result": "pass",
+        "top_level": 59,
+        "including_subtests": 147
+      }
+    }
+  },
+  "v072-migration-race": {
+    "source_commit": "323801239daac5ee404e92140b97daf88cdacd62",
+    "packages": {
+      "github.com/gorazana/core/internal/appupgrade": {
+        "result": "pass",
+        "top_level": 29,
+        "including_subtests": 58
+      }
+    }
+  }
+}

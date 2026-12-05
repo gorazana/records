@@ -1,0 +1,5 @@
+--- FAIL: TestSourceLookupRefusesInvalidModuleOperandBeforeIO (0.00s)
+    source_resolution_test.go:30: invalid operand "-json" must be refused before source lookup: source directory "/tmp/TestSourceLookupRefusesInvalidModuleOperandBeforeIO179027658/001/no-module": lstat /tmp/TestSourceLookupRefusesInvalidModuleOperandBeforeIO179027658/001/no-module: no such file or directory
+FAIL
+FAIL	github.com/gorazana/core/console/moduletools/catalogue	0.019s
+FAIL

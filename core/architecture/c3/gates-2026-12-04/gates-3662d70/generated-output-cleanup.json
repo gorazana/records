@@ -1,0 +1,11 @@
+{
+  "action": "Removed only the run-created untracked root govulncheck.json after verifying its complete captured bytes match the retained verification copy.",
+  "preserved": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/govulncheck.json",
+  "sha256": "35bdfddb5a8acc7a963508d3266159b6d971ac45b1dfa56833a8cb8f5db76047",
+  "source": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+  "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+  "status_before": "?? govulncheck.json\n",
+  "status_after": "",
+  "finished_utc": "2026-12-04T11:56:42.685858+00:00",
+  "harness_receipt_preserved": "Original source_after with generated file remains recorded unchanged."
+}

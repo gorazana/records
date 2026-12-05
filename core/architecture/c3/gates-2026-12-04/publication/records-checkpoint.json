@@ -1,0 +1,12 @@
+{
+  "sha": "d0ef273e1b2d15e0576123641b0c154ae2143ce5",
+  "tree": "44c15fbf0b3833fef9b2684e14945f09dd14e38b",
+  "local_sha": "c247e9490bb591473bc80d75e4c6ae9894b44891",
+  "parent": "654b2fbe3a71ca553fb6108faee78ad9c4c3313a",
+  "branch": "c3/adr22-resumed-20261203",
+  "pr": 24,
+  "changed_paths": 364,
+  "raw_bytes": 3790345,
+  "unique_binary_objects": 104,
+  "url": "https://github.com/gorazana/records/blob/d0ef273e1b2d15e0576123641b0c154ae2143ce5/core/architecture/c3/continuation-2026-12-04/README.md"
+}

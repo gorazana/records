@@ -1,0 +1,8 @@
+{"Time":"2026-12-04T10:06:56.527339821Z","Action":"start","Package":"github.com/gorazana/core/internal/appui"}
+{"Time":"2026-12-04T10:06:56.567694714Z","Action":"run","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedBrowserTestsCompile"}
+{"Time":"2026-12-04T10:06:56.567754042Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedBrowserTestsCompile","Output":"=== RUN   TestGeneratedBrowserTestsCompile\n"}
+{"Time":"2026-12-04T10:08:52.143807734Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedBrowserTestsCompile","Output":"--- PASS: TestGeneratedBrowserTestsCompile (115.57s)\n"}
+{"Time":"2026-12-04T10:08:52.146562758Z","Action":"pass","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedBrowserTestsCompile","Elapsed":115.57}
+{"Time":"2026-12-04T10:08:52.146908571Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Output":"PASS\n"}
+{"Time":"2026-12-04T10:08:53.158767042Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Output":"ok  \tgithub.com/gorazana/core/internal/appui\t116.629s\n"}
+{"Time":"2026-12-04T10:08:53.159241657Z","Action":"pass","Package":"github.com/gorazana/core/internal/appui","Elapsed":116.632}

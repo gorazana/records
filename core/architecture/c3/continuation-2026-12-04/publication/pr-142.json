@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:18:45 UTC",
+  "repository": "gorazana/core",
+  "number": 142,
+  "url": "https://github.com/gorazana/core/pull/142",
+  "title": "docs: explain R27 job handler and runner migration duties",
+  "body": "## Why\nThe upgrade guide listed typed jobs but did not connect their handlers to the ruled cancellation, actor restoration, retry and schedule requirements.\n\n## Changes\nDocument R27.7/R28.2 typed payloads, cancellation and progress ownership, restored-actor permission checks, forbidden-versus-retry behavior, execution limits, uniqueness and schedule scope. Distinguish current jobs declarations and retained contracts.JobDispatcher/JobRequest from the step-9 jobs.Dispatch/jobs.Options work. Do not invent an Options.Key to IdempotencyKey equivalence or claim runner behavior from registration-only tests.\n\n## Validation\nIndependent source review against merged ADR-22 rulings, Core declarations and Defender's current execution settings passed. The guide explicitly requires companion execution evidence before claiming cancellation, retry or serialization acceptance. Documentation only; all 512 release records unchanged.\n\nAuthored 40308c1836fbe2494c657cd9095d281c9867dcea; composed source b16b402ff5b8c4ef44b82c7031fb615c89d9aa12.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "d6400a3ac0bd4fa401e85993867609fab90845ab",
+  "head": "c3/job-handler-migration-guide",
+  "head_sha": "d52bd3555f4a991c22c57f6179956f91b6808a18",
+  "merge_commit_sha": "d52bd3555f4a991c22c57f6179956f91b6808a18",
+  "created_at": "2026-12-04T10:17:28Z",
+  "updated_at": "2026-12-04T10:17:32Z"
+}

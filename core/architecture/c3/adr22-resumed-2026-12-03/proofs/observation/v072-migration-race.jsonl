@@ -1,0 +1,12 @@
+{"Time": "2026-12-03T21:20:44.36300161Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradeRecognizesReleasedV072RetainedSource/catalogue", "Elapsed": 0.01}
+{"Time": "2026-12-03T21:20:44.376072188Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradeRecognizesReleasedV072RetainedSource/package", "Elapsed": 0.01}
+{"Time": "2026-12-03T21:20:44.380880242Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradeRecognizesReleasedV072RetainedSource/empty_catalogue", "Elapsed": 0}
+{"Time": "2026-12-03T21:20:44.380919181Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradeRecognizesReleasedV072RetainedSource", "Elapsed": 0.03}
+{"Time": "2026-12-03T21:20:44.390717663Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradePreservesUnverifiedHistoricalRetainedSource/edit_under_generated_header", "Elapsed": 0.01}
+{"Time": "2026-12-03T21:20:44.400217686Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradePreservesUnverifiedHistoricalRetainedSource/unrecognized_release", "Elapsed": 0.01}
+{"Time": "2026-12-03T21:20:44.409462305Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradePreservesUnverifiedHistoricalRetainedSource/changed_prior_stub", "Elapsed": 0.01}
+{"Time": "2026-12-03T21:20:44.422926214Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradePreservesUnverifiedHistoricalRetainedSource/different_recorded_baseline", "Elapsed": 0.01}
+{"Time": "2026-12-03T21:20:44.433649728Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradePreservesUnverifiedHistoricalRetainedSource/lock_and_generated_source_disagree", "Elapsed": 0.01}
+{"Time": "2026-12-03T21:20:44.433693603Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradePreservesUnverifiedHistoricalRetainedSource", "Elapsed": 0.05}
+{"Time": "2026-12-03T21:20:44.449312893Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Test": "TestUpgradeRestoresReleasedV072RetainedSourceWhenCaptureFails", "Elapsed": 0.02}
+{"Time": "2026-12-03T21:20:45.675448389Z", "Action": "pass", "Package": "github.com/gorazana/core/internal/appupgrade", "Elapsed": 2.26}

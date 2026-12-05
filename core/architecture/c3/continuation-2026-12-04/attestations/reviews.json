@@ -1,0 +1,43 @@
+{
+  "kind": "review receipt; source inspection does not substitute for execution",
+  "reviewer": "c3_release_audit",
+  "reviews": [
+    {
+      "source": "04d53a50f2fec22eb0e811a048f8b4e1e3af28f5",
+      "concern": "R29 storage implementation",
+      "review_scope": "Author implementation report; independent parent review separately coordinated."
+    },
+    {
+      "source": "acd53d7177910821b037315d8a0718656d8fdbc0",
+      "concern": "R13 shared destination validation",
+      "result": "PASS"
+    },
+    {
+      "source": "a31be7537eabc6687962b094ece4d65ef4405b2d",
+      "concern": "R26 candidate tag",
+      "result": "PASS"
+    },
+    {
+      "source": "3ebbe6e979d66ef8a43df6099000d2a57905b854",
+      "concern": "R29 explicit standins/runtime projection",
+      "result": "PASS"
+    },
+    {
+      "source": "53403ccd7936d3db4d007f36065025c3a3fc1a8b",
+      "followup": "dcb9f73f617907a1b85a9a4ff4d92118844421e3",
+      "concern": "P3 checker, manifest planner and file transaction",
+      "result": "PASS after independently reviewed source-receiver classifier followup"
+    },
+    {
+      "source": "f5af94cdbb87784359d5f98efe3b3bcc5954e133",
+      "concern": "CLI fixture and help expectation",
+      "result": "PASS"
+    },
+    {
+      "source": "d8d4c003a10954dab8ba83597ab76e3000bb9453",
+      "concern": "historical baseline guide",
+      "result": "PASS"
+    }
+  ],
+  "no_extra_builds_run_for_reviews": true
+}

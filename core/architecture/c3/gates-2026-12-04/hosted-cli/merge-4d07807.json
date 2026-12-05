@@ -1,0 +1,40 @@
+{
+  "sha": "4d07807c2bb286d7944317867354bc2d46befb9b",
+  "node_id": "C_kwDOWAgrktoAKDRkMDc4MDdjMmJiMjg2ZDc5NDQzMTc4NjczNTRiYzJkNDZiZWZiOWI",
+  "url": "https://api.github.com/repos/gorazana/core/git/commits/4d07807c2bb286d7944317867354bc2d46befb9b",
+  "html_url": "https://github.com/gorazana/core/commit/4d07807c2bb286d7944317867354bc2d46befb9b",
+  "author": {
+    "name": "elcomware",
+    "email": "elcomware@gmail.com",
+    "date": "2026-12-04T11:29:40Z"
+  },
+  "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-04T11:29:40Z"
+  },
+  "tree": {
+    "sha": "fb539154edf8440affca7214fceddb833c7583f1",
+    "url": "https://api.github.com/repos/gorazana/core/git/trees/fb539154edf8440affca7214fceddb833c7583f1"
+  },
+  "message": "Merge b68fc21aa0bc5706ac7540b3c0660c42162d6e4c into b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f",
+  "parents": [
+    {
+      "sha": "b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f",
+      "url": "https://api.github.com/repos/gorazana/core/git/commits/b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f",
+      "html_url": "https://github.com/gorazana/core/commit/b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f"
+    },
+    {
+      "sha": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+      "url": "https://api.github.com/repos/gorazana/core/git/commits/b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+      "html_url": "https://github.com/gorazana/core/commit/b68fc21aa0bc5706ac7540b3c0660c42162d6e4c"
+    }
+  ],
+  "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEqQkCRC1aQ7uu5UhlAAA7jcQADBHjbZh0YojSG2Vh7PQ3Sbx\nB2+8EGWwwYQlAAm0euovnS35e4qG5OxFnvXGk14bB4F05rFPV6/2av7vNtX3YHW5\n7d3NTX+sBr2h2RDj3nvQv2G5mrMhtfl6TufMZ+8HiRb4z/yuMEX1LT/GlV5XhevB\nKYxWjlaku/xx0qAQ+FLK1RnaNer0j4zUEGKAUAI7SxfYZFwZfvaNrw4a/3Zocbmc\nEocNllOJjFYxQoNF69CUPEyAgSFnOg3DMxTEqVodHlL6IqAQAnCoFMuTEhOt9rBl\nTvIhfHGXae/QX1pr6AbAlc4qxfEO7NaiGs7rnngEovPZFbKq2Gv7B0RXeRRfEHUe\nmutOVmZ+TpFqsJEBrd/L+zE6PKFosCXo/+gYnK4BuK4oQbqa9pLRenWXBsgHbkMK\nDVKZENS5YYGdvhU23j5ckemAsjuL+ykgDVMeY2KgOVIIzPHhGgouKl/P0x0PU2nm\ncuXNAE/bgXbypvLVJlLJ1QBZNSgosdad1BBvl9ctU6Xya6TjJ5rsIlLVuclDnzCO\nN22SaaPwU+HnDcyRY8HMSCD7OTBVHNZc6ft2zrVPvwKeud6qC1DOnu4V8GwpN0MV\nzXauc2/HQX8UZMsfLdQQacUX7sdC0j5/aexoCnPhQ3M1SfnMiZQNkZwd8CxAWIrF\nbi4MiEDPZQ1nFjme5aHT\n=f9Cz\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree fb539154edf8440affca7214fceddb833c7583f1\nparent b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f\nparent b68fc21aa0bc5706ac7540b3c0660c42162d6e4c\nauthor elcomware <elcomware@gmail.com> 1796383780 +0000\ncommitter GitHub <noreply@github.com> 1796383780 +0000\n\nMerge b68fc21aa0bc5706ac7540b3c0660c42162d6e4c into b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f\n",
+    "verified_at": "2026-12-04T11:29:40Z"
+  }
+}

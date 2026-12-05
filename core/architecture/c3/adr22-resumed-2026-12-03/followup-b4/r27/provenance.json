@@ -1,0 +1,30 @@
+{
+  "base": "11bf266c83c538bcea7ddd3fdd84aebf32e43365",
+  "integrated_head": "67a3c96f9a18f7675d6a99580a1480371716b6e5",
+  "pull_requests": [
+    {
+      "url": "https://github.com/gorazana/core/pull/120",
+      "number": 120,
+      "title": "feat(settings)!: preserve trimmed Unicode length bounds",
+      "base": "b4/r27-brand-settings",
+      "base_sha": "dbd8c400af96cd14044fac9f19c61b56ef4fd7f5",
+      "head": "b4/r27-settings-length",
+      "head_sha": "9d7bc47695c236c97adfe53c973c8f3ebd1c67ce",
+      "updated_at": "2026-12-03T20:26:55Z",
+      "changed_files": 8
+    },
+    {
+      "url": "https://github.com/gorazana/core/pull/121",
+      "number": 121,
+      "title": "feat(tenancy)!: replace scoped-store purge contracts",
+      "base": "c3/adr22-tooling",
+      "base_sha": "bc0b95e13f8b1ecf3bc1401ec5faeb05cc467da2",
+      "head": "b4/r27-store-purges",
+      "head_sha": "6781c7401785d7da6e0c3c25b03e9e8629e10c93",
+      "updated_at": "2026-12-03T20:54:20Z",
+      "changed_files": 13
+    }
+  ],
+  "ready_head": "31493c6f22f4f463a64680e5a400e1a6f1196390",
+  "post_verification_change": "gofmt-only alignment in contracts/tenancy/fake/store_purges_test.go; changed package rerun with -race at ready_head"
+}

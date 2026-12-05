@@ -1,0 +1,75 @@
+{
+  "command": [
+    "go",
+    "test",
+    "-race",
+    "-json",
+    "-count=1",
+    "-timeout=120s",
+    "./console/moduletools/purge"
+  ],
+  "cwd": "/workspace/scratch/1df10443455f/semantic-guards-work",
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "GOTMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204",
+    "TMPDIR": "/tmp/gorazana-c3-semantic-guards-20261204"
+  },
+  "extra_environment": [],
+  "started_unix": 1796382887.1899116,
+  "elapsed_seconds": 2.453446865081787,
+  "exit_code": 0,
+  "counts": {
+    "pass": {
+      "top": 25,
+      "sub": 13,
+      "package": 1
+    },
+    "fail": {
+      "top": 0,
+      "sub": 0,
+      "package": 0
+    },
+    "skip": {
+      "top": 0,
+      "sub": 0,
+      "package": 0
+    }
+  },
+  "before": {
+    "head": "c3a750fb232bf59d058f02b541b979c77af803cc",
+    "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+    "status": "",
+    "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "untracked_files": {}
+  },
+  "after": {
+    "head": "c3a750fb232bf59d058f02b541b979c77af803cc",
+    "tree": "e1870406037d6ed25b47ad9525dd743ebb686462",
+    "status": "",
+    "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "untracked_files": {}
+  },
+  "source_unchanged": true,
+  "logs": [
+    {
+      "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/immutable-purge-race.jsonl",
+      "bytes": 35868,
+      "sha256": "6a658752e3735cd46398f32c0526a4347f7b35e7add7658e6f83396e808c55a0"
+    },
+    {
+      "path": "/workspace/scratch/1df10443455f/semantic-guards-proof/immutable-purge-race.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

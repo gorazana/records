@@ -1,0 +1,652 @@
+{
+  "observed_completed_at_utc": "2026-12-04 12:21:51 UTC",
+  "source": {
+    "published_head": "354fd52fb0009d61713da25ec8634e0fa54afbb6",
+    "local_equivalent": "241c1f34df324048ec7111342c13d91d1532831d",
+    "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272"
+  },
+  "jobs": [
+    {
+      "run_id": 47331086748,
+      "job_id": 145034582163,
+      "url": "https://github.com/gorazana/core/actions/runs/47331086748/job/145034582163",
+      "checkout": "8248a78a8f6ad542230de75fa3a1d9a3c98d3ec7",
+      "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+      "status": "FAIL",
+      "overall_run_conclusion": "failure",
+      "log_file": "job-145034582163.log",
+      "log_sha256": "ec6750ef1b25d1d9f8657c2b05512dd8d42b2199587fb5d103d659d1f7f411cc",
+      "jsonl_file": "47331086748-go-tests.jsonl",
+      "jsonl_sha256": "28bdf965fdd47892fe90477302f18088b38a6f943b83f8ebb66f4d17db145b04",
+      "event_count": 30501,
+      "counts": {
+        "top_level": {
+          "pass": 2125,
+          "fail": 1,
+          "skip": 9
+        },
+        "subtest": {
+          "pass": 5179,
+          "fail": 0,
+          "skip": 0
+        },
+        "package": {
+          "pass": 81,
+          "fail": 1,
+          "skip": 20
+        }
+      },
+      "ci_summary": {
+        "fail": 1,
+        "pass": 7304,
+        "skip": 9
+      },
+      "failures": [
+        {
+          "level": "top_level",
+          "package": "github.com/gorazana/core/testing/archtest",
+          "test": "TestCore"
+        },
+        {
+          "level": "package",
+          "package": "github.com/gorazana/core/testing/archtest",
+          "test": null
+        }
+      ],
+      "skipped_tests": [
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuild",
+          "output": [
+            "=== RUN   TestNativeManagerRealBuild\n",
+            "    native_manager_test.go:148: real native-manager execution requires the pinned Wails v3.0.0 CLI\n",
+            "--- SKIP: TestNativeManagerRealBuild (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuildFailureCleansAdapter",
+          "output": [
+            "=== RUN   TestNativeManagerRealBuildFailureCleansAdapter\n",
+            "    native_manager_test.go:317: real native-manager execution requires the pinned Wails v3.0.0 CLI\n",
+            "--- SKIP: TestNativeManagerRealBuildFailureCleansAdapter (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealDevCleansAdapterOnCancel",
+          "output": [
+            "=== RUN   TestNativeManagerRealDevCleansAdapterOnCancel\n",
+            "    native_manager_test.go:333: real native-manager execution requires the pinned Wails v3.0.0 CLI\n",
+            "--- SKIP: TestNativeManagerRealDevCleansAdapterOnCancel (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativePackagingRealTaskCancellation",
+          "output": [
+            "=== RUN   TestNativePackagingRealTaskCancellation\n",
+            "    native_packaging_cancel_test.go:24: real task cancellation requires the pinned Wails v3.0.0 CLI\n",
+            "--- SKIP: TestNativePackagingRealTaskCancellation (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStorePostgresAcceptance",
+          "output": [
+            "=== RUN   TestSingleStorePostgresAcceptance\n",
+            "    doctor_default_postgres_test.go:30: STARTER_INIT_TEST_PG_ADMIN is not set; real PostgreSQL acceptance was not run\n",
+            "--- SKIP: TestSingleStorePostgresAcceptance (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/scaffold",
+          "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature",
+          "output": [
+            "=== RUN   TestGeneratedModuleBuildsAndRunsTwoTenantFeature\n",
+            "    generator_test.go:100: set GORAZANA_SCAFFOLD_TEST_APP to an app with Defender and Tenancy\n",
+            "--- SKIP: TestGeneratedModuleBuildsAndRunsTwoTenantFeature (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode",
+          "output": [
+            "=== RUN   TestInspectPostgresSchemaPrivilegesAndSSLMode\n",
+            "    database_test.go:270: STARTER_INIT_TEST_PG_ADMIN is not set\n",
+            "--- SKIP: TestInspectPostgresSchemaPrivilegesAndSSLMode (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestWizardEndToEnd",
+          "output": [
+            "=== RUN   TestWizardEndToEnd\n",
+            "    e2e_test.go:25: STARTER_INIT_E2E_ROOT is not set\n",
+            "--- SKIP: TestWizardEndToEnd (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/database",
+          "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation",
+          "output": [
+            "=== RUN   TestDetachAccountForeignKeysPostgresSchemaIsolation\n",
+            "    account_foreign_keys_postgres_test.go:18: set GORAZANA_TEST_POSTGRES_DSN for the PostgreSQL migration gate\n",
+            "--- SKIP: TestDetachAccountForeignKeysPostgresSchemaIsolation (0.00s)\n"
+          ]
+        }
+      ],
+      "no_test_packages": [
+        "github.com/gorazana/core",
+        "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+        "github.com/gorazana/core/contracts/tenancy",
+        "github.com/gorazana/core/contracts/tenancy/contracttest",
+        "github.com/gorazana/core/database/migrations",
+        "github.com/gorazana/core/i18n",
+        "github.com/gorazana/core/internal/filemerge",
+        "github.com/gorazana/core/resources/brand/styles",
+        "github.com/gorazana/core/resources/lang",
+        "github.com/gorazana/core/settings",
+        "github.com/gorazana/core/ui/examples/cmd/generate",
+        "github.com/gorazana/core/ui/examples/cmd/roundtrip",
+        "github.com/gorazana/core/ui/examples/editor",
+        "github.com/gorazana/core/ui/examples/generated",
+        "github.com/gorazana/core/ui/examples/kit",
+        "github.com/gorazana/core/ui/examples/phone",
+        "github.com/gorazana/core/workspace/database/entities",
+        "github.com/gorazana/core/workspace/database/mappers",
+        "github.com/gorazana/core/workspace/database/migrations",
+        "github.com/gorazana/core/workspace/workspacetest"
+      ],
+      "no_duplicate_terminal_events": true,
+      "build_fail_events": 0,
+      "build_output_events": 0,
+      "race_warnings": 0,
+      "killed_or_test_timeout_output": false,
+      "architecture": {
+        "new_records": 53,
+        "counts": {
+          "A-1": 21,
+          "A-3": 2,
+          "A-5": 26,
+          "A-6": 4
+        },
+        "total_findings": 1858,
+        "baseline_records": 3087,
+        "exact_local_final_record_multiset_match": true,
+        "records": [
+          "A-1 console/module_purge_target.go:12 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-1 console/module_purge_target.go:13 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/purge",
+          "A-1 console/moduletools/moduleops/observation.go:9 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-1 console/moduletools/moduleops/toolchain.go:11 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-1 contracts/access.go:24 [imports] layer direction forbids import github.com/gorazana/core/contracts/security",
+          "A-1 contracts/api.go:11 [imports] layer direction forbids import github.com/gorazana/core/contracts/security",
+          "A-1 http/featuretest/browser.go:22 [imports] layer direction forbids import github.com/gorazana/core/console",
+          "A-1 http/pipeline/validation.go:9 [imports] layer direction forbids import github.com/gorazana/core/http",
+          "A-1 module/capabilities.go:10 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+          "A-1 module/core_version.go:9 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+          "A-1 module/module.go:10 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+          "A-1 module/registry.go:13 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+          "A-1 module/version.go:9 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+          "A-1 providers/module.go:5 [imports] layer direction forbids import github.com/gorazana/core/workspace/providers",
+          "A-1 uihttp/startup.go:20 [imports] layer direction forbids import github.com/gorazana/core/http/pipeline",
+          "A-1 workspace/database/migrations/tenant/workspace.go:6 [imports] layer direction forbids import github.com/gorazana/core/database",
+          "A-1 workspace/http/controllers/help_article.go:14 [imports] layer direction forbids import github.com/gorazana/core/http",
+          "A-1 workspace/http/controllers/help_markdown.go:11 [imports] layer direction forbids import github.com/gorazana/core/http",
+          "A-1 workspace/http/controllers/help_reader.go:12 [imports] layer direction forbids import github.com/gorazana/core/http",
+          "A-1 workspace/http/controllers/help_reader.go:13 [imports] layer direction forbids import github.com/gorazana/core/http/pipeline",
+          "A-1 workspace/http/controllers/sign_in.go:7 [imports] layer direction forbids import github.com/gorazana/core/http",
+          "A-3 contracts/access.go:24 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security",
+          "A-3 contracts/api.go:11 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security",
+          "A-5 authz/permission_registration_test.go:14 [imports] top-level import participates in cycle: authz -> testing",
+          "A-5 console/module_purge.go:17 [imports] top-level import participates in cycle: console -> authz",
+          "A-5 console/demo_seed.go:16 [imports] top-level import participates in cycle: console -> contracts",
+          "A-5 console/demo_seed.go:17 [imports] top-level import participates in cycle: console -> database",
+          "A-5 console/module_describe.go:10 [imports] top-level import participates in cycle: console -> facades",
+          "A-5 console/routes_generate_test.go:19 [imports] top-level import participates in cycle: console -> http",
+          "A-5 console/demo_seed.go:19 [imports] top-level import participates in cycle: console -> module",
+          "A-5 console/demo_seed_fixture_test.go:19 [imports] top-level import participates in cycle: console -> testing",
+          "A-5 database/owned.go:8 [imports] top-level import participates in cycle: database -> module",
+          "A-5 facades/modules.go:3 [imports] top-level import participates in cycle: facades -> module",
+          "A-5 facades/subjects.go:5 [imports] top-level import participates in cycle: facades -> subjects",
+          "A-5 http/featuretest/browser.go:22 [imports] top-level import participates in cycle: http -> console",
+          "A-5 http/client_registry_test.go:15 [imports] top-level import participates in cycle: http -> testing",
+          "A-5 http/client_registry_test.go:16 [imports] top-level import participates in cycle: http -> ui",
+          "A-5 installer/installer.go:26 [imports] top-level import participates in cycle: installer -> module",
+          "A-5 internal/apppackages/composition_keys.go:12 [imports] top-level import participates in cycle: internal -> module",
+          "A-5 internal/appui/config.go:10 [imports] top-level import participates in cycle: internal -> ui",
+          "A-5 module/config_test.go:15 [imports] top-level import participates in cycle: module -> testing",
+          "A-5 profiles/profiles_test.go:8 [imports] top-level import participates in cycle: profiles -> module",
+          "A-5 subjects/binding.go:7 [imports] top-level import participates in cycle: subjects -> module",
+          "A-5 testing/archtest/rules_package_manifest.go:16 [imports] top-level import participates in cycle: testing -> module",
+          "A-5 testing/fakes/app.go:14 [imports] top-level import participates in cycle: testing -> subjects",
+          "A-5 ui/help_test.go:17 [imports] top-level import participates in cycle: ui -> module",
+          "A-5 ui/help_test.go:19 [imports] top-level import participates in cycle: ui -> testing",
+          "A-5 workspace/http/controllers/help_reader_fixture_test.go:17 [imports] top-level import participates in cycle: workspace -> testing",
+          "A-5 workspace/http/controllers/help_article_test.go:27 [imports] top-level import participates in cycle: workspace -> ui",
+          "A-6 cmd/gorazana/doctor_observation.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-6 cmd/gorazana/utilities.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-6 internal/appupgrade/release.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-6 internal/appupgrade/retained_v072.go:12 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue"
+        ],
+        "f2_records": 0
+      },
+      "source_archive": {
+        "file": "47331086748-candidate-source.tar.gz",
+        "pax_commit": "8248a78a8f6ad542230de75fa3a1d9a3c98d3ec7",
+        "tracked_files": 2110,
+        "all_blob_content_and_executable_symlink_modes_match_final_git_tree": true
+      },
+      "artifact": {
+        "run_id": 47331086748,
+        "artifact_id": 15840995502,
+        "zip_file": "artifact-15840995502.zip",
+        "zip_bytes": 3952221,
+        "zip_sha256": "6aef4615b08591291ede35fc967b53dbf71e6f067561b98a1b91227c74b0db38",
+        "github_artifact_digest_match": true,
+        "extracted": [
+          {
+            "original_name": "candidate-source.tar.gz",
+            "file": "47331086748-candidate-source.tar.gz",
+            "bytes": 3464815,
+            "sha256": "8af8eb897bdd67361b51550846674d41199eccb6c1eaadabad310880bdbda097"
+          },
+          {
+            "original_name": "go-tests.jsonl",
+            "file": "47331086748-go-tests.jsonl",
+            "bytes": 6867745,
+            "sha256": "28bdf965fdd47892fe90477302f18088b38a6f943b83f8ebb66f4d17db145b04"
+          }
+        ]
+      },
+      "vet_step": {
+        "name": "Vet the complete Go suite",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 9
+      }
+    },
+    {
+      "run_id": 47331076153,
+      "job_id": 145034546457,
+      "url": "https://github.com/gorazana/core/actions/runs/47331076153/job/145034546457",
+      "checkout": "39a4b88011a809b7a73e7a3ee876e86d694c4ec3",
+      "tree": "8232099a25b91ea3c01095d78acfceb3dc77d272",
+      "status": "FAIL",
+      "overall_run_conclusion": "failure",
+      "log_file": "job-145034546457.log",
+      "log_sha256": "c27fc373cbc42ddf3ca224134936d3b8462c9402fe64734e435becb4e849f735",
+      "jsonl_file": "47331076153-go-tests.jsonl",
+      "jsonl_sha256": "20ea011dae6fed2fbc46fcb38b763f10bfdc3b85297c42ebaaa0199fee929d63",
+      "event_count": 30531,
+      "counts": {
+        "top_level": {
+          "pass": 2125,
+          "fail": 1,
+          "skip": 9
+        },
+        "subtest": {
+          "pass": 5179,
+          "fail": 0,
+          "skip": 0
+        },
+        "package": {
+          "pass": 81,
+          "fail": 1,
+          "skip": 20
+        }
+      },
+      "ci_summary": {
+        "fail": 1,
+        "pass": 7304,
+        "skip": 9
+      },
+      "failures": [
+        {
+          "level": "top_level",
+          "package": "github.com/gorazana/core/testing/archtest",
+          "test": "TestCore"
+        },
+        {
+          "level": "package",
+          "package": "github.com/gorazana/core/testing/archtest",
+          "test": null
+        }
+      ],
+      "skipped_tests": [
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuild",
+          "output": [
+            "=== RUN   TestNativeManagerRealBuild\n",
+            "    native_manager_test.go:148: real native-manager execution requires the pinned Wails v3.0.0 CLI\n",
+            "--- SKIP: TestNativeManagerRealBuild (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealBuildFailureCleansAdapter",
+          "output": [
+            "=== RUN   TestNativeManagerRealBuildFailureCleansAdapter\n",
+            "    native_manager_test.go:317: real native-manager execution requires the pinned Wails v3.0.0 CLI\n",
+            "--- SKIP: TestNativeManagerRealBuildFailureCleansAdapter (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativeManagerRealDevCleansAdapterOnCancel",
+          "output": [
+            "=== RUN   TestNativeManagerRealDevCleansAdapterOnCancel\n",
+            "    native_manager_test.go:333: real native-manager execution requires the pinned Wails v3.0.0 CLI\n",
+            "--- SKIP: TestNativeManagerRealDevCleansAdapterOnCancel (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/cmd/gorazana",
+          "test": "TestNativePackagingRealTaskCancellation",
+          "output": [
+            "=== RUN   TestNativePackagingRealTaskCancellation\n",
+            "    native_packaging_cancel_test.go:24: real task cancellation requires the pinned Wails v3.0.0 CLI\n",
+            "--- SKIP: TestNativePackagingRealTaskCancellation (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/catalogue",
+          "test": "TestSingleStorePostgresAcceptance",
+          "output": [
+            "=== RUN   TestSingleStorePostgresAcceptance\n",
+            "    doctor_default_postgres_test.go:30: STARTER_INIT_TEST_PG_ADMIN is not set; real PostgreSQL acceptance was not run\n",
+            "--- SKIP: TestSingleStorePostgresAcceptance (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/scaffold",
+          "test": "TestGeneratedModuleBuildsAndRunsTwoTenantFeature",
+          "output": [
+            "=== RUN   TestGeneratedModuleBuildsAndRunsTwoTenantFeature\n",
+            "    generator_test.go:100: set GORAZANA_SCAFFOLD_TEST_APP to an app with Defender and Tenancy\n",
+            "--- SKIP: TestGeneratedModuleBuildsAndRunsTwoTenantFeature (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestInspectPostgresSchemaPrivilegesAndSSLMode",
+          "output": [
+            "=== RUN   TestInspectPostgresSchemaPrivilegesAndSSLMode\n",
+            "    database_test.go:270: STARTER_INIT_TEST_PG_ADMIN is not set\n",
+            "--- SKIP: TestInspectPostgresSchemaPrivilegesAndSSLMode (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/console/moduletools/setup",
+          "test": "TestWizardEndToEnd",
+          "output": [
+            "=== RUN   TestWizardEndToEnd\n",
+            "    e2e_test.go:25: STARTER_INIT_E2E_ROOT is not set\n",
+            "--- SKIP: TestWizardEndToEnd (0.00s)\n"
+          ]
+        },
+        {
+          "package": "github.com/gorazana/core/database",
+          "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation",
+          "output": [
+            "=== RUN   TestDetachAccountForeignKeysPostgresSchemaIsolation\n",
+            "    account_foreign_keys_postgres_test.go:18: set GORAZANA_TEST_POSTGRES_DSN for the PostgreSQL migration gate\n",
+            "--- SKIP: TestDetachAccountForeignKeysPostgresSchemaIsolation (0.00s)\n"
+          ]
+        }
+      ],
+      "no_test_packages": [
+        "github.com/gorazana/core",
+        "github.com/gorazana/core/cmd/gorazana/internal/cliterm",
+        "github.com/gorazana/core/contracts/tenancy",
+        "github.com/gorazana/core/contracts/tenancy/contracttest",
+        "github.com/gorazana/core/database/migrations",
+        "github.com/gorazana/core/i18n",
+        "github.com/gorazana/core/internal/filemerge",
+        "github.com/gorazana/core/resources/brand/styles",
+        "github.com/gorazana/core/resources/lang",
+        "github.com/gorazana/core/settings",
+        "github.com/gorazana/core/ui/examples/cmd/generate",
+        "github.com/gorazana/core/ui/examples/cmd/roundtrip",
+        "github.com/gorazana/core/ui/examples/editor",
+        "github.com/gorazana/core/ui/examples/generated",
+        "github.com/gorazana/core/ui/examples/kit",
+        "github.com/gorazana/core/ui/examples/phone",
+        "github.com/gorazana/core/workspace/database/entities",
+        "github.com/gorazana/core/workspace/database/mappers",
+        "github.com/gorazana/core/workspace/database/migrations",
+        "github.com/gorazana/core/workspace/workspacetest"
+      ],
+      "no_duplicate_terminal_events": true,
+      "build_fail_events": 0,
+      "build_output_events": 0,
+      "race_warnings": 0,
+      "killed_or_test_timeout_output": false,
+      "architecture": {
+        "new_records": 53,
+        "counts": {
+          "A-1": 21,
+          "A-3": 2,
+          "A-5": 26,
+          "A-6": 4
+        },
+        "total_findings": 1858,
+        "baseline_records": 3087,
+        "exact_local_final_record_multiset_match": true,
+        "records": [
+          "A-1 console/module_purge_target.go:12 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-1 console/module_purge_target.go:13 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/purge",
+          "A-1 console/moduletools/moduleops/observation.go:9 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-1 console/moduletools/moduleops/toolchain.go:11 [imports] layer direction forbids import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-1 contracts/access.go:24 [imports] layer direction forbids import github.com/gorazana/core/contracts/security",
+          "A-1 contracts/api.go:11 [imports] layer direction forbids import github.com/gorazana/core/contracts/security",
+          "A-1 http/featuretest/browser.go:22 [imports] layer direction forbids import github.com/gorazana/core/console",
+          "A-1 http/pipeline/validation.go:9 [imports] layer direction forbids import github.com/gorazana/core/http",
+          "A-1 module/capabilities.go:10 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+          "A-1 module/core_version.go:9 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+          "A-1 module/module.go:10 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+          "A-1 module/registry.go:13 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+          "A-1 module/version.go:9 [imports] layer direction forbids import github.com/gorazana/core/module/manifest",
+          "A-1 providers/module.go:5 [imports] layer direction forbids import github.com/gorazana/core/workspace/providers",
+          "A-1 uihttp/startup.go:20 [imports] layer direction forbids import github.com/gorazana/core/http/pipeline",
+          "A-1 workspace/database/migrations/tenant/workspace.go:6 [imports] layer direction forbids import github.com/gorazana/core/database",
+          "A-1 workspace/http/controllers/help_article.go:14 [imports] layer direction forbids import github.com/gorazana/core/http",
+          "A-1 workspace/http/controllers/help_markdown.go:11 [imports] layer direction forbids import github.com/gorazana/core/http",
+          "A-1 workspace/http/controllers/help_reader.go:12 [imports] layer direction forbids import github.com/gorazana/core/http",
+          "A-1 workspace/http/controllers/help_reader.go:13 [imports] layer direction forbids import github.com/gorazana/core/http/pipeline",
+          "A-1 workspace/http/controllers/sign_in.go:7 [imports] layer direction forbids import github.com/gorazana/core/http",
+          "A-3 contracts/access.go:24 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security",
+          "A-3 contracts/api.go:11 [imports] port dependency is outside L0: github.com/gorazana/core/contracts/security",
+          "A-5 authz/permission_registration_test.go:14 [imports] top-level import participates in cycle: authz -> testing",
+          "A-5 console/module_purge.go:17 [imports] top-level import participates in cycle: console -> authz",
+          "A-5 console/demo_seed.go:16 [imports] top-level import participates in cycle: console -> contracts",
+          "A-5 console/demo_seed.go:17 [imports] top-level import participates in cycle: console -> database",
+          "A-5 console/module_describe.go:10 [imports] top-level import participates in cycle: console -> facades",
+          "A-5 console/routes_generate_test.go:19 [imports] top-level import participates in cycle: console -> http",
+          "A-5 console/demo_seed.go:19 [imports] top-level import participates in cycle: console -> module",
+          "A-5 console/demo_seed_fixture_test.go:19 [imports] top-level import participates in cycle: console -> testing",
+          "A-5 database/owned.go:8 [imports] top-level import participates in cycle: database -> module",
+          "A-5 facades/modules.go:3 [imports] top-level import participates in cycle: facades -> module",
+          "A-5 facades/subjects.go:5 [imports] top-level import participates in cycle: facades -> subjects",
+          "A-5 http/featuretest/browser.go:22 [imports] top-level import participates in cycle: http -> console",
+          "A-5 http/client_registry_test.go:15 [imports] top-level import participates in cycle: http -> testing",
+          "A-5 http/client_registry_test.go:16 [imports] top-level import participates in cycle: http -> ui",
+          "A-5 installer/installer.go:26 [imports] top-level import participates in cycle: installer -> module",
+          "A-5 internal/apppackages/composition_keys.go:12 [imports] top-level import participates in cycle: internal -> module",
+          "A-5 internal/appui/config.go:10 [imports] top-level import participates in cycle: internal -> ui",
+          "A-5 module/config_test.go:15 [imports] top-level import participates in cycle: module -> testing",
+          "A-5 profiles/profiles_test.go:8 [imports] top-level import participates in cycle: profiles -> module",
+          "A-5 subjects/binding.go:7 [imports] top-level import participates in cycle: subjects -> module",
+          "A-5 testing/archtest/rules_package_manifest.go:16 [imports] top-level import participates in cycle: testing -> module",
+          "A-5 testing/fakes/app.go:14 [imports] top-level import participates in cycle: testing -> subjects",
+          "A-5 ui/help_test.go:17 [imports] top-level import participates in cycle: ui -> module",
+          "A-5 ui/help_test.go:19 [imports] top-level import participates in cycle: ui -> testing",
+          "A-5 workspace/http/controllers/help_reader_fixture_test.go:17 [imports] top-level import participates in cycle: workspace -> testing",
+          "A-5 workspace/http/controllers/help_article_test.go:27 [imports] top-level import participates in cycle: workspace -> ui",
+          "A-6 cmd/gorazana/doctor_observation.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-6 cmd/gorazana/utilities.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-6 internal/appupgrade/release.go:15 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue",
+          "A-6 internal/appupgrade/retained_v072.go:12 [imports] runtime/tooling boundary crossed by import github.com/gorazana/core/console/moduletools/catalogue"
+        ],
+        "f2_records": 0
+      },
+      "source_archive": {
+        "file": "47331076153-candidate-source.tar.gz",
+        "pax_commit": "39a4b88011a809b7a73e7a3ee876e86d694c4ec3",
+        "tracked_files": 2110,
+        "all_blob_content_and_executable_symlink_modes_match_final_git_tree": true
+      },
+      "artifact": {
+        "run_id": 47331076153,
+        "artifact_id": 15840676241,
+        "zip_file": "artifact-15840676241.zip",
+        "zip_bytes": 3951290,
+        "zip_sha256": "412b24751a32e0578a085cc4c643816f3035ed1c55a340753604b5400fb7f2cc",
+        "github_artifact_digest_match": true,
+        "extracted": [
+          {
+            "original_name": "candidate-source.tar.gz",
+            "file": "47331076153-candidate-source.tar.gz",
+            "bytes": 3464814,
+            "sha256": "aac1e24d43dcd701b5517f3fa29fc0d61d994fcb3bd04c03da226d20b62fcaa5"
+          },
+          {
+            "original_name": "go-tests.jsonl",
+            "file": "47331076153-go-tests.jsonl",
+            "bytes": 6874755,
+            "sha256": "20ea011dae6fed2fbc46fcb38b763f10bfdc3b85297c42ebaaa0199fee929d63"
+          }
+        ]
+      },
+      "vet_step": {
+        "name": "Vet the complete Go suite",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 9
+      }
+    }
+  ],
+  "terminal_identity_comparison": {
+    "raw_terminal_identical": false,
+    "differences": [
+      {
+        "run_id": 47331086748,
+        "only_in_this_run": [
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestHashFilesRefusesMissingAndNonregularSources/root_/tmp/TestHashFilesRefusesMissingAndNonregularSources1159847602/001/missing",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestHashFilesRefusesMissingAndNonregularSources/root_/tmp/TestHashFilesRefusesMissingAndNonregularSources1159847602/001/module.go",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestReadInventoryOnlyReturnsErrorsForUnusableRoots//tmp/TestReadInventoryOnlyReturnsErrorsForUnusableRoots3571599184/001/missing",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestReadInventoryOnlyReturnsErrorsForUnusableRoots//tmp/TestReadInventoryOnlyReturnsErrorsForUnusableRoots3571599184/001/file",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestReadInventoryOnlyReturnsErrorsForUnusableRoots//tmp/TestReadInventoryOnlyReturnsErrorsForUnusableRoots3571599184/001/alias",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestLinkedLockKeepsCheckoutPathWithoutCopyProvenance//tmp/TestLinkedLockKeepsCheckoutPathWithoutCopyProvenance2197151467/001/different-directory-name/",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestLinkedLockKeepsCheckoutPathWithoutCopyProvenance//tmp/TestLinkedLockKeepsCheckoutPathWithoutCopyProvenance2197151467/001/different-directory-name/records",
+            "action": "pass",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "run_id": 47331076153,
+        "only_in_this_run": [
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestHashFilesRefusesMissingAndNonregularSources/root_/tmp/TestHashFilesRefusesMissingAndNonregularSources2452908250/001/missing",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestHashFilesRefusesMissingAndNonregularSources/root_/tmp/TestHashFilesRefusesMissingAndNonregularSources2452908250/001/module.go",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestReadInventoryOnlyReturnsErrorsForUnusableRoots//tmp/TestReadInventoryOnlyReturnsErrorsForUnusableRoots1826946588/001/missing",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestReadInventoryOnlyReturnsErrorsForUnusableRoots//tmp/TestReadInventoryOnlyReturnsErrorsForUnusableRoots1826946588/001/file",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestReadInventoryOnlyReturnsErrorsForUnusableRoots//tmp/TestReadInventoryOnlyReturnsErrorsForUnusableRoots1826946588/001/alias",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestLinkedLockKeepsCheckoutPathWithoutCopyProvenance//tmp/TestLinkedLockKeepsCheckoutPathWithoutCopyProvenance2446985023/001/different-directory-name/",
+            "action": "pass",
+            "count": 1
+          },
+          {
+            "package": "github.com/gorazana/core/console/moduletools/catalogue",
+            "test": "TestLinkedLockKeepsCheckoutPathWithoutCopyProvenance//tmp/TestLinkedLockKeepsCheckoutPathWithoutCopyProvenance2446985023/001/different-directory-name/records",
+            "action": "pass",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "equal_after_only_known_tempdir_suffix_normalization": true,
+    "normalization_pattern": "/tmp/(TestHashFilesRefusesMissingAndNonregularSources|TestReadInventoryOnlyReturnsErrorsForUnusableRoots|TestLinkedLockKeepsCheckoutPathWithoutCopyProvenance)[0-9]+/",
+    "scope": "Seven passing catalogue subtest names in each run embed generated T.TempDir paths. Exact raw names are retained; only these three explicit test prefixes receive temporary numeric-suffix normalization for this comparison. Counts and outcomes are never normalized."
+  },
+  "same_exact_architecture_records_between_runs": true,
+  "reference_findings": {
+    "file": "reference-architecture.findings.txt",
+    "sha256": "c9c21182fc89bb943b0376ddbba645db6b55532fe779c42f9301b98633f8f080",
+    "origin": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-241c1f3/architecture.findings.txt"
+  },
+  "source_inputs": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "file": "source/.github/workflows/ci.yml",
+      "sha256": "e1c70ed4235fd4edbd53a5aed6c5f006d926e429cd74e47e03ed44d661c3a930"
+    },
+    {
+      "path": ".github/scripts/verify-go.py",
+      "file": "source/.github/scripts/verify-go.py",
+      "sha256": "8bc520114925300715c416b979e5a9f8e70944a3c257a310037a8cf234811581"
+    }
+  ],
+  "go_or_tests_executed_by_diagnosis": false,
+  "scope": "Two distinct complete hosted race-suite executions. Each fails solely on the exact prior 53 enforced TestCore A findings. Counts are per run and must not be summed as one suite or counted as new local runs. Skipped tests and downstream vet remain unaccepted."
+}

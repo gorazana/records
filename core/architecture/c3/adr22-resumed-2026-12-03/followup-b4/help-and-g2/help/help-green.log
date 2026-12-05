@@ -1,0 +1,101 @@
+(node:15) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> test
+> vitest run --maxWorkers=1 core/resources/js/components/Help/
+
+(node:28) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+ RUN  v3.2.7 /tmp/c3-acquisition-help/app
+
+(node:57) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+stderr | core/resources/js/components/Help/Help.test.tsx > shared Help > shows unavailable Help without fetching the current page when the module is absent
+React does not recognize the `preserveState` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservestate` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+React does not recognize the `preserveScroll` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservescroll` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+
+stderr | core/resources/js/components/Help/Help.test.tsx > ignores an old move response (200) and its retry after a newer guide opens; the old Skip (200) stays out of the new session
+An update to Toaster inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | core/resources/js/components/Help/Help.test.tsx > ignores an old move response (503) and its retry after a newer guide opens; the old Skip (200) stays out of the new session
+An update to Toaster inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | core/resources/js/components/Help/Help.test.tsx > ignores an old move response (200) and its retry after a newer guide opens; the old Skip (503) stays out of the new session
+An update to Toaster inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | core/resources/js/components/Help/Help.test.tsx > ignores an old move response (503) and its retry after a newer guide opens; the old Skip (503) stays out of the new session
+An update to Toaster inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ ✓ core/resources/js/components/Help/Help.test.tsx (47 tests) 4183ms
+   ✓ coach lifetime > skips missing targets with a bounded note and does not assert completion  1220ms
+   ✓ ignores an old move response (200) and its retry after a newer guide opens; the old Skip (200) stays out of the new session  430ms
+   ✓ ignores an old move response (503) and its retry after a newer guide opens; the old Skip (200) stays out of the new session  422ms
+   ✓ ignores an old move response (200) and its retry after a newer guide opens; the old Skip (503) stays out of the new session  425ms
+   ✓ ignores an old move response (503) and its retry after a newer guide opens; the old Skip (503) stays out of the new session  425ms
+(node:87) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ core/resources/js/components/Help/HelpProvider.test.tsx (24 tests) 443ms
+(node:116) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+stderr | core/resources/js/components/Help/WelcomeDialog.test.tsx > welcome dialog > "Start setup" opens Help at Getting started on the first unfinished task
+React does not recognize the `preserveState` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservestate` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+React does not recognize the `preserveScroll` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservescroll` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+
+ ✓ core/resources/js/components/Help/WelcomeDialog.test.tsx (10 tests) 282ms
+(node:145) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ core/resources/js/components/Help/engine.test.ts (9 tests) 26ms
+(node:174) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ core/resources/js/components/Help/HelpContext.test.tsx (4 tests) 134ms
+(node:203) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ core/resources/js/components/Help/CoachMark.test.tsx (3 tests) 226ms
+(node:232) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ core/resources/js/components/Help/HelpArticleContent.test.tsx (3 tests) 84ms
+
+ Test Files  7 passed (7)
+      Tests  100 passed (100)
+   Start at  21:44:46
+   Duration  13.87s (transform 484ms, setup 433ms, collect 1.97s, tests 5.38s, environment 4.84s, prepare 325ms)
+
+(node:261) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

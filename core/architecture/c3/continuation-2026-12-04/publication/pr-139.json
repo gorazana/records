@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:18:45 UTC",
+  "repository": "gorazana/core",
+  "number": 139,
+  "url": "https://github.com/gorazana/core/pull/139",
+  "title": "test(cli): align doctor help and provider-neutrality fixtures",
+  "body": "## Why\nThe root help golden still described the old doctor scope, and the generator-neutrality case paired mutually dependent real modules instead of isolating its provider substitution assertion.\n\n## Changes\nMatch the actual doctor help. Exercise the generated module with the real validated explicit stand-in descriptor plus Defender or fakeauth, preserve fakeauth with full Tenancy, and retain the original Defender–Tenancy fixture pair as an explicit dependency-cycle negative control. Production declarations, requirements and cycle rules are unchanged.\n\n## Validation\nExact Go 1.26.11 and Node 22.23.5: focused CLI race tests passed 3 top-level plus 10 subtests, with zero failures or skips. Independent source review passed. Current real Defender 5dec932 and Tenancy f426c40 retain the opposing requirements; paired-cohort acceptance remains held for D2's ordering ruling (Core #54 comment 7408154158), not discharged by this generator test.\n\nAuthored f5af94cdbb87784359d5f98efe3b3bcc5954e133; composed source 0ab425992461012104763a6c6c8c3d587d330baa.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "b60d391f3c01465e7f29f85c922740f0b304c1bc",
+  "head": "c3/cli-fixture-alignment",
+  "head_sha": "6cac89613a4f1c4b93d089273ac7faf8b366f810",
+  "merge_commit_sha": "6cac89613a4f1c4b93d089273ac7faf8b366f810",
+  "created_at": "2026-12-04T10:17:09Z",
+  "updated_at": "2026-12-04T10:17:12Z"
+}

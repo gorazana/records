@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "started": "2026-12-04T11:21:11.749416+00:00",
+  "cwd": "/workspace/scratch/1df10443455f/core",
+  "source_before": {
+    "head": "1f9767257fea717c04e5568160be56ade446af1c",
+    "tree": "52e01d071ab5bcf85c7ef8af40ff4158e2379d15",
+    "status": ""
+  },
+  "plan": "/workspace/scratch/1df10443455f/verification/architecture-policy-focused.plan.json",
+  "plan_sha256": "bc4c823a966eb66d404bdea5ffe82164ec860e0d685d01b31bf68b79e61ca76f",
+  "plan_variation": "Only cwd/source association substituted to the parent-frozen composed Core; both Go command arrays are unchanged.",
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOWORK": "off",
+    "GOTOOLCHAIN": "local",
+    "TMPDIR": "/tmp/gorazana-c3-architecture-focused-20261204",
+    "GOTMPDIR": "/tmp/gorazana-c3-architecture-focused-20261204"
+  },
+  "go_version": "go version go1.26.11 linux/amd64",
+  "node_version": "v22.23.5",
+  "limits": "Two focused outer-race commands only; no actual TestCore, full suite or generated scenario. GOMAXPROCS=2 and GOFLAGS=-p=1. No overlay, wrapper or buildvcs change.",
+  "commands": [
+    {
+      "argv": [
+        "go",
+        "test",
+        "-race",
+        "-count=1",
+        "-json",
+        "-run",
+        "^(TestRuledPortTestingContexts.*|TestLayerRulesRejectForbiddenImports|TestLayerRuleCyclesIncludeExternalTests|TestLayerCycleUsesForTestOwnership|TestLayerRulesProtectBothToolingDirections|TestLayerRulesRequireExplicitSameLayerPeers|TestLayerRulesPermitTestContexts|TestLayerRulesRecognizeNestedForbiddenTestingImports|TestCycleBaseline.*|TestCycleAggregationKeepsSeverityAndOtherRuleMultiplicity|TestCycleFindingsCollapseNestedAndExternalTestImports|TestCyclePairDeduplicationDoesNotWidenPathException|TestCyclePairsIncludeRootAndExternalTestOwnership|TestFolderRulePackageDocumentation|TestFolderRuleRootPackageDocumentation)$",
+        "./testing/archtest"
+      ],
+      "started": "2026-12-04T11:21:11.772033+00:00",
+      "stdout": "/workspace/scratch/1df10443455f/verification/architecture-focused-1f97672/command-1.jsonl",
+      "stderr": "/workspace/scratch/1df10443455f/verification/architecture-focused-1f97672/command-1.stderr",
+      "finished": "2026-12-04T11:21:16.027710+00:00",
+      "exit_code": 0,
+      "counts": {
+        "top_test_pass": 21,
+        "subtest_pass": 46,
+        "package_pass": 1
+      },
+      "failures": [],
+      "stdout_sha256": "bfc78683f77b65f49c62d6131a50c81a54e6f3d4c186291f209ba93d6fddecaa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    },
+    {
+      "argv": [
+        "go",
+        "test",
+        "-race",
+        "-count=1",
+        "-json",
+        "-run",
+        "^(TestReadPurgeInputsRejectsMissingApplication|TestPurgeTargetUsesLiveObservationsAndDeclaredStorage|TestPurgeTargetUsesRetiredNamesAndPreservesLeftoverAuthority|TestPurgeTargetRefusesStaleRetainedStorage|TestPurgeDependentsUsesSharedValidatorAndRuntimeSelection|TestReadPurgeLockIsStrictAndReadOnly|TestPurgeSelectionDoesNotCoerceConfiguration|TestClientRoutesValidateExplicitKeysAndActualOwnership|TestClientRoutesStayApplicationLocalAndRequireFinalization|TestIncludesHostTenantInAuthenticatedTenantShell|TestShowsHostTenantOnlyOnDeclaredPages|TestHostTenantComponentPolicyIsApplicationLocal|TestHostTenantComponentPolicyFailsClosedForInvalidBindings|TestWorkspaceMutationsUsePublishedSignInRoute|TestWorkspaceMutationsRejectUnusableSignInRoute)$",
+        "./console",
+        "./http",
+        "./workspace/http/controllers"
+      ],
+      "started": "2026-12-04T11:21:16.029529+00:00",
+      "stdout": "/workspace/scratch/1df10443455f/verification/architecture-focused-1f97672/command-2.jsonl",
+      "stderr": "/workspace/scratch/1df10443455f/verification/architecture-focused-1f97672/command-2.stderr",
+      "finished": "2026-12-04T11:21:44.101270+00:00",
+      "exit_code": 0,
+      "counts": {
+        "top_test_pass": 15,
+        "package_pass": 3,
+        "subtest_pass": 20
+      },
+      "failures": [],
+      "stdout_sha256": "11759ecc4d1d0d50cdff9731d65a9ddf4ddb42496735147cd68851e20df1284b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    }
+  ],
+  "source_after": {
+    "head": "1f9767257fea717c04e5568160be56ade446af1c",
+    "tree": "52e01d071ab5bcf85c7ef8af40ff4158e2379d15",
+    "status": ""
+  },
+  "finished": "2026-12-04T11:21:44.110199+00:00"
+}

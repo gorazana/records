@@ -1,0 +1,114 @@
+{
+  "counts": {
+    "top_level": {
+      "pass": 352,
+      "skip": 1
+    },
+    "subtests": {
+      "pass": 380
+    }
+  },
+  "packages": {
+    "github.com/gorazana/core/contracts/settings": {
+      "top_level": {
+        "pass": 9
+      },
+      "subtests": {
+        "pass": 53
+      },
+      "status": "pass",
+      "elapsed": 1.018
+    },
+    "github.com/gorazana/core/contracts/tenancy": {
+      "top_level": {},
+      "subtests": {},
+      "status": "skip",
+      "elapsed": 0
+    },
+    "github.com/gorazana/core/contracts/tenancy/contracttest": {
+      "top_level": {},
+      "subtests": {},
+      "status": "skip",
+      "elapsed": 0
+    },
+    "github.com/gorazana/core/contracts/tenancy/fake": {
+      "top_level": {
+        "pass": 2
+      },
+      "subtests": {
+        "pass": 12
+      },
+      "status": "pass",
+      "elapsed": 1.016
+    },
+    "github.com/gorazana/core/brand": {
+      "top_level": {
+        "pass": 17
+      },
+      "subtests": {
+        "pass": 91
+      },
+      "status": "pass",
+      "elapsed": 2.884
+    },
+    "github.com/gorazana/core/http": {
+      "top_level": {
+        "pass": 126
+      },
+      "subtests": {
+        "pass": 119
+      },
+      "status": "pass",
+      "elapsed": 1.697
+    },
+    "github.com/gorazana/core/providers": {
+      "top_level": {
+        "pass": 15
+      },
+      "subtests": {
+        "pass": 9
+      },
+      "status": "pass",
+      "elapsed": 1.085
+    },
+    "github.com/gorazana/core/database": {
+      "top_level": {
+        "skip": 1,
+        "pass": 75
+      },
+      "subtests": {
+        "pass": 23
+      },
+      "status": "pass",
+      "elapsed": 10.4
+    },
+    "github.com/gorazana/core/console/moduletools/purge": {
+      "top_level": {
+        "pass": 25
+      },
+      "subtests": {
+        "pass": 13
+      },
+      "status": "pass",
+      "elapsed": 1.089
+    },
+    "github.com/gorazana/core/console": {
+      "top_level": {
+        "pass": 83
+      },
+      "subtests": {
+        "pass": 60
+      },
+      "status": "pass",
+      "elapsed": 3.5540000000000003
+    }
+  },
+  "nonpassing_tests": [
+    {
+      "package": "github.com/gorazana/core/database",
+      "test": "TestDetachAccountForeignKeysPostgresSchemaIsolation",
+      "status": "skip",
+      "output": "=== RUN   TestDetachAccountForeignKeysPostgresSchemaIsolation\n    account_foreign_keys_postgres_test.go:18: set GORAZANA_TEST_POSTGRES_DSN for the PostgreSQL migration gate\n--- SKIP: TestDetachAccountForeignKeysPostgresSchemaIsolation (0.00s)\n"
+    }
+  ]
+}

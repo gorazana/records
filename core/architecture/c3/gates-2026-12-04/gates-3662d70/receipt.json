@@ -1,0 +1,1248 @@
+{
+  "status": "FAIL",
+  "started_utc": "2026-12-04T11:49:14.123567+00:00",
+  "cwd": "/workspace/scratch/1df10443455f/core",
+  "expected_head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+  "expected_tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+  "harness": {
+    "path": "/workspace/scratch/1df10443455f/verification/run_remaining_core_gates.py",
+    "bytes": 19354,
+    "sha256": "85f59ad0a81a26ff782598879e396b056cf380d098d54f28d02669b06bea3b95"
+  },
+  "temporary_directory": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+  "environment": {
+    "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOPRIVATE": "",
+    "GONOPROXY": "",
+    "GONOSUMDB": "*",
+    "GOVCS": "*:off",
+    "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+    "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+    "GIT_TERMINAL_PROMPT": "0",
+    "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+    "npm_config_offline": "true",
+    "npm_config_audit": "false",
+    "npm_config_fund": "false"
+  },
+  "source_before": {
+    "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+    "status": ""
+  },
+  "commands": [
+    {
+      "label": "go_version",
+      "kind": "metadata",
+      "status": "PASS",
+      "argv": [
+        "go",
+        "version"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:49:14.385217+00:00",
+      "timeout_seconds": 60,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 28,
+      "finished_utc": "2026-12-04T11:49:14.403682+00:00",
+      "duration_seconds": 0.01818465200085484,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/go_version.stdout.log",
+        "bytes": 33,
+        "sha256": "3008ffc50874cac169bf0446997798346d244c5c1ff94af771a02191f465a4b1"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/go_version.stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "node_version",
+      "kind": "metadata",
+      "status": "PASS",
+      "argv": [
+        "node",
+        "--version"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:49:14.424433+00:00",
+      "timeout_seconds": 60,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 53,
+      "finished_utc": "2026-12-04T11:49:14.441958+00:00",
+      "duration_seconds": 0.017214281999258674,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/node_version.stdout.log",
+        "bytes": 9,
+        "sha256": "17e666b140e321b57eec7d7066da9f774ad2457620dc275d6386b5224ab416ac"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/node_version.stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "npm_version",
+      "kind": "metadata",
+      "status": "PASS",
+      "argv": [
+        "npm",
+        "--version"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:49:14.459765+00:00",
+      "timeout_seconds": 60,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 75,
+      "finished_utc": "2026-12-04T11:49:14.636101+00:00",
+      "duration_seconds": 0.17581632600013108,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/npm_version.stdout.log",
+        "bytes": 7,
+        "sha256": "d49bd31f65cb736f4045946e1c8365657cfed300dc0e4f173af5e93ab4500e1a"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/npm_version.stderr.log",
+        "bytes": 175,
+        "sha256": "f9747981ec9fa8d60ea8254a93b68a6d6160b9a67eb68f886eca8e6ec815f01c"
+      }
+    },
+    {
+      "label": "go_environment",
+      "kind": "metadata",
+      "status": "PASS",
+      "argv": [
+        "go",
+        "env",
+        "-json",
+        "GOPATH",
+        "GOMODCACHE",
+        "GOROOT",
+        "GOOS",
+        "GOARCH",
+        "CGO_ENABLED"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:49:14.655084+00:00",
+      "timeout_seconds": 60,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 108,
+      "finished_utc": "2026-12-04T11:49:14.668790+00:00",
+      "duration_seconds": 0.013268452999909641,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/go_environment.stdout.log",
+        "bytes": 197,
+        "sha256": "e8deef0688c59a593f46e69b3581a0eabf201ac59c527009bbdfc03116738cba"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/go_environment.stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "architecture",
+      "kind": "gate",
+      "status": "FAIL",
+      "argv": [
+        "go",
+        "test",
+        "-count=1",
+        "-v",
+        "./testing/archtest/..."
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:49:14.687158+00:00",
+      "timeout_seconds": 1800,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "GOGC": "10",
+        "GOMEMLIMIT": "900MiB",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 133,
+      "finished_utc": "2026-12-04T11:51:39.653456+00:00",
+      "duration_seconds": 144.96586347300035,
+      "exit_code": 1,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/architecture.stdout.log",
+        "bytes": 154847,
+        "sha256": "ebad12bc960c8347f2b61c94754c04413297348b36cbd02493d225e091f2c9b0"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/architecture.stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "vet",
+      "kind": "gate",
+      "status": "PASS",
+      "argv": [
+        "go",
+        "vet",
+        "./..."
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:51:39.680608+00:00",
+      "timeout_seconds": 1800,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 19365,
+      "finished_utc": "2026-12-04T11:51:48.987473+00:00",
+      "duration_seconds": 9.306155439000577,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/vet.stdout.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/vet.stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "build",
+      "kind": "gate",
+      "status": "PASS",
+      "argv": [
+        "go",
+        "build",
+        "./..."
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:51:49.007544+00:00",
+      "timeout_seconds": 1800,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 20403,
+      "finished_utc": "2026-12-04T11:51:54.236464+00:00",
+      "duration_seconds": 5.228190375999475,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/build.stdout.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/build.stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "install_staticcheck",
+      "kind": "setup",
+      "status": "PASS",
+      "argv": [
+        "go",
+        "install",
+        "honnef.co/go/tools/cmd/staticcheck@v0.8.2"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:51:54.255036+00:00",
+      "timeout_seconds": 1800,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "https://proxy.golang.org,direct",
+        "GOSUMDB": "sum.golang.org",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "",
+        "GOVCS": "",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOBIN": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 20490,
+      "finished_utc": "2026-12-04T11:52:24.434953+00:00",
+      "duration_seconds": 30.17932272699909,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/install_staticcheck.stdout.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/install_staticcheck.stderr.log",
+        "bytes": 311,
+        "sha256": "eb126f922aa038da84431abf89d59435961c015558d4ac34af6e62fc018b6edc"
+      }
+    },
+    {
+      "label": "staticcheck_version",
+      "kind": "metadata",
+      "status": "PASS",
+      "argv": [
+        "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin/staticcheck",
+        "-version"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:52:24.453884+00:00",
+      "timeout_seconds": 60,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 21432,
+      "finished_utc": "2026-12-04T11:52:24.471521+00:00",
+      "duration_seconds": 0.01677965399903769,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/staticcheck_version.stdout.log",
+        "bytes": 29,
+        "sha256": "129e8482ea7967a9991755f5236f4613081e8b49c8ac47acd416013ae6a4a658"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/staticcheck_version.stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "staticcheck_buildinfo",
+      "kind": "metadata",
+      "status": "PASS",
+      "argv": [
+        "go",
+        "version",
+        "-m",
+        "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin/staticcheck"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:52:24.488689+00:00",
+      "timeout_seconds": 60,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 21458,
+      "finished_utc": "2026-12-04T11:52:24.502614+00:00",
+      "duration_seconds": 0.013226294999185484,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/staticcheck_buildinfo.stdout.log",
+        "bytes": 897,
+        "sha256": "fee65df582b127172dd6aed4d842f318058060a4144a9235664d926feed9f066"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/staticcheck_buildinfo.stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "staticcheck",
+      "kind": "gate",
+      "status": "FAIL",
+      "argv": [
+        "staticcheck",
+        "./..."
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:52:24.532428+00:00",
+      "timeout_seconds": 1800,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "GOGC": "10",
+        "GOMEMLIMIT": "900MiB",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 21483,
+      "finished_utc": "2026-12-04T11:53:28.226280+00:00",
+      "duration_seconds": 63.693276410998806,
+      "exit_code": 1,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/staticcheck.stdout.log",
+        "bytes": 259,
+        "sha256": "64018d4c0d6e00187fc1d6c840b94d0ca4533182b3ffed96b11b878be4d4ba33"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/staticcheck.stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "install_govulncheck",
+      "kind": "setup",
+      "status": "PASS",
+      "argv": [
+        "go",
+        "install",
+        "golang.org/x/vuln/cmd/govulncheck@v1.10.0"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:53:28.246741+00:00",
+      "timeout_seconds": 1800,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "https://proxy.golang.org,direct",
+        "GOSUMDB": "sum.golang.org",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "",
+        "GOVCS": "",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOBIN": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 21545,
+      "finished_utc": "2026-12-04T11:53:45.741592+00:00",
+      "duration_seconds": 17.49408790599955,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/install_govulncheck.stdout.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/install_govulncheck.stderr.log",
+        "bytes": 242,
+        "sha256": "96904da8c94723f04c905b7807bb736b38514f7cfb0d6038429bc9c4940857d5"
+      }
+    },
+    {
+      "label": "govulncheck_version",
+      "kind": "metadata",
+      "status": "PASS",
+      "argv": [
+        "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin/govulncheck",
+        "-version"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:53:45.763949+00:00",
+      "timeout_seconds": 60,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 21837,
+      "finished_utc": "2026-12-04T11:53:51.597484+00:00",
+      "duration_seconds": 5.8328116230004525,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/govulncheck_version.stdout.log",
+        "bytes": 110,
+        "sha256": "7cc789a84e6f2cb30814a8339ac58d2f57abfb5427d47f70e889d96f860523eb"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/govulncheck_version.stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "govulncheck_buildinfo",
+      "kind": "metadata",
+      "status": "PASS",
+      "argv": [
+        "go",
+        "version",
+        "-m",
+        "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin/govulncheck"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:53:51.621485+00:00",
+      "timeout_seconds": 60,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 21875,
+      "finished_utc": "2026-12-04T11:53:51.647871+00:00",
+      "duration_seconds": 0.025474215999565786,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/govulncheck_buildinfo.stdout.log",
+        "bytes": 774,
+        "sha256": "95cc596ebc6bacdb8d942eaabdfe53816a14d9c87b8b0a68f57820c5a0d749cf"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/govulncheck_buildinfo.stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "label": "govulncheck",
+      "kind": "gate",
+      "status": "FAIL",
+      "argv": [
+        "python3",
+        ".github/scripts/verify-vulnerabilities.py"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": ""
+      },
+      "started_utc": "2026-12-04T11:53:51.688450+00:00",
+      "timeout_seconds": 1800,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "1",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "GOVULNDB": "https://vuln.go.dev",
+        "GOGC": "10",
+        "GOMEMLIMIT": "900MiB",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 21900,
+      "finished_utc": "2026-12-04T11:54:51.110707+00:00",
+      "duration_seconds": 59.42125471299914,
+      "exit_code": 1,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": "?? govulncheck.json"
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/govulncheck.stdout.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/govulncheck.stderr.log",
+        "bytes": 79,
+        "sha256": "2932e85cf5fc9516818b6b45e442fb2dd67bea30161324d412608269a2097f94"
+      }
+    },
+    {
+      "label": "ui_contract",
+      "kind": "gate",
+      "status": "PASS",
+      "argv": [
+        "bash",
+        ".github/scripts/verify-ui-contract.sh"
+      ],
+      "cwd": "/workspace/scratch/1df10443455f/core",
+      "source_before": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": "?? govulncheck.json"
+      },
+      "started_utc": "2026-12-04T11:54:51.137659+00:00",
+      "timeout_seconds": 1200,
+      "environment": {
+        "PATH": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin:/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+        "GOMAXPROCS": "2",
+        "GOFLAGS": "-p=1",
+        "GOPROXY": "off",
+        "GOSUMDB": "off",
+        "GOPRIVATE": "",
+        "GONOPROXY": "",
+        "GONOSUMDB": "*",
+        "GOVCS": "*:off",
+        "TMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GOTMPDIR": "/tmp/gorazana-c3-gates-3662d70-13w8mbit",
+        "GIT_TERMINAL_PROMPT": "0",
+        "GORAZANA_ARCHTEST_BASE": "993580e5a6d1f264e13caa1074fc8cb59b40e5bc",
+        "npm_config_offline": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      },
+      "pid": 21967,
+      "finished_utc": "2026-12-04T11:55:03.680745+00:00",
+      "duration_seconds": 12.54227777900087,
+      "exit_code": 0,
+      "timed_out": false,
+      "interrupted": false,
+      "cleanup": {
+        "signals": [],
+        "group_still_exists": false
+      },
+      "source_after": {
+        "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+        "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+        "status": "?? govulncheck.json"
+      },
+      "stdout": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/ui_contract.stdout.log",
+        "bytes": 1564,
+        "sha256": "2e498aa07b3c84b4acaf3107797b1f7aaa6baa9409b0b84906249fdeb42a82fe"
+      },
+      "stderr": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/ui_contract.stderr.log",
+        "bytes": 2848,
+        "sha256": "10054b54406f9594c30147795b708bc497b12e74e6731aba112c2c7063b1bc3a"
+      }
+    }
+  ],
+  "generated_outputs_allowed": [
+    "govulncheck.json",
+    "ui/verification/build/**",
+    "ui/verification/.vite/**"
+  ],
+  "limits": "Sequential exact-source Core gates. No overlay, check exclusion, policy change, companion edit, full frontend or platform acceptance.",
+  "source_inputs": {
+    "go.mod": {
+      "path": "/workspace/scratch/1df10443455f/core/go.mod",
+      "bytes": 8900,
+      "sha256": "505afa412c7d1b876b716c954d50f10bfe2d324b3935d8dc57e5a951278dc149"
+    },
+    "go.sum": {
+      "path": "/workspace/scratch/1df10443455f/core/go.sum",
+      "bytes": 47407,
+      "sha256": "7ebc64c7288ce5b197da620fa09f55b149c2b64280c7fef0040fef1a0bd77497"
+    },
+    ".github/scripts/verify-ui-contract.sh": {
+      "path": "/workspace/scratch/1df10443455f/core/.github/scripts/verify-ui-contract.sh",
+      "bytes": 2213,
+      "sha256": "5a80a582362fb2e08f79c8a70cada7530a7a07806e95f1db300290e1ae121449"
+    },
+    ".github/scripts/verify-vulnerabilities.py": {
+      "path": "/workspace/scratch/1df10443455f/core/.github/scripts/verify-vulnerabilities.py",
+      "bytes": 8518,
+      "sha256": "a22ba0aff8c089e864f362eba664e66a33bc38b11dddc5f1ab648dff165e0c74"
+    },
+    "docs/security/vuln-exceptions.md": {
+      "path": "/workspace/scratch/1df10443455f/core/docs/security/vuln-exceptions.md",
+      "bytes": 27307,
+      "sha256": "46eed5f59906b0f41f408de79c66c96c1e28d10410a664ad90780687d5615c70"
+    },
+    "ui/verification/package.json": {
+      "path": "/workspace/scratch/1df10443455f/core/ui/verification/package.json",
+      "bytes": 360,
+      "sha256": "fef517f7995860dd55e79eabf3fd573922d8db2da5acc58fca35f6d01b19c003"
+    },
+    "ui/verification/package-lock.json": {
+      "path": "/workspace/scratch/1df10443455f/core/ui/verification/package-lock.json",
+      "bytes": 53281,
+      "sha256": "f191edf117c663eac22bcd83eb24227821c076ad0c20a6189a25b3de0bfb206c"
+    }
+  },
+  "reused_python_policy_evidence": {
+    "receipt": {
+      "path": "/workspace/scratch/1df10443455f/verification/python-policy-13b28a5/receipt.json",
+      "bytes": 1255,
+      "sha256": "4a77abcf6d205abbfc87cea61b0a51832f74b60f3c8ee19ad5acad737e0aad42"
+    },
+    "source": {
+      "head": "13b28a5b61a332652736faaf63c460015fff2f03",
+      "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+      "status": ""
+    },
+    "test_count": 90,
+    "all_github_scripts_unchanged": true,
+    "note": "Existing complete Python evidence reused, not rerun or counted as a new execution."
+  },
+  "tools": {
+    "go": {
+      "path": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin/go",
+      "bytes": 15548742,
+      "sha256": "95499375c24b610cdc9e3684cec920174ec4c4f3f66d35b4332107f0f7d3d27d"
+    },
+    "gofmt": {
+      "path": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin/gofmt",
+      "bytes": 3110743,
+      "sha256": "cae643e8d7891e50a4088102d84e157010d789b5292b89e87be488ccbcc0f2e5"
+    },
+    "node": {
+      "path": "/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin/node",
+      "bytes": 124909296,
+      "sha256": "2f822d544601dfff107f57d945b649d15c5bf6302595735a6bd9cdc7ee9669bd"
+    },
+    "npm": {
+      "path": "/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/lib/node_modules/npm/bin/npm-cli.js",
+      "bytes": 54,
+      "sha256": "8e5f6f3429f8cdbe693cdc29904e9d5a7b127a494bd15c804bd54c7403bfcbe7"
+    }
+  },
+  "reused_prune_regression": {
+    "receipt": {
+      "path": "/workspace/scratch/1df10443455f/verification/prune-planning-message-3662d70/race.receipt.json",
+      "bytes": 2167,
+      "sha256": "d6c39945f19cdcb09ed531569fc49adf4b8ede1eb5993c87cb3c21bae57e6995"
+    },
+    "status": "PASS",
+    "counts": {
+      "subtest_pass": 3,
+      "top_pass": 1,
+      "package_pass": 1
+    },
+    "note": "Executed first in this granted slot at the identical source; not rerun."
+  },
+  "analyzers": {
+    "staticcheck": {
+      "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin/staticcheck",
+      "bytes": 16519972,
+      "sha256": "c8ea4373ae35043db1a4973abc68b6feb911bb16816bb77a170e243a56fadd4f",
+      "module": "honnef.co/go/tools",
+      "version": "v0.8.2",
+      "version_report": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/staticcheck_version.stdout.log",
+        "bytes": 29,
+        "sha256": "129e8482ea7967a9991755f5236f4613081e8b49c8ac47acd416013ae6a4a658"
+      },
+      "build_information": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/staticcheck_buildinfo.stdout.log",
+        "bytes": 897,
+        "sha256": "fee65df582b127172dd6aed4d842f318058060a4144a9235664d926feed9f066"
+      }
+    },
+    "govulncheck": {
+      "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/tools/bin/govulncheck",
+      "bytes": 15114408,
+      "sha256": "f7656b1b458ee337a9b76773e118f059efcae1917d5645d383eaed815d0437d4",
+      "module": "golang.org/x/vuln",
+      "version": "v1.10.0",
+      "version_report": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/govulncheck_version.stdout.log",
+        "bytes": 110,
+        "sha256": "7cc789a84e6f2cb30814a8339ac58d2f57abfb5427d47f70e889d96f860523eb"
+      },
+      "build_information": {
+        "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/govulncheck_buildinfo.stdout.log",
+        "bytes": 774,
+        "sha256": "95cc596ebc6bacdb8d942eaabdfe53816a14d9c87b8b0a68f57820c5a0d749cf"
+      }
+    }
+  },
+  "raw_vulnerability_report": {
+    "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/govulncheck.json",
+    "bytes": 927772,
+    "sha256": "35bdfddb5a8acc7a963508d3266159b6d971ac45b1dfa56833a8cb8f5db76047"
+  },
+  "vulnerability_scanner_configuration": {
+    "config": {
+      "protocol_version": "v1.0.0",
+      "scanner_name": "govulncheck",
+      "scanner_version": "v1.10.0",
+      "db": "https://vuln.go.dev",
+      "db_last_modified": "2026-11-24T15:56:00Z",
+      "go_version": "go1.26.11",
+      "scan_level": "symbol",
+      "scan_mode": "source"
+    }
+  },
+  "ui_verification_dependencies": {
+    "typescript": {
+      "path": "/workspace/scratch/1df10443455f/core/ui/verification/node_modules/typescript/package.json",
+      "bytes": 3620,
+      "sha256": "822ef7ca6452205657b6288b066481ecf508bfbf43455d715cf7d3ec457561e6",
+      "version": "5.9.3"
+    },
+    "vitest": {
+      "path": "/workspace/scratch/1df10443455f/core/ui/verification/node_modules/vitest/package.json",
+      "bytes": 5029,
+      "sha256": "3f3dc1ef7acc6ffac8d0a7f10c4460f98e36026837b57f774426d962d546d740",
+      "version": "3.2.7"
+    }
+  },
+  "ui_roundtrip": {
+    "path": "/workspace/scratch/1df10443455f/verification/remaining-core-gates-3662d70/ui-roundtrip.json",
+    "bytes": 14034,
+    "sha256": "6a46dae329e29533995c7b94d1b7b8fa2daa4d81e8be270ee7e58e2eb6ea491c"
+  },
+  "source_after": {
+    "head": "3662d70aa228a3dc4133f27775d562ffae4d4626",
+    "tree": "8ea34f081dd56658eb31ec3dadd9b69cfd91faae",
+    "status": "?? govulncheck.json"
+  },
+  "finished_utc": "2026-12-04T11:55:03.700232+00:00"
+}

@@ -1,0 +1,9 @@
+{"Time":"2026-12-04T10:02:39.826937685Z","Action":"start","Package":"github.com/gorazana/core/internal/appui"}
+{"Time":"2026-12-04T10:02:39.862829251Z","Action":"run","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedBrowserTestsCompile"}
+{"Time":"2026-12-04T10:02:39.862864884Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedBrowserTestsCompile","Output":"=== RUN   TestGeneratedBrowserTestsCompile\n"}
+{"Time":"2026-12-04T10:04:39.965099378Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedBrowserTestsCompile","Output":"    browser_stubs_test.go:22: compile the generated browser tests: signal: killed\n"}
+{"Time":"2026-12-04T10:04:39.969291491Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedBrowserTestsCompile","Output":"--- FAIL: TestGeneratedBrowserTestsCompile (120.11s)\n"}
+{"Time":"2026-12-04T10:04:39.969338782Z","Action":"fail","Package":"github.com/gorazana/core/internal/appui","Test":"TestGeneratedBrowserTestsCompile","Elapsed":120.11}
+{"Time":"2026-12-04T10:04:39.969360885Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Output":"FAIL\n"}
+{"Time":"2026-12-04T10:04:39.974495308Z","Action":"output","Package":"github.com/gorazana/core/internal/appui","Output":"FAIL\tgithub.com/gorazana/core/internal/appui\t120.147s\n"}
+{"Time":"2026-12-04T10:04:39.974539594Z","Action":"fail","Package":"github.com/gorazana/core/internal/appui","Elapsed":120.148}

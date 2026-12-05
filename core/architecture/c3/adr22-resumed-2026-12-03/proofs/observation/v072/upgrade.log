@@ -1,0 +1,10 @@
+=== RUN   TestReleasedV072RetainedSourceConflicts
+=== RUN   TestReleasedV072RetainedSourceConflicts/catalogue
+=== RUN   TestReleasedV072RetainedSourceConflicts/package
+=== RUN   TestReleasedV072RetainedSourceConflicts/package-with-edit
+--- PASS: TestReleasedV072RetainedSourceConflicts (0.06s)
+    --- PASS: TestReleasedV072RetainedSourceConflicts/catalogue (0.02s)
+    --- PASS: TestReleasedV072RetainedSourceConflicts/package (0.02s)
+    --- PASS: TestReleasedV072RetainedSourceConflicts/package-with-edit (0.01s)
+PASS
+ok  	github.com/gorazana/core/internal/appupgrade	1.117s

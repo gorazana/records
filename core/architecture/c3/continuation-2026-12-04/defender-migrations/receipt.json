@@ -1,0 +1,133 @@
+{
+  "task": "C3 published Defender migration handoffs",
+  "commit": "40308c1836fbe2494c657cd9095d281c9867dcea",
+  "tree": "3a616bdb7c29f339cae489c01c052b27063a6059",
+  "base": "d0843f0d7957f6bbcbbb909a222fcb53090c6500",
+  "status": "",
+  "defender": {
+    "published": {
+      "commit": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b",
+      "files": [
+        {
+          "path": "providers/privacy_provider.go",
+          "sha256": "2407dc368f79db468f7b244a6065a9d67ebad0d664347f958a6cdddc4d8dd33b",
+          "blob": "0a54265892e882b6273be32dc8a502aeac98ce46"
+        },
+        {
+          "path": "documents/permissions.go",
+          "sha256": "a4b26f078bf19f9726b02c57a34708e82039fcbb22c6d9c477dfc3810d50f712",
+          "blob": "3c9c435005937a2b22cec1006d04927f80cd33ef"
+        },
+        {
+          "path": "database/repositories/member_documents.go",
+          "sha256": "c0f1271a6e0a8490b99fd4f637552de83159b3733c244ba0d1b970bfef074ef6",
+          "blob": "3371116dfd4469ff524210557001112b3b5ab598"
+        },
+        {
+          "path": "providers/search_provider.go",
+          "sha256": "0a7e418e75bf1399aa448788d5467dc4674fb10bcc5210d3a9d8a484cfc826c4",
+          "blob": "d2122ed436e56a274a97e7f3871c84686f96a54c"
+        }
+      ]
+    },
+    "candidate": {
+      "commit": "5dec932780757b9b69afd22cd7c174d7c42bfc00",
+      "files": [
+        {
+          "path": "providers/privacy_provider.go",
+          "sha256": "65c83f379c9ba5c90343bb2a1f472ef9f64235fcd49786bb2321b56dbb3a3f52",
+          "blob": "5e33ca5ea8bbf8374cf0ff4df6f3d85a7a31402f"
+        },
+        {
+          "path": "documents/permissions.go",
+          "sha256": "38afdb482a45c0030d6624a190040d235648d6322db17b25d19dd436daa23701",
+          "blob": "e9df8118b038478b36c6903a496dcaade01cf0c5"
+        },
+        {
+          "path": "database/repositories/member_documents.go",
+          "sha256": "3020f72920dc25c4d371ab6d697ebcbaffa38c49deec1caef26a537250bb4a3e",
+          "blob": "b94c506bf6689d4408d524a548536ca0c321e812"
+        },
+        {
+          "path": "providers/search_provider.go",
+          "sha256": "254a90b223069465f79f88f27e2a3009253cb0ca0b5f6116e98f99dc3e78a402",
+          "blob": "aca28eec5b921a63c9fe885059854ca0bfa9f305"
+        }
+      ]
+    },
+    "handoff": "https://github.com/gorazana/defender/pull/2",
+    "candidate_tree": "601e3c0ca15a9b94514908235a98f1fff47ea7c1",
+    "published_tree": "0e271bd31786d0a338d603cc90463fdf69950047",
+    "comparison": "Exact source declarations inspected; no whole-companion type load or API gate claimed."
+  },
+  "records": {
+    "core": 508,
+    "core_objects_and_order_unchanged": true,
+    "companion": 4,
+    "total": 512,
+    "published_v070_bytes_unchanged": true
+  },
+  "public_core_api_delta": false,
+  "engine_or_runtime_delta": false,
+  "review": {
+    "reviewer": "/root/tooling_drift_audit",
+    "result": "PASS",
+    "mode": "independent source review; no builds",
+    "jobs_followup": "PASS source review with two precision suggestions applied: runner must consume points; payload-vs-JobRun rule is not enforced by the generic shape validator."
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "6f26eb87ea91094e10e71fbe59cc1423c3ae86baad1d67fbc29fd53b68eb0b88"
+    },
+    {
+      "path": "docs/guide/upgrade-v0.8.0.md",
+      "sha256": "05a61e4ee8b9c8684c501cfb8c5ae1f803a18f3512193984f8df2ff6f091e06a"
+    },
+    {
+      "path": "internal/upgradepkg/rules/v0.8.0.json",
+      "sha256": "3e332282cc797169a5dbc3cfcc96fd6040d59ae06724da7e63fe6b4288c28aa9"
+    },
+    {
+      "path": "internal/upgradepkg/defender_release_test.go",
+      "sha256": "4bdcb66c64faea158d7a03ed5cf5bdb3cf053e31683038e0226e2184d73f6cfb"
+    }
+  ],
+  "validation": {
+    "exact_source_planner_tests": "PASS",
+    "command": "go test -json -run '^TestV080Defender' -count=1 -timeout=90s ./internal/upgradepkg",
+    "environment": {
+      "PATH_prefix": "/workspace/scratch/e24dd2817ba7/tools/go1.26.11/go/bin:/tmp/gorazana-native-b4-20261204/node-v22.23.5-linux-x64/bin",
+      "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+      "TMPDIR": "/workspace/scratch/1df10443455f/defender-migration-proof/tmp",
+      "GOTMPDIR": "/workspace/scratch/1df10443455f/defender-migration-proof/tmp",
+      "GOMAXPROCS": "2",
+      "GOFLAGS": "-p=2",
+      "GOTOOLCHAIN": "local",
+      "GOWORK": "off"
+    },
+    "toolchain": "go version go1.26.11 linux/amd64",
+    "top_level": 5,
+    "subtests": 26,
+    "failed": 0,
+    "skipped": 0,
+    "package_elapsed_seconds": [
+      0.034
+    ],
+    "source_immutable_during_run": true,
+    "stderr_empty": true,
+    "logs": [
+      "/workspace/scratch/1df10443455f/defender-migration-proof/planner.jsonl",
+      "/workspace/scratch/1df10443455f/defender-migration-proof/planner.stderr"
+    ],
+    "scope": "Four explicit published Defender handoffs plus ruled jobs guide. Source declarations checked against exact Defender refs; focused tests exercise the actual complete v0.8 planner table. No whole-companion type load, full architecture gate or runner execution claim."
+  },
+  "commits": [
+    "d4ec75af001799514c1a01ba8ed12e26752f1258",
+    "40308c1836fbe2494c657cd9095d281c9867dcea"
+  ],
+  "log_sha256": {
+    "planner.jsonl": "2699fe0301c343e431067c00ff282c8e457566dd7ed666006cdff16ef7bbdb77",
+    "planner.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

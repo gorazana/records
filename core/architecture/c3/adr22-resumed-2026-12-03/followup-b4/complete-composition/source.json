@@ -1,0 +1,11 @@
+{
+  "commit": "34e3f40f42803adec7f1439c3990be974dd7d408",
+  "tree": "a261f0d86f47a8db571f2d1276221b1680348c8e",
+  "parents": [
+    "930ec627aa8d632d5dd37841f8e27a22894de6f2",
+    "9d54f4af1d5d087021761c91be6f4b4b4939357f"
+  ],
+  "worktree": "/workspace/scratch/f71682a25aad/core-tooling22",
+  "detached": false,
+  "status_before": ""
+}

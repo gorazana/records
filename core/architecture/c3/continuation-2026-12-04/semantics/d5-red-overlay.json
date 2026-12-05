@@ -1,0 +1,6 @@
+{
+  "Replace": {
+    "/workspace/scratch/1df10443455f/semantic-guards-work/testing/archtest/rules_mechanisms.go": "/workspace/scratch/1df10443455f/semantic-guards-proof/rules_mechanisms_before.go",
+    "/workspace/scratch/1df10443455f/semantic-guards-work/testing/archtest/mechanism_boot.go": "/workspace/scratch/1df10443455f/semantic-guards-proof/empty_archtest.go"
+  }
+}

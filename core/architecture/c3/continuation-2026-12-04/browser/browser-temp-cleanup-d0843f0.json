@@ -1,0 +1,202 @@
+{
+  "created_utc": "2026-12-04T10:09:57.787425+00:00",
+  "scope": "exact four parent-approved disposable Go build directories",
+  "limitation": "Per-exec PID namespaces prevent global process-reference scanning. Inactivity established by session closure, source/timestamp provenance and owning-agent confirmations.",
+  "preserved": [
+    "/tmp/go-build2906337454",
+    "/home/agent/.cache/go-build",
+    "/workspace/scratch/1df10443455f/go-cache",
+    "all source, logs, receipts and B5 tools"
+  ],
+  "before_memory": {
+    "MemFree": "1659596 kB",
+    "MemAvailable": "2064440 kB",
+    "Cached": "7302176 kB",
+    "Shmem": "6878532 kB"
+  },
+  "directories": [
+    {
+      "path": "/tmp/go-build3758077087",
+      "authorization": "Parent confirmed stopped pre-R29 full run session48427 exit130; no retained work.",
+      "files": 1683,
+      "bytes": 603447237,
+      "oldest_utc": "2026-12-04T09:20:10.530004+00:00",
+      "newest_utc": "2026-12-04T09:27:35.954806+00:00",
+      "evidence": [
+        {
+          "file": "b1272/importcfg",
+          "sha256": "1c20f8361365ad9b87ba91932bfe6b368e0d2fec8356233bdfcf9c87e497af25",
+          "lines": [
+            "packagefile context=/workspace/scratch/1df10443455f/go-cache/ab/ab0b602f8819c8d85f78b7a82cf84ca7af9e91e9339638892ddd7589cab22a5e-d",
+            "packagefile errors=/workspace/scratch/1df10443455f/go-cache/3c/3c231643df98773feba5f2368b954990ccf65777f51456b8502db4ff397908ee-d",
+            "packagefile github.com/goravel/framework/contracts/http=/workspace/scratch/1df10443455f/go-cache/4d/4d319836430de95626114e4e15f06b743bc06da4c7bb60c7610c55f83ada29ba-d",
+            "packagefile github.com/gorazana/core/kernel/scope=/tmp/go-build3758077087/b828/_pkg_.a",
+            "packagefile github.com/gorazana/core/requestmemo=/tmp/go-build3758077087/b870/_pkg_.a"
+          ]
+        },
+        {
+          "file": "b1270/importcfg",
+          "sha256": "6a267fd7992d8a78277d49b53fb8b237b9af014eb213be5a39517b1b1cb0a394",
+          "lines": [
+            "packagefile context=/workspace/scratch/1df10443455f/go-cache/ab/ab0b602f8819c8d85f78b7a82cf84ca7af9e91e9339638892ddd7589cab22a5e-d",
+            "packagefile github.com/gorazana/core/contracts=/tmp/go-build3758077087/b622/_pkg_.a",
+            "packagefile github.com/gorazana/core/kernel/scope=/tmp/go-build3758077087/b828/_pkg_.a",
+            "packagefile testing=/workspace/scratch/1df10443455f/go-cache/05/05dfc68d392cf639d06b0eaed4b746306fda38b048c7b45cc33f210952e6997c-d",
+            "packagefile bytes=/workspace/scratch/1df10443455f/go-cache/38/38091b1ac9f6fb23357d3bb7f49154ffb4485cd9f24af0c23a4c0dcccb6e40b8-d"
+          ]
+        },
+        {
+          "file": "b1260/importcfg",
+          "sha256": "3a626e5204d25b6189da8330cdf1fc065e37340c032d6fde55d72623ea88331f",
+          "lines": [
+            "packagefile bytes=/workspace/scratch/1df10443455f/go-cache/38/38091b1ac9f6fb23357d3bb7f49154ffb4485cd9f24af0c23a4c0dcccb6e40b8-d",
+            "packagefile context=/workspace/scratch/1df10443455f/go-cache/ab/ab0b602f8819c8d85f78b7a82cf84ca7af9e91e9339638892ddd7589cab22a5e-d",
+            "packagefile encoding/json=/workspace/scratch/1df10443455f/go-cache/05/0537732434a0344b325b742f19b0d84287a81c3d9b5c84b5d6f4a266166c5f75-d",
+            "packagefile errors=/workspace/scratch/1df10443455f/go-cache/3c/3c231643df98773feba5f2368b954990ccf65777f51456b8502db4ff397908ee-d",
+            "packagefile github.com/goravel/framework/config=/workspace/scratch/1df10443455f/go-cache/2f/2f92492d27a815837af6ab063ac372d45101ffe4552de5f997a630e1103fc79e-d"
+          ]
+        }
+      ],
+      "removed": true
+    },
+    {
+      "path": "/tmp/go-build878895562",
+      "authorization": "Parent confirmed stopped d0843f0 full run session52082 exit130; no retained work.",
+      "files": 344,
+      "bytes": 249985868,
+      "oldest_utc": "2026-12-04T09:50:28.609695+00:00",
+      "newest_utc": "2026-12-04T09:54:07.148245+00:00",
+      "evidence": [
+        {
+          "file": "b1219/importcfg",
+          "sha256": "674710a3753207cdebde33c1080ed285e34974aad672568505f4fe38a84f3371",
+          "lines": [
+            "packagefile bytes=/workspace/scratch/1df10443455f/go-cache/38/38091b1ac9f6fb23357d3bb7f49154ffb4485cd9f24af0c23a4c0dcccb6e40b8-d",
+            "packagefile context=/workspace/scratch/1df10443455f/go-cache/ab/ab0b602f8819c8d85f78b7a82cf84ca7af9e91e9339638892ddd7589cab22a5e-d",
+            "packagefile encoding/json=/workspace/scratch/1df10443455f/go-cache/05/0537732434a0344b325b742f19b0d84287a81c3d9b5c84b5d6f4a266166c5f75-d",
+            "packagefile errors=/workspace/scratch/1df10443455f/go-cache/3c/3c231643df98773feba5f2368b954990ccf65777f51456b8502db4ff397908ee-d",
+            "packagefile fmt=/workspace/scratch/1df10443455f/go-cache/b0/b07564a8013b0454c38acd2b2fb9d8d7292987a8793372921d047ce1448a0e55-d"
+          ]
+        },
+        {
+          "file": "b1217/importcfg",
+          "sha256": "3754deaf3ca21c752fe931ae5307c7312165669982d9af91097d3e480f8b6700",
+          "lines": [
+            "packagefile bytes=/workspace/scratch/1df10443455f/go-cache/38/38091b1ac9f6fb23357d3bb7f49154ffb4485cd9f24af0c23a4c0dcccb6e40b8-d",
+            "packagefile context=/workspace/scratch/1df10443455f/go-cache/ab/ab0b602f8819c8d85f78b7a82cf84ca7af9e91e9339638892ddd7589cab22a5e-d",
+            "packagefile crypto/sha256=/workspace/scratch/1df10443455f/go-cache/25/25a528b2413e6c56ef26d73786ec53f54eabd6b920ba135ed518a55aa5d81aca-d",
+            "packagefile encoding/json=/workspace/scratch/1df10443455f/go-cache/05/0537732434a0344b325b742f19b0d84287a81c3d9b5c84b5d6f4a266166c5f75-d",
+            "packagefile errors=/workspace/scratch/1df10443455f/go-cache/3c/3c231643df98773feba5f2368b954990ccf65777f51456b8502db4ff397908ee-d"
+          ]
+        },
+        {
+          "file": "b1215/importcfg",
+          "sha256": "cb20bd84aac9a35c509e76c9eeade6b6d9d31704a93c83250e3c97267604fb78",
+          "lines": [
+            "packagefile bytes=/workspace/scratch/1df10443455f/go-cache/38/38091b1ac9f6fb23357d3bb7f49154ffb4485cd9f24af0c23a4c0dcccb6e40b8-d",
+            "packagefile crypto/sha256=/workspace/scratch/1df10443455f/go-cache/25/25a528b2413e6c56ef26d73786ec53f54eabd6b920ba135ed518a55aa5d81aca-d",
+            "packagefile encoding/json=/workspace/scratch/1df10443455f/go-cache/05/0537732434a0344b325b742f19b0d84287a81c3d9b5c84b5d6f4a266166c5f75-d",
+            "packagefile errors=/workspace/scratch/1df10443455f/go-cache/3c/3c231643df98773feba5f2368b954990ccf65777f51456b8502db4ff397908ee-d",
+            "packagefile fmt=/workspace/scratch/1df10443455f/go-cache/b0/b07564a8013b0454c38acd2b2fb9d8d7292987a8793372921d047ce1448a0e55-d"
+          ]
+        }
+      ],
+      "removed": true
+    },
+    {
+      "path": "/tmp/go-build3730746521",
+      "authorization": "Own isolated browser child from completed diagnostic session65827; original120s failure.",
+      "files": 52,
+      "bytes": 89421722,
+      "oldest_utc": "2026-12-04T10:02:40.270120+00:00",
+      "newest_utc": "2026-12-04T10:04:40.765836+00:00",
+      "evidence": [
+        {
+          "file": "b125/importcfg",
+          "sha256": "dcadba3ba468fe23455eea88265af5951700a465b46502dd4e4fe36c0053f19c",
+          "lines": [
+            "packagefile context=/workspace/scratch/1df10443455f/go-cache/1c/1cd6cffa45d01dc2ae8374636ab8ff51825590e2168c20c765fca5202bbc2aa7-d",
+            "packagefile example.test/uiapp/bootstrap=/tmp/go-build3730746521/b126/_pkg_.a",
+            "packagefile github.com/goravel/framework/contracts/foundation=/workspace/scratch/1df10443455f/go-cache/1f/1f04d6f20a1400abba6ce357718579c340b6decd11cc2b406f37c2217b470c37-d",
+            "packagefile github.com/gorazana/core/database=/workspace/scratch/1df10443455f/go-cache/5a/5a7812118288ec8feb9d7cfab148b6e75b8fccc36fe96f729dc7a04b9e496abe-d",
+            "packagefile github.com/gorazana/core/http/featuretest=/workspace/scratch/1df10443455f/go-cache/5b/5b5ec4330ea66c48a09811e6cc81281c5fb8b0721bb0190f4431bd0c8009a516-d"
+          ]
+        },
+        {
+          "file": "b126/importcfg",
+          "sha256": "f4815ae0f8a0dda297a7440b4224344c6771c384c0f2b0b35911455421bba4e3",
+          "lines": [
+            "packagefile context=/workspace/scratch/1df10443455f/go-cache/1c/1cd6cffa45d01dc2ae8374636ab8ff51825590e2168c20c765fca5202bbc2aa7-d",
+            "packagefile example.test/uiapp/app/facades=/tmp/go-build3730746521/b127/_pkg_.a",
+            "packagefile example.test/uiapp/config=/tmp/go-build3730746521/b829/_pkg_.a",
+            "packagefile example.test/uiapp/internal/uiassets=/tmp/go-build3730746521/b1047/_pkg_.a",
+            "packagefile fmt=/workspace/scratch/1df10443455f/go-cache/4d/4d07f34e34307dd2f3ccbd53a6ff5df1497d15fd9952f2548c460a2f055673d8-d"
+          ]
+        },
+        {
+          "file": "b1134/importcfg",
+          "sha256": "6e53a7336661427e16f9ad83810f7aa266f78ebadf70fc9a383cb1255008e836",
+          "lines": [
+            "packagefile context=/workspace/scratch/1df10443455f/go-cache/1c/1cd6cffa45d01dc2ae8374636ab8ff51825590e2168c20c765fca5202bbc2aa7-d",
+            "packagefile embed=/workspace/scratch/1df10443455f/go-cache/42/4260e0e17b93e8f2508076efe910b79142172a47e3464fa5ed281cdf2e8b4b05-d",
+            "packagefile github.com/goravel/framework/contracts/foundation=/workspace/scratch/1df10443455f/go-cache/1f/1f04d6f20a1400abba6ce357718579c340b6decd11cc2b406f37c2217b470c37-d",
+            "packagefile github.com/goravel/framework/contracts/http=/workspace/scratch/1df10443455f/go-cache/bd/bd31161dfdc7d4b3a42703a5712a3da4127073dcb53aa3d8b476398a883af754-d",
+            "packagefile github.com/goravel/framework/contracts/route=/workspace/scratch/1df10443455f/go-cache/b0/b044df7373a1ff7364ff0fa83eae92049f64f511fe56d9a8547b2f02701b48ee-d"
+          ]
+        }
+      ],
+      "removed": true
+    },
+    {
+      "path": "/tmp/go-build3007888705",
+      "authorization": "Standins agent confirmed completed R29 race/vet with no pending session or children; disposable output.",
+      "files": 316,
+      "bytes": 195702364,
+      "oldest_utc": "2026-12-04T09:37:22.903612+00:00",
+      "newest_utc": "2026-12-04T09:37:36.576881+00:00",
+      "evidence": [
+        {
+          "file": "b935/importcfg",
+          "sha256": "995698617b4621755e67fb3a0bcb20e213eb34c4e6d7b2e287c5177e86358e0a",
+          "lines": [
+            "packagefile context=/workspace/scratch/1df10443455f/go-cache/ab/ab0b602f8819c8d85f78b7a82cf84ca7af9e91e9339638892ddd7589cab22a5e-d",
+            "packagefile errors=/workspace/scratch/1df10443455f/go-cache/3c/3c231643df98773feba5f2368b954990ccf65777f51456b8502db4ff397908ee-d",
+            "packagefile fmt=/workspace/scratch/1df10443455f/go-cache/b0/b07564a8013b0454c38acd2b2fb9d8d7292987a8793372921d047ce1448a0e55-d",
+            "packagefile github.com/goravel/framework/config=/workspace/scratch/1df10443455f/go-cache/2f/2f92492d27a815837af6ab063ac372d45101ffe4552de5f997a630e1103fc79e-d",
+            "packagefile github.com/goravel/framework/contracts/binding=/workspace/scratch/1df10443455f/go-cache/d6/d6220ce0671470f936c21cc1823b265c2f12567f580290d67aed6a658dc9aaa7-d"
+          ]
+        },
+        {
+          "file": "b128/importcfg",
+          "sha256": "55c961c896f06ac74a5101550e119bad5ad32ea3ded63b9ffc6095fd39ac2e37",
+          "lines": [
+            "packagefile bytes=/workspace/scratch/1df10443455f/go-cache/38/38091b1ac9f6fb23357d3bb7f49154ffb4485cd9f24af0c23a4c0dcccb6e40b8-d",
+            "packagefile encoding/json=/workspace/scratch/1df10443455f/go-cache/05/0537732434a0344b325b742f19b0d84287a81c3d9b5c84b5d6f4a266166c5f75-d",
+            "packagefile errors=/workspace/scratch/1df10443455f/go-cache/3c/3c231643df98773feba5f2368b954990ccf65777f51456b8502db4ff397908ee-d",
+            "packagefile fmt=/workspace/scratch/1df10443455f/go-cache/b0/b07564a8013b0454c38acd2b2fb9d8d7292987a8793372921d047ce1448a0e55-d",
+            "packagefile github.com/gorazana/core/console/moduletools/catalogue=/tmp/go-build3007888705/b129/_pkg_.a"
+          ]
+        },
+        {
+          "file": "b839/importcfg",
+          "sha256": "87fbebfda71011efec91acb698dea467009b537b5bd0a92b72528ed0e5436637",
+          "lines": [
+            "packagefile context=/workspace/scratch/1df10443455f/go-cache/ab/ab0b602f8819c8d85f78b7a82cf84ca7af9e91e9339638892ddd7589cab22a5e-d",
+            "packagefile encoding/json=/workspace/scratch/1df10443455f/go-cache/05/0537732434a0344b325b742f19b0d84287a81c3d9b5c84b5d6f4a266166c5f75-d",
+            "packagefile fmt=/workspace/scratch/1df10443455f/go-cache/b0/b07564a8013b0454c38acd2b2fb9d8d7292987a8793372921d047ce1448a0e55-d",
+            "packagefile github.com/goravel/framework/contracts/binding=/workspace/scratch/1df10443455f/go-cache/d6/d6220ce0671470f936c21cc1823b265c2f12567f580290d67aed6a658dc9aaa7-d",
+            "packagefile github.com/goravel/framework/contracts/config=/workspace/scratch/1df10443455f/go-cache/cb/cb942f8b357d7fe013ed20604a0a911e11fc5eac5189983bed825ab7f08e8709-d"
+          ]
+        }
+      ],
+      "removed": true
+    }
+  ],
+  "after_memory": {
+    "MemFree": "2769916 kB",
+    "MemAvailable": "3174292 kB",
+    "Cached": "6186208 kB",
+    "Shmem": "5762700 kB"
+  },
+  "completed_utc": "2026-12-04T10:09:57.989889+00:00"
+}

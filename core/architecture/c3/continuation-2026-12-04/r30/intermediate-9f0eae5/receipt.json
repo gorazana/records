@@ -1,0 +1,80 @@
+{
+  "source": "9f0eae5594f29cacb69df2ff8617234f71e1df8d",
+  "tree": "40f344782ad14128c4c1c6b3612e038d01e9e6f1",
+  "base": "a85314201f51e2a9a232d36b12c02378032a470d",
+  "prerequisite": "f5c9923b3eda626b979459ef4a216e658a0f956f",
+  "worktree": "/workspace/scratch/1df10443455f/r30-ordering-work",
+  "go_version": "go version go1.26.11 linux/amd64",
+  "authority": "gorazana/core@993580e5a6d1f264e13caa1074fc8cb59b40e5bc docs/architecture/adr/22-step5-rulings.md R30",
+  "environment": {
+    "GOCACHE": "/workspace/scratch/1df10443455f/go-cache",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-p=1",
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "TMPDIR": "/tmp/gorazana-c3-r30-sqg9o12k",
+    "GOTMPDIR": "/tmp/gorazana-c3-r30-sqg9o12k",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOVCS": "*:off"
+  },
+  "results": [
+    {
+      "name": "module-race",
+      "command": [
+        "go",
+        "test",
+        "-json",
+        "-race",
+        "-count=1",
+        "-timeout=120s",
+        "./module"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 4.228,
+      "top_level_passes": 88,
+      "subtest_passes": 449,
+      "failures_or_skips": [],
+      "stdout": "/workspace/scratch/1df10443455f/r30-ordering-proof/intermediate-9f0eae5/module-race.jsonl",
+      "stderr": "/workspace/scratch/1df10443455f/r30-ordering-proof/intermediate-9f0eae5/module-race.stderr",
+      "stderr_bytes": 0,
+      "sha256": {
+        "module-race.jsonl": "291f1d9c2f0b63e8eb181146f21eaabeaf9815de9a3608d2e296b7afb7c8dd0a",
+        "module-race.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "cli-race",
+      "command": [
+        "go",
+        "test",
+        "-json",
+        "-race",
+        "-count=1",
+        "-timeout=120s",
+        "-run",
+        "^(TestGeneratedPackageAcceptsEitherSecurityProvider|TestStandalonePackageManifestDescribesItsDependenciesAndData)$",
+        "./cmd/gorazana"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 25.135,
+      "top_level_passes": 2,
+      "subtest_passes": 5,
+      "failures_or_skips": [],
+      "stdout": "/workspace/scratch/1df10443455f/r30-ordering-proof/intermediate-9f0eae5/cli-race.jsonl",
+      "stderr": "/workspace/scratch/1df10443455f/r30-ordering-proof/intermediate-9f0eae5/cli-race.stderr",
+      "stderr_bytes": 0,
+      "sha256": {
+        "cli-race.jsonl": "32220214a7a83c24a127006236d7ec9de9b008404833a277268f13b183d4ad8c",
+        "cli-race.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "scope": "Module package and two CLI tests; not repository full acceptance.",
+  "postrun": {
+    "source": "9f0eae5594f29cacb69df2ff8617234f71e1df8d",
+    "tree": "40f344782ad14128c4c1c6b3612e038d01e9e6f1",
+    "clean": true
+  },
+  "status": "PASS before final original-fixture negative-control clarification"
+}

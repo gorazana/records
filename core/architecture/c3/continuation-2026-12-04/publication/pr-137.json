@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:15:34 UTC",
+  "repository": "gorazana/core",
+  "number": 137,
+  "url": "https://github.com/gorazana/core/pull/137",
+  "title": "chore(api): complete step-5 migration evidence and snapshots",
+  "body": "## Why\nThe R29 stand-in cutover changes five APIs that were present in v0.7.2. The composed step-5 source also needs snapshots reconciled with the final declarations, without refreshing debt baselines.\n\n## Changes\nAdd five exact v0.8.0 rules and matching Breaking lines for the removed Config fields/ConfigName and Module(Config). Explain the schema-2 owner-key projection and disposable-bench regeneration. Refresh the API/protocol snapshots, including the shared target validator and duplicate-table error, and remove five snapshots for retired packages.\n\n## Validation\nActual loadAudit/checkSurface with Go1.26.11 and Node22.23.5:274 package variants (including tests),86 public packages and1044 source files; zero excluded or ill-typed packages. Compare against main916e35f and publishedv0.7.2:508 required incompatible changes exactly match508 release records, no missing or extra records. Actual G1/G2/G4 checkSurface reports0 findings. Final inventory86 API/7 protocol snapshots. No baseline, allowance, policy or budget changes. Full architecture/composed race gates are separate and running.\n\nAuthored source100eaa8f7ca57f4e651cb8f7449baaa56f5cd8b5 and829eb3a6b1977e03a9cbfb7e6d58fb6fc9293ed4; verified tree2a82e09c1f6baf5e7c6ddfe51bbd80616de709c1.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "25e96ee88414c0046e84c4c887674694929022cb",
+  "head": "c3/r29-api-snapshots",
+  "head_sha": "ba71abe6548cfc60f040601a1af02493ef654a21",
+  "merge_commit_sha": "ba71abe6548cfc60f040601a1af02493ef654a21",
+  "created_at": "2026-12-04T09:52:11Z",
+  "updated_at": "2026-12-04T09:52:15Z"
+}

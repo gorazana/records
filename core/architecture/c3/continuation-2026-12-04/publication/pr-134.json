@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-04 10:15:34 UTC",
+  "repository": "gorazana/core",
+  "number": 134,
+  "url": "https://github.com/gorazana/core/pull/134",
+  "title": "refactor(manifest): share target destination validation",
+  "body": "## Why\nPersisted target ownership paths had a duplicate internal validator, although manifests already applied the same rule. D2 #132 requires one pure public check.\n\n## Changes\nExport `manifest.CheckTargetDestination`, call it from manifest validation and all three ownership consumers, and delete the internal implementation. Keep overlap, hash and regular-file safety checks. Move the complete destination test table, check manifest parity and ownership rejection before reads, and update the exact v0.8.0 migration guidance.\n\n## Validation\nGo 1.26.11 race selection across module/manifest, internal/modulelayout, internal/packageownership and internal/apppackages: 44 top-level tests plus 277 subtests passed, zero failures. `git diff --check` and independent source review passed. Cohort snapshot refresh and the full composition gate follow in #109.\n\nD2 ruling: merged #132, R13 amendment. Authored source: acd53d7177910821b037315d8a0718656d8fdbc0.",
+  "state": "closed",
+  "merged": true,
+  "draft": true,
+  "base": "c3/adr22-tooling",
+  "base_sha": "cda667a4e57e60642fd562fef9eaff57cdd8ed7e",
+  "head": "c3/r13-target-destination",
+  "head_sha": "d84fd0332622ed185210f35fdb2c4e76823d6124",
+  "merge_commit_sha": "25e96ee88414c0046e84c4c887674694929022cb",
+  "created_at": "2026-12-04T09:42:49Z",
+  "updated_at": "2026-12-04T09:43:54Z"
+}

@@ -1,0 +1,187 @@
+{
+  "retrieved_at_utc": "2026-12-04T11:47:27.751Z",
+  "repository": "gorazana/core",
+  "account": "elcomware",
+  "read_only": true,
+  "runs": [
+    {
+      "id": 47325714849,
+      "url": "https://github.com/gorazana/core/actions/runs/47325714849",
+      "event": "pull_request",
+      "head": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+      "head_tree": "fb539154edf8440affca7214fceddb833c7583f1",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "failed_jobs": [
+        {
+          "id": 145016255414,
+          "name": "cli (ubuntu-24.04, npm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325714849/job/145016255414",
+          "log_file": "job-145016255414.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 36506
+        },
+        {
+          "id": 145016255904,
+          "name": "native",
+          "url": "https://github.com/gorazana/core/actions/runs/47325714849/job/145016255904",
+          "log_file": "job-145016255904.log",
+          "failed_steps": [
+            {
+              "name": "Build installed Native target",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9
+            }
+          ],
+          "decoded_log_characters": 180279
+        },
+        {
+          "id": 145016256011,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325714849/job/145016256011",
+          "log_file": "job-145016256011.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 43442
+        }
+      ]
+    },
+    {
+      "id": 47325707781,
+      "url": "https://github.com/gorazana/core/actions/runs/47325707781",
+      "event": "push",
+      "head": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+      "head_tree": "fb539154edf8440affca7214fceddb833c7583f1",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "failed_jobs": [
+        {
+          "id": 145016352544,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325707781/job/145016352544",
+          "log_file": "job-145016352544.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 42082
+        },
+        {
+          "id": 145016352962,
+          "name": "cli (ubuntu-24.04, npm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325707781/job/145016352962",
+          "log_file": "job-145016352962.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 35859
+        },
+        {
+          "id": 145016353127,
+          "name": "native",
+          "url": "https://github.com/gorazana/core/actions/runs/47325707781/job/145016353127",
+          "log_file": "job-145016353127.log",
+          "failed_steps": [
+            {
+              "name": "Build installed Native target",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9
+            }
+          ],
+          "decoded_log_characters": 188327
+        }
+      ]
+    },
+    {
+      "id": 47325698682,
+      "url": "https://github.com/gorazana/core/actions/runs/47325698682",
+      "event": "push",
+      "head": "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c",
+      "head_tree": "fb539154edf8440affca7214fceddb833c7583f1",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "failed_jobs": [
+        {
+          "id": 145016193121,
+          "name": "native",
+          "url": "https://github.com/gorazana/core/actions/runs/47325698682/job/145016193121",
+          "log_file": "job-145016193121.log",
+          "failed_steps": [
+            {
+              "name": "Build installed Native target",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9
+            }
+          ],
+          "decoded_log_characters": 197616
+        },
+        {
+          "id": 145016193522,
+          "name": "cli (ubuntu-24.04, npm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325698682/job/145016193522",
+          "log_file": "job-145016193522.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 45166
+        },
+        {
+          "id": 145016193574,
+          "name": "cli (ubuntu-24.04, pnpm)",
+          "url": "https://github.com/gorazana/core/actions/runs/47325698682/job/145016193574",
+          "log_file": "job-145016193574.log",
+          "failed_steps": [
+            {
+              "name": "Build a generated application with the selected manager",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 12
+            }
+          ],
+          "decoded_log_characters": 51531
+        }
+      ]
+    }
+  ],
+  "merge": {
+    "sha": "4d07807c2bb286d7944317867354bc2d46befb9b",
+    "tree": "fb539154edf8440affca7214fceddb833c7583f1",
+    "parents": [
+      "b24b3f6f9df331b8498e3ad0586c41f45a4f3e0f",
+      "b68fc21aa0bc5706ac7540b3c0660c42162d6e4c"
+    ]
+  }
+}

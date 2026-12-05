@@ -1,0 +1,5 @@
+{
+  "Replace": {
+    "/workspace/scratch/1df10443455f/core/internal/appui/host_test.go": "/workspace/scratch/1df10443455f/verification/vcs-overlay/host_test.go"
+  }
+}
