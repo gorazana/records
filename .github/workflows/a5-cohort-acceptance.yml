@@ -1,0 +1,97 @@
+name: A5 frozen cohort application acceptance
+
+on:
+  push:
+    branches: ['a5/acceptance-d6ee0dc-20261206']
+    paths: ['.github/workflows/a5-cohort-acceptance.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: a5-frozen-cohort-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  application:
+    strategy:
+      fail-fast: false
+      matrix:
+        pm: [npm, pnpm]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GIT_TERMINAL_PROMPT: '0'
+      GOWORK: 'off'
+      GOTOOLCHAIN: local
+      GOMAXPROCS: '2'
+      GOFLAGS: '-p=2'
+      NO_COLOR: '1'
+      GONOPROXY: none
+      GOPROXY: https://proxy.golang.org,direct
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: gorazana/ui-react
+          ref: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.23.5'
+          cache: npm
+      - name: Record exact cohort and set disposable execution manifest
+        run: |
+          python3 - <<'PYTHON'
+          import hashlib, json, pathlib, subprocess
+          root = pathlib.Path.cwd()
+          ui = 'aa7bc52f5d3d0de323050cd37b2fba4c0257da8c'
+          assert subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip() == ui
+          assert not subprocess.check_output(['git', 'status', '--porcelain'], text=True).strip()
+          evidence = root / 'test-results/a5'
+          evidence.mkdir(parents=True)
+          revisions = {
+              'scope': 'pre-merge-rehearsal',
+              'core': {'commit': 'd6ee0dcf8c8594d9c1012c50382411f3f2965efd'},
+              'kit': {'commit': ui, 'build': '0.2.0'},
+              'defender': {'commit': '4f0530a0459f38876a5f23a9d51b6930ab82112f'},
+          }
+          paths = ['scripts/phase4/lifecycle.mjs', 'scripts/phase4/browser.mjs',
+                   'scripts/phase4/server_test.go.tmpl', 'scripts/phase4/resolution.mjs',
+                   'package.json', 'package-lock.json']
+          hashes = {}
+          for name in paths:
+              raw = (root / name).read_bytes()
+              assert raw == subprocess.check_output(['git', 'show', 'HEAD:' + name])
+              hashes[name] = hashlib.sha256(raw).hexdigest()
+          (evidence / 'acceptance-source-sha256.json').write_text(json.dumps(hashes, indent=2) + '\n')
+          (root / 'scripts/phase4/revisions.json').write_text(json.dumps(revisions, indent=2) + '\n')
+          (evidence / 'execution-revisions.json').write_text(json.dumps(revisions, indent=2) + '\n')
+          cohort = {name: item['commit'] for name, item in revisions.items() if isinstance(item, dict)}
+          cohort.update(tenancy='223fde0a03202a5fa52ed46edf603182a67e0007', native='5277c34dc14454d932bd14ea229ec07d829bf0f3')
+          (evidence / 'cohort.json').write_text(json.dumps(cohort, indent=2) + '\n')
+          diff = subprocess.check_output(['git', 'diff', '--', 'scripts/phase4/revisions.json'])
+          (evidence / 'execution-only.diff').write_bytes(diff)
+          assert subprocess.check_output(['git', 'diff', '--name-only'], text=True).strip() == 'scripts/phase4/revisions.json'
+          print(json.dumps({'sourceCommit': ui, 'cohort': cohort}, indent=2))
+          PYTHON
+      - name: Prepare the acceptance tools
+        run: |
+          node --test scripts/phase4/*.test.mjs
+          npm ci --no-audit --no-fund
+          npm install --global pnpm@10.11.0
+          go install github.com/gzuidhof/tygo@v0.2.21
+          npx playwright install --with-deps chromium
+      - name: Verify real CLI creation, authenticated rendering and package lifecycle
+        run: node scripts/phase4/lifecycle.mjs --pm '${{ matrix.pm }}'
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: a5-frozen-application-${{ matrix.pm }}
+          path: |
+            test-results/phase4/${{ matrix.pm }}/
+            test-results/a5/
+          if-no-files-found: error
+          retention-days: 14
