@@ -1,0 +1,672 @@
+﻿2026-12-06T14:43:47.6671435Z Current runner version: '2.338.2'
+2026-12-06T14:43:47.6899205Z ##[group]Runner Image Provisioner
+2026-12-06T14:43:47.6900016Z Hosted Compute Agent
+2026-12-06T14:43:47.6900552Z Version: 20261111.635
+2026-12-06T14:43:47.6901121Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T14:43:47.6902142Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T14:43:47.6902772Z Worker ID: {16611920-af26-49c9-aef7-af1ee70e6e9f}
+2026-12-06T14:43:47.6903407Z Region: eastus
+2026-12-06T14:43:47.6903899Z Cloud: Azure
+2026-12-06T14:43:47.6904364Z ##[endgroup]
+2026-12-06T14:43:47.6905750Z ##[group]Operating System
+2026-12-06T14:43:47.6906382Z Microsoft Windows Server 2025
+2026-12-06T14:43:47.6906928Z 10.0.26100
+2026-12-06T14:43:47.6907398Z Datacenter
+2026-12-06T14:43:47.6907850Z ##[endgroup]
+2026-12-06T14:43:47.6908321Z ##[group]Runner Image
+2026-12-06T14:43:47.6908857Z Image: windows-2025-vs2026
+2026-12-06T14:43:47.6909563Z Version: 20261129.326.1
+2026-12-06T14:43:47.6911174Z Included Software: https://github.com/actions/runner-images/blob/win25-vs2026/20261129.326/images/windows/Windows2025-VS2026-Readme.md
+2026-12-06T14:43:47.6912787Z Image Release: https://github.com/actions/runner-images/releases/tag/win25-vs2026%2F20261129.326
+2026-12-06T14:43:47.6913755Z ##[endgroup]
+2026-12-06T14:43:47.6914903Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T14:43:47.6916759Z Contents: read
+2026-12-06T14:43:47.6917394Z Metadata: read
+2026-12-06T14:43:47.6917966Z ##[endgroup]
+2026-12-06T14:43:47.6919993Z Secret source: Actions
+2026-12-06T14:43:47.6920849Z Cache mode: write
+2026-12-06T14:43:47.6921817Z Prepare workflow directory
+2026-12-06T14:43:47.8041665Z Prepare all required actions
+2026-12-06T14:43:47.8112394Z Getting action download info
+2026-12-06T14:43:47.9845099Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-06T14:43:48.1811476Z Download action repository 'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-06T14:43:48.4363790Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-06T14:43:49.2829399Z Complete job name: regression_green
+2026-12-06T14:43:50.0258065Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-06T14:43:50.0259580Z with:
+2026-12-06T14:43:50.0260470Z   path: records
+2026-12-06T14:43:50.0261028Z   persist-credentials: false
+2026-12-06T14:43:50.0261683Z   repository: gorazana/records
+2026-12-06T14:43:50.0268950Z   token: ***
+2026-12-06T14:43:50.0269446Z   ssh-strict: true
+2026-12-06T14:43:50.0269951Z   ssh-user: git
+2026-12-06T14:43:50.0270427Z   clean: true
+2026-12-06T14:43:50.0270944Z   sparse-checkout-cone-mode: true
+2026-12-06T14:43:50.0271593Z   fetch-depth: 1
+2026-12-06T14:43:50.0272088Z   fetch-tags: false
+2026-12-06T14:43:50.0272614Z   show-progress: true
+2026-12-06T14:43:50.0273145Z   lfs: false
+2026-12-06T14:43:50.0273645Z   submodules: false
+2026-12-06T14:43:50.0274201Z   set-safe-directory: true
+2026-12-06T14:43:50.0274833Z   allow-unsafe-pr-checkout: false
+2026-12-06T14:43:50.0275765Z ##[endgroup]
+2026-12-06T14:43:50.2239542Z Syncing repository: gorazana/records
+2026-12-06T14:43:50.2241627Z ##[group]Getting Git version info
+2026-12-06T14:43:50.2242482Z Working directory is 'D:\a\records\records\records'
+2026-12-06T14:43:50.3151121Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:43:50.6619042Z git version 2.56.1.windows.1
+2026-12-06T14:43:50.6672646Z ##[endgroup]
+2026-12-06T14:43:50.6711881Z Temporarily overriding HOME='D:\a\_temp\1b72c034-1a64-462f-97ef-be52318165aa' before making global git config changes
+2026-12-06T14:43:50.6714019Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:43:50.6715978Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\records
+2026-12-06T14:43:50.7375227Z ##[group]Initializing the repository
+2026-12-06T14:43:50.7384790Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\records\records\records
+2026-12-06T14:43:50.8264986Z Initialized empty Git repository in D:/a/records/records/records/.git/
+2026-12-06T14:43:50.8312634Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/gorazana/records
+2026-12-06T14:43:50.8931268Z ##[endgroup]
+2026-12-06T14:43:50.8932379Z ##[group]Disabling automatic garbage collection
+2026-12-06T14:43:50.8940133Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-12-06T14:43:50.9307250Z ##[endgroup]
+2026-12-06T14:43:50.9308720Z ##[group]Setting up auth
+2026-12-06T14:43:50.9319325Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:43:50.9691055Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:43:52.4070012Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:43:52.4438197Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:43:52.9815062Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:43:53.0212763Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:43:53.6013439Z [command]"C:\Program Files\Git\bin\git.exe" config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-12-06T14:43:53.6412875Z ##[endgroup]
+2026-12-06T14:43:53.6413420Z ##[group]Fetching the repository
+2026-12-06T14:43:53.6439787Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +abadbd7a837b56c145c188a8b6ecc8428ed55b39:refs/remotes/origin/c6/windows-publication-diagnostic
+2026-12-06T14:43:55.0071093Z From https://github.com/gorazana/records
+2026-12-06T14:43:55.0072732Z  * [new ref]         abadbd7a837b56c145c188a8b6ecc8428ed55b39 -> origin/c6/windows-publication-diagnostic
+2026-12-06T14:43:55.0114664Z ##[endgroup]
+2026-12-06T14:43:55.0115519Z ##[group]Determining the checkout info
+2026-12-06T14:43:55.0117180Z ##[endgroup]
+2026-12-06T14:43:55.0126304Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-12-06T14:43:55.0789799Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-12-06T14:43:55.1233663Z ##[group]Checking out the ref
+2026-12-06T14:43:55.1242364Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force -B c6/windows-publication-diagnostic refs/remotes/origin/c6/windows-publication-diagnostic
+2026-12-06T14:43:55.4377619Z Switched to a new branch 'c6/windows-publication-diagnostic'
+2026-12-06T14:43:55.4400846Z branch 'c6/windows-publication-diagnostic' set up to track 'origin/c6/windows-publication-diagnostic'.
+2026-12-06T14:43:55.4459726Z ##[endgroup]
+2026-12-06T14:43:55.4925434Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-12-06T14:43:55.5268727Z abadbd7a837b56c145c188a8b6ecc8428ed55b39
+2026-12-06T14:43:55.5312809Z ##[group]Removing auth
+2026-12-06T14:43:55.5320886Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:43:55.5696256Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:43:56.1016770Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:43:56.1424038Z http.https://github.com/.extraheader
+2026-12-06T14:43:56.1426783Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T14:43:56.1783650Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:43:56.7364109Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:43:56.7744757Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:43:57.3182663Z ##[endgroup]
+2026-12-06T14:43:57.3665473Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-06T14:43:57.3666006Z with:
+2026-12-06T14:43:57.3666247Z   repository: gorazana/core
+2026-12-06T14:43:57.3666569Z   ref: d38d833fbcbab2d13463df00a391b394f9f93129
+2026-12-06T14:43:57.3666906Z   path: core
+2026-12-06T14:43:57.3667135Z   persist-credentials: false
+2026-12-06T14:43:57.3670346Z   token: ***
+2026-12-06T14:43:57.3670568Z   ssh-strict: true
+2026-12-06T14:43:57.3670788Z   ssh-user: git
+2026-12-06T14:43:57.3670997Z   clean: true
+2026-12-06T14:43:57.3671222Z   sparse-checkout-cone-mode: true
+2026-12-06T14:43:57.3671505Z   fetch-depth: 1
+2026-12-06T14:43:57.3671719Z   fetch-tags: false
+2026-12-06T14:43:57.3671955Z   show-progress: true
+2026-12-06T14:43:57.3672184Z   lfs: false
+2026-12-06T14:43:57.3672385Z   submodules: false
+2026-12-06T14:43:57.3672614Z   set-safe-directory: true
+2026-12-06T14:43:57.3672887Z   allow-unsafe-pr-checkout: false
+2026-12-06T14:43:57.3673196Z ##[endgroup]
+2026-12-06T14:43:57.4766216Z Syncing repository: gorazana/core
+2026-12-06T14:43:57.4775042Z ##[group]Getting Git version info
+2026-12-06T14:43:57.4775554Z Working directory is 'D:\a\records\records\core'
+2026-12-06T14:43:57.5590908Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:43:57.5940965Z git version 2.56.1.windows.1
+2026-12-06T14:43:57.5987120Z ##[endgroup]
+2026-12-06T14:43:57.6005224Z Temporarily overriding HOME='D:\a\_temp\e06a2089-461f-4b3a-a8ba-7fe67daec531' before making global git config changes
+2026-12-06T14:43:57.6005945Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:43:57.6015815Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\core
+2026-12-06T14:43:57.6404119Z ##[group]Initializing the repository
+2026-12-06T14:43:57.6414035Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\records\records\core
+2026-12-06T14:43:57.6914032Z Initialized empty Git repository in D:/a/records/records/core/.git/
+2026-12-06T14:43:57.6976483Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/gorazana/core
+2026-12-06T14:43:57.7388826Z ##[endgroup]
+2026-12-06T14:43:57.7389429Z ##[group]Disabling automatic garbage collection
+2026-12-06T14:43:57.7399557Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-12-06T14:43:57.7781604Z ##[endgroup]
+2026-12-06T14:43:57.7781944Z ##[group]Setting up auth
+2026-12-06T14:43:57.7795278Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:43:57.8167104Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:43:58.3832313Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:43:58.4196674Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:43:58.9742183Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:43:59.0116459Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:43:59.5576442Z [command]"C:\Program Files\Git\bin\git.exe" config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-12-06T14:43:59.5949152Z ##[endgroup]
+2026-12-06T14:43:59.5949527Z ##[group]Fetching the repository
+2026-12-06T14:43:59.5962496Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin d38d833fbcbab2d13463df00a391b394f9f93129
+2026-12-06T14:44:00.2513742Z From https://github.com/gorazana/core
+2026-12-06T14:44:00.2514278Z  * branch            d38d833fbcbab2d13463df00a391b394f9f93129 -> FETCH_HEAD
+2026-12-06T14:44:00.2556982Z ##[endgroup]
+2026-12-06T14:44:00.2559653Z ##[group]Determining the checkout info
+2026-12-06T14:44:00.2560328Z ##[endgroup]
+2026-12-06T14:44:00.2570358Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-12-06T14:44:00.2967552Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-12-06T14:44:00.3330153Z ##[group]Checking out the ref
+2026-12-06T14:44:00.3339638Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force d38d833fbcbab2d13463df00a391b394f9f93129
+2026-12-06T14:44:00.9403637Z Note: switching to 'd38d833fbcbab2d13463df00a391b394f9f93129'.
+2026-12-06T14:44:00.9404308Z 
+2026-12-06T14:44:00.9404941Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T14:44:00.9406088Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T14:44:00.9406941Z state without impacting any branches by switching back to a branch.
+2026-12-06T14:44:00.9407431Z 
+2026-12-06T14:44:00.9407737Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T14:44:00.9408488Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T14:44:00.9408917Z 
+2026-12-06T14:44:00.9409095Z   git switch -c <new-branch-name>
+2026-12-06T14:44:00.9409376Z 
+2026-12-06T14:44:00.9409529Z Or undo this operation with:
+2026-12-06T14:44:00.9409789Z 
+2026-12-06T14:44:00.9409918Z   git switch -
+2026-12-06T14:44:00.9410104Z 
+2026-12-06T14:44:00.9410426Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T14:44:00.9410954Z 
+2026-12-06T14:44:00.9411875Z HEAD is now at d38d833 fix: tolerate cold Windows publication inspection while preserving ownership guards
+2026-12-06T14:44:00.9480374Z ##[endgroup]
+2026-12-06T14:44:00.9915896Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-12-06T14:44:01.0249034Z d38d833fbcbab2d13463df00a391b394f9f93129
+2026-12-06T14:44:01.0290599Z ##[group]Removing auth
+2026-12-06T14:44:01.0298921Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:44:01.0670702Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:44:01.6840429Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:44:01.7181044Z http.https://github.com/.extraheader
+2026-12-06T14:44:01.7227214Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T14:44:01.7617789Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:44:02.4084564Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:44:02.4450229Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:44:02.9630166Z ##[endgroup]
+2026-12-06T14:44:02.9965844Z ##[group]Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+2026-12-06T14:44:02.9966269Z with:
+2026-12-06T14:44:02.9966441Z   node-version: 22.23.5
+2026-12-06T14:44:02.9966637Z   always-auth: false
+2026-12-06T14:44:02.9966822Z   check-latest: false
+2026-12-06T14:44:02.9969330Z   token: ***
+2026-12-06T14:44:02.9969505Z ##[endgroup]
+2026-12-06T14:44:03.1895631Z Found in cache @ C:\hostedtoolcache\windows\node\22.23.5\x64
+2026-12-06T14:44:03.1904692Z (node:4692) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T14:44:03.1905667Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T14:44:03.1909595Z ##[group]Environment details
+2026-12-06T14:44:08.1851343Z node: v22.23.5
+2026-12-06T14:44:08.1851703Z npm: 10.9.9
+2026-12-06T14:44:08.1851964Z yarn: 1.22.22
+2026-12-06T14:44:08.1852620Z ##[endgroup]
+2026-12-06T14:44:08.2141830Z ##[group]Run $key = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModelUnlock'
+2026-12-06T14:44:08.2142496Z [36;1m$key = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModelUnlock'[0m
+2026-12-06T14:44:08.2142922Z [36;1mNew-Item -Path $key -Force | Out-Null[0m
+2026-12-06T14:44:08.2143524Z [36;1mNew-ItemProperty -Path $key -Name AllowDevelopmentWithoutDevLicense -Value 1 -PropertyType DWord -Force | Out-Null[0m
+2026-12-06T14:44:08.2755896Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-06T14:44:08.2756315Z ##[endgroup]
+2026-12-06T14:44:08.7908926Z ##[group]Run if ((git -C core rev-parse HEAD) -ne 'd38d833fbcbab2d13463df00a391b394f9f93129') { throw 'Unexpected Core commit' }
+2026-12-06T14:44:08.7910497Z [36;1mif ((git -C core rev-parse HEAD) -ne 'd38d833fbcbab2d13463df00a391b394f9f93129') { throw 'Unexpected Core commit' }[0m
+2026-12-06T14:44:08.7911659Z [36;1mif ((node --version) -ne 'v22.23.5') { throw 'Unexpected Node version' }[0m
+2026-12-06T14:44:08.7913154Z [36;1mCopy-Item -LiteralPath records/c6/windows-publication-regression/package-paths-linked.test.mjs -Destination core/stubs/scripts/package-paths-linked.test.mjs[0m
+2026-12-06T14:44:08.7914446Z [36;1mgit -C core diff --stat[0m
+2026-12-06T14:44:08.7915158Z [36;1mgit -C core diff --exit-code -- . ':(exclude)stubs/scripts/package-paths-linked.test.mjs'[0m
+2026-12-06T14:44:08.7916134Z [36;1mif ($LASTEXITCODE -ne 0) { throw 'Production code must remain unchanged' }[0m
+2026-12-06T14:44:08.8001910Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-06T14:44:08.8002262Z ##[endgroup]
+2026-12-06T14:44:09.6789884Z warning: in the working copy of 'stubs/scripts/package-paths-linked.test.mjs', CRLF will be replaced by LF the next time Git touches it
+2026-12-06T14:44:09.6798265Z  stubs/scripts/package-paths-linked.test.mjs | 82 ++++++++++++++++-------------
+2026-12-06T14:44:09.6799172Z  1 file changed, 46 insertions(+), 36 deletions(-)
+2026-12-06T14:44:10.0195106Z ##[group]Run node --test stubs/scripts/package-paths-linked.test.mjs *> "$env:RUNNER_TEMP/publication-regression-green.log"
+2026-12-06T14:44:10.0196095Z [36;1mnode --test stubs/scripts/package-paths-linked.test.mjs *> "$env:RUNNER_TEMP/publication-regression-green.log"[0m
+2026-12-06T14:44:10.0196638Z [36;1m$code = $LASTEXITCODE[0m
+2026-12-06T14:44:10.0197029Z [36;1mGet-Content -LiteralPath "$env:RUNNER_TEMP/publication-regression-green.log"[0m
+2026-12-06T14:44:10.0197433Z [36;1mexit $code[0m
+2026-12-06T14:44:10.0283378Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-06T14:44:10.0284411Z ##[endgroup]
+2026-12-06T14:44:24.5422765Z TAP version 13
+2026-12-06T14:44:24.5426926Z # Subtest: recorded flat link publishes its leaf with relative provenance
+2026-12-06T14:44:24.5428377Z ok 1 - recorded flat link publishes its leaf with relative provenance
+2026-12-06T14:44:24.5429312Z   ---
+2026-12-06T14:44:24.5431430Z   duration_ms: 2650.32
+2026-12-06T14:44:24.5433030Z   type: 'test'
+2026-12-06T14:44:24.5434716Z   ...
+2026-12-06T14:44:24.5437531Z # Subtest: recorded flat link publishes its leaf with absolute provenance
+2026-12-06T14:44:24.5438912Z ok 2 - recorded flat link publishes its leaf with absolute provenance
+2026-12-06T14:44:24.5441028Z   ---
+2026-12-06T14:44:24.5443018Z   duration_ms: 631.4645
+2026-12-06T14:44:24.5444453Z   type: 'test'
+2026-12-06T14:44:24.5446676Z   ...
+2026-12-06T14:44:24.5449912Z # Subtest: recorded grouped link publishes its leaf with relative provenance
+2026-12-06T14:44:24.5451744Z ok 3 - recorded grouped link publishes its leaf with relative provenance
+2026-12-06T14:44:24.5453557Z   ---
+2026-12-06T14:44:24.5455473Z   duration_ms: 675.8431
+2026-12-06T14:44:24.5457644Z   type: 'test'
+2026-12-06T14:44:24.5458713Z   ...
+2026-12-06T14:44:24.5460726Z # Subtest: recorded grouped link publishes its leaf with absolute provenance
+2026-12-06T14:44:24.5462618Z ok 4 - recorded grouped link publishes its leaf with absolute provenance
+2026-12-06T14:44:24.5464320Z   ---
+2026-12-06T14:44:24.5466469Z   duration_ms: 887.1288
+2026-12-06T14:44:24.5468204Z   type: 'test'
+2026-12-06T14:44:24.5470265Z   ...
+2026-12-06T14:44:24.5472222Z # Subtest: linked source remains read-only for missing lock
+2026-12-06T14:44:24.5473747Z ok 5 - linked source remains read-only for missing lock
+2026-12-06T14:44:24.5475538Z   ---
+2026-12-06T14:44:24.5477376Z   duration_ms: 532.2199
+2026-12-06T14:44:24.5479639Z   type: 'test'
+2026-12-06T14:44:24.5481375Z   ...
+2026-12-06T14:44:24.5483617Z # Subtest: linked source remains read-only for local origin
+2026-12-06T14:44:24.5485205Z ok 6 - linked source remains read-only for local origin
+2026-12-06T14:44:24.5487294Z   ---
+2026-12-06T14:44:24.5490039Z   duration_ms: 24.0812
+2026-12-06T14:44:24.5491909Z   type: 'test'
+2026-12-06T14:44:24.5493796Z   ...
+2026-12-06T14:44:24.5495853Z # Subtest: linked source remains read-only for missing from
+2026-12-06T14:44:24.5497800Z ok 7 - linked source remains read-only for missing from
+2026-12-06T14:44:24.5499655Z   ---
+2026-12-06T14:44:24.5501482Z   duration_ms: 99.7485
+2026-12-06T14:44:24.5503371Z   type: 'test'
+2026-12-06T14:44:24.5505138Z   ...
+2026-12-06T14:44:24.5507545Z # Subtest: linked source remains read-only for different checkout
+2026-12-06T14:44:24.5508611Z ok 8 - linked source remains read-only for different checkout
+2026-12-06T14:44:24.5510759Z   ---
+2026-12-06T14:44:24.5512756Z   duration_ms: 322.8142
+2026-12-06T14:44:24.5514962Z   type: 'test'
+2026-12-06T14:44:24.5516912Z   ...
+2026-12-06T14:44:24.5519046Z # Subtest: linked source remains read-only for different group
+2026-12-06T14:44:24.5520874Z ok 9 - linked source remains read-only for different group
+2026-12-06T14:44:24.5522676Z   ---
+2026-12-06T14:44:24.5524670Z   duration_ms: 25.6075
+2026-12-06T14:44:24.5526461Z   type: 'test'
+2026-12-06T14:44:24.5528683Z   ...
+2026-12-06T14:44:24.5530860Z # Subtest: linked source remains read-only for version
+2026-12-06T14:44:24.5535521Z ok 10 - linked source remains read-only for version
+2026-12-06T14:44:24.5536177Z   ---
+2026-12-06T14:44:24.5536541Z   duration_ms: 16.5935
+2026-12-06T14:44:24.5539584Z   type: 'test'
+2026-12-06T14:44:24.5541529Z   ...
+2026-12-06T14:44:24.5543549Z # Subtest: linked source remains read-only for files
+2026-12-06T14:44:24.5545393Z ok 11 - linked source remains read-only for files
+2026-12-06T14:44:24.5547694Z   ---
+2026-12-06T14:44:24.5548071Z   duration_ms: 19.3211
+2026-12-06T14:44:24.5550455Z   type: 'test'
+2026-12-06T14:44:24.5552877Z   ...
+2026-12-06T14:44:24.5555513Z # Subtest: linked source remains read-only for source
+2026-12-06T14:44:24.5558056Z ok 12 - linked source remains read-only for source
+2026-12-06T14:44:24.5560116Z   ---
+2026-12-06T14:44:24.5561129Z   duration_ms: 17.0613
+2026-12-06T14:44:24.5562899Z   type: 'test'
+2026-12-06T14:44:24.5565071Z   ...
+2026-12-06T14:44:24.5567038Z # Subtest: linked source remains read-only for unknown field
+2026-12-06T14:44:24.5570175Z ok 13 - linked source remains read-only for unknown field
+2026-12-06T14:44:24.5571645Z   ---
+2026-12-06T14:44:24.5573517Z   duration_ms: 31.9452
+2026-12-06T14:44:24.5575205Z   type: 'test'
+2026-12-06T14:44:24.5577078Z   ...
+2026-12-06T14:44:24.5579020Z # Subtest: linked source remains read-only for case variant
+2026-12-06T14:44:24.5580726Z ok 14 - linked source remains read-only for case variant
+2026-12-06T14:44:24.5582320Z   ---
+2026-12-06T14:44:24.5584050Z   duration_ms: 17.597
+2026-12-06T14:44:24.5586289Z   type: 'test'
+2026-12-06T14:44:24.5588334Z   ...
+2026-12-06T14:44:24.5590344Z # Subtest: linked source remains read-only for duplicate origin
+2026-12-06T14:44:24.5592065Z ok 15 - linked source remains read-only for duplicate origin
+2026-12-06T14:44:24.5593610Z   ---
+2026-12-06T14:44:24.5595330Z   duration_ms: 26.9131
+2026-12-06T14:44:24.5597135Z   type: 'test'
+2026-12-06T14:44:24.5598812Z   ...
+2026-12-06T14:44:24.5600885Z # Subtest: linked source remains read-only for duplicate module
+2026-12-06T14:44:24.5602652Z ok 16 - linked source remains read-only for duplicate module
+2026-12-06T14:44:24.5604110Z   ---
+2026-12-06T14:44:24.5606219Z   duration_ms: 34.7354
+2026-12-06T14:44:24.5607908Z   type: 'test'
+2026-12-06T14:44:24.5609665Z   ...
+2026-12-06T14:44:24.5611688Z # Subtest: linked source remains read-only for duplicate root
+2026-12-06T14:44:24.5613357Z ok 17 - linked source remains read-only for duplicate root
+2026-12-06T14:44:24.5614951Z   ---
+2026-12-06T14:44:24.5616724Z   duration_ms: 22.0765
+2026-12-06T14:44:24.5618432Z   type: 'test'
+2026-12-06T14:44:24.5620249Z   ...
+2026-12-06T14:44:24.5622226Z # Subtest: linked source remains read-only for trailing document
+2026-12-06T14:44:24.5623972Z ok 18 - linked source remains read-only for trailing document
+2026-12-06T14:44:24.5625889Z   ---
+2026-12-06T14:44:24.5627641Z   duration_ms: 16.8233
+2026-12-06T14:44:24.5629400Z   type: 'test'
+2026-12-06T14:44:24.5631089Z   ...
+2026-12-06T14:44:24.5633131Z # Subtest: linked source remains read-only for symlink lock
+2026-12-06T14:44:24.5634860Z ok 19 - linked source remains read-only for symlink lock
+2026-12-06T14:44:24.5636362Z   ---
+2026-12-06T14:44:24.5638143Z   duration_ms: 16.8736
+2026-12-06T14:44:24.5639908Z   type: 'test'
+2026-12-06T14:44:24.5642118Z   ...
+2026-12-06T14:44:24.5644615Z # Subtest: linked source remains read-only for hardlink lock
+2026-12-06T14:44:24.5647454Z ok 20 - linked source remains read-only for hardlink lock
+2026-12-06T14:44:24.5649991Z   ---
+2026-12-06T14:44:24.5652815Z   duration_ms: 16.2477
+2026-12-06T14:44:24.5654185Z   type: 'test'
+2026-12-06T14:44:24.5655846Z   ...
+2026-12-06T14:44:24.5657517Z # Subtest: linked source remains read-only for padded from
+2026-12-06T14:44:24.5659168Z ok 21 - linked source remains read-only for padded from
+2026-12-06T14:44:24.5660761Z   ---
+2026-12-06T14:44:24.5662394Z   duration_ms: 15.7689
+2026-12-06T14:44:24.5664020Z   type: 'test'
+2026-12-06T14:44:24.5665966Z   ...
+2026-12-06T14:44:24.5668622Z # Subtest: linked source remains read-only for trailing separator
+2026-12-06T14:44:24.5669422Z ok 22 - linked source remains read-only for trailing separator
+2026-12-06T14:44:24.5670952Z   ---
+2026-12-06T14:44:24.5672535Z   duration_ms: 32.01
+2026-12-06T14:44:24.5674047Z   type: 'test'
+2026-12-06T14:44:24.5675567Z   ...
+2026-12-06T14:44:24.5677336Z # Subtest: linked source remains read-only for null installed date
+2026-12-06T14:44:24.5679181Z ok 23 - linked source remains read-only for null installed date
+2026-12-06T14:44:24.5680795Z   ---
+2026-12-06T14:44:24.5682274Z   duration_ms: 17.7364
+2026-12-06T14:44:24.5683929Z   type: 'test'
+2026-12-06T14:44:24.5685486Z   ...
+2026-12-06T14:44:24.5687435Z # Subtest: linked source remains read-only for invalid installed date
+2026-12-06T14:44:24.5689106Z ok 24 - linked source remains read-only for invalid installed date
+2026-12-06T14:44:24.5690535Z   ---
+2026-12-06T14:44:24.5692064Z   duration_ms: 16.3803
+2026-12-06T14:44:24.5693689Z   type: 'test'
+2026-12-06T14:44:24.5695272Z   ...
+2026-12-06T14:44:24.5696984Z # Subtest: linked source remains read-only for unknown root source field
+2026-12-06T14:44:24.5698525Z ok 25 - linked source remains read-only for unknown root source field
+2026-12-06T14:44:24.5699834Z   ---
+2026-12-06T14:44:24.5701314Z   duration_ms: 19.0325
+2026-12-06T14:44:24.5702824Z   type: 'test'
+2026-12-06T14:44:24.5704335Z   ...
+2026-12-06T14:44:24.5706187Z # Subtest: a null group cannot stand in for an absent group in linked ownership
+2026-12-06T14:44:24.5708137Z ok 26 - a null group cannot stand in for an absent group in linked ownership
+2026-12-06T14:44:24.5709651Z   ---
+2026-12-06T14:44:24.5711283Z   duration_ms: 14.0409
+2026-12-06T14:44:24.5712749Z   type: 'test'
+2026-12-06T14:44:24.5714337Z   ...
+2026-12-06T14:44:24.5716088Z # Subtest: valid observed metadata preserves linked output ownership: {"names":[],"migrations":{"landlord":[],"tenant":[]}}
+2026-12-06T14:44:24.5717656Z ok 27 - valid observed metadata preserves linked output ownership: {"names":[],"migrations":{"landlord":[],"tenant":[]}}
+2026-12-06T14:44:24.5718840Z   ---
+2026-12-06T14:44:24.5720371Z   duration_ms: 371.7015
+2026-12-06T14:44:24.5721870Z   type: 'test'
+2026-12-06T14:44:24.5723693Z   ...
+2026-12-06T14:44:24.5726432Z # Subtest: valid observed metadata preserves linked output ownership: {"names":["notes.items","notes.list"],"migrations":{"landlord":["2026_notes_install"],"tenant":["2026_notes_install","2026_notes_tenant"]}}
+2026-12-06T14:44:24.5728795Z ok 28 - valid observed metadata preserves linked output ownership: {"names":["notes.items","notes.list"],"migrations":{"landlord":["2026_notes_install"],"tenant":["2026_notes_install","2026_notes_tenant"]}}
+2026-12-06T14:44:24.5730112Z   ---
+2026-12-06T14:44:24.5731613Z   duration_ms: 289.9064
+2026-12-06T14:44:24.5733257Z   type: 'test'
+2026-12-06T14:44:24.5734847Z   ...
+2026-12-06T14:44:24.5736732Z # Subtest: invalid observed metadata denies linked output ownership: null observation
+2026-12-06T14:44:24.5738196Z ok 29 - invalid observed metadata denies linked output ownership: null observation
+2026-12-06T14:44:24.5739534Z   ---
+2026-12-06T14:44:24.5741017Z   duration_ms: 20.984
+2026-12-06T14:44:24.5742580Z   type: 'test'
+2026-12-06T14:44:24.5744567Z   ...
+2026-12-06T14:44:24.5746511Z # Subtest: invalid observed metadata denies linked output ownership: array observation
+2026-12-06T14:44:24.5747980Z ok 30 - invalid observed metadata denies linked output ownership: array observation
+2026-12-06T14:44:24.5749301Z   ---
+2026-12-06T14:44:24.5750762Z   duration_ms: 14.6159
+2026-12-06T14:44:24.5752230Z   type: 'test'
+2026-12-06T14:44:24.5753826Z   ...
+2026-12-06T14:44:24.5755508Z # Subtest: invalid observed metadata denies linked output ownership: missing names
+2026-12-06T14:44:24.5757069Z ok 31 - invalid observed metadata denies linked output ownership: missing names
+2026-12-06T14:44:24.5758360Z   ---
+2026-12-06T14:44:24.5759799Z   duration_ms: 14.7193
+2026-12-06T14:44:24.5761404Z   type: 'test'
+2026-12-06T14:44:24.5763386Z   ...
+2026-12-06T14:44:24.5765223Z # Subtest: invalid observed metadata denies linked output ownership: missing migrations
+2026-12-06T14:44:24.5767130Z ok 32 - invalid observed metadata denies linked output ownership: missing migrations
+2026-12-06T14:44:24.5768423Z   ---
+2026-12-06T14:44:24.5769881Z   duration_ms: 14.1718
+2026-12-06T14:44:24.5771398Z   type: 'test'
+2026-12-06T14:44:24.5772953Z   ...
+2026-12-06T14:44:24.5774603Z # Subtest: invalid observed metadata denies linked output ownership: null names
+2026-12-06T14:44:24.5776054Z ok 33 - invalid observed metadata denies linked output ownership: null names
+2026-12-06T14:44:24.5777479Z   ---
+2026-12-06T14:44:24.5779081Z   duration_ms: 14.0915
+2026-12-06T14:44:24.5780567Z   type: 'test'
+2026-12-06T14:44:24.5782170Z   ...
+2026-12-06T14:44:24.5784022Z # Subtest: invalid observed metadata denies linked output ownership: scalar names
+2026-12-06T14:44:24.5786008Z ok 34 - invalid observed metadata denies linked output ownership: scalar names
+2026-12-06T14:44:24.5787297Z   ---
+2026-12-06T14:44:24.5788893Z   duration_ms: 14.9278
+2026-12-06T14:44:24.5790514Z   type: 'test'
+2026-12-06T14:44:24.5924547Z   ...
+2026-12-06T14:44:24.5927174Z # Subtest: invalid observed metadata denies linked output ownership: nonstring name
+2026-12-06T14:44:24.5929694Z ok 35 - invalid observed metadata denies linked output ownership: nonstring name
+2026-12-06T14:44:24.5931830Z   ---
+2026-12-06T14:44:24.5934493Z   duration_ms: 14.173
+2026-12-06T14:44:24.5937117Z   type: 'test'
+2026-12-06T14:44:24.5939636Z   ...
+2026-12-06T14:44:24.5942536Z # Subtest: invalid observed metadata denies linked output ownership: empty name
+2026-12-06T14:44:24.5945823Z ok 36 - invalid observed metadata denies linked output ownership: empty name
+2026-12-06T14:44:24.5946633Z   ---
+2026-12-06T14:44:24.5949087Z   duration_ms: 14.2102
+2026-12-06T14:44:24.5951084Z   type: 'test'
+2026-12-06T14:44:24.5952951Z   ...
+2026-12-06T14:44:24.5955129Z # Subtest: invalid observed metadata denies linked output ownership: padded name
+2026-12-06T14:44:24.5957139Z ok 37 - invalid observed metadata denies linked output ownership: padded name
+2026-12-06T14:44:24.5957982Z   ---
+2026-12-06T14:44:24.5960002Z   duration_ms: 14.2132
+2026-12-06T14:44:24.5961515Z   type: 'test'
+2026-12-06T14:44:24.5963372Z   ...
+2026-12-06T14:44:24.5965243Z # Subtest: invalid observed metadata denies linked output ownership: control name
+2026-12-06T14:44:24.5966797Z ok 38 - invalid observed metadata denies linked output ownership: control name
+2026-12-06T14:44:24.5968061Z   ---
+2026-12-06T14:44:24.5969613Z   duration_ms: 15.8357
+2026-12-06T14:44:24.5971269Z   type: 'test'
+2026-12-06T14:44:24.5972832Z   ...
+2026-12-06T14:44:24.5974697Z # Subtest: invalid observed metadata denies linked output ownership: repeated name
+2026-12-06T14:44:24.5976216Z ok 39 - invalid observed metadata denies linked output ownership: repeated name
+2026-12-06T14:44:24.5977469Z   ---
+2026-12-06T14:44:24.5979045Z   duration_ms: 13.6328
+2026-12-06T14:44:24.5980646Z   type: 'test'
+2026-12-06T14:44:24.5982215Z   ...
+2026-12-06T14:44:24.5984209Z # Subtest: invalid observed metadata denies linked output ownership: case-variant names
+2026-12-06T14:44:24.5986082Z ok 40 - invalid observed metadata denies linked output ownership: case-variant names
+2026-12-06T14:44:24.5987391Z   ---
+2026-12-06T14:44:24.5988962Z   duration_ms: 13.8099
+2026-12-06T14:44:24.5990565Z   type: 'test'
+2026-12-06T14:44:24.5992282Z   ...
+2026-12-06T14:44:24.5994246Z # Subtest: invalid observed metadata denies linked output ownership: unknown observation field
+2026-12-06T14:44:24.5995742Z ok 41 - invalid observed metadata denies linked output ownership: unknown observation field
+2026-12-06T14:44:24.5996971Z   ---
+2026-12-06T14:44:24.5998751Z   duration_ms: 13.7651
+2026-12-06T14:44:24.6000387Z   type: 'test'
+2026-12-06T14:44:24.6002326Z   ...
+2026-12-06T14:44:24.6003775Z # Subtest: invalid observed metadata denies linked output ownership: null migrations
+2026-12-06T14:44:24.6006831Z ok 42 - invalid observed metadata denies linked output ownership: null migrations
+2026-12-06T14:44:24.6007805Z   ---
+2026-12-06T14:44:24.6009834Z   duration_ms: 13.6502
+2026-12-06T14:44:24.6011513Z   type: 'test'
+2026-12-06T14:44:24.6013183Z   ...
+2026-12-06T14:44:24.6015386Z # Subtest: invalid observed metadata denies linked output ownership: array migrations
+2026-12-06T14:44:24.6017074Z ok 43 - invalid observed metadata denies linked output ownership: array migrations
+2026-12-06T14:44:24.6018436Z   ---
+2026-12-06T14:44:24.6020134Z   duration_ms: 13.9352
+2026-12-06T14:44:24.6021680Z   type: 'test'
+2026-12-06T14:44:24.6024250Z   ...
+2026-12-06T14:44:24.6027255Z # Subtest: invalid observed metadata denies linked output ownership: missing landlord migrations
+2026-12-06T14:44:24.6029116Z ok 44 - invalid observed metadata denies linked output ownership: missing landlord migrations
+2026-12-06T14:44:24.6030116Z   ---
+2026-12-06T14:44:24.6032187Z   duration_ms: 13.9732
+2026-12-06T14:44:24.6034006Z   type: 'test'
+2026-12-06T14:44:24.6035652Z   ...
+2026-12-06T14:44:24.6037818Z # Subtest: invalid observed metadata denies linked output ownership: missing tenant migrations
+2026-12-06T14:44:24.6039480Z ok 45 - invalid observed metadata denies linked output ownership: missing tenant migrations
+2026-12-06T14:44:24.6041482Z   ---
+2026-12-06T14:44:24.6043299Z   duration_ms: 14.3469
+2026-12-06T14:44:24.6044954Z   type: 'test'
+2026-12-06T14:44:24.6046640Z   ...
+2026-12-06T14:44:24.6048793Z # Subtest: invalid observed metadata denies linked output ownership: case-variant migrations
+2026-12-06T14:44:24.6050155Z ok 46 - invalid observed metadata denies linked output ownership: case-variant migrations
+2026-12-06T14:44:24.6051621Z   ---
+2026-12-06T14:44:24.6053306Z   duration_ms: 14.8925
+2026-12-06T14:44:24.6054970Z   type: 'test'
+2026-12-06T14:44:24.6056673Z   ...
+2026-12-06T14:44:24.6058807Z # Subtest: invalid observed metadata denies linked output ownership: unknown migrations field
+2026-12-06T14:44:24.6060459Z ok 47 - invalid observed metadata denies linked output ownership: unknown migrations field
+2026-12-06T14:44:24.6061996Z   ---
+2026-12-06T14:44:24.6063923Z   duration_ms: 13.9665
+2026-12-06T14:44:24.6065590Z   type: 'test'
+2026-12-06T14:44:24.6067286Z   ...
+2026-12-06T14:44:24.6069404Z # Subtest: invalid observed metadata denies linked output ownership: null migration list
+2026-12-06T14:44:24.6071058Z ok 48 - invalid observed metadata denies linked output ownership: null migration list
+2026-12-06T14:44:24.6072348Z   ---
+2026-12-06T14:44:24.6074070Z   duration_ms: 13.8981
+2026-12-06T14:44:24.6075773Z   type: 'test'
+2026-12-06T14:44:24.6077435Z   ...
+2026-12-06T14:44:24.6079573Z # Subtest: invalid observed metadata denies linked output ownership: scalar migration list
+2026-12-06T14:44:24.6081676Z ok 49 - invalid observed metadata denies linked output ownership: scalar migration list
+2026-12-06T14:44:24.6083046Z   ---
+2026-12-06T14:44:24.6084594Z   duration_ms: 13.7652
+2026-12-06T14:44:24.6086246Z   type: 'test'
+2026-12-06T14:44:24.6087927Z   ...
+2026-12-06T14:44:24.6090150Z # Subtest: invalid observed metadata denies linked output ownership: nonstring migration
+2026-12-06T14:44:24.6091802Z ok 50 - invalid observed metadata denies linked output ownership: nonstring migration
+2026-12-06T14:44:24.6093771Z   ---
+2026-12-06T14:44:24.6095470Z   duration_ms: 14.3092
+2026-12-06T14:44:24.6097143Z   type: 'test'
+2026-12-06T14:44:24.6098816Z   ...
+2026-12-06T14:44:24.6100892Z # Subtest: invalid observed metadata denies linked output ownership: empty migration
+2026-12-06T14:44:24.6102807Z ok 51 - invalid observed metadata denies linked output ownership: empty migration
+2026-12-06T14:44:24.6104324Z   ---
+2026-12-06T14:44:24.6106040Z   duration_ms: 13.6219
+2026-12-06T14:44:24.6107721Z   type: 'test'
+2026-12-06T14:44:24.6109383Z   ...
+2026-12-06T14:44:24.6111470Z # Subtest: invalid observed metadata denies linked output ownership: padded migration
+2026-12-06T14:44:24.6113963Z ok 52 - invalid observed metadata denies linked output ownership: padded migration
+2026-12-06T14:44:24.6114891Z   ---
+2026-12-06T14:44:24.6116648Z   duration_ms: 54.8516
+2026-12-06T14:44:24.6118336Z   type: 'test'
+2026-12-06T14:44:24.6119992Z   ...
+2026-12-06T14:44:24.6122630Z # Subtest: invalid observed metadata denies linked output ownership: control migration
+2026-12-06T14:44:24.6124474Z ok 53 - invalid observed metadata denies linked output ownership: control migration
+2026-12-06T14:44:24.6125825Z   ---
+2026-12-06T14:44:24.6127559Z   duration_ms: 13.7514
+2026-12-06T14:44:24.6129254Z   type: 'test'
+2026-12-06T14:44:24.6130933Z   ...
+2026-12-06T14:44:24.6133062Z # Subtest: invalid observed metadata denies linked output ownership: repeated migration
+2026-12-06T14:44:24.6134696Z ok 54 - invalid observed metadata denies linked output ownership: repeated migration
+2026-12-06T14:44:24.6136025Z   ---
+2026-12-06T14:44:24.6137728Z   duration_ms: 14.6123
+2026-12-06T14:44:24.6139394Z   type: 'test'
+2026-12-06T14:44:24.6141411Z   ...
+2026-12-06T14:44:24.6143412Z # Subtest: repeated observed fields deny linked output ownership
+2026-12-06T14:44:24.6145154Z ok 55 - repeated observed fields deny linked output ownership
+2026-12-06T14:44:24.6146626Z   ---
+2026-12-06T14:44:24.6148306Z   duration_ms: 14.1613
+2026-12-06T14:44:24.6149767Z   type: 'test'
+2026-12-06T14:44:24.6151306Z   ...
+2026-12-06T14:44:24.6153100Z # Subtest: recorded link into the application remains read-only
+2026-12-06T14:44:24.6154727Z ok 56 - recorded link into the application remains read-only
+2026-12-06T14:44:24.6156229Z   ---
+2026-12-06T14:44:24.6157757Z   duration_ms: 288.1375
+2026-12-06T14:44:24.6159350Z   type: 'test'
+2026-12-06T14:44:24.6161104Z   ...
+2026-12-06T14:44:24.6162994Z # Subtest: recorded link cannot authorize a replacement plain directory
+2026-12-06T14:44:24.6164480Z ok 57 - recorded link cannot authorize a replacement plain directory
+2026-12-06T14:44:24.6165784Z   ---
+2026-12-06T14:44:24.6167359Z   duration_ms: 15.8174
+2026-12-06T14:44:24.6168949Z   type: 'test'
+2026-12-06T14:44:24.6170482Z   ...
+2026-12-06T14:44:24.6172306Z # Subtest: removing or changing a link record withdraws publication authority
+2026-12-06T14:44:24.6173831Z ok 58 - removing or changing a link record withdraws publication authority
+2026-12-06T14:44:24.6175078Z   ---
+2026-12-06T14:44:24.6176639Z   duration_ms: 814.0103
+2026-12-06T14:44:24.6178277Z   type: 'test'
+2026-12-06T14:44:24.6179814Z   ...
+2026-12-06T14:44:24.6181807Z # Subtest: a recorded publication still refuses resource-directory symlinks
+2026-12-06T14:44:24.6183766Z ok 59 - a recorded publication still refuses resource-directory symlinks
+2026-12-06T14:44:24.6185387Z   ---
+2026-12-06T14:44:24.6186839Z   duration_ms: 283.3577
+2026-12-06T14:44:24.6188344Z   type: 'test'
+2026-12-06T14:44:24.6189915Z   ...
+2026-12-06T14:44:24.6191838Z # Subtest: Windows junction fallback does not authorize a linked publication
+2026-12-06T14:44:24.6193453Z ok 60 - Windows junction fallback does not authorize a linked publication
+2026-12-06T14:44:24.6194713Z   ---
+2026-12-06T14:44:24.6196181Z   duration_ms: 275.756
+2026-12-06T14:44:24.6197702Z   type: 'test'
+2026-12-06T14:44:24.6199627Z   ...
+2026-12-06T14:44:24.6201895Z # Subtest: Windows link discriminator refuses missing commands, failures and unexpected types
+2026-12-06T14:44:24.6203262Z ok 61 - Windows link discriminator refuses missing commands, failures and unexpected types
+2026-12-06T14:44:24.6204445Z   ---
+2026-12-06T14:44:24.6206109Z   duration_ms: 0.3417
+2026-12-06T14:44:24.6207714Z   type: 'test'
+2026-12-06T14:44:24.6209271Z   ...
+2026-12-06T14:44:24.6211116Z # Subtest: recorded Windows links remain writable after delayed native inspection
+2026-12-06T14:44:24.6212616Z ok 62 - recorded Windows links remain writable after delayed native inspection
+2026-12-06T14:44:24.6213896Z   ---
+2026-12-06T14:44:24.6215630Z   duration_ms: 4595.1435
+2026-12-06T14:44:24.6217162Z   type: 'test'
+2026-12-06T14:44:24.6218738Z   ...
+2026-12-06T14:44:24.6221121Z # Subtest: Windows linked ownership accepts absolute forward-slash provenance
+2026-12-06T14:44:24.6221967Z ok 63 - Windows linked ownership accepts absolute forward-slash provenance
+2026-12-06T14:44:24.6223532Z   ---
+2026-12-06T14:44:24.6225133Z   duration_ms: 277.1953
+2026-12-06T14:44:24.6226617Z   type: 'test'
+2026-12-06T14:44:24.6228192Z   ...
+2026-12-06T14:44:24.6229801Z 1..63
+2026-12-06T14:44:24.6231382Z # tests 63
+2026-12-06T14:44:24.6232890Z # suites 0
+2026-12-06T14:44:24.6234426Z # pass 63
+2026-12-06T14:44:24.6235995Z # fail 0
+2026-12-06T14:44:24.6237617Z # cancelled 0
+2026-12-06T14:44:24.6239976Z # skipped 0
+2026-12-06T14:44:24.6240727Z # todo 0
+2026-12-06T14:44:24.6243004Z # duration_ms 14031.7416
+2026-12-06T14:44:24.6729502Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-06T14:44:24.6729952Z with:
+2026-12-06T14:44:24.6730158Z   name: c6-publication-regression-green
+2026-12-06T14:44:24.6730479Z   path: D:\a\_temp/publication-regression-green.log
+2026-12-06T14:44:24.6730779Z   if-no-files-found: error
+2026-12-06T14:44:24.6730986Z   retention-days: 14
+2026-12-06T14:44:24.6731175Z   compression-level: 6
+2026-12-06T14:44:24.6731359Z   overwrite: false
+2026-12-06T14:44:24.6731548Z   include-hidden-files: false
+2026-12-06T14:44:24.6731769Z ##[endgroup]
+2026-12-06T14:44:24.8606162Z (node:8860) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T14:44:24.8607548Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T14:44:24.8658036Z With the provided path, there will be 1 file uploaded
+2026-12-06T14:44:24.8663990Z Artifact name is valid!
+2026-12-06T14:44:24.8666013Z Root directory input is valid!
+2026-12-06T14:44:25.0917798Z Beginning upload of artifact content to blob storage
+2026-12-06T14:44:25.1145965Z (node:8860) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-06T14:44:25.1556840Z Uploaded bytes 2009
+2026-12-06T14:44:25.1715279Z Finished uploading artifact content to blob storage!
+2026-12-06T14:44:25.1716735Z SHA256 digest of uploaded artifact zip is 9521c72b3498ffbb1e03ff6aeeb0cbc4db78ed9b2b5a77aee396580274a49fe0
+2026-12-06T14:44:25.1718802Z Finalizing artifact upload
+2026-12-06T14:44:25.5047298Z Artifact c6-publication-regression-green.zip successfully finalized. Artifact ID 15993177835
+2026-12-06T14:44:25.5048934Z Artifact c6-publication-regression-green has been successfully uploaded! Final size is 2009 bytes. Artifact ID is 15993177835
+2026-12-06T14:44:25.5058765Z Artifact download URL: https://github.com/gorazana/records/actions/runs/47662293544/artifacts/15993177835
+2026-12-06T14:44:25.5396621Z Post job cleanup.
+2026-12-06T14:44:25.6936008Z (node:7020) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T14:44:25.6937355Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T14:44:25.7244671Z Post job cleanup.
+2026-12-06T14:44:25.9453889Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:44:25.9809156Z git version 2.56.1.windows.1
+2026-12-06T14:44:25.9883642Z Temporarily overriding HOME='D:\a\_temp\fd642f5c-f9f9-4264-acd5-904598498945' before making global git config changes
+2026-12-06T14:44:25.9885598Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:44:25.9894875Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\core
+2026-12-06T14:44:26.0281686Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:44:26.0662843Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:44:26.6361183Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:44:26.6734067Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:44:27.2721956Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:44:27.3140258Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:44:27.9757699Z Post job cleanup.
+2026-12-06T14:44:28.2645758Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:44:28.3297287Z git version 2.56.1.windows.1
+2026-12-06T14:44:28.3477174Z Temporarily overriding HOME='D:\a\_temp\033c2c4e-c830-47f5-9de5-554faacfc98d' before making global git config changes
+2026-12-06T14:44:28.3502602Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:44:28.3543359Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\records
+2026-12-06T14:44:28.4167970Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:44:28.4633767Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:44:29.0835911Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:44:29.1215508Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:44:29.6808621Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:44:29.7203792Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:44:30.3740114Z Cleaning up orphan processes
+2026-12-06T14:44:30.4495478Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

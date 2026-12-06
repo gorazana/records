@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "meaning": "Controlled reproduction of existing timeout refusal; this is not proof that the historical release job timed out.",
+  "root": "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\gorazana-native-probe-control-3xzPt9\\app",
+  "leaf": "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\gorazana-native-probe-control-3xzPt9\\app\\modules\\access",
+  "checkout": "D:\\a\\records\\records\\defender",
+  "actualTarget": "D:\\a\\records\\records\\defender",
+  "recordedTarget": "D:\\a\\records\\records\\defender",
+  "equalRealpaths": true,
+  "baseline": {
+    "sources": {
+      "access": "modules/access",
+      "core": "core"
+    },
+    "publications": {
+      "access": "modules/access",
+      "core": "core"
+    }
+  },
+  "delayed": {
+    "sources": {
+      "access": "modules/access",
+      "core": "core"
+    },
+    "publications": {
+      "core": "core"
+    }
+  },
+  "durationMs": 3018,
+  "nativeTimeout": {
+    "at": "2026-12-06T14:44:11.234Z",
+    "pid": 7832,
+    "kind": "native-link-probe",
+    "directory": "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\gorazana-native-probe-control-3xzPt9\\app\\modules\\access",
+    "durationMs": 3014,
+    "outcome": "error",
+    "code": "ETIMEDOUT",
+    "status": null,
+    "signal": "SIGTERM",
+    "stdout": "",
+    "stderr": "",
+    "message": "spawnSync C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ETIMEDOUT"
+  },
+  "unchangedBudgetMs": 3000,
+  "controlledDelaySeconds": 4,
+  "originalHelperSha256": "bc29114a3c210409aba16feb08daabff4ca18e73c619d1ccc208392a1d5105eb",
+  "delayedHelperSha256": "909ba0cc753a2a0eea9759267a22f052d701d0354f98944ec3d994b52a829b24",
+  "productHelperUnchanged": true
+}

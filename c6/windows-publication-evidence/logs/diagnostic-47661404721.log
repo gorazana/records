@@ -1,0 +1,1687 @@
+﻿2026-12-06T14:32:03.2291431Z Current runner version: '2.338.2'
+2026-12-06T14:32:03.2329722Z ##[group]Runner Image Provisioner
+2026-12-06T14:32:03.2330998Z Hosted Compute Agent
+2026-12-06T14:32:03.2331891Z Version: 20261111.635
+2026-12-06T14:32:03.2332843Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T14:32:03.2334529Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T14:32:03.2335765Z Worker ID: {59885f5f-2ac4-4e6b-8588-600a0494c8d7}
+2026-12-06T14:32:03.2336994Z Region: eastus
+2026-12-06T14:32:03.2337790Z Cloud: Azure
+2026-12-06T14:32:03.2338625Z ##[endgroup]
+2026-12-06T14:32:03.2340863Z ##[group]Operating System
+2026-12-06T14:32:03.2341886Z Microsoft Windows Server 2025
+2026-12-06T14:32:03.2343020Z 10.0.26100
+2026-12-06T14:32:03.2343899Z Datacenter
+2026-12-06T14:32:03.2345161Z ##[endgroup]
+2026-12-06T14:32:03.2346102Z ##[group]Runner Image
+2026-12-06T14:32:03.2347120Z Image: windows-2025-vs2026
+2026-12-06T14:32:03.2348114Z Version: 20261129.326.1
+2026-12-06T14:32:03.2350801Z Included Software: https://github.com/actions/runner-images/blob/win25-vs2026/20261129.326/images/windows/Windows2025-VS2026-Readme.md
+2026-12-06T14:32:03.2353811Z Image Release: https://github.com/actions/runner-images/releases/tag/win25-vs2026%2F20261129.326
+2026-12-06T14:32:03.2355578Z ##[endgroup]
+2026-12-06T14:32:03.2357518Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T14:32:03.2360615Z Contents: read
+2026-12-06T14:32:03.2361587Z Metadata: read
+2026-12-06T14:32:03.2362572Z ##[endgroup]
+2026-12-06T14:32:03.2366102Z Secret source: Actions
+2026-12-06T14:32:03.2367573Z Cache mode: write
+2026-12-06T14:32:03.2368742Z Prepare workflow directory
+2026-12-06T14:32:03.2789338Z Prepare all required actions
+2026-12-06T14:32:03.2859930Z Getting action download info
+2026-12-06T14:32:03.4927780Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-06T14:32:03.6297339Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+2026-12-06T14:32:03.8459363Z Download action repository 'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-06T14:32:04.0398334Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-06T14:32:04.4099439Z Complete job name: windows
+2026-12-06T14:32:04.5783728Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-06T14:32:04.5785059Z with:
+2026-12-06T14:32:04.5786030Z   path: records
+2026-12-06T14:32:04.5786619Z   persist-credentials: false
+2026-12-06T14:32:04.5787233Z   repository: gorazana/records
+2026-12-06T14:32:04.5792468Z   token: ***
+2026-12-06T14:32:04.5792970Z   ssh-strict: true
+2026-12-06T14:32:04.5793470Z   ssh-user: git
+2026-12-06T14:32:04.5793951Z   clean: true
+2026-12-06T14:32:04.5794460Z   sparse-checkout-cone-mode: true
+2026-12-06T14:32:04.5794986Z   fetch-depth: 1
+2026-12-06T14:32:04.5795426Z   fetch-tags: false
+2026-12-06T14:32:04.5795853Z   show-progress: true
+2026-12-06T14:32:04.5796271Z   lfs: false
+2026-12-06T14:32:04.5796653Z   submodules: false
+2026-12-06T14:32:04.5797069Z   set-safe-directory: true
+2026-12-06T14:32:04.5797557Z   allow-unsafe-pr-checkout: false
+2026-12-06T14:32:04.5798312Z env:
+2026-12-06T14:32:04.5798682Z   GOWORK: off
+2026-12-06T14:32:04.5799129Z   GOTOOLCHAIN: local
+2026-12-06T14:32:04.5799552Z   GOMAXPROCS: 2
+2026-12-06T14:32:04.5799981Z   GOFLAGS: -p=2
+2026-12-06T14:32:04.5800377Z   GOPRIVATE: 
+2026-12-06T14:32:04.5800771Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T14:32:04.5801211Z ##[endgroup]
+2026-12-06T14:32:04.7257796Z Syncing repository: gorazana/records
+2026-12-06T14:32:04.7259712Z ##[group]Getting Git version info
+2026-12-06T14:32:04.7260401Z Working directory is 'D:\a\records\records\records'
+2026-12-06T14:32:04.8176844Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:32:05.1072878Z git version 2.56.1.windows.1
+2026-12-06T14:32:05.1128221Z ##[endgroup]
+2026-12-06T14:32:05.1148665Z Temporarily overriding HOME='D:\a\_temp\19c7ee74-05c4-4f22-84d6-58a86b5a0deb' before making global git config changes
+2026-12-06T14:32:05.1151956Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:32:05.1159640Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\records
+2026-12-06T14:32:05.1924323Z ##[group]Initializing the repository
+2026-12-06T14:32:05.1935384Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\records\records\records
+2026-12-06T14:32:05.2778590Z Initialized empty Git repository in D:/a/records/records/records/.git/
+2026-12-06T14:32:05.2834216Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/gorazana/records
+2026-12-06T14:32:05.3611710Z ##[endgroup]
+2026-12-06T14:32:05.3613303Z ##[group]Disabling automatic garbage collection
+2026-12-06T14:32:05.3621623Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-12-06T14:32:05.4019349Z ##[endgroup]
+2026-12-06T14:32:05.4021168Z ##[group]Setting up auth
+2026-12-06T14:32:05.4032223Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:32:05.4438637Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:32:06.8251384Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:32:06.8651283Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:32:07.4566057Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:32:07.4960891Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:32:08.0767517Z [command]"C:\Program Files\Git\bin\git.exe" config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-12-06T14:32:08.1193348Z ##[endgroup]
+2026-12-06T14:32:08.1194546Z ##[group]Fetching the repository
+2026-12-06T14:32:08.1205261Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e5b34192b9e8c19a3b1b375a4bd3ba2edadfe64b:refs/remotes/origin/c6/windows-publication-diagnostic
+2026-12-06T14:32:09.1185766Z From https://github.com/gorazana/records
+2026-12-06T14:32:09.1186867Z  * [new ref]         e5b34192b9e8c19a3b1b375a4bd3ba2edadfe64b -> origin/c6/windows-publication-diagnostic
+2026-12-06T14:32:09.1230258Z ##[endgroup]
+2026-12-06T14:32:09.1231057Z ##[group]Determining the checkout info
+2026-12-06T14:32:09.1234137Z ##[endgroup]
+2026-12-06T14:32:09.1245066Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-12-06T14:32:09.1777168Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-12-06T14:32:09.2167572Z ##[group]Checking out the ref
+2026-12-06T14:32:09.2177474Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force -B c6/windows-publication-diagnostic refs/remotes/origin/c6/windows-publication-diagnostic
+2026-12-06T14:32:09.5279507Z Switched to a new branch 'c6/windows-publication-diagnostic'
+2026-12-06T14:32:09.5305064Z branch 'c6/windows-publication-diagnostic' set up to track 'origin/c6/windows-publication-diagnostic'.
+2026-12-06T14:32:09.5370950Z ##[endgroup]
+2026-12-06T14:32:09.5854442Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-12-06T14:32:09.6214338Z e5b34192b9e8c19a3b1b375a4bd3ba2edadfe64b
+2026-12-06T14:32:09.6267658Z ##[group]Removing auth
+2026-12-06T14:32:09.6276302Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:32:09.6673454Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:32:10.2520300Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:32:10.2866697Z http.https://github.com/.extraheader
+2026-12-06T14:32:10.2929270Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T14:32:10.3326588Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:32:10.9199212Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:32:10.9588082Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:32:11.5460405Z ##[endgroup]
+2026-12-06T14:32:11.5904597Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-06T14:32:11.5905010Z with:
+2026-12-06T14:32:11.5905196Z   repository: gorazana/core
+2026-12-06T14:32:11.5905444Z   ref: 1732258b21761fb34f91f35c1bc6329e2555caa2
+2026-12-06T14:32:11.5905703Z   path: core
+2026-12-06T14:32:11.5905888Z   persist-credentials: false
+2026-12-06T14:32:11.5908932Z   token: ***
+2026-12-06T14:32:11.5909119Z   ssh-strict: true
+2026-12-06T14:32:11.5909300Z   ssh-user: git
+2026-12-06T14:32:11.5909484Z   clean: true
+2026-12-06T14:32:11.5909671Z   sparse-checkout-cone-mode: true
+2026-12-06T14:32:11.5909928Z   fetch-depth: 1
+2026-12-06T14:32:11.5910112Z   fetch-tags: false
+2026-12-06T14:32:11.5910304Z   show-progress: true
+2026-12-06T14:32:11.5910491Z   lfs: false
+2026-12-06T14:32:11.5910659Z   submodules: false
+2026-12-06T14:32:11.5910850Z   set-safe-directory: true
+2026-12-06T14:32:11.5911075Z   allow-unsafe-pr-checkout: false
+2026-12-06T14:32:11.5911305Z env:
+2026-12-06T14:32:11.5911537Z   GOWORK: off
+2026-12-06T14:32:11.5911704Z   GOTOOLCHAIN: local
+2026-12-06T14:32:11.5911885Z   GOMAXPROCS: 2
+2026-12-06T14:32:11.5912057Z   GOFLAGS: -p=2
+2026-12-06T14:32:11.5912228Z   GOPRIVATE: 
+2026-12-06T14:32:11.5912406Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T14:32:11.5912614Z ##[endgroup]
+2026-12-06T14:32:11.7124755Z Syncing repository: gorazana/core
+2026-12-06T14:32:11.7136049Z ##[group]Getting Git version info
+2026-12-06T14:32:11.7137294Z Working directory is 'D:\a\records\records\core'
+2026-12-06T14:32:11.8063337Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:32:11.8421601Z git version 2.56.1.windows.1
+2026-12-06T14:32:11.8478802Z ##[endgroup]
+2026-12-06T14:32:11.8497656Z Temporarily overriding HOME='D:\a\_temp\aaa1f112-c90d-49f4-8fa6-5eefa1794813' before making global git config changes
+2026-12-06T14:32:11.8498478Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:32:11.8508664Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\core
+2026-12-06T14:32:11.8909089Z ##[group]Initializing the repository
+2026-12-06T14:32:11.8919217Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\records\records\core
+2026-12-06T14:32:11.9363101Z Initialized empty Git repository in D:/a/records/records/core/.git/
+2026-12-06T14:32:11.9420010Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/gorazana/core
+2026-12-06T14:32:11.9823605Z ##[endgroup]
+2026-12-06T14:32:11.9824212Z ##[group]Disabling automatic garbage collection
+2026-12-06T14:32:11.9835812Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-12-06T14:32:12.0226227Z ##[endgroup]
+2026-12-06T14:32:12.0226602Z ##[group]Setting up auth
+2026-12-06T14:32:12.0238629Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:32:12.0639823Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:32:12.6893523Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:32:12.7350077Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:32:13.3246859Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:32:13.3694681Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:32:13.9399775Z [command]"C:\Program Files\Git\bin\git.exe" config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-12-06T14:32:13.9799309Z ##[endgroup]
+2026-12-06T14:32:13.9799749Z ##[group]Fetching the repository
+2026-12-06T14:32:13.9812366Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 1732258b21761fb34f91f35c1bc6329e2555caa2
+2026-12-06T14:32:14.6644024Z From https://github.com/gorazana/core
+2026-12-06T14:32:14.6644589Z  * branch            1732258b21761fb34f91f35c1bc6329e2555caa2 -> FETCH_HEAD
+2026-12-06T14:32:14.6686746Z ##[endgroup]
+2026-12-06T14:32:14.6687628Z ##[group]Determining the checkout info
+2026-12-06T14:32:14.6689931Z ##[endgroup]
+2026-12-06T14:32:14.6699840Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-12-06T14:32:14.7123863Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-12-06T14:32:14.7519169Z ##[group]Checking out the ref
+2026-12-06T14:32:14.7529654Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force 1732258b21761fb34f91f35c1bc6329e2555caa2
+2026-12-06T14:32:15.3950087Z Note: switching to '1732258b21761fb34f91f35c1bc6329e2555caa2'.
+2026-12-06T14:32:15.3950710Z 
+2026-12-06T14:32:15.3951160Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T14:32:15.3952223Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T14:32:15.3953260Z state without impacting any branches by switching back to a branch.
+2026-12-06T14:32:15.3954058Z 
+2026-12-06T14:32:15.3954522Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T14:32:15.3955800Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T14:32:15.3956576Z 
+2026-12-06T14:32:15.3956875Z   git switch -c <new-branch-name>
+2026-12-06T14:32:15.3957386Z 
+2026-12-06T14:32:15.3957601Z Or undo this operation with:
+2026-12-06T14:32:15.3958010Z 
+2026-12-06T14:32:15.3958217Z   git switch -
+2026-12-06T14:32:15.3958520Z 
+2026-12-06T14:32:15.3959104Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T14:32:15.3959847Z 
+2026-12-06T14:32:15.3960105Z HEAD is now at 1732258 Release v0.8.0 [release:next-minor]
+2026-12-06T14:32:15.4022635Z ##[endgroup]
+2026-12-06T14:32:15.4440923Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-12-06T14:32:15.4802040Z 1732258b21761fb34f91f35c1bc6329e2555caa2
+2026-12-06T14:32:15.4849700Z ##[group]Removing auth
+2026-12-06T14:32:15.4857681Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:32:15.5281823Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:32:16.1408128Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:32:16.1748848Z http.https://github.com/.extraheader
+2026-12-06T14:32:16.1795013Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T14:32:16.2193297Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:32:16.8014797Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:32:16.8406047Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:32:17.4077244Z ##[endgroup]
+2026-12-06T14:32:17.4493289Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-06T14:32:17.4493751Z with:
+2026-12-06T14:32:17.4493946Z   repository: gorazana/defender
+2026-12-06T14:32:17.4494221Z   ref: 25b2289a18d6bca8e6dbba2d877c6faeab62c45b
+2026-12-06T14:32:17.4494508Z   path: defender
+2026-12-06T14:32:17.4494713Z   persist-credentials: false
+2026-12-06T14:32:17.4497285Z   token: ***
+2026-12-06T14:32:17.4497476Z   ssh-strict: true
+2026-12-06T14:32:17.4497657Z   ssh-user: git
+2026-12-06T14:32:17.4497835Z   clean: true
+2026-12-06T14:32:17.4498025Z   sparse-checkout-cone-mode: true
+2026-12-06T14:32:17.4498261Z   fetch-depth: 1
+2026-12-06T14:32:17.4498438Z   fetch-tags: false
+2026-12-06T14:32:17.4498631Z   show-progress: true
+2026-12-06T14:32:17.4498843Z   lfs: false
+2026-12-06T14:32:17.4499014Z   submodules: false
+2026-12-06T14:32:17.4499205Z   set-safe-directory: true
+2026-12-06T14:32:17.4499434Z   allow-unsafe-pr-checkout: false
+2026-12-06T14:32:17.4499701Z env:
+2026-12-06T14:32:17.4499854Z   GOWORK: off
+2026-12-06T14:32:17.4500021Z   GOTOOLCHAIN: local
+2026-12-06T14:32:17.4500217Z   GOMAXPROCS: 2
+2026-12-06T14:32:17.4500390Z   GOFLAGS: -p=2
+2026-12-06T14:32:17.4500570Z   GOPRIVATE: 
+2026-12-06T14:32:17.4500747Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T14:32:17.4500953Z ##[endgroup]
+2026-12-06T14:32:17.5615670Z Syncing repository: gorazana/defender
+2026-12-06T14:32:17.5623833Z ##[group]Getting Git version info
+2026-12-06T14:32:17.5624596Z Working directory is 'D:\a\records\records\defender'
+2026-12-06T14:32:17.6530432Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:32:17.6882178Z git version 2.56.1.windows.1
+2026-12-06T14:32:17.6932008Z ##[endgroup]
+2026-12-06T14:32:17.6949947Z Temporarily overriding HOME='D:\a\_temp\82dcc36e-5703-43b0-bba4-565295200610' before making global git config changes
+2026-12-06T14:32:17.6951073Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:32:17.6960769Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\defender
+2026-12-06T14:32:17.7350361Z ##[group]Initializing the repository
+2026-12-06T14:32:17.7360592Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\records\records\defender
+2026-12-06T14:32:17.7818969Z Initialized empty Git repository in D:/a/records/records/defender/.git/
+2026-12-06T14:32:17.7873108Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/gorazana/defender
+2026-12-06T14:32:17.8258695Z ##[endgroup]
+2026-12-06T14:32:17.8259111Z ##[group]Disabling automatic garbage collection
+2026-12-06T14:32:17.8269405Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-12-06T14:32:17.8654596Z ##[endgroup]
+2026-12-06T14:32:17.8656912Z ##[group]Setting up auth
+2026-12-06T14:32:17.8669881Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:32:17.9092162Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:32:18.4945419Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:32:18.5345665Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:32:19.1063946Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:32:19.1466148Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:32:19.7214530Z [command]"C:\Program Files\Git\bin\git.exe" config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-12-06T14:32:19.7606761Z ##[endgroup]
+2026-12-06T14:32:19.7607487Z ##[group]Fetching the repository
+2026-12-06T14:32:19.7621467Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 25b2289a18d6bca8e6dbba2d877c6faeab62c45b
+2026-12-06T14:32:20.1013693Z From https://github.com/gorazana/defender
+2026-12-06T14:32:20.1014551Z  * branch            25b2289a18d6bca8e6dbba2d877c6faeab62c45b -> FETCH_HEAD
+2026-12-06T14:32:20.1054588Z ##[endgroup]
+2026-12-06T14:32:20.1055507Z ##[group]Determining the checkout info
+2026-12-06T14:32:20.1058992Z ##[endgroup]
+2026-12-06T14:32:20.1070017Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-12-06T14:32:20.1492226Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-12-06T14:32:20.1884205Z ##[group]Checking out the ref
+2026-12-06T14:32:20.1894296Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force 25b2289a18d6bca8e6dbba2d877c6faeab62c45b
+2026-12-06T14:32:20.3298695Z Note: switching to '25b2289a18d6bca8e6dbba2d877c6faeab62c45b'.
+2026-12-06T14:32:20.3299209Z 
+2026-12-06T14:32:20.3299586Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T14:32:20.3300477Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T14:32:20.3301338Z state without impacting any branches by switching back to a branch.
+2026-12-06T14:32:20.3301864Z 
+2026-12-06T14:32:20.3302119Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T14:32:20.3302732Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T14:32:20.3303080Z 
+2026-12-06T14:32:20.3303249Z   git switch -c <new-branch-name>
+2026-12-06T14:32:20.3303482Z 
+2026-12-06T14:32:20.3303642Z Or undo this operation with:
+2026-12-06T14:32:20.3303856Z 
+2026-12-06T14:32:20.3304013Z   git switch -
+2026-12-06T14:32:20.3304197Z 
+2026-12-06T14:32:20.3304480Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T14:32:20.3304917Z 
+2026-12-06T14:32:20.3305143Z HEAD is now at 25b2289 [release:next-minor] Release defender v0.5.0
+2026-12-06T14:32:20.3358131Z ##[endgroup]
+2026-12-06T14:32:20.3757442Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-12-06T14:32:20.4100939Z 25b2289a18d6bca8e6dbba2d877c6faeab62c45b
+2026-12-06T14:32:20.4148221Z ##[group]Removing auth
+2026-12-06T14:32:20.4157569Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:32:20.4554315Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:32:21.0142044Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:32:21.0497952Z http.https://github.com/.extraheader
+2026-12-06T14:32:21.0547863Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T14:32:21.0945283Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:32:21.6761533Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:32:21.7154291Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:32:22.2924454Z ##[endgroup]
+2026-12-06T14:32:22.3272540Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-06T14:32:22.3272961Z with:
+2026-12-06T14:32:22.3273151Z   repository: gorazana/tenancy
+2026-12-06T14:32:22.3273415Z   ref: e1f986ddfab5a41a977ef2160c902ad8e258a42d
+2026-12-06T14:32:22.3273693Z   path: tenancy
+2026-12-06T14:32:22.3273893Z   persist-credentials: false
+2026-12-06T14:32:22.3276528Z   token: ***
+2026-12-06T14:32:22.3276856Z   ssh-strict: true
+2026-12-06T14:32:22.3277078Z   ssh-user: git
+2026-12-06T14:32:22.3277249Z   clean: true
+2026-12-06T14:32:22.3277440Z   sparse-checkout-cone-mode: true
+2026-12-06T14:32:22.3277674Z   fetch-depth: 1
+2026-12-06T14:32:22.3277882Z   fetch-tags: false
+2026-12-06T14:32:22.3278071Z   show-progress: true
+2026-12-06T14:32:22.3278258Z   lfs: false
+2026-12-06T14:32:22.3278429Z   submodules: false
+2026-12-06T14:32:22.3278617Z   set-safe-directory: true
+2026-12-06T14:32:22.3278858Z   allow-unsafe-pr-checkout: false
+2026-12-06T14:32:22.3279112Z env:
+2026-12-06T14:32:22.3279258Z   GOWORK: off
+2026-12-06T14:32:22.3279424Z   GOTOOLCHAIN: local
+2026-12-06T14:32:22.3279606Z   GOMAXPROCS: 2
+2026-12-06T14:32:22.3279784Z   GOFLAGS: -p=2
+2026-12-06T14:32:22.3279959Z   GOPRIVATE: 
+2026-12-06T14:32:22.3280137Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T14:32:22.3280332Z ##[endgroup]
+2026-12-06T14:32:22.4407707Z Syncing repository: gorazana/tenancy
+2026-12-06T14:32:22.4416223Z ##[group]Getting Git version info
+2026-12-06T14:32:22.4417249Z Working directory is 'D:\a\records\records\tenancy'
+2026-12-06T14:32:22.5238983Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:32:22.5606086Z git version 2.56.1.windows.1
+2026-12-06T14:32:22.5652794Z ##[endgroup]
+2026-12-06T14:32:22.5671066Z Temporarily overriding HOME='D:\a\_temp\0218e4a8-e3d3-43c6-b35f-bb2f497c6582' before making global git config changes
+2026-12-06T14:32:22.5672084Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:32:22.5682517Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\tenancy
+2026-12-06T14:32:22.6065290Z ##[group]Initializing the repository
+2026-12-06T14:32:22.6075990Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\records\records\tenancy
+2026-12-06T14:32:22.6526519Z Initialized empty Git repository in D:/a/records/records/tenancy/.git/
+2026-12-06T14:32:22.6581770Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/gorazana/tenancy
+2026-12-06T14:32:22.6999768Z ##[endgroup]
+2026-12-06T14:32:22.7000248Z ##[group]Disabling automatic garbage collection
+2026-12-06T14:32:22.7010365Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-12-06T14:32:22.7410428Z ##[endgroup]
+2026-12-06T14:32:22.7410849Z ##[group]Setting up auth
+2026-12-06T14:32:22.7424674Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:32:22.7840693Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:32:23.4033358Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:32:23.4466431Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:32:24.0824693Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:32:24.1242930Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:32:24.7056366Z [command]"C:\Program Files\Git\bin\git.exe" config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-12-06T14:32:24.7477800Z ##[endgroup]
+2026-12-06T14:32:24.7478429Z ##[group]Fetching the repository
+2026-12-06T14:32:24.7491516Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin e1f986ddfab5a41a977ef2160c902ad8e258a42d
+2026-12-06T14:32:25.2168880Z From https://github.com/gorazana/tenancy
+2026-12-06T14:32:25.2169718Z  * branch            e1f986ddfab5a41a977ef2160c902ad8e258a42d -> FETCH_HEAD
+2026-12-06T14:32:25.2212228Z ##[endgroup]
+2026-12-06T14:32:25.2212869Z ##[group]Determining the checkout info
+2026-12-06T14:32:25.2216038Z ##[endgroup]
+2026-12-06T14:32:25.2226202Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-12-06T14:32:25.2685191Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-12-06T14:32:25.3112159Z ##[group]Checking out the ref
+2026-12-06T14:32:25.3126692Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force e1f986ddfab5a41a977ef2160c902ad8e258a42d
+2026-12-06T14:32:25.4377472Z Note: switching to 'e1f986ddfab5a41a977ef2160c902ad8e258a42d'.
+2026-12-06T14:32:25.4378330Z 
+2026-12-06T14:32:25.4378932Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T14:32:25.4380075Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T14:32:25.4381061Z state without impacting any branches by switching back to a branch.
+2026-12-06T14:32:25.4381712Z 
+2026-12-06T14:32:25.4382147Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T14:32:25.4383012Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T14:32:25.4383573Z 
+2026-12-06T14:32:25.4383863Z   git switch -c <new-branch-name>
+2026-12-06T14:32:25.4384283Z 
+2026-12-06T14:32:25.4384556Z Or undo this operation with:
+2026-12-06T14:32:25.4384977Z 
+2026-12-06T14:32:25.4385227Z   git switch -
+2026-12-06T14:32:25.4385553Z 
+2026-12-06T14:32:25.4386036Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T14:32:25.4386687Z 
+2026-12-06T14:32:25.4387262Z HEAD is now at e1f986d Pin released Gorazana Core v0.8.0 (hosted go get/tidy receipt)
+2026-12-06T14:32:25.4445260Z ##[endgroup]
+2026-12-06T14:32:25.4882420Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-12-06T14:32:25.5274802Z e1f986ddfab5a41a977ef2160c902ad8e258a42d
+2026-12-06T14:32:25.5327120Z ##[group]Removing auth
+2026-12-06T14:32:25.5341311Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:32:25.5746923Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:32:26.1561634Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:32:26.1904176Z http.https://github.com/.extraheader
+2026-12-06T14:32:26.1948466Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T14:32:26.2342133Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:32:26.7989881Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:32:26.8376267Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:32:27.4018724Z ##[endgroup]
+2026-12-06T14:32:27.4368166Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+2026-12-06T14:32:27.4368642Z with:
+2026-12-06T14:32:27.4368830Z   go-version: 1.26.11
+2026-12-06T14:32:27.4369038Z   cache: false
+2026-12-06T14:32:27.4369236Z   check-latest: false
+2026-12-06T14:32:27.4372126Z   token: ***
+2026-12-06T14:32:27.4372311Z env:
+2026-12-06T14:32:27.4372476Z   GOWORK: off
+2026-12-06T14:32:27.4372667Z   GOTOOLCHAIN: local
+2026-12-06T14:32:27.4372873Z   GOMAXPROCS: 2
+2026-12-06T14:32:27.4373074Z   GOFLAGS: -p=2
+2026-12-06T14:32:27.4373272Z   GOPRIVATE: 
+2026-12-06T14:32:27.4373464Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T14:32:27.4373694Z ##[endgroup]
+2026-12-06T14:32:27.6022313Z Setup go version spec 1.26.11
+2026-12-06T14:32:27.6078443Z Found in cache @ C:\hostedtoolcache\windows\go\1.26.11\x64
+2026-12-06T14:32:27.6081385Z (node:6168) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T14:32:27.6082304Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T14:32:27.6089272Z Added go to the path
+2026-12-06T14:32:27.6094178Z Successfully set up Go version 1.26.11
+2026-12-06T14:32:28.9784328Z go version go1.26.11 windows/amd64
+2026-12-06T14:32:28.9784577Z 
+2026-12-06T14:32:28.9784868Z ##[group]go env
+2026-12-06T14:32:31.7716573Z set AR=ar
+2026-12-06T14:32:31.7716954Z set CC=gcc
+2026-12-06T14:32:31.7717304Z set CGO_CFLAGS=-O2 -g
+2026-12-06T14:32:31.7717658Z set CGO_CPPFLAGS=
+2026-12-06T14:32:31.7718043Z set CGO_CXXFLAGS=-O2 -g
+2026-12-06T14:32:31.7718389Z set CGO_ENABLED=1
+2026-12-06T14:32:31.7718677Z set CGO_FFLAGS=-O2 -g
+2026-12-06T14:32:31.7719004Z set CGO_LDFLAGS=-O2 -g
+2026-12-06T14:32:31.7719303Z set CXX=g++
+2026-12-06T14:32:31.7719563Z set GCCGO=gccgo
+2026-12-06T14:32:31.7719832Z set GO111MODULE=
+2026-12-06T14:32:31.7720134Z set GOAMD64=v1
+2026-12-06T14:32:31.7720416Z set GOARCH=amd64
+2026-12-06T14:32:31.7720716Z set GOAUTH=netrc
+2026-12-06T14:32:31.7721054Z set GOBIN=
+2026-12-06T14:32:31.7721479Z set GOCACHE=C:\Users\runneradmin\AppData\Local\go-build
+2026-12-06T14:32:31.7722063Z set GOCACHEPROG=
+2026-12-06T14:32:31.7722380Z set GODEBUG=
+2026-12-06T14:32:31.7722801Z set GOENV=C:\Users\runneradmin\AppData\Roaming\go\env
+2026-12-06T14:32:31.7723451Z set GOEXE=.exe
+2026-12-06T14:32:31.7724218Z set GOEXPERIMENT=
+2026-12-06T14:32:31.7724531Z set GOFIPS140=off
+2026-12-06T14:32:31.7724807Z set GOFLAGS=-p=2
+2026-12-06T14:32:31.7726092Z set GOGCCFLAGS=-m64 -mthreads -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=C:\Users\RUNNER~1\AppData\Local\Temp\go-build3352302730=/tmp/go-build -gno-record-gcc-switches
+2026-12-06T14:32:31.7727464Z set GOHOSTARCH=amd64
+2026-12-06T14:32:31.7727774Z set GOHOSTOS=windows
+2026-12-06T14:32:31.7728080Z set GOINSECURE=
+2026-12-06T14:32:31.7728349Z set GOMOD=NUL
+2026-12-06T14:32:31.7728723Z set GOMODCACHE=C:\Users\runneradmin\go\pkg\mod
+2026-12-06T14:32:31.7729187Z set GONOPROXY=
+2026-12-06T14:32:31.7729474Z set GONOSUMDB=
+2026-12-06T14:32:31.7729756Z set GOOS=windows
+2026-12-06T14:32:31.7731298Z set GOPATH=C:\Users\runneradmin\go
+2026-12-06T14:32:31.7731785Z set GOPRIVATE=
+2026-12-06T14:32:31.7732203Z set GOPROXY=https://proxy.golang.org,direct
+2026-12-06T14:32:31.7732770Z set GOROOT=C:\hostedtoolcache\windows\go\1.26.11\x64
+2026-12-06T14:32:31.7733270Z set GOSUMDB=sum.golang.org
+2026-12-06T14:32:31.7733656Z set GOTELEMETRY=local
+2026-12-06T14:32:31.7734145Z set GOTELEMETRYDIR=C:\Users\runneradmin\AppData\Roaming\go\telemetry
+2026-12-06T14:32:31.7734761Z set GOTMPDIR=
+2026-12-06T14:32:31.7735034Z set GOTOOLCHAIN=local
+2026-12-06T14:32:31.7735629Z set GOTOOLDIR=C:\hostedtoolcache\windows\go\1.26.11\x64\pkg\tool\windows_amd64
+2026-12-06T14:32:31.7736241Z set GOVCS=
+2026-12-06T14:32:31.7736538Z set GOVERSION=go1.26.11
+2026-12-06T14:32:31.7736874Z set GOWORK=off
+2026-12-06T14:32:31.7737190Z set PKG_CONFIG=pkg-config
+2026-12-06T14:32:31.7737434Z 
+2026-12-06T14:32:31.7737865Z ##[endgroup]
+2026-12-06T14:32:31.8054637Z ##[group]Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+2026-12-06T14:32:31.8055509Z with:
+2026-12-06T14:32:31.8055689Z   node-version: 22.23.5
+2026-12-06T14:32:31.8055898Z   always-auth: false
+2026-12-06T14:32:31.8056090Z   check-latest: false
+2026-12-06T14:32:31.8058578Z   token: ***
+2026-12-06T14:32:31.8058745Z env:
+2026-12-06T14:32:31.8058900Z   GOWORK: off
+2026-12-06T14:32:31.8059072Z   GOTOOLCHAIN: local
+2026-12-06T14:32:31.8059259Z   GOMAXPROCS: 2
+2026-12-06T14:32:31.8059435Z   GOFLAGS: -p=2
+2026-12-06T14:32:31.8059609Z   GOPRIVATE: 
+2026-12-06T14:32:31.8059786Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T14:32:31.8059988Z ##[endgroup]
+2026-12-06T14:32:31.9839738Z Found in cache @ C:\hostedtoolcache\windows\node\22.23.5\x64
+2026-12-06T14:32:31.9849283Z (node:8720) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T14:32:31.9850096Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T14:32:31.9852906Z ##[group]Environment details
+2026-12-06T14:32:36.5503804Z node: v22.23.5
+2026-12-06T14:32:36.5505050Z npm: 10.9.9
+2026-12-06T14:32:36.5505308Z yarn: 1.22.22
+2026-12-06T14:32:36.5505755Z ##[endgroup]
+2026-12-06T14:32:36.5828415Z ##[group]Run $evidence = Join-Path $env:RUNNER_TEMP 'c6-publication-evidence'
+2026-12-06T14:32:36.5829128Z [36;1m$evidence = Join-Path $env:RUNNER_TEMP 'c6-publication-evidence'[0m
+2026-12-06T14:32:36.5829689Z [36;1mNew-Item -ItemType Directory -Path $evidence -Force | Out-Null[0m
+2026-12-06T14:32:36.5830206Z [36;1m"GORAZANA_PUBLICATION_EVIDENCE=$evidence" >> $env:GITHUB_ENV[0m
+2026-12-06T14:32:36.5830707Z [36;1mgo version | Set-Content (Join-Path $evidence 'go-version.txt')[0m
+2026-12-06T14:32:36.5831243Z [36;1mnode --version | Set-Content (Join-Path $evidence 'node-version.txt')[0m
+2026-12-06T14:32:36.5831786Z [36;1mforeach ($repo in @('core','defender','tenancy','records')) {[0m
+2026-12-06T14:32:36.5832358Z [36;1m  git -C $repo rev-parse HEAD | Set-Content (Join-Path $evidence "$repo-head.txt")[0m
+2026-12-06T14:32:36.5832833Z [36;1m}[0m
+2026-12-06T14:32:36.5833254Z [36;1mpython records/c6/windows-publication-diagnostic/instrument.py core $evidence[0m
+2026-12-06T14:32:36.5833800Z [36;1mif ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }[0m
+2026-12-06T14:32:36.5834179Z [36;1mgo install github.com/gzuidhof/tygo@v0.2.21[0m
+2026-12-06T14:32:36.5834554Z [36;1mif ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }[0m
+2026-12-06T14:32:36.6454958Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-06T14:32:36.6455581Z env:
+2026-12-06T14:32:36.6455868Z   GOWORK: off
+2026-12-06T14:32:36.6456179Z   GOTOOLCHAIN: local
+2026-12-06T14:32:36.6456520Z   GOMAXPROCS: 2
+2026-12-06T14:32:36.6456827Z   GOFLAGS: -p=2
+2026-12-06T14:32:36.6457122Z   GOPRIVATE: 
+2026-12-06T14:32:36.6457428Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T14:32:36.6457783Z ##[endgroup]
+2026-12-06T14:32:38.4780691Z Observation-only instrumentation applied; 3000 ms native probe and all guards retained.
+2026-12-06T14:32:38.8407043Z go: downloading github.com/gzuidhof/tygo v0.2.21
+2026-12-06T14:32:39.3518467Z go: downloading github.com/spf13/cobra v1.3.0
+2026-12-06T14:32:39.7893128Z go: downloading gopkg.in/yaml.v2 v2.4.0
+2026-12-06T14:32:40.0439353Z go: downloading github.com/fatih/structtag v1.2.0
+2026-12-06T14:32:40.2074735Z go: downloading golang.org/x/tools v0.1.9
+2026-12-06T14:32:41.3782453Z go: downloading github.com/inconshreveable/mousetrap v1.0.0
+2026-12-06T14:32:41.4212661Z go: downloading github.com/spf13/pflag v1.0.5
+2026-12-06T14:32:45.4264155Z go: downloading golang.org/x/sys v0.1.0
+2026-12-06T14:32:45.6141679Z go: downloading golang.org/x/xerrors v0.0.0-20200804184101-5ec99f83aff1
+2026-12-06T14:32:46.4357736Z go: downloading golang.org/x/mod v0.5.1
+2026-12-06T14:33:06.3176965Z ##[group]Run Start-Transcript -Path (Join-Path $env:GORAZANA_PUBLICATION_EVIDENCE 'windows-replay.log')
+2026-12-06T14:33:06.3177792Z [36;1mStart-Transcript -Path (Join-Path $env:GORAZANA_PUBLICATION_EVIDENCE 'windows-replay.log')[0m
+2026-12-06T14:33:06.3178274Z [36;1mtry {[0m
+2026-12-06T14:33:06.3178705Z [36;1m  & ./core/.github/scripts/verify-windows.ps1 -Core ./core -Package ./defender -WithPackage ./tenancy[0m
+2026-12-06T14:33:06.3179310Z [36;1m  if ($LASTEXITCODE -ne 0) { throw "Verification exit $LASTEXITCODE" }[0m
+2026-12-06T14:33:06.3179906Z [36;1m  'PASS' | Set-Content (Join-Path $env:GORAZANA_PUBLICATION_EVIDENCE 'windows-replay-status.txt')[0m
+2026-12-06T14:33:06.3180367Z [36;1m} catch {[0m
+2026-12-06T14:33:06.3180758Z [36;1m  'FAIL' | Set-Content (Join-Path $env:GORAZANA_PUBLICATION_EVIDENCE 'windows-replay-status.txt')[0m
+2026-12-06T14:33:06.3181476Z [36;1m  $_ | Out-String | Set-Content (Join-Path $env:GORAZANA_PUBLICATION_EVIDENCE 'windows-replay-error.txt')[0m
+2026-12-06T14:33:06.3181956Z [36;1m  throw[0m
+2026-12-06T14:33:06.3182152Z [36;1m} finally { Stop-Transcript }[0m
+2026-12-06T14:33:06.3255726Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-06T14:33:06.3256103Z env:
+2026-12-06T14:33:06.3256271Z   GOWORK: off
+2026-12-06T14:33:06.3256458Z   GOTOOLCHAIN: local
+2026-12-06T14:33:06.3256657Z   GOMAXPROCS: 2
+2026-12-06T14:33:06.3256848Z   GOFLAGS: -p=2
+2026-12-06T14:33:06.3257028Z   GOPRIVATE: 
+2026-12-06T14:33:06.3257209Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T14:33:06.3257539Z   GORAZANA_PUBLICATION_EVIDENCE: D:\a\_temp\c6-publication-evidence
+2026-12-06T14:33:06.3257914Z ##[endgroup]
+2026-12-06T14:33:06.7068413Z Transcript started, output file is D:\a\_temp\c6-publication-evidence\windows-replay.log
+2026-12-06T14:33:07.0258891Z go: downloading github.com/charmbracelet/lipgloss v1.1.0
+2026-12-06T14:33:07.0259799Z go: downloading github.com/charmbracelet/x/ansi v0.11.6
+2026-12-06T14:33:07.2411869Z go: downloading github.com/spf13/cobra v1.10.1
+2026-12-06T14:33:07.2459057Z go: downloading github.com/spf13/pflag v1.0.10
+2026-12-06T14:33:07.3234505Z go: downloading github.com/subosito/gotenv v1.6.0
+2026-12-06T14:33:07.3556134Z go: downloading golang.org/x/mod v0.41.0
+2026-12-06T14:33:07.4685539Z go: downloading gopkg.in/yaml.v3 v3.0.1
+2026-12-06T14:33:07.4686200Z go: downloading golang.org/x/term v0.47.0
+2026-12-06T14:33:07.6887649Z go: downloading github.com/charmbracelet/x/cellbuf v0.0.15
+2026-12-06T14:33:07.6914863Z go: downloading github.com/muesli/termenv v0.16.0
+2026-12-06T14:33:07.7257333Z go: downloading github.com/rivo/uniseg v0.4.7
+2026-12-06T14:33:07.7671654Z go: downloading github.com/clipperhouse/displaywidth v0.9.0
+2026-12-06T14:33:07.7958316Z go: downloading github.com/clipperhouse/uax29/v2 v2.7.0
+2026-12-06T14:33:07.8817875Z go: downloading github.com/lucasb-eyer/go-colorful v1.3.0
+2026-12-06T14:33:07.8900601Z go: downloading github.com/mattn/go-runewidth v0.0.24
+2026-12-06T14:33:07.9683642Z go: downloading golang.org/x/text v0.43.0
+2026-12-06T14:33:07.9798274Z go: downloading golang.org/x/sys v0.49.0
+2026-12-06T14:33:09.1743985Z go: downloading github.com/goravel/framework v1.18.0
+2026-12-06T14:33:10.7081563Z go: downloading github.com/gofrs/flock v0.12.1
+2026-12-06T14:33:10.7400250Z go: downloading golang.org/x/tools v0.51.0
+2026-12-06T14:33:10.7927743Z go: downloading github.com/inconshreveable/mousetrap v1.1.0
+2026-12-06T14:33:11.0070591Z go: downloading github.com/charmbracelet/colorprofile v0.4.1
+2026-12-06T14:33:11.0523408Z go: downloading github.com/charmbracelet/x/term v0.2.2
+2026-12-06T14:33:11.0965268Z go: downloading github.com/aymanbagabas/go-osc52/v2 v2.0.1
+2026-12-06T14:33:11.5634982Z go: downloading github.com/mattn/go-isatty v0.0.20
+2026-12-06T14:33:11.5929527Z go: downloading github.com/clipperhouse/stringish v0.1.1
+2026-12-06T14:33:11.7364156Z go: downloading google.golang.org/grpc v1.83.2
+2026-12-06T14:33:13.6301891Z go: downloading github.com/jackc/pgx/v5 v5.9.2
+2026-12-06T14:33:14.3942569Z go: downloading github.com/ncruces/go-sqlite3 v0.25.0
+2026-12-06T14:33:15.0155516Z go: downloading github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e
+2026-12-06T14:33:15.0231013Z go: downloading github.com/Masterminds/squirrel v1.5.4
+2026-12-06T14:33:15.0512190Z go: downloading gorm.io/gorm v1.31.2
+2026-12-06T14:33:15.0787509Z go: downloading github.com/urfave/cli/v3 v3.10.1
+2026-12-06T14:33:15.1741745Z go: downloading github.com/jmoiron/sqlx v1.4.0
+2026-12-06T14:33:15.2169261Z go: downloading go.opentelemetry.io/otel/log v0.20.0
+2026-12-06T14:33:15.2605595Z go: downloading go.opentelemetry.io/otel/metric v1.46.0
+2026-12-06T14:33:15.2784260Z go: downloading go.opentelemetry.io/otel v1.46.0
+2026-12-06T14:33:16.3141939Z go: downloading go.opentelemetry.io/otel/trace v1.46.0
+2026-12-06T14:33:16.3435421Z go: downloading golang.org/x/net v0.62.0
+2026-12-06T14:33:16.4986245Z go: downloading google.golang.org/protobuf v1.36.12
+2026-12-06T14:33:17.9266556Z go: downloading github.com/jackc/pgpassfile v1.0.0
+2026-12-06T14:33:17.9307800Z go: downloading github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761
+2026-12-06T14:33:17.9521005Z go: downloading github.com/ncruces/julianday v1.0.0
+2026-12-06T14:33:17.9692058Z go: downloading github.com/tetratelabs/wazero v1.9.0
+2026-12-06T14:33:24.2034859Z go: downloading github.com/charmbracelet/huh v0.8.0
+2026-12-06T14:33:24.2087373Z go: downloading github.com/pterm/pterm v0.12.83
+2026-12-06T14:33:24.2996664Z go: downloading github.com/goravel/postgres v1.18.0
+2026-12-06T14:33:24.4042482Z go: downloading github.com/goravel/sqlite v1.18.0
+2026-12-06T14:33:24.5147118Z go: downloading gorm.io/driver/postgres v1.6.0
+2026-12-06T14:33:24.5492087Z go: downloading github.com/goravel/inertia v1.18.0
+2026-12-06T14:33:24.8641500Z go: downloading github.com/lann/builder v0.0.0-20180802200727-47ae307949d0
+2026-12-06T14:33:24.8677958Z go: downloading github.com/dromara/carbon/v2 v2.6.11
+2026-12-06T14:33:24.9023254Z go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20260819154853-08b0e4226688
+2026-12-06T14:33:25.5066439Z go: downloading github.com/charmbracelet/huh/spinner v0.0.0-20260223110133-9dc45e34a40b
+2026-12-06T14:33:25.5397713Z go: downloading github.com/spf13/cast v1.10.0
+2026-12-06T14:33:25.5783659Z go: downloading github.com/xrash/smetrics v0.0.0-20250705151800-55b8f293f342
+2026-12-06T14:33:25.5788652Z go: downloading github.com/catppuccin/go v0.3.0
+2026-12-06T14:33:25.6479375Z go: downloading github.com/charmbracelet/bubbles v1.0.0
+2026-12-06T14:33:25.7302647Z go: downloading github.com/charmbracelet/bubbletea v1.3.10
+2026-12-06T14:33:25.7303820Z go: downloading github.com/charmbracelet/x/exp/strings v0.0.0-20241222104055-e1130b311607
+2026-12-06T14:33:25.7874415Z go: downloading github.com/mitchellh/hashstructure/v2 v2.0.2
+2026-12-06T14:33:25.8007890Z go: downloading github.com/ncruces/go-sqlite3/gormlite v0.24.0
+2026-12-06T14:33:25.8099306Z go: downloading github.com/jinzhu/now v1.1.5
+2026-12-06T14:33:25.9313494Z go: downloading atomicgo.dev/cursor v0.2.0
+2026-12-06T14:33:25.9343405Z go: downloading atomicgo.dev/keyboard v0.2.9
+2026-12-06T14:33:26.0076442Z go: downloading atomicgo.dev/schedule v0.1.0
+2026-12-06T14:33:26.0078067Z go: downloading github.com/gookit/color v1.6.0
+2026-12-06T14:33:26.0386316Z go: downloading github.com/lithammer/fuzzysearch v1.1.8
+2026-12-06T14:33:26.0618902Z go: downloading github.com/lann/ps v0.0.0-20150810152359-62de8c46ede0
+2026-12-06T14:33:26.0701559Z go: downloading github.com/go-logr/logr v1.4.4
+2026-12-06T14:33:26.0829969Z go: downloading github.com/go-logr/stdr v1.2.2
+2026-12-06T14:33:26.1150883Z go: downloading go.opentelemetry.io/auto/sdk v1.2.1
+2026-12-06T14:33:26.1798336Z go: downloading github.com/dave/dst v0.27.4
+2026-12-06T14:33:26.3123676Z go: downloading github.com/go-viper/mapstructure/v2 v2.5.0
+2026-12-06T14:33:26.3125061Z go: downloading github.com/spf13/viper v1.21.0
+2026-12-06T14:33:26.3612134Z go: downloading github.com/dustin/go-humanize v1.0.1
+2026-12-06T14:33:26.3861859Z go: downloading github.com/atotto/clipboard v0.1.4
+2026-12-06T14:33:26.3977762Z go: downloading github.com/erikgeiser/coninput v0.0.0-20211004153227-1c3628e74d0f
+2026-12-06T14:33:26.4129244Z go: downloading github.com/mattn/go-localereader v0.0.1
+2026-12-06T14:33:26.4241181Z go: downloading github.com/muesli/ansi v0.0.0-20230316100256-276c6243b2f6
+2026-12-06T14:33:26.4837722Z go: downloading github.com/muesli/cancelreader v0.2.2
+2026-12-06T14:33:26.6851835Z go: downloading gorm.io/plugin/dbresolver v1.6.2
+2026-12-06T14:33:26.6956963Z go: downloading github.com/samber/lo v1.53.0
+2026-12-06T14:33:26.7612088Z go: downloading golang.org/x/exp v0.0.0-20260611194520-c48552f49976
+2026-12-06T14:33:26.7614150Z go: downloading github.com/gabriel-vasile/mimetype v1.4.13
+2026-12-06T14:33:26.9131934Z go: downloading github.com/jinzhu/inflection v1.0.0
+2026-12-06T14:33:26.9343359Z go: downloading github.com/jackc/puddle/v2 v2.2.2
+2026-12-06T14:33:27.0325227Z go: downloading github.com/petaki/inertia-go v1.15.0
+2026-12-06T14:33:27.1074386Z go: downloading github.com/goravel/redis v1.18.0
+2026-12-06T14:33:27.1893657Z go: downloading github.com/containerd/console v1.0.5
+2026-12-06T14:33:27.2349213Z go: downloading github.com/cespare/xxhash/v2 v2.3.0
+2026-12-06T14:33:27.2381573Z go: downloading github.com/fsnotify/fsnotify v1.9.0
+2026-12-06T14:33:27.2705315Z go: downloading github.com/sagikazarmark/locafero v0.11.0
+2026-12-06T14:33:27.3095088Z go: downloading github.com/spf13/afero v1.15.0
+2026-12-06T14:33:27.3580075Z go: downloading golang.org/x/sync v0.24.0
+2026-12-06T14:33:27.3942353Z go: downloading github.com/redis/go-redis/v9 v9.21.0
+2026-12-06T14:33:27.4042881Z go: downloading github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8
+2026-12-06T14:33:27.4513019Z go: downloading github.com/pelletier/go-toml/v2 v2.2.4
+2026-12-06T14:33:27.5851865Z go: downloading go.yaml.in/yaml/v3 v3.0.5
+2026-12-06T14:33:27.6273949Z go: downloading go.opentelemetry.io/contrib/propagators/b3 v1.46.0
+2026-12-06T14:33:27.6625020Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc v0.20.0
+2026-12-06T14:33:27.7291731Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp v0.20.0
+2026-12-06T14:33:27.7696745Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc v1.46.0
+2026-12-06T14:33:27.8330469Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp v1.46.0
+2026-12-06T14:33:28.3815326Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.46.0
+2026-12-06T14:33:28.3982158Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp v1.46.0
+2026-12-06T14:33:28.4344660Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.46.0
+2026-12-06T14:33:28.4699481Z go: downloading go.opentelemetry.io/otel/exporters/stdout/stdoutlog v0.20.0
+2026-12-06T14:33:28.4707965Z go: downloading go.opentelemetry.io/otel/exporters/stdout/stdoutmetric v1.46.0
+2026-12-06T14:33:28.4987338Z go: downloading go.opentelemetry.io/otel/exporters/stdout/stdouttrace v1.46.0
+2026-12-06T14:33:28.5323220Z go: downloading go.opentelemetry.io/otel/sdk/log v0.20.0
+2026-12-06T14:33:28.5603521Z go: downloading go.opentelemetry.io/otel/sdk/metric v1.46.0
+2026-12-06T14:33:28.6235972Z go: downloading go.opentelemetry.io/otel/sdk v1.46.0
+2026-12-06T14:33:28.7371665Z go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.71.0
+2026-12-06T14:33:28.7510462Z go: downloading go.opentelemetry.io/proto/otlp v1.11.0
+2026-12-06T14:33:28.8017976Z go: downloading github.com/google/uuid v1.6.0
+2026-12-06T14:33:28.8455176Z go: downloading go.uber.org/atomic v1.11.0
+2026-12-06T14:33:28.8884632Z go: downloading github.com/cenkalti/backoff/v5 v5.0.3
+2026-12-06T14:33:28.9145877Z go: downloading github.com/felixge/httpsnoop v1.1.0
+2026-12-06T14:33:28.9209917Z go: downloading github.com/grpc-ecosystem/grpc-gateway/v2 v2.30.0
+2026-12-06T14:33:29.8710862Z go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20260819154853-08b0e4226688
+2026-12-06T14:35:21.5390517Z ok  	github.com/gorazana/core/internal/appinit	0.154s
+2026-12-06T14:35:31.9500419Z ok  	github.com/gorazana/core/testbench	0.064s
+2026-12-06T14:35:33.0086772Z … Creating application
+2026-12-06T14:35:33.0092812Z … Cloning Goravel v1.18.0
+2026-12-06T14:35:33.5861032Z Note: switching to '31651f646ccedf1701471bf01285111270a9d370'.
+2026-12-06T14:35:33.5861355Z 
+2026-12-06T14:35:33.5861664Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T14:35:33.5862260Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T14:35:33.5862881Z state without impacting any branches by switching back to a branch.
+2026-12-06T14:35:33.5863188Z 
+2026-12-06T14:35:33.5863454Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T14:35:33.5864529Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T14:35:33.5864816Z 
+2026-12-06T14:35:33.5864969Z   git switch -c <new-branch-name>
+2026-12-06T14:35:33.5865142Z 
+2026-12-06T14:35:33.5865266Z Or undo this operation with:
+2026-12-06T14:35:33.5865452Z 
+2026-12-06T14:35:33.5865545Z   git switch -
+2026-12-06T14:35:33.5865668Z 
+2026-12-06T14:35:33.5865970Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T14:35:33.5866301Z 
+2026-12-06T14:35:33.6750155Z … Installing core
+2026-12-06T14:35:37.1390175Z … Installing core
+2026-12-06T14:36:02.6634035Z ✓ Installing core (25.525s)
+2026-12-06T14:36:02.7049383Z … Generating application key
+2026-12-06T14:36:41.6582361Z … Running migrations
+2026-12-06T14:36:44.0017319Z   INFO    Running migration
+2026-12-06T14:36:44.0017857Z   INFO    Running: 20261107020000_create_sessions_table
+2026-12-06T14:36:44.0300370Z   INFO    Running: 20261116000100_enable_sqlite_wal
+2026-12-06T14:36:44.0478047Z   INFO    Running: 20261205000000_create_core_module_versions_table
+2026-12-06T14:36:44.0493092Z   INFO    Running: 20261108010000_create_workspace_preferences_tables
+2026-12-06T14:36:44.0514516Z   INFO    Running: 20261112000000_create_workspace_settings_table
+2026-12-06T14:36:44.0526832Z   INFO    Running: 20261130000100_detach_workspace_accounts
+2026-12-06T14:36:44.0543229Z  SUCCESS  Migration success
+2026-12-06T14:36:44.0729654Z … Applying module lifecycle
+2026-12-06T14:36:46.1953052Z ✓ Creating application (1m13.186s)
+2026-12-06T14:36:46.1956857Z Application ready in smokeapp.
+2026-12-06T14:36:46.1957762Z Run gorazana build in the application directory to install dependencies and build the frontend.
+2026-12-06T14:36:46.1958450Z Start the application with gorazana serve from its directory.
+2026-12-06T14:36:46.2726840Z … Test bench init
+2026-12-06T14:36:46.3025039Z … Cloning Goravel v1.18.0
+2026-12-06T14:36:46.6026151Z Note: switching to '31651f646ccedf1701471bf01285111270a9d370'.
+2026-12-06T14:36:46.6026668Z 
+2026-12-06T14:36:46.6027210Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T14:36:46.6028259Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T14:36:46.6030121Z state without impacting any branches by switching back to a branch.
+2026-12-06T14:36:46.6031068Z 
+2026-12-06T14:36:46.6031591Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T14:36:46.6032551Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T14:36:46.6033020Z 
+2026-12-06T14:36:46.6033258Z   git switch -c <new-branch-name>
+2026-12-06T14:36:46.6033616Z 
+2026-12-06T14:36:46.6033807Z Or undo this operation with:
+2026-12-06T14:36:46.6034088Z 
+2026-12-06T14:36:46.6034230Z   git switch -
+2026-12-06T14:36:46.6034434Z 
+2026-12-06T14:36:46.6034959Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T14:36:46.6035540Z 
+2026-12-06T14:36:46.6852660Z … Installing core
+2026-12-06T14:36:47.7636724Z … Installing core
+2026-12-06T14:36:48.4430518Z ✓ Installing core (679ms)
+2026-12-06T14:36:48.5906673Z warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.6205640Z warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.7979924Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/bootstrap/app.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8042389Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/bootstrap/migrations.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8143540Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/ai.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8209999Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/app.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8275495Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/auth.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8322745Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/cache.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8365281Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/cors.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8409432Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/database.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8480957Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/filesystems.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8537169Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/grpc.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8592036Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/hashing.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8634688Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/http.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8679887Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/jwt.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8748215Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/logging.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8796946Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/mail.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8930717Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/queue.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.8981062Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/session.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.9036529Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/config/telemetry.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.9084396Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/database/migrations/20210101000001_create_jobs_table.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.9158728Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/main.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.9312469Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/routes/web.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.9361260Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/tests/feature/example_test.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:48.9539885Z warning: in the working copy of '.gorazana-backup/20261206T143647Z/tests/test_case.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.2716838Z warning: in the working copy of 'app/facades/facades.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.2918659Z warning: in the working copy of 'bootstrap/app.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.2970966Z warning: in the working copy of 'bootstrap/appkey/appkey.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3014605Z warning: in the working copy of 'bootstrap/diagnostics.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3064319Z warning: in the working copy of 'bootstrap/middleware.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3112024Z warning: in the working copy of 'bootstrap/module_description.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3168314Z warning: in the working copy of 'bootstrap/modules.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3233134Z warning: in the working copy of 'bootstrap/package_paths.generated.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3316853Z warning: in the working copy of 'bootstrap/providers.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3369489Z warning: in the working copy of 'bootstrap/retired.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3413429Z warning: in the working copy of 'bootstrap/ui.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3459631Z warning: in the working copy of 'config/app.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3519579Z warning: in the working copy of 'config/cache.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3576671Z warning: in the working copy of 'config/cors.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3635720Z warning: in the working copy of 'config/database.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3685676Z warning: in the working copy of 'config/filesystems.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3739612Z warning: in the working copy of 'config/hashing.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3788447Z warning: in the working copy of 'config/http.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3854942Z warning: in the working copy of 'config/inertia.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3902878Z warning: in the working copy of 'config/labels.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.3962661Z warning: in the working copy of 'config/labels.json', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.4014197Z warning: in the working copy of 'config/logging.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.4070684Z warning: in the working copy of 'config/logging_test.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.4127125Z warning: in the working copy of 'config/mail.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.4199822Z warning: in the working copy of 'config/queue.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.4247132Z warning: in the working copy of 'config/session.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.4296619Z warning: in the working copy of 'core/resources/README.md', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.4374669Z warning: in the working copy of 'core/resources/brand/README.md', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.4422540Z warning: in the working copy of 'core/resources/brand/icons/README.md', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.4924963Z warning: in the working copy of 'core/resources/brand/icons/billing.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.5084802Z warning: in the working copy of 'core/resources/brand/icons/check-circle.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.5449598Z warning: in the working copy of 'core/resources/brand/icons/document-theme.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.5718868Z warning: in the working copy of 'core/resources/brand/icons/duplicate.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.5806360Z warning: in the working copy of 'core/resources/brand/icons/eye-off.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.5896765Z warning: in the working copy of 'core/resources/brand/icons/eye.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.5992427Z warning: in the working copy of 'core/resources/brand/icons/grid.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.6105555Z warning: in the working copy of 'core/resources/brand/icons/history.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.6459309Z warning: in the working copy of 'core/resources/brand/icons/languages.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.6708820Z warning: in the working copy of 'core/resources/brand/icons/message.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.7961014Z warning: in the working copy of 'core/resources/brand/icons/tier.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.8023591Z warning: in the working copy of 'core/resources/brand/icons/undo.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.8245689Z warning: in the working copy of 'core/resources/brand/icons/zoom-in.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.8296789Z warning: in the working copy of 'core/resources/brand/icons/zoom-out.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.8341091Z warning: in the working copy of 'core/resources/brand/identity/README.md', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.8448052Z warning: in the working copy of 'core/resources/brand/identity/artwork.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.8653899Z warning: in the working copy of 'core/resources/brand/identity/favicon.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.8710867Z warning: in the working copy of 'core/resources/brand/identity/mark.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.8775133Z warning: in the working copy of 'core/resources/brand/identity/maskable.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9027774Z warning: in the working copy of 'core/resources/brand/styles/.gitignore', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9087558Z warning: in the working copy of 'core/resources/brand/styles/README.md', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9150261Z warning: in the working copy of 'core/resources/brand/styles/base.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9208604Z warning: in the working copy of 'core/resources/brand/styles/package.json', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9255738Z warning: in the working copy of 'core/resources/brand/styles/recipes.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9302076Z warning: in the working copy of 'core/resources/brand/styles/scripts/build.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9359472Z warning: in the working copy of 'core/resources/brand/styles/scripts/contrast.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9426690Z warning: in the working copy of 'core/resources/brand/styles/scripts/generate-identity.py', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9474762Z warning: in the working copy of 'core/resources/brand/styles/source/tokens.source.json', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9535767Z warning: in the working copy of 'core/resources/brand/styles/tests/foundation.test.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9585599Z warning: in the working copy of 'core/resources/brand/styles/tokens.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9661345Z warning: in the working copy of 'core/resources/brand/styles/tokens.json', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9667884Z warning: in the working copy of 'core/resources/inertia/app.gohtml', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9734554Z warning: in the working copy of 'core/resources/js/app.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9783428Z warning: in the working copy of 'core/resources/js/architecture.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9834891Z warning: in the working copy of 'core/resources/js/components/AppLink/AppLink.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:49.9891295Z warning: in the working copy of 'core/resources/js/components/AppLink/AppLink.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0043820Z warning: in the working copy of 'core/resources/js/components/AppLink/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0087568Z warning: in the working copy of 'core/resources/js/components/Avatar/Avatar.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0134851Z warning: in the working copy of 'core/resources/js/components/Avatar/Avatar.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0189933Z warning: in the working copy of 'core/resources/js/components/Avatar/Avatar.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0239006Z warning: in the working copy of 'core/resources/js/components/Avatar/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0290882Z warning: in the working copy of 'core/resources/js/components/Badge/Badge.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0359582Z warning: in the working copy of 'core/resources/js/components/Badge/Badge.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0453736Z warning: in the working copy of 'core/resources/js/components/Badge/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0493868Z warning: in the working copy of 'core/resources/js/components/Breadcrumbs/Breadcrumbs.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0550007Z warning: in the working copy of 'core/resources/js/components/Breadcrumbs/Breadcrumbs.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0623548Z warning: in the working copy of 'core/resources/js/components/Breadcrumbs/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0690650Z warning: in the working copy of 'core/resources/js/components/BulkBar/BulkBar.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0769008Z warning: in the working copy of 'core/resources/js/components/BulkBar/BulkBar.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0818230Z warning: in the working copy of 'core/resources/js/components/BulkBar/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0868834Z warning: in the working copy of 'core/resources/js/components/Button/Button.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0913282Z warning: in the working copy of 'core/resources/js/components/Button/Button.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.0958659Z warning: in the working copy of 'core/resources/js/components/Button/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1028309Z warning: in the working copy of 'core/resources/js/components/Callout/Callout.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1093155Z warning: in the working copy of 'core/resources/js/components/Callout/Callout.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1167676Z warning: in the working copy of 'core/resources/js/components/Callout/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1217923Z warning: in the working copy of 'core/resources/js/components/Checkbox/Checkbox.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1268576Z warning: in the working copy of 'core/resources/js/components/Checkbox/Checkbox.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1319065Z warning: in the working copy of 'core/resources/js/components/Checkbox/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1373605Z warning: in the working copy of 'core/resources/js/components/ChoiceInput/ChoiceInput.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1452280Z warning: in the working copy of 'core/resources/js/components/ChoiceInput/ChoiceInput.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1504789Z warning: in the working copy of 'core/resources/js/components/ChoiceInput/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1549935Z warning: in the working copy of 'core/resources/js/components/ConfirmDialog/ConfirmDialog.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1617497Z warning: in the working copy of 'core/resources/js/components/ConfirmDialog/ConfirmDialog.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1677251Z warning: in the working copy of 'core/resources/js/components/ConfirmDialog/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1739102Z warning: in the working copy of 'core/resources/js/components/CustomFields/CustomFields.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1808041Z warning: in the working copy of 'core/resources/js/components/CustomFields/FieldEditor.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1863190Z warning: in the working copy of 'core/resources/js/components/CustomFields/FormRenderer.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1919023Z warning: in the working copy of 'core/resources/js/components/CustomFields/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.1970584Z warning: in the working copy of 'core/resources/js/components/CustomFields/types.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2022690Z warning: in the working copy of 'core/resources/js/components/CustomFields/visibility.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2084293Z warning: in the working copy of 'core/resources/js/components/DataHead/DataHead.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2194940Z warning: in the working copy of 'core/resources/js/components/DataHead/DataHead.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2252350Z warning: in the working copy of 'core/resources/js/components/DataHead/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2298027Z warning: in the working copy of 'core/resources/js/components/DataHead/parent.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2362484Z warning: in the working copy of 'core/resources/js/components/DataTable/DataTable.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2417612Z warning: in the working copy of 'core/resources/js/components/DataTable/DataTable.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2500561Z warning: in the working copy of 'core/resources/js/components/DataTable/EditableDataTable.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2561306Z warning: in the working copy of 'core/resources/js/components/DataTable/EditableDataTable.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2627530Z warning: in the working copy of 'core/resources/js/components/DataTable/StaticDataTable.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2684793Z warning: in the working copy of 'core/resources/js/components/DataTable/StaticDataTable.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2742122Z warning: in the working copy of 'core/resources/js/components/DataTable/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2809750Z warning: in the working copy of 'core/resources/js/components/DataToolbar/DataToolbar.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2852857Z warning: in the working copy of 'core/resources/js/components/DataToolbar/DataToolbar.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2897242Z warning: in the working copy of 'core/resources/js/components/DataToolbar/FilterChips.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.2954406Z warning: in the working copy of 'core/resources/js/components/DataToolbar/FilterMenu.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.3025021Z warning: in the working copy of 'core/resources/js/components/DataToolbar/FilterMenu.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.3414450Z warning: in the working copy of 'core/resources/js/components/DataToolbar/OptionMenu.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.3485839Z warning: in the working copy of 'core/resources/js/components/DataToolbar/RegisterFilters.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.3556260Z warning: in the working copy of 'core/resources/js/components/DataToolbar/ToolbarGroup.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.3610347Z warning: in the working copy of 'core/resources/js/components/DataToolbar/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.3659795Z warning: in the working copy of 'core/resources/js/components/DateTimeField/DateTimeField.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.3706581Z warning: in the working copy of 'core/resources/js/components/DateTimeField/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.3756010Z warning: in the working copy of 'core/resources/js/components/DescriptionList/DescriptionList.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.3820212Z warning: in the working copy of 'core/resources/js/components/DescriptionList/DescriptionList.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.3898962Z warning: in the working copy of 'core/resources/js/components/DescriptionList/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.3945651Z warning: in the working copy of 'core/resources/js/components/Drawer/Drawer.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4007495Z warning: in the working copy of 'core/resources/js/components/Drawer/Drawer.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4081229Z warning: in the working copy of 'core/resources/js/components/Drawer/DrawerSection.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4137710Z warning: in the working copy of 'core/resources/js/components/Drawer/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4178562Z warning: in the working copy of 'core/resources/js/components/EmptyState/EmptyState.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4258458Z warning: in the working copy of 'core/resources/js/components/EmptyState/EmptyState.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4325165Z warning: in the working copy of 'core/resources/js/components/EmptyState/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4388108Z warning: in the working copy of 'core/resources/js/components/Field/Field.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4434603Z warning: in the working copy of 'core/resources/js/components/Field/Field.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4505160Z warning: in the working copy of 'core/resources/js/components/Field/PasswordField.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4609259Z warning: in the working copy of 'core/resources/js/components/Field/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4664687Z warning: in the working copy of 'core/resources/js/components/FileInput/FileInput.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4734678Z warning: in the working copy of 'core/resources/js/components/FileInput/FileInput.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4788084Z warning: in the working copy of 'core/resources/js/components/FileInput/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4843317Z warning: in the working copy of 'core/resources/js/components/FormLayout/FormLayout.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4905459Z warning: in the working copy of 'core/resources/js/components/FormLayout/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.4979929Z warning: in the working copy of 'core/resources/js/components/Glyph/Glyph.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5033671Z warning: in the working copy of 'core/resources/js/components/Glyph/Glyph.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5088904Z warning: in the working copy of 'core/resources/js/components/Glyph/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5145437Z warning: in the working copy of 'core/resources/js/components/Help/Help.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5200219Z warning: in the working copy of 'core/resources/js/components/Help/HelpArticleContent.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5243324Z warning: in the working copy of 'core/resources/js/components/Help/HelpArticleContent.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5341925Z warning: in the working copy of 'core/resources/js/components/Help/HelpLink.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5384534Z warning: in the working copy of 'core/resources/js/components/Help/HelpPanel.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5425350Z warning: in the working copy of 'core/resources/js/components/Help/HelpProvider.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5484869Z warning: in the working copy of 'core/resources/js/components/Help/HelpProvider.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5545490Z warning: in the working copy of 'core/resources/js/components/Help/HelpSearch.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5600808Z warning: in the working copy of 'core/resources/js/components/Help/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5742273Z warning: in the working copy of 'core/resources/js/components/HelpTip/HelpTip.geometry.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5791142Z warning: in the working copy of 'core/resources/js/components/HelpTip/HelpTip.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5837910Z warning: in the working copy of 'core/resources/js/components/HelpTip/HelpTip.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5886262Z warning: in the working copy of 'core/resources/js/components/HelpTip/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5944716Z warning: in the working copy of 'core/resources/js/components/HierarchyChart/HierarchyChart.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.5993055Z warning: in the working copy of 'core/resources/js/components/HierarchyChart/HierarchyChart.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6057209Z warning: in the working copy of 'core/resources/js/components/HierarchyChart/HierarchyChart.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6103526Z warning: in the working copy of 'core/resources/js/components/HierarchyChart/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6157695Z warning: in the working copy of 'core/resources/js/components/HierarchyChart/model.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6224171Z warning: in the working copy of 'core/resources/js/components/HierarchyChart/model.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6275504Z warning: in the working copy of 'core/resources/js/components/LanguageSwitch/LanguageSwitch.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6336020Z warning: in the working copy of 'core/resources/js/components/LanguageSwitch/LanguageSwitch.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6380086Z warning: in the working copy of 'core/resources/js/components/LanguageSwitch/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6438049Z warning: in the working copy of 'core/resources/js/components/Modal/Modal.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6509461Z warning: in the working copy of 'core/resources/js/components/Modal/index.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6569103Z warning: in the working copy of 'core/resources/js/components/Modal/modal.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6643243Z warning: in the working copy of 'core/resources/js/components/OneTimeSecret/OneTimeSecret.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6720776Z warning: in the working copy of 'core/resources/js/components/OneTimeSecret/OneTimeSecret.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6769878Z warning: in the working copy of 'core/resources/js/components/OneTimeSecret/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6820428Z warning: in the working copy of 'core/resources/js/components/PageHeader/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6867900Z warning: in the working copy of 'core/resources/js/components/Pagination/Pagination.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6929822Z warning: in the working copy of 'core/resources/js/components/Pagination/Pagination.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.6989373Z warning: in the working copy of 'core/resources/js/components/Pagination/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7065439Z warning: in the working copy of 'core/resources/js/components/Panel/Panel.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7115285Z warning: in the working copy of 'core/resources/js/components/Panel/Panel.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7160460Z warning: in the working copy of 'core/resources/js/components/Panel/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7204733Z warning: in the working copy of 'core/resources/js/components/PreviewWorkspace/PreviewWorkspace.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7248230Z warning: in the working copy of 'core/resources/js/components/PreviewWorkspace/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7296766Z warning: in the working copy of 'core/resources/js/components/Progress/Progress.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7343632Z warning: in the working copy of 'core/resources/js/components/Progress/Progress.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7487588Z warning: in the working copy of 'core/resources/js/components/Progress/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7542380Z warning: in the working copy of 'core/resources/js/components/RecordCell/RecordCell.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7613675Z warning: in the working copy of 'core/resources/js/components/RecordCell/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7673556Z warning: in the working copy of 'core/resources/js/components/RecordList/RecordList.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7726736Z warning: in the working copy of 'core/resources/js/components/RecordList/RecordList.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7788495Z warning: in the working copy of 'core/resources/js/components/RecordList/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7870123Z warning: in the working copy of 'core/resources/js/components/RegionalFields/RegionalFields.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7914061Z warning: in the working copy of 'core/resources/js/components/RegionalFields/RegionalFields.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.7964107Z warning: in the working copy of 'core/resources/js/components/RegionalFields/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8013159Z warning: in the working copy of 'core/resources/js/components/RowMenu/RowMenu.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8083297Z warning: in the working copy of 'core/resources/js/components/RowMenu/RowMenu.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8150203Z warning: in the working copy of 'core/resources/js/components/RowMenu/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8195135Z warning: in the working copy of 'core/resources/js/components/SearchField/SearchField.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8240100Z warning: in the working copy of 'core/resources/js/components/SearchField/SearchField.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8290158Z warning: in the working copy of 'core/resources/js/components/SearchField/debounce.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8339632Z warning: in the working copy of 'core/resources/js/components/SearchField/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8382362Z warning: in the working copy of 'core/resources/js/components/SearchField/timing.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8425994Z warning: in the working copy of 'core/resources/js/components/SearchPicker/SearchPicker.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8481577Z warning: in the working copy of 'core/resources/js/components/SearchPicker/SearchPicker.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8551847Z warning: in the working copy of 'core/resources/js/components/SearchPicker/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8604198Z warning: in the working copy of 'core/resources/js/components/SearchPicker/sources.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8693932Z warning: in the working copy of 'core/resources/js/components/SearchPicker/useSearchRequest.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8740917Z warning: in the working copy of 'core/resources/js/components/Select/Select.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8785430Z warning: in the working copy of 'core/resources/js/components/Select/Select.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8829539Z warning: in the working copy of 'core/resources/js/components/Select/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8874645Z warning: in the working copy of 'core/resources/js/components/Skeleton/Skeleton.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.8961933Z warning: in the working copy of 'core/resources/js/components/Skeleton/Skeleton.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9045935Z warning: in the working copy of 'core/resources/js/components/Skeleton/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9091405Z warning: in the working copy of 'core/resources/js/components/Stat/Stat.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9153516Z warning: in the working copy of 'core/resources/js/components/Stat/Stat.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9219763Z warning: in the working copy of 'core/resources/js/components/Stat/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9296842Z warning: in the working copy of 'core/resources/js/components/Status/Status.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9365592Z warning: in the working copy of 'core/resources/js/components/Status/Status.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9410646Z warning: in the working copy of 'core/resources/js/components/Status/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9467804Z warning: in the working copy of 'core/resources/js/components/Stepper/Stepper.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9525938Z warning: in the working copy of 'core/resources/js/components/Stepper/Stepper.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9578593Z warning: in the working copy of 'core/resources/js/components/Stepper/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9628186Z warning: in the working copy of 'core/resources/js/components/Tabs/Tabs.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9692552Z warning: in the working copy of 'core/resources/js/components/Tabs/Tabs.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9772818Z warning: in the working copy of 'core/resources/js/components/Tabs/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9823095Z warning: in the working copy of 'core/resources/js/components/Textarea/Textarea.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9875696Z warning: in the working copy of 'core/resources/js/components/Textarea/Textarea.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9929648Z warning: in the working copy of 'core/resources/js/components/Textarea/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:50.9986708Z warning: in the working copy of 'core/resources/js/components/Toaster/Toaster.feedback.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0040240Z warning: in the working copy of 'core/resources/js/components/Toaster/Toaster.notice.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0113860Z warning: in the working copy of 'core/resources/js/components/Toaster/Toaster.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0214587Z warning: in the working copy of 'core/resources/js/components/Toaster/Toaster.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0276272Z warning: in the working copy of 'core/resources/js/components/Toaster/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0330074Z warning: in the working copy of 'core/resources/js/components/Wizard/Wizard.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0419760Z warning: in the working copy of 'core/resources/js/components/Wizard/index.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0482602Z warning: in the working copy of 'core/resources/js/components/Wizard/wizard.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0555714Z warning: in the working copy of 'core/resources/js/components/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0618590Z warning: in the working copy of 'core/resources/js/layouts/InboxBell.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0668360Z warning: in the working copy of 'core/resources/js/layouts/PublicLayout.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0717707Z warning: in the working copy of 'core/resources/js/layouts/PublicLayout.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0768778Z warning: in the working copy of 'core/resources/js/layouts/SupportBanner.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0837553Z warning: in the working copy of 'core/resources/js/layouts/SupportBanner.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0889969Z warning: in the working copy of 'core/resources/js/layouts/WorkspaceLayout.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0947241Z warning: in the working copy of 'core/resources/js/layouts/WorkspaceLayout.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.0995911Z warning: in the working copy of 'core/resources/js/layouts/shell/AccountMenu.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1053045Z warning: in the working copy of 'core/resources/js/layouts/shell/AccountMenu.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1108518Z warning: in the working copy of 'core/resources/js/layouts/shell/CommandPalette.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1172203Z warning: in the working copy of 'core/resources/js/layouts/shell/CommandPalette.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1222278Z warning: in the working copy of 'core/resources/js/layouts/shell/Dock.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1272573Z warning: in the working copy of 'core/resources/js/layouts/shell/Dock.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1317515Z warning: in the working copy of 'core/resources/js/layouts/shell/NavCount.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1373713Z warning: in the working copy of 'core/resources/js/layouts/shell/PinnedList.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1420525Z warning: in the working copy of 'core/resources/js/layouts/shell/Sidebar.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1503979Z warning: in the working copy of 'core/resources/js/layouts/shell/Sidebar.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1565778Z warning: in the working copy of 'core/resources/js/layouts/shell/TenantSwitcher.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1616972Z warning: in the working copy of 'core/resources/js/layouts/shell/TenantSwitcher.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1709437Z warning: in the working copy of 'core/resources/js/layouts/shell/TopBar.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1779647Z warning: in the working copy of 'core/resources/js/layouts/shell/TopBar.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1826835Z warning: in the working copy of 'core/resources/js/layouts/shell/WorkspaceLoading.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1901396Z warning: in the working copy of 'core/resources/js/layouts/shell/appFilter.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.1945583Z warning: in the working copy of 'core/resources/js/layouts/shell/storage.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2030045Z warning: in the working copy of 'core/resources/js/layouts/shell/useDockPosition.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2081139Z warning: in the working copy of 'core/resources/js/layouts/shell/useDockPosition.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2139453Z warning: in the working copy of 'core/resources/js/layouts/shell/useNavigationBusy.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2192158Z warning: in the working copy of 'core/resources/js/layouts/shell/useNavigationBusy.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2242994Z warning: in the working copy of 'core/resources/js/layouts/shell/usePageCycle.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2306085Z warning: in the working copy of 'core/resources/js/layouts/shell/usePageCycle.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2367383Z warning: in the working copy of 'core/resources/js/lib/anonymousHistory.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2425859Z warning: in the working copy of 'core/resources/js/lib/anonymousHistory.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2492979Z warning: in the working copy of 'core/resources/js/lib/app.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2538704Z warning: in the working copy of 'core/resources/js/lib/app.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2600327Z warning: in the working copy of 'core/resources/js/lib/brand.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2663171Z warning: in the working copy of 'core/resources/js/lib/brand.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2732103Z warning: in the working copy of 'core/resources/js/lib/csrf.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2797690Z warning: in the working copy of 'core/resources/js/lib/csrf.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2846023Z warning: in the working copy of 'core/resources/js/lib/displayPreferences.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2941612Z warning: in the working copy of 'core/resources/js/lib/form.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.2998198Z warning: in the working copy of 'core/resources/js/lib/form.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3045891Z warning: in the working copy of 'core/resources/js/lib/format.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3102063Z warning: in the working copy of 'core/resources/js/lib/format.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3165074Z warning: in the working copy of 'core/resources/js/lib/historyGuard.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3240869Z warning: in the working copy of 'core/resources/js/lib/historyGuard.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3330024Z warning: in the working copy of 'core/resources/js/lib/i18n.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3385481Z warning: in the working copy of 'core/resources/js/lib/i18n.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3442763Z warning: in the working copy of 'core/resources/js/lib/i18n_labels.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3530906Z warning: in the working copy of 'core/resources/js/lib/index.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3605398Z warning: in the working copy of 'core/resources/js/lib/labels.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3663138Z warning: in the working copy of 'core/resources/js/lib/labels.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3732318Z warning: in the working copy of 'core/resources/js/lib/messages.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3819381Z warning: in the working copy of 'core/resources/js/lib/messages.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3879507Z warning: in the working copy of 'core/resources/js/lib/money.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3936517Z warning: in the working copy of 'core/resources/js/lib/money.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.3987331Z warning: in the working copy of 'core/resources/js/lib/motion.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4059379Z warning: in the working copy of 'core/resources/js/lib/motion.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4111582Z warning: in the working copy of 'core/resources/js/lib/navigation.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4166559Z warning: in the working copy of 'core/resources/js/lib/navigation.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4223030Z warning: in the working copy of 'core/resources/js/lib/page_resolver.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4275950Z warning: in the working copy of 'core/resources/js/lib/page_resolver.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4330602Z warning: in the working copy of 'core/resources/js/lib/pagedRows.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4382191Z warning: in the working copy of 'core/resources/js/lib/pagedRows.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4429510Z warning: in the working copy of 'core/resources/js/lib/pagerVisit.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4484665Z warning: in the working copy of 'core/resources/js/lib/partialReload.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4536389Z warning: in the working copy of 'core/resources/js/lib/product.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4584926Z warning: in the working copy of 'core/resources/js/lib/records.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4632268Z warning: in the working copy of 'core/resources/js/lib/records.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4683758Z warning: in the working copy of 'core/resources/js/lib/registerColumns.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4740576Z warning: in the working copy of 'core/resources/js/lib/registerColumns.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4781531Z warning: in the working copy of 'core/resources/js/lib/requestFailure.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4822180Z warning: in the working copy of 'core/resources/js/lib/requestFailure.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4892353Z warning: in the working copy of 'core/resources/js/lib/routes.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.4935587Z warning: in the working copy of 'core/resources/js/lib/routes.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5025092Z warning: in the working copy of 'core/resources/js/lib/server_routes.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5100576Z warning: in the working copy of 'core/resources/js/lib/table.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5161061Z warning: in the working copy of 'core/resources/js/lib/tablePreferences.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5204457Z warning: in the working copy of 'core/resources/js/lib/tablePreferences.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5262343Z warning: in the working copy of 'core/resources/js/lib/ui/contract.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5306567Z warning: in the working copy of 'core/resources/js/lib/ui/contract.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5375686Z warning: in the working copy of 'core/resources/js/lib/ui/transport.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5452911Z warning: in the working copy of 'core/resources/js/lib/ui/transport.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5516857Z warning: in the working copy of 'core/resources/js/lib/unsavedChanges.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5579368Z warning: in the working copy of 'core/resources/js/lib/unsavedChanges.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5629486Z warning: in the working copy of 'core/resources/js/pages/core/workspace/AppPreview.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5685098Z warning: in the working copy of 'core/resources/js/pages/core/workspace/AppPreview.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5750688Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Apps.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5812636Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Apps.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5857533Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Help.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5898761Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Help.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.5970974Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Home.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6027575Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Home.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6096889Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Search.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6148451Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Search.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6193223Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Settings.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6237543Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Settings.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6308254Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Settings.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6359156Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Status.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6431276Z warning: in the working copy of 'core/resources/js/pages/core/workspace/Status.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6503168Z warning: in the working copy of 'core/resources/js/pages/core/workspace/home/HomeHeader.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6569176Z warning: in the working copy of 'core/resources/js/pages/core/workspace/home/HomeHeader.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6621363Z warning: in the working copy of 'core/resources/js/pages/core/workspace/home/OverviewCard.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6679224Z warning: in the working copy of 'core/resources/js/pages/core/workspace/home/RecentVisitsCard.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6807870Z warning: in the working copy of 'core/resources/js/pages/core/workspace/home/TileGrid.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6857184Z warning: in the working copy of 'core/resources/js/pages/core/workspace/home/UpdatesCard.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6907244Z warning: in the working copy of 'core/resources/js/pages/core/workspace/home/cards.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.6965029Z warning: in the working copy of 'core/resources/js/pages/core/workspace/home/when.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7006386Z warning: in the working copy of 'core/resources/js/routes.generated.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7064024Z warning: in the working copy of 'core/resources/js/tests/a11y.test.tsx', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7147531Z warning: in the working copy of 'core/resources/js/tests/dark.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7205454Z warning: in the working copy of 'core/resources/js/tests/glyphs.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7260691Z warning: in the working copy of 'core/resources/js/tests/icon-tips.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7302211Z warning: in the working copy of 'core/resources/js/tests/motion.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7363914Z warning: in the working copy of 'core/resources/js/tests/table-overflow.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7418705Z warning: in the working copy of 'core/resources/js/tests/toast-placement.test.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7476483Z warning: in the working copy of 'core/resources/js/tests/unsavedHistory.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7522619Z warning: in the working copy of 'core/resources/js/types/generated.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7596307Z warning: in the working copy of 'core/resources/js/types/page.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7669384Z warning: in the working copy of 'core/resources/lang/en.json', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7728519Z warning: in the working copy of 'core/resources/lang/fr.json', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7788602Z warning: in the working copy of 'core/resources/styles/auth.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7882299Z warning: in the working copy of 'core/resources/styles/components.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7937405Z warning: in the working copy of 'core/resources/styles/core.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.7996637Z warning: in the working copy of 'core/resources/styles/data.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8071846Z warning: in the working copy of 'core/resources/styles/glyphs.generated.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8143726Z warning: in the working copy of 'core/resources/styles/glyphs/README.md', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8189347Z warning: in the working copy of 'core/resources/styles/glyphs/alert.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8244754Z warning: in the working copy of 'core/resources/styles/glyphs/apps.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8330839Z warning: in the working copy of 'core/resources/styles/glyphs/ban.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8386478Z warning: in the working copy of 'core/resources/styles/glyphs/check-circle.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8391273Z warning: in the working copy of 'core/resources/styles/glyphs/check.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8439599Z warning: in the working copy of 'core/resources/styles/glyphs/chevron-down.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8507066Z warning: in the working copy of 'core/resources/styles/glyphs/chevron-left.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8555141Z warning: in the working copy of 'core/resources/styles/glyphs/chevron-right.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8622096Z warning: in the working copy of 'core/resources/styles/glyphs/chevron-up-down.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8709037Z warning: in the working copy of 'core/resources/styles/glyphs/chevron-up.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8761851Z warning: in the working copy of 'core/resources/styles/glyphs/chevrons-left.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8818556Z warning: in the working copy of 'core/resources/styles/glyphs/chevrons-right.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8880006Z warning: in the working copy of 'core/resources/styles/glyphs/column-grip.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.8951342Z warning: in the working copy of 'core/resources/styles/glyphs/column-resize.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9005058Z warning: in the working copy of 'core/resources/styles/glyphs/columns.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9067947Z warning: in the working copy of 'core/resources/styles/glyphs/database.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9130748Z warning: in the working copy of 'core/resources/styles/glyphs/density.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9179806Z warning: in the working copy of 'core/resources/styles/glyphs/email.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9225969Z warning: in the working copy of 'core/resources/styles/glyphs/globe.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9288708Z warning: in the working copy of 'core/resources/styles/glyphs/grip.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9333449Z warning: in the working copy of 'core/resources/styles/glyphs/help-circle.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9399232Z warning: in the working copy of 'core/resources/styles/glyphs/history.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9469239Z warning: in the working copy of 'core/resources/styles/glyphs/info.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9522581Z warning: in the working copy of 'core/resources/styles/glyphs/key.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9573854Z warning: in the working copy of 'core/resources/styles/glyphs/more.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9629274Z warning: in the working copy of 'core/resources/styles/glyphs/people.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9670256Z warning: in the working copy of 'core/resources/styles/glyphs/pin-filled.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9761271Z warning: in the working copy of 'core/resources/styles/glyphs/print.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9812154Z warning: in the working copy of 'core/resources/styles/glyphs/sidebar-collapse.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9856874Z warning: in the working copy of 'core/resources/styles/glyphs/sidebar-expand.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9908551Z warning: in the working copy of 'core/resources/styles/glyphs/sort.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:51.9976049Z warning: in the working copy of 'core/resources/styles/glyphs/trend-down.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0126519Z warning: in the working copy of 'core/resources/styles/glyphs/trend-up.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0194740Z warning: in the working copy of 'core/resources/styles/glyphs/users.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0200730Z warning: in the working copy of 'core/resources/styles/glyphs/view.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0246118Z warning: in the working copy of 'core/resources/styles/glyphs/warning.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0252170Z warning: in the working copy of 'core/resources/styles/help.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0310014Z warning: in the working copy of 'core/resources/styles/images/workspace-hills.svg', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0351475Z warning: in the working copy of 'core/resources/styles/motion.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0393828Z warning: in the working copy of 'core/resources/styles/workspace.css', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0506063Z warning: in the working copy of 'eslint.config.js', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0560390Z warning: in the working copy of 'go.mod', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0618770Z warning: in the working copy of 'go.sum', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0686527Z warning: in the working copy of 'main.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0738659Z warning: in the working copy of 'modules.lock.json', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.0891186Z warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1051628Z warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1097618Z warning: in the working copy of 'playwright.config.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1151489Z warning: in the working copy of 'public/site.webmanifest', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1294374Z warning: in the working copy of 'scripts/audit-page-props.sh', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1352825Z warning: in the working copy of 'scripts/audit-triage.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1402870Z warning: in the working copy of 'scripts/audit-triage.test.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1455647Z warning: in the working copy of 'scripts/build-logger.d.mts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1533207Z warning: in the working copy of 'scripts/build-logger.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1582695Z warning: in the working copy of 'scripts/build-logger.test.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1660676Z warning: in the working copy of 'scripts/dev-launch.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1702987Z warning: in the working copy of 'scripts/dev-launch.test.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1759408Z warning: in the working copy of 'scripts/dev-server.d.mts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1804890Z warning: in the working copy of 'scripts/dev-server.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1847094Z warning: in the working copy of 'scripts/dev-server.test.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1889162Z warning: in the working copy of 'scripts/glyphs.d.mts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.1944731Z warning: in the working copy of 'scripts/glyphs.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2011260Z warning: in the working copy of 'scripts/icon-tips.d.mts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2074272Z warning: in the working copy of 'scripts/icon-tips.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2125875Z warning: in the working copy of 'scripts/media-tokens.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2170280Z warning: in the working copy of 'scripts/module-discovery.d.mts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2214284Z warning: in the working copy of 'scripts/module-discovery.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2291373Z warning: in the working copy of 'scripts/module-discovery.test.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2352098Z warning: in the working copy of 'scripts/module-matrix.sh', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2394523Z warning: in the working copy of 'scripts/module-names.json', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2438870Z warning: in the working copy of 'scripts/modules-sync.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2495132Z warning: in the working copy of 'scripts/n25-css.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2554756Z warning: in the working copy of 'scripts/n25-page-audit.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2620446Z warning: in the working copy of 'scripts/n25-rules.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2693897Z warning: in the working copy of 'scripts/n25-rules.test.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2753286Z warning: in the working copy of 'scripts/package-paths-linked.test.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2797241Z warning: in the working copy of 'scripts/package-paths.mjs', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2840343Z warning: in the working copy of 'scripts/pilot-check.sh', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2918995Z warning: in the working copy of 'scripts/publication-link-type.ps1', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.2980911Z warning: in the working copy of 'scripts/smoke-container.sh', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3025335Z warning: in the working copy of 'tests/browser/module_registry_test.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3084066Z warning: in the working copy of 'tests/browser/server_test.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3136738Z warning: in the working copy of 'tests/e2e/audit/crawl.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3191950Z warning: in the working copy of 'tests/e2e/fixtures.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3240778Z warning: in the working copy of 'tests/e2e/glyphs.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3294290Z warning: in the working copy of 'tests/e2e/i18n.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3351229Z warning: in the working copy of 'tests/e2e/integration/copy-review.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3400869Z warning: in the working copy of 'tests/e2e/integration/display-settings.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3446418Z warning: in the working copy of 'tests/e2e/integration/downloads.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3491210Z warning: in the working copy of 'tests/e2e/integration/loading.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3568028Z warning: in the working copy of 'tests/e2e/integration/login-reload.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3661487Z warning: in the working copy of 'tests/e2e/integration/n25-core-conformance.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3717947Z warning: in the working copy of 'tests/e2e/integration/no-reload.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3778011Z warning: in the working copy of 'tests/e2e/integration/organisation-identity.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3845548Z warning: in the working copy of 'tests/e2e/integration/page-parent.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3903419Z warning: in the working copy of 'tests/e2e/integration/request-failure.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.3967012Z warning: in the working copy of 'tests/e2e/integration/shared-ui.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.4046870Z warning: in the working copy of 'tests/e2e/integration/shell-review.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.4096132Z warning: in the working copy of 'tests/e2e/integration/shell.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.4161142Z warning: in the working copy of 'tests/e2e/integration/table-page-size.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.4206721Z warning: in the working copy of 'tests/e2e/shell.spec.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.4261832Z warning: in the working copy of 'tools/modules/main.go', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.4308559Z warning: in the working copy of 'tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.4407754Z warning: in the working copy of 'tygo.yaml', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.4452926Z warning: in the working copy of 'vite.config.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.4501384Z warning: in the working copy of 'vitest.config.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:52.4557387Z warning: in the working copy of 'vitest.setup.ts', LF will be replaced by CRLF the next time Git touches it
+2026-12-06T14:36:53.2452583Z … Generating application key
+2026-12-06T14:36:59.3975873Z … Running migrations
+2026-12-06T14:37:01.5854800Z   INFO    Running migration
+2026-12-06T14:37:01.5855521Z   INFO    Running: 20261107020000_create_sessions_table
+2026-12-06T14:37:01.6215175Z   INFO    Running: 20261116000100_enable_sqlite_wal
+2026-12-06T14:37:01.6410097Z   INFO    Running: 20261205000000_create_core_module_versions_table
+2026-12-06T14:37:01.6424020Z   INFO    Running: 20261108010000_create_workspace_preferences_tables
+2026-12-06T14:37:01.6448105Z   INFO    Running: 20261112000000_create_workspace_settings_table
+2026-12-06T14:37:01.6462132Z   INFO    Running: 20261130000100_detach_workspace_accounts
+2026-12-06T14:37:01.6479165Z  SUCCESS  Migration success
+2026-12-06T14:37:01.6669177Z … Applying module lifecycle
+2026-12-06T14:37:03.8643941Z … Installing frontend dependencies
+2026-12-06T14:38:50.6381799Z 
+2026-12-06T14:38:50.6382396Z added 373 packages in 2m
+2026-12-06T14:38:51.6103783Z … Generating frontend types
+2026-12-06T14:38:51.9395777Z 
+2026-12-06T14:38:51.9396253Z > types
+2026-12-06T14:38:51.9396672Z > npm run modules:sync && tygo generate && npm run routes
+2026-12-06T14:38:51.9396941Z 
+2026-12-06T14:38:52.2388679Z 
+2026-12-06T14:38:52.2389344Z > modules:sync
+2026-12-06T14:38:52.2389730Z > node scripts/modules-sync.mjs
+2026-12-06T14:38:52.2389968Z 
+2026-12-06T14:38:52.3358381Z Updated tsconfig.json, tygo.yaml
+2026-12-06T14:38:53.6763064Z 
+2026-12-06T14:38:53.6763547Z > routes
+2026-12-06T14:38:53.6764099Z > go run . artisan routes:generate
+2026-12-06T14:38:53.6764377Z 
+2026-12-06T14:38:55.8735691Z   INFO    Generated routes are current
+2026-12-06T14:38:55.9202751Z … Generating glyphs
+2026-12-06T14:38:56.2228336Z 
+2026-12-06T14:38:56.2228824Z > glyphs
+2026-12-06T14:38:56.2232078Z > node scripts/glyphs.mjs
+2026-12-06T14:38:56.2232426Z 
+2026-12-06T14:38:56.3783423Z Wrote core\resources\styles\glyphs.generated.css (105 glyphs).
+2026-12-06T14:38:56.4031526Z … Building frontend
+2026-12-06T14:38:56.7052634Z 
+2026-12-06T14:38:56.7053123Z > build
+2026-12-06T14:38:56.7053830Z > node scripts/glyphs.mjs --check && tsc --noEmit && vite build
+2026-12-06T14:38:56.7054348Z 
+2026-12-06T14:39:06.9732310Z vite v6.4.6 building for production...
+2026-12-06T14:39:07.0595867Z transforming...
+2026-12-06T14:39:09.5177867Z ✓ 711 modules transformed.
+2026-12-06T14:39:09.7298551Z rendering chunks...
+2026-12-06T14:39:10.0321170Z computing gzip size...
+2026-12-06T14:39:10.0482028Z public/build/.vite/manifest.json                    8.29 kB │ gzip:  0.98 kB
+2026-12-06T14:39:10.0483363Z public/build/assets/Settings-C41tq4AZ.css           0.93 kB │ gzip:  0.40 kB
+2026-12-06T14:39:10.0484598Z public/build/assets/Status-ByzEqjgU.css            13.08 kB │ gzip:  3.05 kB
+2026-12-06T14:39:10.0485731Z public/build/assets/app-CYRPz_i6.css              353.01 kB │ gzip: 44.46 kB
+2026-12-06T14:39:10.0488525Z public/build/assets/RecordList-CfsrxWkD.js          0.64 kB │ gzip:  0.41 kB
+2026-12-06T14:39:10.0489827Z public/build/assets/when-HP5kf7e9.js                0.68 kB │ gzip:  0.37 kB
+2026-12-06T14:39:10.0491079Z public/build/assets/EmptyState-C1a0KX7M.js          1.01 kB │ gzip:  0.54 kB
+2026-12-06T14:39:10.0492223Z public/build/assets/Panel-6N9BDW5l.js               1.02 kB │ gzip:  0.52 kB
+2026-12-06T14:39:10.0493386Z public/build/assets/RecentVisitsCard-C2bDLWmR.js    1.21 kB │ gzip:  0.59 kB
+2026-12-06T14:39:10.0494527Z public/build/assets/Select-Brh9HZ4b.js              1.27 kB │ gzip:  0.58 kB
+2026-12-06T14:39:10.0495652Z public/build/assets/HomeHeader-PuEiQVyJ.js          1.37 kB │ gzip:  0.77 kB
+2026-12-06T14:39:10.0497109Z public/build/assets/UpdatesCard-CPjlGxW9.js         1.63 kB │ gzip:  0.75 kB
+2026-12-06T14:39:10.0501622Z public/build/assets/Search-DgcpL1RR.js              1.76 kB │ gzip:  0.83 kB
+2026-12-06T14:39:10.0503058Z public/build/assets/Home-CRIpWK3c.js                1.99 kB │ gzip:  0.99 kB
+2026-12-06T14:39:10.0504645Z public/build/assets/Help-B8B1Ztmc.js                2.05 kB │ gzip:  0.95 kB
+2026-12-06T14:39:10.0505773Z public/build/assets/DataHead-BUqCuy_A.js            2.39 kB │ gzip:  0.86 kB
+2026-12-06T14:39:10.0506908Z public/build/assets/AppPreview-DwMyjTtx.js          2.63 kB │ gzip:  1.13 kB
+2026-12-06T14:39:10.0508032Z public/build/assets/Apps-DpWwI9jI.js                3.04 kB │ gzip:  1.25 kB
+2026-12-06T14:39:10.0509825Z public/build/assets/OverviewCard-BiGO4VYh.js        3.18 kB │ gzip:  1.40 kB
+2026-12-06T14:39:10.0511018Z public/build/assets/TileGrid-BERygr2K.js            3.24 kB │ gzip:  1.31 kB
+2026-12-06T14:39:10.0512145Z public/build/assets/Status-DVIbcaVd.js              5.22 kB │ gzip:  1.92 kB
+2026-12-06T14:39:10.0513744Z public/build/assets/Settings-Coo1UvnT.js           17.10 kB │ gzip:  5.15 kB
+2026-12-06T14:39:10.0515876Z public/build/assets/app-B-ikXyxS.js                87.49 kB │ gzip: 27.90 kB
+2026-12-06T14:39:10.0518222Z public/build/assets/vendor-inertia-D8NwNhqk.js    143.94 kB │ gzip: 45.60 kB
+2026-12-06T14:39:10.0519468Z public/build/assets/vendor-react-BTSNcqkh.js      223.22 kB │ gzip: 69.44 kB
+2026-12-06T14:39:10.0520195Z ✓ built in 3.04s
+2026-12-06T14:39:10.4695629Z Bare core ready in C:\Users\runneradmin\AppData\Local\Temp\gorazana-windows-ad144bc9cff240b9bce4ab80f2a872c2\.testbench\app
+2026-12-06T14:39:10.4697753Z To serve it: gorazana testbench serve --dir 'C:\Users\runneradmin\AppData\Local\Temp\gorazana-windows-ad144bc9cff240b9bce4ab80f2a872c2\.testbench\app'
+2026-12-06T14:39:10.4699260Z ✓ Test bench init (2m24.195s)
+2026-12-06T14:39:18.5329001Z Verified bare GET / 200 with <main>, HEAD / 200 with an empty body, no redirects, an empty module lock, unknown route 404, and published manifest/icons.
+2026-12-06T14:39:18.5876829Z … Test bench add
+2026-12-06T14:39:19.3360826Z Linked github.com/gorazana/tenancy as modules/tenancy
+2026-12-06T14:39:19.3678412Z Linked github.com/gorazana/defender as modules/access
+2026-12-06T14:39:23.4578378Z 
+2026-12-06T14:39:23.4578850Z > types
+2026-12-06T14:39:23.4579492Z > npm run modules:sync && tygo generate && npm run routes
+2026-12-06T14:39:23.4579864Z 
+2026-12-06T14:39:23.7629222Z 
+2026-12-06T14:39:23.7629810Z > modules:sync
+2026-12-06T14:39:23.7630262Z > node scripts/modules-sync.mjs
+2026-12-06T14:39:23.7630508Z 
+2026-12-06T14:39:26.3181598Z Updated bootstrap/package_paths.generated.go, tsconfig.json, tygo.yaml
+2026-12-06T14:39:27.6384938Z 
+2026-12-06T14:39:27.6385360Z > routes
+2026-12-06T14:39:27.6385666Z > go run . artisan routes:generate
+2026-12-06T14:39:27.6385874Z 
+2026-12-06T14:39:43.5852277Z   INFO    Updated modules/access/resources/js/routes.generated.ts, modules/tenancy/resources/js/routes.generated.ts
+2026-12-06T14:39:44.0242630Z 
+2026-12-06T14:39:44.0243398Z > glyphs
+2026-12-06T14:39:44.0243933Z > node scripts/glyphs.mjs
+2026-12-06T14:39:44.0244237Z 
+2026-12-06T14:39:44.2561066Z Wrote core\resources\styles\glyphs.generated.css (105 glyphs).
+2026-12-06T14:39:52.9261413Z   INFO    Running migration
+2026-12-06T14:39:52.9262286Z   INFO    Running: 20261106210000_create_access_users_table
+2026-12-06T14:39:52.9281422Z   INFO    Running: 20261106230000_create_access_authorization_tables
+2026-12-06T14:39:52.9325213Z   INFO    Running: 20261107010000_add_access_role_display_names
+2026-12-06T14:39:52.9355582Z   INFO    Running: 20261111000000_add_access_user_status
+2026-12-06T14:39:52.9379342Z   INFO    Running: 20261116000000_add_access_grant_indexes
+2026-12-06T14:39:52.9398267Z   INFO    Running: 20261120000000_add_access_account_security
+2026-12-06T14:39:52.9434388Z   INFO    Running: 20261121000100_create_access_account_sessions
+2026-12-06T14:39:52.9449697Z   INFO    Running: 20261121000200_add_access_two_factor
+2026-12-06T14:39:52.9480832Z   INFO    Running: 20261122000000_create_external_identities
+2026-12-06T14:39:52.9493716Z   INFO    Running: 20261124000000_add_access_session_prune_index
+2026-12-06T14:39:52.9507415Z   INFO    Running: 20261125000000_add_access_password_change_required
+2026-12-06T14:39:52.9522166Z   INFO    Running: 20261126000000_create_account_avatars
+2026-12-06T14:39:52.9546580Z   INFO    Running: 20261220000400_add_access_search_indexes
+2026-12-06T14:39:52.9552173Z   INFO    Running: 20261108000000_create_landlord_tenancy_tables
+2026-12-06T14:39:52.9593480Z   INFO    Running: 20261109000000_add_landlord_administration_metadata
+2026-12-06T14:39:52.9655567Z   INFO    Running: 20261113000000_create_tenant_profiles
+2026-12-06T14:39:52.9668463Z   INFO    Running: 20261114000000_create_tenant_databases
+2026-12-06T14:39:52.9682487Z   INFO    Running: 20261115000000_add_tenant_database_servers
+2026-12-06T14:39:52.9704918Z   INFO    Running: 20261116000000_add_tenant_primary_domains
+2026-12-06T14:39:52.9730953Z   INFO    Running: 20261117000000_create_tenant_restore_claims
+2026-12-06T14:39:52.9742508Z   INFO    Running: 20261118000000_add_tenant_purpose
+2026-12-06T14:39:52.9776529Z   INFO    Running: 20261130000000_detach_landlord_accounts
+2026-12-06T14:39:52.9796920Z   INFO    Running: 20261205000000_rename_profile_workspace
+2026-12-06T14:39:52.9825717Z  SUCCESS  Migration success
+2026-12-06T14:39:57.9975578Z  SUCCESS  Database seeding completed successfully.
+2026-12-06T14:39:58.1203270Z ✓ Test bench add (39.532s)
+2026-12-06T14:39:58.5082046Z 
+2026-12-06T14:39:58.5082897Z > lint
+2026-12-06T14:39:58.5083861Z > node scripts/n25-page-audit.mjs --lint
+2026-12-06T14:39:58.5084546Z 
+2026-12-06T14:40:06.0733270Z 
+2026-12-06T14:40:06.0735635Z C:\Users\runneradmin\AppData\Local\Temp\gorazana-windows-ad144bc9cff240b9bce4ab80f2a872c2\.testbench\app\core\resources\js\components\Help\HelpProvider.tsx
+2026-12-06T14:40:06.0774863Z ##[warning]  125:17  warning  The ref value 'version.current' will likely have changed by the time this effect cleanup function runs. If this ref points to a node rendered by React, copy 'version.current' to a variable inside the effect, and use that variable in the cleanup function          react-hooks/exhaustive-deps
+2026-12-06T14:40:06.0786825Z ##[warning]  128:19  warning  The ref value 'controllers.current' will likely have changed by the time this effect cleanup function runs. If this ref points to a node rendered by React, copy 'controllers.current' to a variable inside the effect, and use that variable in the cleanup function  react-hooks/exhaustive-deps
+2026-12-06T14:40:06.0788488Z 
+2026-12-06T14:40:06.0789224Z C:\Users\runneradmin\AppData\Local\Temp\gorazana-windows-ad144bc9cff240b9bce4ab80f2a872c2\.testbench\app\core\resources\js\components\Help\HelpSearch.tsx
+2026-12-06T14:40:06.0791237Z ##[warning]  25:6  warning  React Hook useEffect has a missing dependency: 'help'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+2026-12-06T14:40:06.0792281Z 
+2026-12-06T14:40:06.0792902Z ✖ 3 problems (0 errors, 3 warnings)
+2026-12-06T14:40:06.0793196Z 
+2026-12-06T14:40:06.0833028Z N25 CSS: 0 finding(s) in installed source
+2026-12-06T14:40:06.1785317Z … Test bench test
+2026-12-06T14:40:06.5290011Z 
+2026-12-06T14:40:06.5290537Z > types
+2026-12-06T14:40:06.5291505Z > npm run modules:sync && tygo generate && npm run routes
+2026-12-06T14:40:06.5292169Z 
+2026-12-06T14:40:06.8358001Z 
+2026-12-06T14:40:06.8358734Z > modules:sync
+2026-12-06T14:40:06.8359400Z > node scripts/modules-sync.mjs
+2026-12-06T14:40:06.8359817Z 
+2026-12-06T14:40:07.4787647Z Module configuration is current
+2026-12-06T14:40:08.8120851Z 
+2026-12-06T14:40:08.8121500Z > routes
+2026-12-06T14:40:08.8122586Z > go run . artisan routes:generate
+2026-12-06T14:40:08.8122860Z 
+2026-12-06T14:40:11.3582193Z   INFO    Generated routes are current
+2026-12-06T14:40:11.7204192Z 
+2026-12-06T14:40:11.7204693Z > glyphs
+2026-12-06T14:40:11.7205407Z > node scripts/glyphs.mjs
+2026-12-06T14:40:11.7205711Z 
+2026-12-06T14:40:11.9239308Z Wrote core\resources\styles\glyphs.generated.css (105 glyphs).
+2026-12-06T14:40:12.2609564Z 
+2026-12-06T14:40:12.2610048Z > build
+2026-12-06T14:40:12.2610708Z > node scripts/glyphs.mjs --check && tsc --noEmit && vite build
+2026-12-06T14:40:12.2611197Z 
+2026-12-06T14:40:25.1753401Z vite v6.4.6 building for production...
+2026-12-06T14:40:25.2726247Z transforming...
+2026-12-06T14:40:29.0100922Z ✓ 815 modules transformed.
+2026-12-06T14:40:29.3879754Z rendering chunks...
+2026-12-06T14:40:31.6450285Z computing gzip size...
+2026-12-06T14:40:31.6705894Z public/build/.vite/manifest.json                       27.14 kB │ gzip:  2.61 kB
+2026-12-06T14:40:31.6708507Z public/build/assets/ExternalSignInLinks-D0ES01jk.css    0.12 kB │ gzip:  0.11 kB
+2026-12-06T14:40:31.6711332Z public/build/assets/Settings-C41tq4AZ.css               0.93 kB │ gzip:  0.40 kB
+2026-12-06T14:40:31.6713556Z public/build/assets/Account-DQha-3bh.css                0.98 kB │ gzip:  0.39 kB
+2026-12-06T14:40:31.6715902Z public/build/assets/wizard-B1-cnghC.css                 9.27 kB │ gzip:  1.92 kB
+2026-12-06T14:40:31.6717343Z public/build/assets/PublicLayout-ByzEqjgU.css          13.08 kB │ gzip:  3.05 kB
+2026-12-06T14:40:31.6718794Z public/build/assets/app-CYRPz_i6.css                  353.01 kB │ gzip: 44.46 kB
+2026-12-06T14:40:31.6720162Z public/build/assets/Badge-DuUhvP2g.js                   0.20 kB │ gzip:  0.18 kB
+2026-12-06T14:40:31.6721593Z public/build/assets/Login-DW7t09BN.js                   0.52 kB │ gzip:  0.35 kB
+2026-12-06T14:40:31.6723194Z public/build/assets/Register-BkxvQCw6.js                0.52 kB │ gzip:  0.35 kB
+2026-12-06T14:40:31.6725153Z public/build/assets/Checkbox-Cc-MH7W0.js                0.55 kB │ gzip:  0.31 kB
+2026-12-06T14:40:31.6725962Z public/build/assets/AuthLayout-BU40eobY.js              0.61 kB │ gzip:  0.42 kB
+2026-12-06T14:40:31.6726733Z public/build/assets/DescriptionList-BtMJPMWn.js         0.61 kB │ gzip:  0.38 kB
+2026-12-06T14:40:31.6727471Z public/build/assets/RecordList-CfsrxWkD.js              0.64 kB │ gzip:  0.41 kB
+2026-12-06T14:40:31.6728599Z public/build/assets/Profile-dDc0Aym7.js                 0.66 kB │ gzip:  0.41 kB
+2026-12-06T14:40:31.6729523Z public/build/assets/when-HP5kf7e9.js                    0.68 kB │ gzip:  0.37 kB
+2026-12-06T14:40:31.6730407Z public/build/assets/DrawerSection-Dh_Lo4bR.js           0.71 kB │ gzip:  0.37 kB
+2026-12-06T14:40:31.6731189Z public/build/assets/ChoiceInput-C3sSjyiq.js             0.78 kB │ gzip:  0.40 kB
+2026-12-06T14:40:31.6731915Z public/build/assets/money-Dk4ES3Fs.js                   0.78 kB │ gzip:  0.54 kB
+2026-12-06T14:40:31.6733025Z public/build/assets/EmptyState-BVk9maYP.js              1.02 kB │ gzip:  0.54 kB
+2026-12-06T14:40:31.6734297Z public/build/assets/Panel-BrYYgen-.js                   1.02 kB │ gzip:  0.53 kB
+2026-12-06T14:40:31.6735865Z public/build/assets/ExternalSignInLinks-CRM5839G.js     1.06 kB │ gzip:  0.61 kB
+2026-12-06T14:40:31.6737370Z public/build/assets/RecentVisitsCard-DdL1JVKL.js        1.21 kB │ gzip:  0.59 kB
+2026-12-06T14:40:31.6738561Z public/build/assets/Select-DHmt7n4f.js                  1.27 kB │ gzip:  0.58 kB
+2026-12-06T14:40:31.6740783Z public/build/assets/Textarea-CmTRIKm3.js                1.34 kB │ gzip:  0.54 kB
+2026-12-06T14:40:31.6743371Z public/build/assets/HomeHeader-D6PIwIwA.js              1.37 kB │ gzip:  0.77 kB
+2026-12-06T14:40:31.6744998Z public/build/assets/OneTimeSecret-DHJKvmPe.js           1.48 kB │ gzip:  0.76 kB
+2026-12-06T14:40:31.6746318Z public/build/assets/UpdatesCard-CXYPHgR2.js             1.63 kB │ gzip:  0.75 kB
+2026-12-06T14:40:31.6747485Z public/build/assets/Search-p72Uxaa0.js                  1.76 kB │ gzip:  0.83 kB
+2026-12-06T14:40:31.6749079Z public/build/assets/ForgotPassword-BMvY4esY.js          1.76 kB │ gzip:  0.90 kB
+2026-12-06T14:40:31.6750614Z public/build/assets/TwoFactorChallenge-BBm2auIh.js      1.77 kB │ gzip:  0.92 kB
+2026-12-06T14:40:31.6752079Z public/build/assets/Home-DNH0B9z0.js                    1.99 kB │ gzip:  0.99 kB
+2026-12-06T14:40:31.6753309Z public/build/assets/Help-CX7K_Fcc.js                    2.05 kB │ gzip:  0.95 kB
+2026-12-06T14:40:31.6754496Z public/build/assets/form-BZJJH1Zh.js                    2.08 kB │ gzip:  0.90 kB
+2026-12-06T14:40:31.6756094Z public/build/assets/BulkBar-IsQUm8FC.js                 2.11 kB │ gzip:  0.94 kB
+2026-12-06T14:40:31.6757334Z public/build/assets/routes.generated-BIOl7y0d.js        2.16 kB │ gzip:  0.52 kB
+2026-12-06T14:40:31.6758569Z public/build/assets/ResetPassword-Cet5To2d.js           2.23 kB │ gzip:  0.95 kB
+2026-12-06T14:40:31.6760181Z public/build/assets/AcceptInvitation-DalT0U-G.js        2.24 kB │ gzip:  1.00 kB
+2026-12-06T14:40:31.6761578Z public/build/assets/FileInput-CitkSJFQ.js               2.34 kB │ gzip:  1.06 kB
+2026-12-06T14:40:31.6762756Z public/build/assets/Status-A_z8S9YI.js                  2.35 kB │ gzip:  1.11 kB
+2026-12-06T14:40:31.6763856Z public/build/assets/DataHead-DMtNXpOw.js                2.39 kB │ gzip:  0.86 kB
+2026-12-06T14:40:31.6765328Z public/build/assets/RequiredPassword-qZHe4Cj8.js        2.44 kB │ gzip:  0.96 kB
+2026-12-06T14:40:31.6766545Z public/build/assets/ExternalLinks-C21gkUaL.js           2.45 kB │ gzip:  1.13 kB
+2026-12-06T14:40:31.6767716Z public/build/assets/AppPreview-BLWZxQsZ.js              2.53 kB │ gzip:  1.10 kB
+2026-12-06T14:40:31.6768877Z public/build/assets/Apps-JA4rk7CM.js                    3.04 kB │ gzip:  1.25 kB
+2026-12-06T14:40:31.6769989Z public/build/assets/PublicLayout-BpslpLUK.js            3.08 kB │ gzip:  1.09 kB
+2026-12-06T14:40:31.6771204Z public/build/assets/OverviewCard-D063yGB2.js            3.18 kB │ gzip:  1.40 kB
+2026-12-06T14:40:31.6772408Z public/build/assets/TileGrid-BJeSg5eA.js                3.24 kB │ gzip:  1.31 kB
+2026-12-06T14:40:31.6773576Z public/build/assets/Permissions-Bvz4kJIx.js             4.08 kB │ gzip:  1.66 kB
+2026-12-06T14:40:31.6774783Z public/build/assets/routes.generated-iPwq-7rC.js        5.06 kB │ gzip:  1.05 kB
+2026-12-06T14:40:31.6776056Z public/build/assets/Tiers-CcnAOQS7.js                   5.39 kB │ gzip:  2.10 kB
+2026-12-06T14:40:31.6777292Z public/build/assets/AuthForm-C7fiXFj3.js                6.30 kB │ gzip:  2.43 kB
+2026-12-06T14:40:31.6778499Z public/build/assets/TwoFactor-sWaI1udK.js               6.53 kB │ gzip:  2.02 kB
+2026-12-06T14:40:31.6779727Z public/build/assets/TenantProfile-XKK9hKnT.js           7.79 kB │ gzip:  2.80 kB
+2026-12-06T14:40:31.6780948Z public/build/assets/RowMenu-Cros62GU.js                 8.80 kB │ gzip:  2.96 kB
+2026-12-06T14:40:31.6782160Z public/build/assets/Pagination-CevuuvOO.js             11.35 kB │ gzip:  4.23 kB
+2026-12-06T14:40:31.6783393Z public/build/assets/Account-BfWBKgno.js                11.59 kB │ gzip:  3.37 kB
+2026-12-06T14:40:31.6784611Z public/build/assets/Tenants-BzSmbljk.js                11.82 kB │ gzip:  3.95 kB
+2026-12-06T14:40:31.6786097Z public/build/assets/Roles-BD1nLI6Y.js                  12.04 kB │ gzip:  4.14 kB
+2026-12-06T14:40:31.6787353Z public/build/assets/PermissionList-C0HOK-hC.js         13.47 kB │ gzip:  5.04 kB
+2026-12-06T14:40:31.6788593Z public/build/assets/Settings-B12H4qs0.js               14.59 kB │ gzip:  4.48 kB
+2026-12-06T14:40:31.6789875Z public/build/assets/DataTable-DSsUAIyl.js              16.01 kB │ gzip:  5.68 kB
+2026-12-06T14:40:31.6791101Z public/build/assets/Tenant-8fgsiDV8.js                 18.94 kB │ gzip:  5.03 kB
+2026-12-06T14:40:31.6792298Z public/build/assets/Users-CEzfqPOv.js                  22.51 kB │ gzip:  7.25 kB
+2026-12-06T14:40:31.6793518Z public/build/assets/app-X1Q_x37a.js                    95.38 kB │ gzip: 30.43 kB
+2026-12-06T14:40:31.6794728Z public/build/assets/vendor-inertia-D8NwNhqk.js        143.94 kB │ gzip: 45.60 kB
+2026-12-06T14:40:31.6796039Z public/build/assets/vendor-react-BTSNcqkh.js          223.22 kB │ gzip: 69.44 kB
+2026-12-06T14:40:31.6796875Z ✓ built in 6.48s
+2026-12-06T14:41:29.0181114Z ok  	github.com/gorazana/defender	4.490s
+2026-12-06T14:41:29.0182318Z ok  	github.com/gorazana/defender/access	0.027s
+2026-12-06T14:41:29.0183213Z ?   	github.com/gorazana/defender/config	[no test files]
+2026-12-06T14:41:29.0184129Z ?   	github.com/gorazana/defender/contracts	[no test files]
+2026-12-06T14:41:29.0185111Z ?   	github.com/gorazana/defender/database/entities	[no test files]
+2026-12-06T14:41:29.0186194Z ?   	github.com/gorazana/defender/database/factories	[no test files]
+2026-12-06T14:41:29.0187115Z ok  	github.com/gorazana/defender/database/mappers	0.086s
+2026-12-06T14:41:29.2705900Z ok  	github.com/gorazana/defender/database/migrations	0.054s
+2026-12-06T14:41:31.1896864Z ok  	github.com/gorazana/defender/database/migrations/tenant	0.057s
+2026-12-06T14:42:42.3788561Z ok  	github.com/gorazana/defender/database/repositories	69.279s
+2026-12-06T14:42:42.3789752Z ok  	github.com/gorazana/defender/database/seeders	0.091s
+2026-12-06T14:42:42.3790958Z ok  	github.com/gorazana/defender/documents	2.904s
+2026-12-06T14:42:42.3792143Z ok  	github.com/gorazana/defender/domain	0.042s
+2026-12-06T14:42:42.3792733Z ok  	github.com/gorazana/defender/facades	0.070s
+2026-12-06T14:42:42.3793201Z ok  	github.com/gorazana/defender/gates	0.114s
+2026-12-06T14:42:42.3793690Z ok  	github.com/gorazana/defender/http/controllers	0.121s
+2026-12-06T14:42:42.3794178Z ok  	github.com/gorazana/defender/http/middleware	0.063s
+2026-12-06T14:42:42.3794629Z ok  	github.com/gorazana/defender/http/props	0.063s
+2026-12-06T14:42:42.3795109Z ok  	github.com/gorazana/defender/http/requests	0.076s
+2026-12-06T14:42:42.3795540Z ok  	github.com/gorazana/defender/labels	0.118s
+2026-12-06T14:42:42.3795965Z ok  	github.com/gorazana/defender/providers	2.645s
+2026-12-06T14:42:42.3796581Z ?   	github.com/gorazana/defender/routes	[no test files]
+2026-12-06T14:42:42.3797163Z ok  	github.com/gorazana/defender/security	0.163s
+2026-12-06T14:42:42.3797596Z ok  	github.com/gorazana/defender/usecases	0.149s
+2026-12-06T14:42:53.2916542Z ok  	app/tests/packages/access/feature	1.399s
+2026-12-06T14:42:58.7425394Z ok  	app/tests/packages/access/feature/administration	3.304s
+2026-12-06T14:42:59.5127406Z ok  	app/tests/packages/access/feature/authorization	2.047s
+2026-12-06T14:43:05.1929466Z ok  	app/tests/packages/access/feature/external	2.614s
+2026-12-06T14:43:05.1932235Z ?   	app/tests/packages/access/feature/external/fixture	[no test files]
+2026-12-06T14:43:05.1933965Z ok  	app/tests/packages/access/feature/external/postgres	0.123s
+2026-12-06T14:43:05.1934946Z ?   	app/tests/packages/access/feature/fixture	[no test files]
+2026-12-06T14:43:09.4781823Z ok  	app/tests/packages/access/feature/largeids	2.464s
+2026-12-06T14:43:11.0024702Z ok  	app/tests/packages/access/feature/prune	2.028s
+2026-12-06T14:43:15.8924636Z ok  	app/tests/packages/access/feature/recovery	2.288s
+2026-12-06T14:43:17.6548993Z ok  	app/tests/packages/access/feature/recovery/quota	1.869s
+2026-12-06T14:43:17.6550026Z ?   	app/tests/packages/access/feature/recovery/quota/fixture	[no test files]
+2026-12-06T14:43:19.4753649Z ok  	app/tests/packages/access/feature/recovery/quota/postgres	0.115s
+2026-12-06T14:43:24.7064278Z ok  	app/tests/packages/access/feature/routeurls	3.203s
+2026-12-06T14:43:25.9329316Z ok  	app/tests/packages/access/feature/sessions	2.580s
+2026-12-06T14:43:30.5629380Z ok  	app/tests/packages/access/feature/sessions/pruning	2.246s
+2026-12-06T14:43:30.5630605Z ?   	app/tests/packages/access/feature/sessions/pruning/fixture	[no test files]
+2026-12-06T14:43:30.5631838Z ok  	app/tests/packages/access/feature/sessions/pruning/postgres	0.110s
+2026-12-06T14:43:35.5916141Z ok  	app/tests/packages/access/feature/twofactor	2.556s
+2026-12-06T14:43:37.4415375Z 
+2026-12-06T14:43:37.4417440Z  RUN  v3.2.7 C:/Users/runneradmin/AppData/Local/Temp/gorazana-windows-ad144bc9cff240b9bce4ab80f2a872c2/.testbench/app
+2026-12-06T14:43:37.4418482Z 
+2026-12-06T14:43:41.4855460Z stderr | modules/access/resources/js/pages/admin/Roles.test.tsx > Roles Page > renders role directory, rows, and action triggers
+2026-12-06T14:43:41.4858316Z React does not recognize the `preserveState` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservestate` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+2026-12-06T14:43:41.4860549Z React does not recognize the `preserveScroll` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservescroll` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+2026-12-06T14:43:41.4861584Z 
+2026-12-06T14:43:41.5506291Z stderr | modules/access/resources/js/pages/admin/Users.test.tsx > Users Page > renders the users directory with table rows and actions
+2026-12-06T14:43:41.5515611Z React does not recognize the `preserveState` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservestate` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+2026-12-06T14:43:41.5519703Z React does not recognize the `preserveScroll` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservescroll` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+2026-12-06T14:43:41.5521564Z 
+2026-12-06T14:43:42.8864739Z  ✓ modules/access/resources/js/pages/admin/Roles.test.tsx (8 tests) 1690ms
+2026-12-06T14:43:42.8867229Z    ✓ Roles Page > requires confirmation before bulk deletion and permits cancellation  315ms
+2026-12-06T14:43:42.8868586Z    ✓ Roles Page > clears the selection after a bulk delete and drops rows that are gone (PERF-F10a)  301ms
+2026-12-06T14:43:42.9784240Z  ✓ modules/access/resources/js/pages/admin/Users.test.tsx (13 tests) 1761ms
+2026-12-06T14:43:42.9785279Z    ✓ Users Page > renders the users directory with table rows and actions  345ms
+2026-12-06T14:43:46.1028882Z stderr | modules/access/resources/js/components/AuthForm.test.tsx > AuthForm > restores workspace chrome on leaving auth and has no serious accessibility violations
+2026-12-06T14:43:46.1031558Z Not implemented: HTMLCanvasElement's getContext() method: without installing the @napi-rs/canvas npm package
+2026-12-06T14:43:46.1033073Z 
+2026-12-06T14:43:46.1492097Z  ✓ modules/access/resources/js/components/AuthForm.test.tsx (17 tests) 833ms
+2026-12-06T14:43:46.4134888Z stderr | modules/access/resources/js/pages/auth/Account.test.tsx > Account > keeps form labels accessible and unique
+2026-12-06T14:43:46.4149543Z An update to Account inside a test was not wrapped in act(...).
+2026-12-06T14:43:46.4150395Z 
+2026-12-06T14:43:46.4151194Z When testing, code that causes React state updates should be wrapped into act(...):
+2026-12-06T14:43:46.4151992Z 
+2026-12-06T14:43:46.4152288Z act(() => {
+2026-12-06T14:43:46.4153007Z   /* fire events that update state */
+2026-12-06T14:43:46.4153664Z });
+2026-12-06T14:43:46.4154222Z /* assert on the output */
+2026-12-06T14:43:46.4154653Z 
+2026-12-06T14:43:46.4155822Z This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+2026-12-06T14:43:46.4157056Z 
+2026-12-06T14:43:46.4158185Z stderr | modules/access/resources/js/pages/auth/Account.test.tsx > Account > keeps form labels accessible and unique
+2026-12-06T14:43:46.4159842Z An update to Account inside a test was not wrapped in act(...).
+2026-12-06T14:43:46.4160569Z 
+2026-12-06T14:43:46.4161320Z When testing, code that causes React state updates should be wrapped into act(...):
+2026-12-06T14:43:46.4162212Z 
+2026-12-06T14:43:46.4162525Z act(() => {
+2026-12-06T14:43:46.4163172Z   /* fire events that update state */
+2026-12-06T14:43:46.4163872Z });
+2026-12-06T14:43:46.4164470Z /* assert on the output */
+2026-12-06T14:43:46.4164950Z 
+2026-12-06T14:43:46.4166250Z This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+2026-12-06T14:43:46.4167799Z 
+2026-12-06T14:43:46.4352644Z  ✓ modules/access/resources/js/pages/auth/Account.test.tsx (11 tests) 916ms
+2026-12-06T14:43:48.5557931Z stderr | modules/access/resources/js/components/LargeIds.test.tsx > large tenant IDs > submits exact permission strings from the role drawer
+2026-12-06T14:43:48.5561872Z React does not recognize the `preserveState` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservestate` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+2026-12-06T14:43:48.5567450Z React does not recognize the `preserveScroll` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservescroll` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+2026-12-06T14:43:48.5569800Z 
+2026-12-06T14:43:48.6051515Z  ✓ modules/access/resources/js/components/LargeIds.test.tsx (4 tests) 314ms
+2026-12-06T14:43:48.8680371Z  ✓ modules/access/resources/js/components/RoleLabels.test.tsx (6 tests) 401ms
+2026-12-06T14:43:51.0948233Z stderr | modules/access/resources/js/pages/admin/Permissions.test.tsx > Permissions > renders a read-only catalogue with server sorting and grant details
+2026-12-06T14:43:51.0952764Z React does not recognize the `preserveState` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservestate` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+2026-12-06T14:43:51.0957439Z React does not recognize the `preserveScroll` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `preservescroll` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+2026-12-06T14:43:51.0959449Z 
+2026-12-06T14:43:51.2116296Z  ✓ modules/access/resources/js/pages/auth/TwoFactor.test.tsx (6 tests) 253ms
+2026-12-06T14:43:51.9164076Z stderr | modules/access/resources/js/pages/admin/Permissions.test.tsx > Permissions > has no serious or critical accessibility violations
+2026-12-06T14:43:51.9166471Z Not implemented: HTMLCanvasElement's getContext() method: without installing the @napi-rs/canvas npm package
+2026-12-06T14:43:51.9167672Z 
+2026-12-06T14:43:51.9552697Z  ✓ modules/access/resources/js/pages/admin/Permissions.test.tsx (6 tests) 1076ms
+2026-12-06T14:43:51.9554183Z    ✓ Permissions > has no serious or critical accessibility violations  354ms
+2026-12-06T14:43:53.6948153Z  ✓ modules/access/resources/js/components/ExternalLinks.test.tsx (4 tests) 301ms
+2026-12-06T14:43:54.0394901Z  ✓ modules/access/resources/js/components/AccountAvatar.test.tsx (1 test) 123ms
+2026-12-06T14:43:56.2390835Z  ✓ modules/access/resources/js/layouts/AuthLayout.test.tsx (2 tests) 73ms
+2026-12-06T14:43:56.2743574Z 
+2026-12-06T14:43:56.2745232Z  Test Files  11 passed (11)
+2026-12-06T14:43:56.2746611Z       Tests  78 passed (78)
+2026-12-06T14:43:56.2748253Z    Start at  14:43:37
+2026-12-06T14:43:56.2749964Z    Duration  18.83s (transform 1.49s, setup 2.04s, collect 8.20s, tests 7.74s, environment 12.94s, prepare 1.56s)
+2026-12-06T14:43:56.2751333Z 
+2026-12-06T14:43:56.4939131Z ✓ Test bench test (3m50.313s)
+2026-12-06T14:43:56.5361903Z … Test bench reset
+2026-12-06T14:44:06.4961381Z Test bench reset: C:\Users\runneradmin\AppData\Local\Temp\gorazana-windows-ad144bc9cff240b9bce4ab80f2a872c2\.testbench\app
+2026-12-06T14:44:06.4962955Z ✓ Test bench reset (9.96s)
+2026-12-06T14:44:06.8689672Z Transcript stopped, output file is D:\a\_temp\c6-publication-evidence\windows-replay.log
+2026-12-06T14:44:06.9146697Z ##[group]Run node records/c6/windows-publication-diagnostic/controlled-probe.mjs core defender $env:GORAZANA_PUBLICATION_EVIDENCE 2>&1 | Tee-Object -FilePath (Join-Path $env:GORAZANA_PUBLICATION_EVIDENCE 'controlled-probe.log')
+2026-12-06T14:44:06.9148968Z [36;1mnode records/c6/windows-publication-diagnostic/controlled-probe.mjs core defender $env:GORAZANA_PUBLICATION_EVIDENCE 2>&1 | Tee-Object -FilePath (Join-Path $env:GORAZANA_PUBLICATION_EVIDENCE 'controlled-probe.log')[0m
+2026-12-06T14:44:06.9150087Z [36;1mif ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }[0m
+2026-12-06T14:44:06.9242724Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-06T14:44:06.9243184Z env:
+2026-12-06T14:44:06.9243432Z   GOWORK: off
+2026-12-06T14:44:06.9243694Z   GOTOOLCHAIN: local
+2026-12-06T14:44:06.9243973Z   GOMAXPROCS: 2
+2026-12-06T14:44:06.9244244Z   GOFLAGS: -p=2
+2026-12-06T14:44:06.9244507Z   GOPRIVATE: 
+2026-12-06T14:44:06.9244766Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T14:44:06.9245288Z   GORAZANA_PUBLICATION_EVIDENCE: D:\a\_temp\c6-publication-evidence
+2026-12-06T14:44:06.9245756Z ##[endgroup]
+2026-12-06T14:44:11.2533868Z CONTROLLED_ETIMEDOUT_PASS {"status":"PASS","meaning":"Controlled reproduction of existing timeout refusal; this is not proof that the historical release job timed out.","root":"C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\gorazana-native-probe-control-3xzPt9\\app","leaf":"C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\gorazana-native-probe-control-3xzPt9\\app\\modules\\access","checkout":"D:\\a\\records\\records\\defender","actualTarget":"D:\\a\\records\\records\\defender","recordedTarget":"D:\\a\\records\\records\\defender","equalRealpaths":true,"baseline":{"sources":{"access":"modules/access","core":"core"},"publications":{"access":"modules/access","core":"core"}},"delayed":{"sources":{"access":"modules/access","core":"core"},"publications":{"core":"core"}},"durationMs":3018,"nativeTimeout":{"at":"2026-12-06T14:44:11.234Z","pid":7832,"kind":"native-link-probe","directory":"C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\gorazana-native-probe-control-3xzPt9\\app\\modules\\access","durationMs":3014,"outcome":"error","code":"ETIMEDOUT","status":null,"signal":"SIGTERM","stdout":"","stderr":"","message":"spawnSync C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ETIMEDOUT"},"unchangedBudgetMs":3000,"controlledDelaySeconds":4,"originalHelperSha256":"bc29114a3c210409aba16feb08daabff4ca18e73c619d1ccc208392a1d5105eb","delayedHelperSha256":"909ba0cc753a2a0eea9759267a22f052d701d0354f98944ec3d994b52a829b24","productHelperUnchanged":true}
+2026-12-06T14:44:11.3261399Z ##[group]Run git -C core diff -- stubs/scripts/package-paths.mjs | Set-Content (Join-Path $env:GORAZANA_PUBLICATION_EVIDENCE 'core-observation-only.patch')
+2026-12-06T14:44:11.3262737Z [36;1mgit -C core diff -- stubs/scripts/package-paths.mjs | Set-Content (Join-Path $env:GORAZANA_PUBLICATION_EVIDENCE 'core-observation-only.patch')[0m
+2026-12-06T14:44:11.3263832Z [36;1mgit -C defender status --porcelain | Set-Content (Join-Path $env:GORAZANA_PUBLICATION_EVIDENCE 'defender-final-status.txt')[0m
+2026-12-06T14:44:11.3264837Z [36;1mgit -C tenancy status --porcelain | Set-Content (Join-Path $env:GORAZANA_PUBLICATION_EVIDENCE 'tenancy-final-status.txt')[0m
+2026-12-06T14:44:11.3341207Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-06T14:44:11.3341660Z env:
+2026-12-06T14:44:11.3341908Z   GOWORK: off
+2026-12-06T14:44:11.3342181Z   GOTOOLCHAIN: local
+2026-12-06T14:44:11.3342458Z   GOMAXPROCS: 2
+2026-12-06T14:44:11.3342717Z   GOFLAGS: -p=2
+2026-12-06T14:44:11.3343047Z   GOPRIVATE: 
+2026-12-06T14:44:11.3343324Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T14:44:11.3343701Z   GORAZANA_PUBLICATION_EVIDENCE: D:\a\_temp\c6-publication-evidence
+2026-12-06T14:44:11.3344108Z ##[endgroup]
+2026-12-06T14:44:11.9748327Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-06T14:44:11.9748818Z with:
+2026-12-06T14:44:11.9749035Z   name: c6-windows-publication-diagnostic
+2026-12-06T14:44:11.9749331Z   path: D:\a\_temp/c6-publication-evidence
+2026-12-06T14:44:11.9749605Z   if-no-files-found: error
+2026-12-06T14:44:11.9749822Z   retention-days: 14
+2026-12-06T14:44:11.9750029Z   compression-level: 6
+2026-12-06T14:44:11.9750467Z   overwrite: false
+2026-12-06T14:44:11.9751030Z   include-hidden-files: false
+2026-12-06T14:44:11.9751277Z env:
+2026-12-06T14:44:11.9751432Z   GOWORK: off
+2026-12-06T14:44:11.9751606Z   GOTOOLCHAIN: local
+2026-12-06T14:44:11.9751791Z   GOMAXPROCS: 2
+2026-12-06T14:44:11.9752004Z   GOFLAGS: -p=2
+2026-12-06T14:44:11.9752180Z   GOPRIVATE: 
+2026-12-06T14:44:11.9752360Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T14:44:11.9752676Z   GORAZANA_PUBLICATION_EVIDENCE: D:\a\_temp\c6-publication-evidence
+2026-12-06T14:44:11.9753041Z ##[endgroup]
+2026-12-06T14:44:12.1680420Z (node:7632) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T14:44:12.1681318Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T14:44:12.1829411Z With the provided path, there will be 30 files uploaded
+2026-12-06T14:44:12.1835539Z Artifact name is valid!
+2026-12-06T14:44:12.1837763Z Root directory input is valid!
+2026-12-06T14:44:12.3776794Z Beginning upload of artifact content to blob storage
+2026-12-06T14:44:12.4539914Z (node:7632) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-06T14:44:12.5167778Z Uploaded bytes 191060
+2026-12-06T14:44:12.5359555Z Finished uploading artifact content to blob storage!
+2026-12-06T14:44:12.5361407Z SHA256 digest of uploaded artifact zip is 7545886df8ee600134d7ec1e648cbbaaa57046b5d9839ad21b61b1894ee4b276
+2026-12-06T14:44:12.5363138Z Finalizing artifact upload
+2026-12-06T14:44:12.8544969Z Artifact c6-windows-publication-diagnostic.zip successfully finalized. Artifact ID 15992659439
+2026-12-06T14:44:12.8549190Z Artifact c6-windows-publication-diagnostic has been successfully uploaded! Final size is 191060 bytes. Artifact ID is 15992659439
+2026-12-06T14:44:12.8560782Z Artifact download URL: https://github.com/gorazana/records/actions/runs/47661404721/artifacts/15992659439
+2026-12-06T14:44:12.8929427Z Post job cleanup.
+2026-12-06T14:44:13.0415679Z (node:3328) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T14:44:13.0416943Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T14:44:13.0731577Z Post job cleanup.
+2026-12-06T14:44:13.2381459Z (node:4748) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T14:44:13.2382411Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T14:44:13.2721778Z Post job cleanup.
+2026-12-06T14:44:13.4756778Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:44:13.5117318Z git version 2.56.1.windows.1
+2026-12-06T14:44:13.5189788Z Temporarily overriding HOME='D:\a\_temp\c6d72d5f-2b87-4989-ad63-33ec2f73a2ac' before making global git config changes
+2026-12-06T14:44:13.5190974Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:44:13.5201568Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\tenancy
+2026-12-06T14:44:13.5614133Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:44:13.6016213Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:44:14.1938881Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:44:14.2349953Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:44:14.8256796Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:44:14.8661407Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:44:15.5289170Z Post job cleanup.
+2026-12-06T14:44:15.7425273Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:44:15.7801195Z git version 2.56.1.windows.1
+2026-12-06T14:44:15.7878349Z Temporarily overriding HOME='D:\a\_temp\5fbe1336-3181-4767-b43e-3b8d227aff48' before making global git config changes
+2026-12-06T14:44:15.7880433Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:44:15.7892167Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\defender
+2026-12-06T14:44:15.8315829Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:44:15.8726257Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:44:16.4781815Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:44:16.5187947Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:44:17.1013089Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:44:17.1407715Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:44:17.7579894Z Post job cleanup.
+2026-12-06T14:44:17.9705374Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:44:18.0061684Z git version 2.56.1.windows.1
+2026-12-06T14:44:18.0134847Z Temporarily overriding HOME='D:\a\_temp\90a02ab1-b27a-4828-997d-f7d895b7dd77' before making global git config changes
+2026-12-06T14:44:18.0135737Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:44:18.0146151Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\core
+2026-12-06T14:44:18.0551687Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:44:18.0955070Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:44:18.6908579Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:44:18.7307104Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:44:19.3320858Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:44:19.3714352Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:44:20.0114432Z Post job cleanup.
+2026-12-06T14:44:20.2087787Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-06T14:44:20.2462331Z git version 2.56.1.windows.1
+2026-12-06T14:44:20.2538812Z Temporarily overriding HOME='D:\a\_temp\8192121f-2304-4114-aec4-11fce5af10e8' before making global git config changes
+2026-12-06T14:44:20.2541167Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T14:44:20.2549895Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\records\records\records
+2026-12-06T14:44:20.2973394Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T14:44:20.3399082Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-06T14:44:20.9305965Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T14:44:20.9726694Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-06T14:44:21.5918565Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T14:44:21.6357605Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-06T14:44:22.2871256Z Cleaning up orphan processes
+2026-12-06T14:44:22.3130124Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff, actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
