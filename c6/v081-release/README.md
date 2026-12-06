@@ -32,17 +32,34 @@ retain their existing denial behavior. No path-case normalization was added.
 
 ## Prepared changes and hosted receipts
 
-All candidate results below are pending until the linked runs complete successfully.
 The owner helper independently requires successful exact-head hosted receipts and
 all reviewed job names; pending/failed/skipped required jobs stop it before writes.
+All five prepared PRs have terminal green full hosted verification at the exact
+heads below. Release-tag jobs were intentionally skipped in these non-release runs.
 
-| Concern | PR | Exact head | Full hosted run |
-|---|---|---|---|
-| Windows inspection and historical migration proof | [Core #172](https://github.com/gorazana/core/pull/172) | `d38d833fbcbab2d13463df00a391b394f9f93129` | [47661911245](https://github.com/gorazana/core/actions/runs/47661911245) |
-| Combined Core v0.8.1 release metadata | [Core #173](https://github.com/gorazana/core/pull/173) | `46bfc0ead70ac54b6728f0eca9e10c8da34305a9` | [47664920067](https://github.com/gorazana/core/actions/runs/47664920067) |
-| Defender CLI pin | [Defender #3](https://github.com/gorazana/defender/pull/3) | `f365461f00c610fca97fa778b683ee6379758ca5` | [47663531236](https://github.com/gorazana/defender/actions/runs/47663531236) |
-| Tenancy CLI pin | [Tenancy #3](https://github.com/gorazana/tenancy/pull/3) | `5c9f8455935ac28c24301d8d29b037043f46c6a4` | [47663536678](https://github.com/gorazana/tenancy/actions/runs/47663536678) |
-| Native CI and packaging CLI pins | [Native #3](https://github.com/gorazana/native/pull/3) | `1e84a94585a18ed5a5f4a325c9e93d824a770696` | [47663442184](https://github.com/gorazana/native/actions/runs/47663442184) |
+| Concern | PR | Exact head | Full hosted run | Result |
+|---|---|---|---|---|
+| Windows inspection and historical migration proof | [Core #172](https://github.com/gorazana/core/pull/172) | `d38d833fbcbab2d13463df00a391b394f9f93129` | [47661911245](https://github.com/gorazana/core/actions/runs/47661911245) | 22/22 PASS; tag skipped |
+| Combined Core v0.8.1 release metadata | [Core #173](https://github.com/gorazana/core/pull/173) | `46bfc0ead70ac54b6728f0eca9e10c8da34305a9` | [47664920067](https://github.com/gorazana/core/actions/runs/47664920067) | 22/22 PASS; tag skipped |
+| Defender CLI pin | [Defender #3](https://github.com/gorazana/defender/pull/3) | `f365461f00c610fca97fa778b683ee6379758ca5` | [47663531236](https://github.com/gorazana/defender/actions/runs/47663531236) | 3/3 PASS; tag skipped |
+| Tenancy CLI pin | [Tenancy #3](https://github.com/gorazana/tenancy/pull/3) | `5c9f8455935ac28c24301d8d29b037043f46c6a4` | [47663536678](https://github.com/gorazana/tenancy/actions/runs/47663536678) | 3/3 PASS; tag skipped |
+| Native CI and packaging CLI pins | [Native #3](https://github.com/gorazana/native/pull/3) | `1e84a94585a18ed5a5f4a325c9e93d824a770696` | [47663442184](https://github.com/gorazana/native/actions/runs/47663442184) | 7/7 PASS; tag skipped |
+
+The final Core Windows job
+[146130590338](https://github.com/gorazana/core/actions/runs/47664920067/job/146130590338)
+is **PASS**: 63/63 linked-publication tests, 7,350 Go test/subtest passes with
+11 skips and no failures, plus vet and generated-app/standalone-package proof.
+The final Linux Go artifact
+[15994179166](https://github.com/gorazana/core/actions/runs/47664920067/artifacts/15994179166)
+records **7,390 PASS, 0 FAIL, 9 SKIP**; all 14 semantic metadata controls and four
+real-Git branch/tag controls pass individually. The unchanged minor tagger's
+Python guard suite is **45/45 PASS**.
+
+Defender's final Windows log confirms both access and Tenancy route files were
+generated, combined add/test/reset passed, and the separate real browser sign-in
+returned login 200, authenticated 200, destination /dashboard and zero browser
+errors. Tenancy and Native also completed their Windows add/test/reset checks.
+Native's five configured platform packaging jobs all passed with retained artifacts.
 
 Core #173 includes #172. Its tree is `10b3d33c440c0542ce9dc31d85a10f22b995ad26`.
 Companion Go requirements remain `github.com/gorazana/core v0.8.0`; these PRs select
@@ -84,7 +101,7 @@ merged main commit. It never updates an existing ref. Core v0.8.0 is checked aga
 
 ## Owner sequence
 
-After every prepared source receipt is green, the helper:
+The prepared source receipts above are green. When the owner runs it, the helper:
 
 1. Checks account, source/main/PR identities, tree/ancestry, hosted job inventories
    and absence of every intended tag.
@@ -113,11 +130,46 @@ At the requested exact UI commit, standard ci.yml
 [47654088233](https://github.com/gorazana/ui-react/actions/runs/47654088233) is **3/3 PASS**.
 The separate historical-pin Phase4 run
 [47654088174](https://github.com/gorazana/ui-react/actions/runs/47654088174) failed.
-It selected Core v0.7.2 and older UI/Defender revisions. No new-cohort Phase4 pass is
-claimed. The user has been asked asynchronously whether standard ci.yml is the
-intended tag gate or Phase4 must also pass; the helper's final gate must reflect
-that answer. Current Core UI selection is unchanged.
+It selected Core v0.7.2 and older UI/Defender revisions. The proposed owner command
+uses standard main ci.yml as its UI tag gate. The historical Phase4 failure remains
+explicitly disclosed; this handoff does not establish a new-cohort Phase4 pass.
+Current Core UI selection is unchanged.
 
 All product verification executes on GitHub-hosted runners. Native's configured
 platform package proofs do not claim interactive WebView or physical mobile-device
 runtime verification.
+
+## Owner helper verification
+
+The immutable executable helper is published at records commit
+`93124380e48bad42df0a804f3d024cd7d1eeb55a`, path
+`c6/v081-release/owner-release-v081.sh`, SHA-256
+`b172d16b447fc48d475b53501ac03f2ef863f7a37ac4c61f654b5d2837f60d37`.
+Its hosted [push run 47665142074](https://github.com/gorazana/records/actions/runs/47665142074)
+and [PR run 47665147067](https://github.com/gorazana/records/actions/runs/47665147067)
+each passed all seven test methods covering 15 scenarios on ubuntu-24.04.
+
+The closed fake GitHub CLI verifies successful ordering with LF and CRLF HTTP
+headers, nine distinct preflight refusals with zero mutations, merge-tree drift,
+Core CI failure, a dispatch race, and a companion failure that still waits for all
+three results and prevents UI tagging and cleanup. No real release sequence was
+executed by these tests. A separate read-only review confirmed the final helper
+and pinned cleanup sequence.
+
+## Owner command
+
+Run from Bash with `gh`, `git` and `jq` available and GitHub authenticated as
+`elcomware`. The immutable executable below is the exact helper tested in the two
+hosted runs above. It creates a persistent TSV receipt in the owner's current
+directory. Existing tags, moved heads, failed CI or unexpected job inventories
+stop execution; a partial release requires inspection rather than an automatic rerun.
+
+```bash
+set -euo pipefail
+release_plan_dir=$(mktemp -d)
+trap 'rm -rf -- "$release_plan_dir"' EXIT
+gh api --hostname github.com -H 'Accept: application/vnd.github.raw+json' \
+  'repos/gorazana/records/contents/c6/v081-release/owner-release-v081.sh?ref=93124380e48bad42df0a804f3d024cd7d1eeb55a' \
+  > "$release_plan_dir/release.sh"
+bash "$release_plan_dir/release.sh"
+```
