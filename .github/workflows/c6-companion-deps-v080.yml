@@ -1,0 +1,81 @@
+name: C6 v0.8.0 companion dependency cutover
+on:
+  push:
+    branches: ['c6/v080-release-preparation']
+    paths: ['.github/workflows/c6-companion-deps-v080.yml']
+permissions:
+  contents: read
+jobs:
+  repin:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - repo: defender
+            sha: 4f0530a0459f38876a5f23a9d51b6930ab82112f
+          - repo: tenancy
+            sha: 223fde0a03202a5fa52ed46edf603182a67e0007
+          - repo: native
+            sha: 5277c34dc14454d932bd14ea229ec07d829bf0f3
+    steps:
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+          cache: false
+      - name: Generate exact public dependencies on approved source
+        shell: bash
+        env:
+          REPO: ${{ matrix.repo }}
+          SOURCE_SHA: ${{ matrix.sha }}
+        run: |
+          set -euo pipefail
+          unset GH_TOKEN GITHUB_TOKEN GOPRIVATE GONOPROXY GONOSUMDB
+          export HOME="$RUNNER_TEMP/anonymous-home" GOPATH="$RUNNER_TEMP/go" GOMODCACHE="$RUNNER_TEMP/modcache" GOCACHE="$RUNNER_TEMP/buildcache"
+          export GOENV=off GOWORK=off GOTOOLCHAIN=local GOPROXY=https://proxy.golang.org,direct GOSUMDB=sum.golang.org
+          export GIT_CONFIG_GLOBAL=/dev/null GIT_CONFIG_NOSYSTEM=1 GIT_TERMINAL_PROMPT=0
+          mkdir -p "$HOME" "$RUNNER_TEMP/source" "$RUNNER_TEMP/receipt"
+          test "$(go env GOVERSION)" = go1.26.11
+          test "$(git -c credential.helper= ls-remote --refs --tags https://github.com/gorazana/core.git refs/tags/v0.8.0 | cut -f1)" = 1732258b21761fb34f91f35c1bc6329e2555caa2
+          cd "$RUNNER_TEMP/source"
+          git init -q
+          git -c credential.helper= fetch --depth=1 "https://github.com/gorazana/$REPO.git" "$SOURCE_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          go get github.com/gorazana/core@v0.8.0
+          go mod tidy
+          go mod verify
+          go list -m -json all > "$RUNNER_TEMP/receipt/modules.json"
+          go mod edit -json > "$RUNNER_TEMP/receipt/mod.json"
+          python3 - <<'PY'
+          import json, os, pathlib, base64, hashlib
+          root = pathlib.Path(os.environ["RUNNER_TEMP"]) / "receipt"
+          mod = json.loads((root / "mod.json").read_text())
+          assert not mod.get("Replace"), mod.get("Replace")
+          pins = {r["Path"]: r["Version"] for r in mod["Require"]}
+          assert pins["github.com/gorazana/core"] == "v0.8.0"
+          assert pins["github.com/goravel/framework"] == "v1.18.0"
+          assert mod["Go"] == "1.26.11"
+          if os.environ["REPO"] == "native":
+              assert pins["github.com/wailsapp/wails/v3"] == "v3.0.0"
+          print("C6_DEPENDENCY_SOURCE", os.environ["REPO"], os.environ["SOURCE_SHA"])
+          for name in ("go.mod", "go.sum"):
+              data = pathlib.Path(name).read_bytes()
+              assert 0 < len(data) < 200000
+              (root / name).write_bytes(data)
+              encoded = base64.b64encode(data).decode("ascii")
+              print("C6_DEPENDENCY_SHA256", name, hashlib.sha256(data).hexdigest(), len(data))
+              for offset in range(0, len(encoded), 2048):
+                  print("C6_DEPENDENCY_CHUNK", name, offset, encoded[offset:offset+2048])
+          print("C6_DEPENDENCY_PASS")
+          PY
+          git diff --stat
+          git diff -- go.mod
+          test -z "$(git diff --name-only | grep -vE '^(go.mod|go.sum)$' || true)"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: c6-deps-${{ matrix.repo }}
+          path: ${{ runner.temp }}/receipt
+          retention-days: 14
+          if-no-files-found: error
