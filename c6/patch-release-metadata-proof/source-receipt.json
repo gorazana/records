@@ -1,11 +1,18 @@
 {
-  "purpose": "Hosted baseline proof for R14 patch-version metadata",
-  "records_base": "d5efec37fda8338f3f460cc3e3cd73d60cf3a748",
+  "status": "completed",
+  "conclusion": "expected baseline failure",
+  "records_proof_commit": "7f8d2d3692d99cd5bff00f895a058516ff90ddf5",
   "core_source": "1732258b21761fb34f91f35c1bc6329e2555caa2",
-  "test_path": "testing/archtest/release_metadata_test.go",
-  "command": "go test ./testing/archtest -run '^TestR14PatchReleaseMetadata' -count=1 -v",
-  "toolchain": "go1.26.11",
+  "run_id": 47662075181,
+  "job_id": 146121649203,
+  "run_url": "https://github.com/gorazana/records/actions/runs/47662075181",
+  "artifact_id": 15993630491,
+  "artifact_digest": "sha256:d2310b12a9da32f56e53c32477ab568fb3d456770b1c9080b3bbb2073c887dc5",
+  "formatted_test_sha256": "f663032570e5d5d38bc147eb3fd1cc0d8fbcb7cfe142151ff82b9c47d6413642",
+  "exit_code": 1,
+  "positive_cases_failed": 3,
+  "negative_controls_passed": 21,
+  "toolchain": "go1.26.11 linux/amd64",
   "production_overlay": false,
-  "expected_baseline": "R14 positive cases fail G-2; negative controls retain G-2",
-  "result": "pending hosted execution"
+  "interpretation": "The immutable baseline treats CoreVersion patch advancement as an API break. Descriptor-coherence negatives model one proposed enforcement location; PR173 uses separate ordinary-CI source/descriptor tests, so those cases alone are not evidence of a full-gate bypass."
 }

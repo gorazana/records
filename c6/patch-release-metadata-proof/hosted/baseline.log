@@ -1,0 +1,63 @@
+go: downloading golang.org/x/exp v0.0.0-20260611194520-c48552f49976
+go: downloading golang.org/x/mod v0.41.0
+go: downloading golang.org/x/tools v0.51.0
+go: downloading gopkg.in/yaml.v3 v3.0.1
+go: downloading golang.org/x/sync v0.24.0
+=== RUN   TestR14PatchReleaseMetadata
+=== RUN   TestR14PatchReleaseMetadata/first_patch
+    release_metadata_test.go:22: unexpected surface finding: {Rule:G-2 Path:testing/archtest/api/policy.json Symbol:release Detail:breaking API changes after v0.8.0 require next minor v0.9.0, got v0.8.0 Line:0 Warning:false}
+=== RUN   TestR14PatchReleaseMetadata/later_patch
+    release_metadata_test.go:22: unexpected surface finding: {Rule:G-2 Path:testing/archtest/api/policy.json Symbol:release Detail:breaking API changes after v0.8.9 require next minor v0.9.0, got v0.8.0 Line:0 Warning:false}
+=== RUN   TestR14PatchReleaseMetadata/published_patch
+    release_metadata_test.go:22: unexpected surface finding: {Rule:G-2 Path:testing/archtest/api/policy.json Symbol:release Detail:published tag v0.8.1 does not match breaking release v0.8.0 Line:0 Warning:false}
+--- FAIL: TestR14PatchReleaseMetadata (0.21s)
+    --- FAIL: TestR14PatchReleaseMetadata/first_patch (0.07s)
+    --- FAIL: TestR14PatchReleaseMetadata/later_patch (0.07s)
+    --- FAIL: TestR14PatchReleaseMetadata/published_patch (0.07s)
+=== RUN   TestR14PatchReleaseMetadataPreservesG2
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/ordinary_constant_also_changes
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/constant_removed
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/constant_becomes_typed
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/constant_becomes_variable
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/other_package_CoreVersion
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/other_module_CoreVersion
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/reverse_patch
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/next_minor
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/next_major
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/malformed_source_version
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/prerelease_source_version
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/build_metadata_source_version
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/malformed_previous_version
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/previous_descriptor_mismatch
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/current_descriptor_mismatch
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/missing_previous_descriptor
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/missing_current_descriptor
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/malformed_descriptor
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/wrong_schema
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/wrong_key
+=== RUN   TestR14PatchReleaseMetadataPreservesG2/wrong_package
+--- PASS: TestR14PatchReleaseMetadataPreservesG2 (1.42s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/ordinary_constant_also_changes (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/constant_removed (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/constant_becomes_typed (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/constant_becomes_variable (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/other_package_CoreVersion (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/other_module_CoreVersion (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/reverse_patch (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/next_minor (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/next_major (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/malformed_source_version (0.08s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/prerelease_source_version (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/build_metadata_source_version (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/malformed_previous_version (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/previous_descriptor_mismatch (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/current_descriptor_mismatch (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/missing_previous_descriptor (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/missing_current_descriptor (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/malformed_descriptor (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/wrong_schema (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/wrong_key (0.07s)
+    --- PASS: TestR14PatchReleaseMetadataPreservesG2/wrong_package (0.07s)
+FAIL
+FAIL	github.com/gorazana/core/testing/archtest	1.636s
+FAIL
