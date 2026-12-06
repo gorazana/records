@@ -1,0 +1,15 @@
+[
+  {
+    "name": "starter",
+    "path": "/tmp/gorazana-phase4-pnpm-OgZJ0C/described",
+    "private": true,
+    "dependencies": {
+      "@gorazana/ui-react": {
+        "from": "@gorazana/ui-react",
+        "version": "0.2.0",
+        "resolved": "https://codeload.github.com/gorazana/ui-react/tar.gz/aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+        "path": "/tmp/gorazana-phase4-pnpm-OgZJ0C/described/node_modules/.pnpm/@gorazana+ui-react@https+++codeload.github.com+gorazana+ui-react+tar.gz+aa7bc52f5d3d0de_ae14580c00c4a57e87a3d8bc7f571726/node_modules/@gorazana/ui-react"
+      }
+    }
+  }
+]

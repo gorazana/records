@@ -1,0 +1,20 @@
+{
+  "id": 15962202581,
+  "node_id": "MDg6QXJ0aWZhY3QxNTk2MjIwMjU4MQ==",
+  "name": "a5-frozen-application-pnpm",
+  "size_in_bytes": 854840,
+  "url": "https://api.github.com/repos/gorazana/records/actions/artifacts/15962202581",
+  "archive_download_url": "https://api.github.com/repos/gorazana/records/actions/artifacts/15962202581/zip",
+  "expired": false,
+  "digest": "sha256:903073d66499858bc7b215630e209ec5936d1c6ad73a203bb517838a395e0a99",
+  "created_at": "2026-12-06T00:52:17Z",
+  "updated_at": "2026-12-06T00:52:17Z",
+  "expires_at": "2026-12-20T00:52:16Z",
+  "workflow_run": {
+    "id": 47589321153,
+    "repository_id": 1479912384,
+    "head_repository_id": 1479912384,
+    "head_branch": "a5/acceptance-d6ee0dc-20261206",
+    "head_sha": "0cc407c611ab8d4011b1157ad431cc441e376233"
+  }
+}

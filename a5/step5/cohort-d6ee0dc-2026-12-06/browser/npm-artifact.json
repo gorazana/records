@@ -1,0 +1,20 @@
+{
+  "id": 15961829387,
+  "node_id": "MDg6QXJ0aWZhY3QxNTk2MTgyOTM4Nw==",
+  "name": "a5-frozen-application-npm",
+  "size_in_bytes": 864285,
+  "url": "https://api.github.com/repos/gorazana/records/actions/artifacts/15961829387",
+  "archive_download_url": "https://api.github.com/repos/gorazana/records/actions/artifacts/15961829387/zip",
+  "expired": false,
+  "digest": "sha256:e3445bc7a45afb941abc9bfb3863baa54bc3c93593688200cc6937a83f69f0c6",
+  "created_at": "2026-12-06T00:50:42Z",
+  "updated_at": "2026-12-06T00:50:42Z",
+  "expires_at": "2026-12-20T00:50:41Z",
+  "workflow_run": {
+    "id": 47589321153,
+    "repository_id": 1479912384,
+    "head_repository_id": 1479912384,
+    "head_branch": "a5/acceptance-d6ee0dc-20261206",
+    "head_sha": "0cc407c611ab8d4011b1157ad431cc441e376233"
+  }
+}

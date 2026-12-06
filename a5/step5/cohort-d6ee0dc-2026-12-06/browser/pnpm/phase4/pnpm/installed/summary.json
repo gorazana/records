@@ -1,0 +1,1144 @@
+{
+  "schema": 1,
+  "mode": "installed",
+  "result": "pass",
+  "startedAt": "2026-12-06T00:51:06.100Z",
+  "scenarios": [
+    {
+      "name": "desktop-light",
+      "result": "pass",
+      "states": [
+        {
+          "name": "initial",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "light",
+            "prefersDark": false,
+            "viewport": 1366,
+            "document": 1366,
+            "body": 1350
+          },
+          "screenshot": "desktop-light-initial.png",
+          "axe": "desktop-light-initial-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "page-2",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "light",
+            "prefersDark": false,
+            "viewport": 1366,
+            "document": 1366,
+            "body": 1350
+          },
+          "screenshot": "desktop-light-page-2.png",
+          "axe": "desktop-light-page-2-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "search",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "light",
+            "prefersDark": false,
+            "viewport": 1366,
+            "document": 1366,
+            "body": 1350
+          },
+          "screenshot": "desktop-light-search.png",
+          "axe": "desktop-light-search-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "empty",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "light",
+            "prefersDark": false,
+            "viewport": 1366,
+            "document": 1366,
+            "body": 1350
+          },
+          "screenshot": "desktop-light-empty.png",
+          "axe": "desktop-light-empty-axe.json",
+          "violations": 0
+        }
+      ],
+      "requests": [
+        {
+          "url": "/described_fixture/records?q=&page=2&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "sasha",
+                "name": "Sasha Chen",
+                "category": "Operations"
+              }
+            ],
+            "query": {
+              "search": ""
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 2,
+                "total": 3
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=Operations&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "flora",
+                "name": "Flora Lane",
+                "category": "Operations"
+              },
+              {
+                "key": "sasha",
+                "name": "Sasha Chen",
+                "category": "Operations"
+              }
+            ],
+            "query": {
+              "search": "Operations"
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 2
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=No+fixture+matches+this&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [],
+            "query": {
+              "search": "No fixture matches this"
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 0
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "flora",
+                "name": "Flora Lane",
+                "category": "Operations"
+              },
+              {
+                "key": "idris",
+                "name": "Idris Reed",
+                "category": "Support"
+              }
+            ],
+            "query": {
+              "search": ""
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 3
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        }
+      ],
+      "problems": {
+        "page": [],
+        "console": [],
+        "http": [],
+        "csp": []
+      },
+      "component": "kit/DescribedPage",
+      "schemaRef": {
+        "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+        "version": 2
+      },
+      "schema": {
+        "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+        "status": 200,
+        "page": "described_fixture.records.list"
+      },
+      "initial": {
+        "title": "Described fixture records · Starter",
+        "schemaRef": {
+          "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+          "version": 2
+        },
+        "data": {
+          "rows": [
+            {
+              "key": "flora",
+              "name": "Flora Lane",
+              "category": "Operations"
+            },
+            {
+              "key": "idris",
+              "name": "Idris Reed",
+              "category": "Support"
+            }
+          ],
+          "query": {
+            "search": ""
+          },
+          "state": {
+            "pagination": {
+              "mode": "page_number",
+              "limit": 2,
+              "page": 1,
+              "total": 3
+            },
+            "sort": [],
+            "visibleColumns": [
+              "name",
+              "category"
+            ]
+          }
+        }
+      },
+      "csp": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'",
+      "authorizedAPIStatus": 200
+    },
+    {
+      "name": "desktop-dark",
+      "result": "pass",
+      "states": [
+        {
+          "name": "initial",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "dark",
+            "prefersDark": true,
+            "viewport": 1366,
+            "document": 1366,
+            "body": 1350
+          },
+          "screenshot": "desktop-dark-initial.png",
+          "axe": "desktop-dark-initial-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "page-2",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "dark",
+            "prefersDark": true,
+            "viewport": 1366,
+            "document": 1366,
+            "body": 1350
+          },
+          "screenshot": "desktop-dark-page-2.png",
+          "axe": "desktop-dark-page-2-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "search",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "dark",
+            "prefersDark": true,
+            "viewport": 1366,
+            "document": 1366,
+            "body": 1350
+          },
+          "screenshot": "desktop-dark-search.png",
+          "axe": "desktop-dark-search-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "empty",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "dark",
+            "prefersDark": true,
+            "viewport": 1366,
+            "document": 1366,
+            "body": 1350
+          },
+          "screenshot": "desktop-dark-empty.png",
+          "axe": "desktop-dark-empty-axe.json",
+          "violations": 0
+        }
+      ],
+      "requests": [
+        {
+          "url": "/described_fixture/records?q=&page=2&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "sasha",
+                "name": "Sasha Chen",
+                "category": "Operations"
+              }
+            ],
+            "query": {
+              "search": ""
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 2,
+                "total": 3
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=Operations&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "flora",
+                "name": "Flora Lane",
+                "category": "Operations"
+              },
+              {
+                "key": "sasha",
+                "name": "Sasha Chen",
+                "category": "Operations"
+              }
+            ],
+            "query": {
+              "search": "Operations"
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 2
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=No+fixture+matches+this&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [],
+            "query": {
+              "search": "No fixture matches this"
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 0
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "flora",
+                "name": "Flora Lane",
+                "category": "Operations"
+              },
+              {
+                "key": "idris",
+                "name": "Idris Reed",
+                "category": "Support"
+              }
+            ],
+            "query": {
+              "search": ""
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 3
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        }
+      ],
+      "problems": {
+        "page": [],
+        "console": [],
+        "http": [],
+        "csp": []
+      },
+      "component": "kit/DescribedPage",
+      "schemaRef": {
+        "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+        "version": 2
+      },
+      "schema": {
+        "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+        "status": 200,
+        "page": "described_fixture.records.list"
+      },
+      "initial": {
+        "title": "Described fixture records · Starter",
+        "schemaRef": {
+          "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+          "version": 2
+        },
+        "data": {
+          "rows": [
+            {
+              "key": "flora",
+              "name": "Flora Lane",
+              "category": "Operations"
+            },
+            {
+              "key": "idris",
+              "name": "Idris Reed",
+              "category": "Support"
+            }
+          ],
+          "query": {
+            "search": ""
+          },
+          "state": {
+            "pagination": {
+              "mode": "page_number",
+              "limit": 2,
+              "page": 1,
+              "total": 3
+            },
+            "sort": [],
+            "visibleColumns": [
+              "name",
+              "category"
+            ]
+          }
+        }
+      },
+      "csp": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'",
+      "authorizedAPIStatus": 200
+    },
+    {
+      "name": "phone-light",
+      "result": "pass",
+      "states": [
+        {
+          "name": "initial",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "light",
+            "prefersDark": false,
+            "viewport": 390,
+            "document": 390,
+            "body": 374
+          },
+          "screenshot": "phone-light-initial.png",
+          "axe": "phone-light-initial-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "page-2",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "light",
+            "prefersDark": false,
+            "viewport": 390,
+            "document": 390,
+            "body": 374
+          },
+          "screenshot": "phone-light-page-2.png",
+          "axe": "phone-light-page-2-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "search",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "light",
+            "prefersDark": false,
+            "viewport": 390,
+            "document": 390,
+            "body": 374
+          },
+          "screenshot": "phone-light-search.png",
+          "axe": "phone-light-search-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "empty",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "light",
+            "prefersDark": false,
+            "viewport": 390,
+            "document": 390,
+            "body": 374
+          },
+          "screenshot": "phone-light-empty.png",
+          "axe": "phone-light-empty-axe.json",
+          "violations": 0
+        }
+      ],
+      "requests": [
+        {
+          "url": "/described_fixture/records?q=&page=2&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "sasha",
+                "name": "Sasha Chen",
+                "category": "Operations"
+              }
+            ],
+            "query": {
+              "search": ""
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 2,
+                "total": 3
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=Operations&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "flora",
+                "name": "Flora Lane",
+                "category": "Operations"
+              },
+              {
+                "key": "sasha",
+                "name": "Sasha Chen",
+                "category": "Operations"
+              }
+            ],
+            "query": {
+              "search": "Operations"
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 2
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=No+fixture+matches+this&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [],
+            "query": {
+              "search": "No fixture matches this"
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 0
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "flora",
+                "name": "Flora Lane",
+                "category": "Operations"
+              },
+              {
+                "key": "idris",
+                "name": "Idris Reed",
+                "category": "Support"
+              }
+            ],
+            "query": {
+              "search": ""
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 3
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        }
+      ],
+      "problems": {
+        "page": [],
+        "console": [],
+        "http": [],
+        "csp": []
+      },
+      "component": "kit/DescribedPage",
+      "schemaRef": {
+        "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+        "version": 2
+      },
+      "schema": {
+        "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+        "status": 200,
+        "page": "described_fixture.records.list"
+      },
+      "initial": {
+        "title": "Described fixture records · Starter",
+        "schemaRef": {
+          "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+          "version": 2
+        },
+        "data": {
+          "rows": [
+            {
+              "key": "flora",
+              "name": "Flora Lane",
+              "category": "Operations"
+            },
+            {
+              "key": "idris",
+              "name": "Idris Reed",
+              "category": "Support"
+            }
+          ],
+          "query": {
+            "search": ""
+          },
+          "state": {
+            "pagination": {
+              "mode": "page_number",
+              "limit": 2,
+              "page": 1,
+              "total": 3
+            },
+            "sort": [],
+            "visibleColumns": [
+              "name",
+              "category"
+            ]
+          }
+        }
+      },
+      "csp": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'",
+      "authorizedAPIStatus": 200
+    },
+    {
+      "name": "phone-dark",
+      "result": "pass",
+      "states": [
+        {
+          "name": "initial",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "dark",
+            "prefersDark": true,
+            "viewport": 390,
+            "document": 390,
+            "body": 374
+          },
+          "screenshot": "phone-dark-initial.png",
+          "axe": "phone-dark-initial-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "page-2",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "dark",
+            "prefersDark": true,
+            "viewport": 390,
+            "document": 390,
+            "body": 374
+          },
+          "screenshot": "phone-dark-page-2.png",
+          "axe": "phone-dark-page-2-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "search",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "dark",
+            "prefersDark": true,
+            "viewport": 390,
+            "document": 390,
+            "body": 374
+          },
+          "screenshot": "phone-dark-search.png",
+          "axe": "phone-dark-search-axe.json",
+          "violations": 0
+        },
+        {
+          "name": "empty",
+          "appearance": {
+            "title": "Described fixture records · Starter",
+            "titleElements": 1,
+            "theme": "system",
+            "colorScheme": "dark",
+            "prefersDark": true,
+            "viewport": 390,
+            "document": 390,
+            "body": 374
+          },
+          "screenshot": "phone-dark-empty.png",
+          "axe": "phone-dark-empty-axe.json",
+          "violations": 0
+        }
+      ],
+      "requests": [
+        {
+          "url": "/described_fixture/records?q=&page=2&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "sasha",
+                "name": "Sasha Chen",
+                "category": "Operations"
+              }
+            ],
+            "query": {
+              "search": ""
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 2,
+                "total": 3
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=Operations&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "flora",
+                "name": "Flora Lane",
+                "category": "Operations"
+              },
+              {
+                "key": "sasha",
+                "name": "Sasha Chen",
+                "category": "Operations"
+              }
+            ],
+            "query": {
+              "search": "Operations"
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 2
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=No+fixture+matches+this&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [],
+            "query": {
+              "search": "No fixture matches this"
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 0
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        },
+        {
+          "url": "/described_fixture/records?q=&page=1&format=data",
+          "status": 200,
+          "schemaRef": {
+            "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+            "version": 2
+          },
+          "data": {
+            "rows": [
+              {
+                "key": "flora",
+                "name": "Flora Lane",
+                "category": "Operations"
+              },
+              {
+                "key": "idris",
+                "name": "Idris Reed",
+                "category": "Support"
+              }
+            ],
+            "query": {
+              "search": ""
+            },
+            "state": {
+              "pagination": {
+                "mode": "page_number",
+                "limit": 2,
+                "page": 1,
+                "total": 3
+              },
+              "sort": [],
+              "visibleColumns": [
+                "name",
+                "category"
+              ]
+            }
+          }
+        }
+      ],
+      "problems": {
+        "page": [],
+        "console": [],
+        "http": [],
+        "csp": []
+      },
+      "component": "kit/DescribedPage",
+      "schemaRef": {
+        "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+        "version": 2
+      },
+      "schema": {
+        "url": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+        "status": 200,
+        "page": "described_fixture.records.list"
+      },
+      "initial": {
+        "title": "Described fixture records · Starter",
+        "schemaRef": {
+          "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+          "version": 2
+        },
+        "data": {
+          "rows": [
+            {
+              "key": "flora",
+              "name": "Flora Lane",
+              "category": "Operations"
+            },
+            {
+              "key": "idris",
+              "name": "Idris Reed",
+              "category": "Support"
+            }
+          ],
+          "query": {
+            "search": ""
+          },
+          "state": {
+            "pagination": {
+              "mode": "page_number",
+              "limit": 2,
+              "page": 1,
+              "total": 3
+            },
+            "sort": [],
+            "visibleColumns": [
+              "name",
+              "category"
+            ]
+          }
+        }
+      },
+      "csp": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'",
+      "authorizedAPIStatus": 200
+    }
+  ],
+  "identities": {
+    "appModule": "described",
+    "node": "v22.23.5",
+    "go": "go1.26.11",
+    "packageManager": "pnpm@10.11.0",
+    "uiPackageManager": "pnpm",
+    "core": {
+      "version": "v0.7.3-0.20261205234615-d6ee0dcf8c85",
+      "publication": "v0.7.3-0.20261205234615-d6ee0dcf8c85",
+      "ref": "v0.7.3-0.20261205234615-d6ee0dcf8c85"
+    },
+    "goravel": "v1.18.0",
+    "react": "19.3.1",
+    "inertia": "3.11.0",
+    "kit": {
+      "identity": {
+        "id": "react",
+        "kitId": "gorazana.react",
+        "buildId": "0.2.0",
+        "version": "0.2.0",
+        "clientContractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741"
+      },
+      "npmCommit": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+      "goCommit": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+      "goVersion": "v0.1.1-0.20261205233850-aa7bc52f5d3d"
+    },
+    "defender": {
+      "version": "0.5.0",
+      "ref": "v0.4.1-0.20261205213328-4f0530a0459f",
+      "goVersion": "v0.4.1-0.20261205213328-4f0530a0459f"
+    },
+    "fixture": {
+      "version": "0.1.0",
+      "ref": "v0.0.0-20261205233850-aa7bc52f5d3d",
+      "goVersion": "v0.0.0-20261205233850-aa7bc52f5d3d"
+    },
+    "replacedModules": [],
+    "embeddedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+    "installedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+  },
+  "server": {
+    "command": [
+      "go",
+      "test",
+      "./.phase4-browser-Q89Shn",
+      "-run",
+      "^TestPhase4BrowserServer$",
+      "-count=1",
+      "-timeout=0"
+    ],
+    "port": 4173,
+    "bootstrap": "described/bootstrap",
+    "exit": {
+      "code": null,
+      "signal": "SIGTERM"
+    }
+  },
+  "login": {
+    "result": "pass",
+    "problems": {
+      "page": [],
+      "console": [],
+      "http": [],
+      "csp": []
+    },
+    "method": "POST /login",
+    "status": 303,
+    "destination": "/dashboard"
+  },
+  "anonymous": [
+    {
+      "path": "/described_fixture/records",
+      "status": 403
+    },
+    {
+      "path": "/described_fixture/records?format=data",
+      "status": 403
+    },
+    {
+      "path": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+      "status": 403
+    }
+  ],
+  "finishedAt": "2026-12-06T00:51:37.736Z"
+}

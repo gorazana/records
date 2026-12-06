@@ -1,0 +1,16 @@
+{
+  "status": "superseded",
+  "observed_at": "2026-12-06T00:44:41.269725+00:00",
+  "root_process": 265471,
+  "hosted_run": "https://github.com/gorazana/records/actions/runs/47589321153",
+  "workflow_commit": "0cc407c611ab8d4011b1157ad431cc441e376233",
+  "reason": "Move the full unchanged lifecycle to isolated hosted npm/pnpm runners for parallel execution. This partial laptop run is not a complete PASS or a product FAIL.",
+  "npm_exit_before_stop": null,
+  "pnpm_exit_before_stop": null,
+  "confirmed_at": "2026-12-06T00:48:37.734801+00:00",
+  "termination_signal": "SIGTERM",
+  "owned_descendants_remaining": 0,
+  "last_progress": "create-ui-app",
+  "npm_complete": false,
+  "pnpm_started": false
+}

@@ -1,0 +1,11 @@
+… Creating application
+… Cloning Goravel v1.18.0
+… Installing core
+… Generating application key
+… Running migrations
+… Applying module lifecycle
+✓ Creating application (5.229s)
+… Preparing React UI
+✓ Preparing React UI (1m12.887s)
+Application ready in /tmp/gorazana-phase4-npm-vZ7NnM/described.
+Start the application with gorazana serve from its directory.

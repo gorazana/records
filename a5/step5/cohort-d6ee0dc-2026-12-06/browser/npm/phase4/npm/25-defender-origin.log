@@ -1,0 +1,15 @@
+{
+	"Path": "github.com/gorazana/defender",
+	"Version": "v0.4.1-0.20261205213328-4f0530a0459f",
+	"Info": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/defender/@v/v0.4.1-0.20261205213328-4f0530a0459f.info",
+	"GoMod": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/defender/@v/v0.4.1-0.20261205213328-4f0530a0459f.mod",
+	"Zip": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/defender/@v/v0.4.1-0.20261205213328-4f0530a0459f.zip",
+	"Dir": "/home/runner/go/pkg/mod/github.com/gorazana/defender@v0.4.1-0.20261205213328-4f0530a0459f",
+	"Sum": "h1:GKgY3d0DW/lL9GL2pMh6jUvWAI6E+0O5ZSWWK9EmWrM=",
+	"GoModSum": "h1:3IiOjcebI2zcgbHef2Dl+PC2zVxf/zqypV/FQaWqKb8=",
+	"Origin": {
+		"VCS": "git",
+		"URL": "https://github.com/gorazana/defender",
+		"Hash": "4f0530a0459f38876a5f23a9d51b6930ab82112f"
+	}
+}

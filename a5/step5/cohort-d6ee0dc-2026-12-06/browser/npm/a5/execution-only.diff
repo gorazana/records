@@ -1,0 +1,23 @@
+diff --git a/scripts/phase4/revisions.json b/scripts/phase4/revisions.json
+index 1edd783..a2b3485 100644
+--- a/scripts/phase4/revisions.json
++++ b/scripts/phase4/revisions.json
+@@ -1,14 +1,13 @@
+ {
+-  "scope": "merged-release-acceptance",
++  "scope": "pre-merge-rehearsal",
+   "core": {
+-    "commit": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+-    "release": "v0.7.2"
++    "commit": "d6ee0dcf8c8594d9c1012c50382411f3f2965efd"
+   },
+   "kit": {
+-    "commit": "b216d7202cede706406aff8d38e17519a9f546e6",
++    "commit": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+     "build": "0.2.0"
+   },
+   "defender": {
+-    "commit": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b"
++    "commit": "4f0530a0459f38876a5f23a9d51b6930ab82112f"
+   }
+ }

@@ -1,0 +1,13 @@
+{
+	"Path": "github.com/gorazana/core",
+	"Version": "v0.7.3-0.20261205234615-d6ee0dcf8c85",
+	"Query": "d6ee0dcf8c8594d9c1012c50382411f3f2965efd",
+	"Time": "2026-12-05T23:46:15Z",
+	"GoMod": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/core/@v/v0.7.3-0.20261205234615-d6ee0dcf8c85.mod",
+	"GoVersion": "1.26.11",
+	"Origin": {
+		"VCS": "git",
+		"URL": "https://github.com/gorazana/core",
+		"Hash": "d6ee0dcf8c8594d9c1012c50382411f3f2965efd"
+	}
+}

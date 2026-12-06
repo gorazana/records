@@ -1,0 +1,8 @@
+{
+  "transforms": [
+    "Remove ANSI CSI escape sequences",
+    "Strip trailing line whitespace"
+  ],
+  "unchanged_original_archive": "raw/a5-frozen-application-npm.zip",
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+	"Path": "github.com/gorazana/ui-react",
+	"Version": "v0.1.1-0.20261205233850-aa7bc52f5d3d",
+	"Info": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/ui-react/@v/v0.1.1-0.20261205233850-aa7bc52f5d3d.info",
+	"GoMod": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/ui-react/@v/v0.1.1-0.20261205233850-aa7bc52f5d3d.mod",
+	"Zip": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/ui-react/@v/v0.1.1-0.20261205233850-aa7bc52f5d3d.zip",
+	"Dir": "/home/runner/go/pkg/mod/github.com/gorazana/ui-react@v0.1.1-0.20261205233850-aa7bc52f5d3d",
+	"Sum": "h1:0c9HFLn5a6hIKYxLReWEdTnM1NiI99eGSuuFH4V1fpw=",
+	"GoModSum": "h1:J9nI3uaM+s1eHpuM2XHI47vk9gUQIOwQQt4zSiSltP0=",
+	"Origin": {
+		"VCS": "git",
+		"URL": "https://github.com/gorazana/ui-react",
+		"Hash": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c"
+	}
+}

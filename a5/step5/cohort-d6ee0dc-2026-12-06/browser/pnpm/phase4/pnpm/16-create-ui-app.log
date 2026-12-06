@@ -1,0 +1,12 @@
+… Creating application
+… Cloning Goravel v1.18.0
+… Installing core
+… Generating pnpm lockfile
+… Generating application key
+… Running migrations
+… Applying module lifecycle
+✓ Creating application (11.207s)
+… Preparing React UI
+✓ Preparing React UI (40.244s)
+Application ready in /tmp/gorazana-phase4-pnpm-OgZJ0C/described.
+Start the application with gorazana serve from its directory.

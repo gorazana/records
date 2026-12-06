@@ -1,0 +1,10 @@
+{
+	"Path": "github.com/gorazana/defender",
+	"Version": "v0.4.1-0.20261205213328-4f0530a0459f",
+	"Time": "2026-12-05T21:33:28Z",
+	"Dir": "/home/runner/go/pkg/mod/github.com/gorazana/defender@v0.4.1-0.20261205213328-4f0530a0459f",
+	"GoMod": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/defender/@v/v0.4.1-0.20261205213328-4f0530a0459f.mod",
+	"GoVersion": "1.26.11",
+	"Sum": "h1:GKgY3d0DW/lL9GL2pMh6jUvWAI6E+0O5ZSWWK9EmWrM=",
+	"GoModSum": "h1:3IiOjcebI2zcgbHef2Dl+PC2zVxf/zqypV/FQaWqKb8="
+}

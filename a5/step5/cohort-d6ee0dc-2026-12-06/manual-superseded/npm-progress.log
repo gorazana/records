@@ -1,0 +1,15 @@
+npm: acceptance-source
+npm: go-version
+npm: npm-version
+npm: pnpm-version
+npm: resolve-core
+npm: install-cli
+npm: cli-version
+npm: create-existing-app
+npm: select-existing-ui
+npm: existing-app-ui-use
+npm: existing-core-module
+npm: existing-goravel-module
+npm: existing-kit-module
+npm: existing-kit-origin
+npm: create-ui-app

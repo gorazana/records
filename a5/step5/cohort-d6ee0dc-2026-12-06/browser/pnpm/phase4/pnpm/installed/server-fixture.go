@@ -1,0 +1,51 @@
+package phase4browser_test
+
+import (
+	"os"
+	"testing"
+
+	"described/bootstrap"
+
+	"github.com/gorazana/core/authz"
+	"github.com/gorazana/core/contracts/security"
+	"github.com/gorazana/core/http/featuretest"
+	defenderseeders "github.com/gorazana/defender/database/seeders"
+)
+
+// This app-only fixture uses disposable stores and the application's real
+// bootstrap, session guard, permission checker and HTTP router. Browser clients
+// must sign in through Defender's ordinary login form.
+func TestPhase4BrowserServer(t *testing.T) {
+	if os.Getenv("STARTER_E2E_SERVER") != "1" {
+		t.Skip("started only by the Phase 4 browser acceptance runner")
+	}
+	app := featuretest.BrowserFixture(t, bootstrap.Setup)
+	if !featuretest.ModuleInstalled(app, "access") {
+		t.Fatal("Phase 4 browser acceptance requires an ordinary Defender installation")
+	}
+	switch os.Getenv("GORAZANA_PHASE4_MODE") {
+	case "installed":
+		if !featuretest.ModuleInstalled(app, "described_fixture") {
+			t.Fatal("install the published described fixture through gorazana add first")
+		}
+		// The described fixture declares its Gate ability without bootstrapping
+		// identities or grants. Persist that one catalogue entry through Core,
+		// then apply Defender's normal explicit administrator grants.
+		if err := authz.SeedPermissions("described_fixture", []security.Permission{{
+			Name: "described_fixture.records.view", Label: "described_fixture.permissions.records_view",
+			Available: security.InstallationOnly,
+		}}); err != nil {
+			t.Fatal(err)
+		}
+		if err := (&defenderseeders.RoleSeeder{}).Run(); err != nil {
+			t.Fatal(err)
+		}
+	case "removed":
+		if featuretest.ModuleInstalled(app, "described_fixture") {
+			t.Fatal("remove described_fixture through gorazana remove first")
+		}
+	default:
+		t.Fatal("GORAZANA_PHASE4_MODE must be installed or removed")
+	}
+	featuretest.ServeBrowserFixture(t, app)
+}

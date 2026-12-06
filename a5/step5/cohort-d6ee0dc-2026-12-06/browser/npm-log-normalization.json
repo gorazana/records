@@ -1,0 +1,8 @@
+{
+  "raw_sha256": "cbe280eb6400bc524a510c18df3f05b75d66f42ce4558434c777cb87a165d6cd",
+  "normalized_sha256": "d2c0a0909a337420d03957dcfcebb39e6a406ae7733c86cbe65fedc5a4c6390f",
+  "transforms": [
+    "Remove ANSI CSI escape sequences",
+    "Strip trailing line whitespace"
+  ]
+}

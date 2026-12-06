@@ -1,0 +1,16 @@
+{
+	"Path": "github.com/gorazana/ui-react/fixtures/described-module",
+	"Version": "v0.0.0-20261205233850-aa7bc52f5d3d",
+	"Info": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/ui-react/fixtures/described-module/@v/v0.0.0-20261205233850-aa7bc52f5d3d.info",
+	"GoMod": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/ui-react/fixtures/described-module/@v/v0.0.0-20261205233850-aa7bc52f5d3d.mod",
+	"Zip": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/ui-react/fixtures/described-module/@v/v0.0.0-20261205233850-aa7bc52f5d3d.zip",
+	"Dir": "/home/runner/go/pkg/mod/github.com/gorazana/ui-react/fixtures/described-module@v0.0.0-20261205233850-aa7bc52f5d3d",
+	"Sum": "h1:Eo1rTyEKWmfwz/jLyDA10LTGHu2qQOQEngxNTjEf6dI=",
+	"GoModSum": "h1:EjF0Hurzip77jgWAoCAjzblZ3VfbWyq0HUlyQo+wVWg=",
+	"Origin": {
+		"VCS": "git",
+		"URL": "https://github.com/gorazana/ui-react",
+		"Subdir": "fixtures/described-module",
+		"Hash": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c"
+	}
+}

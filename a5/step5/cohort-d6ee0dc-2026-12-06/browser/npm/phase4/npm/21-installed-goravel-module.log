@@ -1,0 +1,10 @@
+{
+	"Path": "github.com/goravel/framework",
+	"Version": "v1.18.0",
+	"Time": "2026-07-04T09:16:48Z",
+	"Dir": "/home/runner/go/pkg/mod/github.com/goravel/framework@v1.18.0",
+	"GoMod": "/home/runner/go/pkg/mod/cache/download/github.com/goravel/framework/@v/v1.18.0.mod",
+	"GoVersion": "1.25.0",
+	"Sum": "h1:TFiLAAYcKGkJG4K9qcSGhzTIAUFvzp/APCumxN55shg=",
+	"GoModSum": "h1:7nTfWdu987t+MmB1s+TtqbuJJLngmjCjsMbw3FQLNcA="
+}

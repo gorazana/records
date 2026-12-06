@@ -1,0 +1,11 @@
+… Creating application
+… Cloning Goravel v1.18.0
+… Installing core
+… Generating pnpm lockfile
+… Generating application key
+… Running migrations
+… Applying module lifecycle
+✓ Creating application (47.839s)
+Application ready in /tmp/gorazana-phase4-pnpm-OgZJ0C/existing.
+Run gorazana build in the application directory to install dependencies and build the frontend.
+Start the application with gorazana serve from its directory.

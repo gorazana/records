@@ -1,0 +1,760 @@
+﻿2026-12-06T00:44:00.0798801Z Current runner version: '2.338.2'
+2026-12-06T00:44:00.0835174Z ##[group]Runner Image Provisioner
+2026-12-06T00:44:00.0836987Z Hosted Compute Agent
+2026-12-06T00:44:00.0837794Z Version: 20261111.635
+2026-12-06T00:44:00.0838587Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T00:44:00.0839343Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T00:44:00.0840518Z Worker ID: {f5d9c24f-ac84-4ccf-a1db-bc43d02fad22}
+2026-12-06T00:44:00.0841337Z Region: northcentralus
+2026-12-06T00:44:00.0841924Z Cloud: Azure
+2026-12-06T00:44:00.0842533Z ##[endgroup]
+2026-12-06T00:44:00.0844207Z ##[group]Operating System
+2026-12-06T00:44:00.0844967Z Ubuntu
+2026-12-06T00:44:00.0845884Z 24.04.5
+2026-12-06T00:44:00.0846570Z LTS
+2026-12-06T00:44:00.0847181Z ##[endgroup]
+2026-12-06T00:44:00.0847751Z ##[group]Runner Image
+2026-12-06T00:44:00.0848348Z Image: ubuntu-24.04
+2026-12-06T00:44:00.0849031Z Version: 20261129.29.1
+2026-12-06T00:44:00.0850282Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-06T00:44:00.0851887Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-06T00:44:00.0852840Z ##[endgroup]
+2026-12-06T00:44:00.0854062Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T00:44:00.0856416Z Contents: read
+2026-12-06T00:44:00.0857156Z Metadata: read
+2026-12-06T00:44:00.0857726Z ##[endgroup]
+2026-12-06T00:44:00.0859863Z Secret source: Actions
+2026-12-06T00:44:00.0860902Z Cache mode: write
+2026-12-06T00:44:00.0861877Z Prepare workflow directory
+2026-12-06T00:44:00.1337222Z Prepare all required actions
+2026-12-06T00:44:00.1407199Z Getting action download info
+2026-12-06T00:44:00.4161425Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-06T00:44:00.5508796Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+2026-12-06T00:44:00.9642520Z Download action repository 'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-06T00:44:01.0503629Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-06T00:44:01.2643144Z Complete job name: application (pnpm)
+2026-12-06T00:44:01.3517594Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-06T00:44:01.3518660Z with:
+2026-12-06T00:44:01.3519105Z   repository: gorazana/ui-react
+2026-12-06T00:44:01.3519681Z   ref: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:44:01.3520272Z   persist-credentials: false
+2026-12-06T00:44:01.3523874Z   token: ***
+2026-12-06T00:44:01.3524303Z   ssh-strict: true
+2026-12-06T00:44:01.3524730Z   ssh-user: git
+2026-12-06T00:44:01.3525136Z   clean: true
+2026-12-06T00:44:01.3525564Z   sparse-checkout-cone-mode: true
+2026-12-06T00:44:01.3526239Z   fetch-depth: 1
+2026-12-06T00:44:01.3526666Z   fetch-tags: false
+2026-12-06T00:44:01.3527124Z   show-progress: true
+2026-12-06T00:44:01.3527563Z   lfs: false
+2026-12-06T00:44:01.3527971Z   submodules: false
+2026-12-06T00:44:01.3528407Z   set-safe-directory: true
+2026-12-06T00:44:01.3528891Z   allow-unsafe-pr-checkout: false
+2026-12-06T00:44:01.3529716Z env:
+2026-12-06T00:44:01.3530131Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:44:01.3530620Z   GOWORK: off
+2026-12-06T00:44:01.3531033Z   GOTOOLCHAIN: local
+2026-12-06T00:44:01.3531462Z   GOMAXPROCS: 2
+2026-12-06T00:44:01.3531894Z   GOFLAGS: -p=2
+2026-12-06T00:44:01.3532307Z   NO_COLOR: 1
+2026-12-06T00:44:01.3532713Z   GONOPROXY: none
+2026-12-06T00:44:01.3533186Z   GOPROXY: https://proxy.golang.org,direct
+2026-12-06T00:44:01.3533741Z ##[endgroup]
+2026-12-06T00:44:01.6271675Z Syncing repository: gorazana/ui-react
+2026-12-06T00:44:01.6274633Z ##[group]Getting Git version info
+2026-12-06T00:44:01.6276422Z Working directory is '/home/runner/work/records/records'
+2026-12-06T00:44:01.6278011Z [command]/usr/bin/git version
+2026-12-06T00:44:01.6356604Z git version 2.56.1
+2026-12-06T00:44:01.6379522Z ##[endgroup]
+2026-12-06T00:44:01.6394853Z Temporarily overriding HOME='/home/runner/work/_temp/6ab91dc4-aba9-4b58-8a69-1dbc54731174' before making global git config changes
+2026-12-06T00:44:01.6399285Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T00:44:01.6403003Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/records/records
+2026-12-06T00:44:01.6456011Z Deleting the contents of '/home/runner/work/records/records'
+2026-12-06T00:44:01.6462957Z ##[group]Initializing the repository
+2026-12-06T00:44:01.6468090Z [command]/usr/bin/git init /home/runner/work/records/records
+2026-12-06T00:44:01.6612840Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T00:44:01.6617424Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T00:44:01.6621051Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T00:44:01.6623886Z hint: call:
+2026-12-06T00:44:01.6625244Z hint:
+2026-12-06T00:44:01.6627223Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T00:44:01.6629924Z hint:
+2026-12-06T00:44:01.6631997Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T00:44:01.6635479Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T00:44:01.6639070Z hint:
+2026-12-06T00:44:01.6640456Z hint: 	git branch -m <name>
+2026-12-06T00:44:01.6642063Z hint:
+2026-12-06T00:44:01.6644420Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T00:44:01.6648395Z Initialized empty Git repository in /home/runner/work/records/records/.git/
+2026-12-06T00:44:01.6660100Z [command]/usr/bin/git remote add origin https://github.com/gorazana/ui-react
+2026-12-06T00:44:01.6725553Z ##[endgroup]
+2026-12-06T00:44:01.6728564Z ##[group]Disabling automatic garbage collection
+2026-12-06T00:44:01.6730570Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-06T00:44:01.6787197Z ##[endgroup]
+2026-12-06T00:44:01.6790016Z ##[group]Setting up auth
+2026-12-06T00:44:01.6794355Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T00:44:01.6841655Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T00:44:01.7249579Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T00:44:01.7301462Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T00:44:01.7550312Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T00:44:01.7598409Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T00:44:01.7842940Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-06T00:44:01.7890764Z ##[endgroup]
+2026-12-06T00:44:01.7892434Z ##[group]Fetching the repository
+2026-12-06T00:44:01.7906021Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:44:02.3705304Z From https://github.com/gorazana/ui-react
+2026-12-06T00:44:02.3707372Z  * branch            aa7bc52f5d3d0de323050cd37b2fba4c0257da8c -> FETCH_HEAD
+2026-12-06T00:44:02.3711070Z ##[endgroup]
+2026-12-06T00:44:02.3712110Z ##[group]Determining the checkout info
+2026-12-06T00:44:02.3714180Z ##[endgroup]
+2026-12-06T00:44:02.3721014Z [command]/usr/bin/git sparse-checkout disable
+2026-12-06T00:44:02.3797669Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-06T00:44:02.3839356Z ##[group]Checking out the ref
+2026-12-06T00:44:02.3843035Z [command]/usr/bin/git checkout --progress --force aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:44:02.4973720Z Note: switching to 'aa7bc52f5d3d0de323050cd37b2fba4c0257da8c'.
+2026-12-06T00:44:02.4974448Z
+2026-12-06T00:44:02.4974963Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T00:44:02.4976094Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T00:44:02.4976994Z state without impacting any branches by switching back to a branch.
+2026-12-06T00:44:02.4977461Z
+2026-12-06T00:44:02.4977823Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T00:44:02.4978607Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T00:44:02.4979046Z
+2026-12-06T00:44:02.4979334Z   git switch -c <new-branch-name>
+2026-12-06T00:44:02.4979665Z
+2026-12-06T00:44:02.4979899Z Or undo this operation with:
+2026-12-06T00:44:02.4980225Z
+2026-12-06T00:44:02.4980439Z   git switch -
+2026-12-06T00:44:02.4980758Z
+2026-12-06T00:44:02.4981147Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T00:44:02.4981625Z
+2026-12-06T00:44:02.4982073Z HEAD is now at aa7bc52 test: isolate committed described fixture from standalone kit resolution
+2026-12-06T00:44:02.5070939Z ##[endgroup]
+2026-12-06T00:44:02.5086939Z [command]/usr/bin/git log -1 --format=%H
+2026-12-06T00:44:02.5121630Z aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:44:02.5132238Z ##[group]Removing auth
+2026-12-06T00:44:02.5136916Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T00:44:02.5179170Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T00:44:02.5429062Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T00:44:02.5463683Z http.https://github.com/.extraheader
+2026-12-06T00:44:02.5473534Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T00:44:02.5516973Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T00:44:02.5753014Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T00:44:02.5793477Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T00:44:02.6030581Z ##[endgroup]
+2026-12-06T00:44:02.6304555Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+2026-12-06T00:44:02.6305195Z with:
+2026-12-06T00:44:02.6305572Z   go-version: 1.26.11
+2026-12-06T00:44:02.6306287Z   check-latest: false
+2026-12-06T00:44:02.6308957Z   token: ***
+2026-12-06T00:44:02.6309359Z   cache: true
+2026-12-06T00:44:02.6309726Z env:
+2026-12-06T00:44:02.6310097Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:44:02.6310506Z   GOWORK: off
+2026-12-06T00:44:02.6310882Z   GOTOOLCHAIN: local
+2026-12-06T00:44:02.6311273Z   GOMAXPROCS: 2
+2026-12-06T00:44:02.6311659Z   GOFLAGS: -p=2
+2026-12-06T00:44:02.6312042Z   NO_COLOR: 1
+2026-12-06T00:44:02.6312413Z   GONOPROXY: none
+2026-12-06T00:44:02.6312837Z   GOPROXY: https://proxy.golang.org,direct
+2026-12-06T00:44:02.6313312Z ##[endgroup]
+2026-12-06T00:44:02.7688900Z Setup go version spec 1.26.11
+2026-12-06T00:44:02.7700722Z Found in cache @ /opt/hostedtoolcache/go/1.26.11/x64
+2026-12-06T00:44:02.7702694Z (node:2431) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T00:44:02.7704504Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T00:44:02.7706680Z Added go to the path
+2026-12-06T00:44:02.7711500Z Successfully set up Go version 1.26.11
+2026-12-06T00:44:03.5621623Z [command]/opt/hostedtoolcache/go/1.26.11/x64/bin/go env GOMODCACHE
+2026-12-06T00:44:03.5664807Z [command]/opt/hostedtoolcache/go/1.26.11/x64/bin/go env GOCACHE
+2026-12-06T00:44:03.5733509Z /home/runner/go/pkg/mod
+2026-12-06T00:44:03.5746956Z /home/runner/.cache/go-build
+2026-12-06T00:44:03.7043764Z Cache is not found
+2026-12-06T00:44:03.7068105Z go version go1.26.11 linux/amd64
+2026-12-06T00:44:03.7068353Z
+2026-12-06T00:44:03.7068675Z ##[group]go env
+2026-12-06T00:44:03.8975196Z AR='ar'
+2026-12-06T00:44:03.8975833Z CC='gcc'
+2026-12-06T00:44:03.8976232Z CGO_CFLAGS='-O2 -g'
+2026-12-06T00:44:03.8976593Z CGO_CPPFLAGS=''
+2026-12-06T00:44:03.8976918Z CGO_CXXFLAGS='-O2 -g'
+2026-12-06T00:44:03.8977283Z CGO_ENABLED='1'
+2026-12-06T00:44:03.8977578Z CGO_FFLAGS='-O2 -g'
+2026-12-06T00:44:03.8977886Z CGO_LDFLAGS='-O2 -g'
+2026-12-06T00:44:03.8978162Z CXX='g++'
+2026-12-06T00:44:03.8978417Z GCCGO='gccgo'
+2026-12-06T00:44:03.8978680Z GO111MODULE=''
+2026-12-06T00:44:03.8978951Z GOAMD64='v1'
+2026-12-06T00:44:03.8979216Z GOARCH='amd64'
+2026-12-06T00:44:03.8979473Z GOAUTH='netrc'
+2026-12-06T00:44:03.8979731Z GOBIN=''
+2026-12-06T00:44:03.8980036Z GOCACHE='/home/runner/.cache/go-build'
+2026-12-06T00:44:03.8980416Z GOCACHEPROG=''
+2026-12-06T00:44:03.8980679Z GODEBUG=''
+2026-12-06T00:44:03.8980961Z GOENV='/home/runner/.config/go/env'
+2026-12-06T00:44:03.8981296Z GOEXE=''
+2026-12-06T00:44:03.8981549Z GOEXPERIMENT=''
+2026-12-06T00:44:03.8981931Z GOFIPS140='off'
+2026-12-06T00:44:03.8982201Z GOFLAGS='-p=2'
+2026-12-06T00:44:03.8983085Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build2718626584=/tmp/go-build -gno-record-gcc-switches'
+2026-12-06T00:44:03.8983938Z GOHOSTARCH='amd64'
+2026-12-06T00:44:03.8984204Z GOHOSTOS='linux'
+2026-12-06T00:44:03.8984453Z GOINSECURE=''
+2026-12-06T00:44:03.8984789Z GOMOD='/home/runner/work/records/records/go.mod'
+2026-12-06T00:44:03.8985185Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-12-06T00:44:03.8985513Z GONOPROXY='none'
+2026-12-06T00:44:03.8986032Z GONOSUMDB=''
+2026-12-06T00:44:03.8986275Z GOOS='linux'
+2026-12-06T00:44:03.8986528Z GOPATH='/home/runner/go'
+2026-12-06T00:44:03.8986800Z GOPRIVATE=''
+2026-12-06T00:44:03.8987102Z GOPROXY='https://proxy.golang.org,direct'
+2026-12-06T00:44:03.8987602Z GOROOT='/opt/hostedtoolcache/go/1.26.11/x64'
+2026-12-06T00:44:03.8987975Z GOSUMDB='sum.golang.org'
+2026-12-06T00:44:03.8988272Z GOTELEMETRY='local'
+2026-12-06T00:44:03.8988600Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-12-06T00:44:03.8989009Z GOTMPDIR=''
+2026-12-06T00:44:03.8989251Z GOTOOLCHAIN='local'
+2026-12-06T00:44:03.8989710Z GOTOOLDIR='/opt/hostedtoolcache/go/1.26.11/x64/pkg/tool/linux_amd64'
+2026-12-06T00:44:03.8990161Z GOVCS=''
+2026-12-06T00:44:03.8990781Z GOVERSION='go1.26.11'
+2026-12-06T00:44:03.8991074Z GOWORK='off'
+2026-12-06T00:44:03.8991339Z PKG_CONFIG='pkg-config'
+2026-12-06T00:44:03.8991524Z
+2026-12-06T00:44:03.8992025Z ##[endgroup]
+2026-12-06T00:44:03.9176468Z ##[group]Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+2026-12-06T00:44:03.9176937Z with:
+2026-12-06T00:44:03.9177145Z   node-version: 22.23.5
+2026-12-06T00:44:03.9177366Z   cache: npm
+2026-12-06T00:44:03.9177561Z   always-auth: false
+2026-12-06T00:44:03.9177776Z   check-latest: false
+2026-12-06T00:44:03.9180051Z   token: ***
+2026-12-06T00:44:03.9180250Z env:
+2026-12-06T00:44:03.9180445Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:44:03.9180670Z   GOWORK: off
+2026-12-06T00:44:03.9180864Z   GOTOOLCHAIN: local
+2026-12-06T00:44:03.9181069Z   GOMAXPROCS: 2
+2026-12-06T00:44:03.9181270Z   GOFLAGS: -p=2
+2026-12-06T00:44:03.9181462Z   NO_COLOR: 1
+2026-12-06T00:44:03.9181652Z   GONOPROXY: none
+2026-12-06T00:44:03.9181890Z   GOPROXY: https://proxy.golang.org,direct
+2026-12-06T00:44:03.9182184Z ##[endgroup]
+2026-12-06T00:44:04.0608943Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+2026-12-06T00:44:04.0612930Z (node:2491) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T00:44:04.0613944Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T00:44:04.0616255Z ##[group]Environment details
+2026-12-06T00:44:04.4965324Z node: v22.23.5
+2026-12-06T00:44:04.4966482Z npm: 10.9.9
+2026-12-06T00:44:04.4967052Z yarn: 1.22.22
+2026-12-06T00:44:04.4967890Z ##[endgroup]
+2026-12-06T00:44:04.4997070Z [command]/opt/hostedtoolcache/node/22.23.5/x64/bin/npm config get cache
+2026-12-06T00:44:04.6210999Z /home/runner/.npm
+2026-12-06T00:44:04.7499233Z npm cache is not found
+2026-12-06T00:44:04.7644528Z ##[group]Run python3 - <<'PYTHON'
+2026-12-06T00:44:04.7644917Z python3 - <<'PYTHON'
+2026-12-06T00:44:04.7645235Z import hashlib, json, pathlib, subprocess
+2026-12-06T00:44:04.7645567Z root = pathlib.Path.cwd()
+2026-12-06T00:44:04.7646235Z ui = 'aa7bc52f5d3d0de323050cd37b2fba4c0257da8c'
+2026-12-06T00:44:04.7646741Z assert subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip() == ui
+2026-12-06T00:44:04.7647369Z assert not subprocess.check_output(['git', 'status', '--porcelain'], text=True).strip()
+2026-12-06T00:44:04.7647834Z evidence = root / 'test-results/a5'
+2026-12-06T00:44:04.7648134Z evidence.mkdir(parents=True)
+2026-12-06T00:44:04.7648397Z revisions = {
+2026-12-06T00:44:04.7648656Z     'scope': 'pre-merge-rehearsal',
+2026-12-06T00:44:04.7649035Z     'core': {'commit': 'd6ee0dcf8c8594d9c1012c50382411f3f2965efd'},
+2026-12-06T00:44:04.7649472Z     'kit': {'commit': ui, 'build': '0.2.0'},
+2026-12-06T00:44:04.7649863Z     'defender': {'commit': '4f0530a0459f38876a5f23a9d51b6930ab82112f'},
+2026-12-06T00:44:04.7650218Z }
+2026-12-06T00:44:04.7650535Z paths = ['scripts/phase4/lifecycle.mjs', 'scripts/phase4/browser.mjs',
+2026-12-06T00:44:04.7651067Z          'scripts/phase4/server_test.go.tmpl', 'scripts/phase4/resolution.mjs',
+2026-12-06T00:44:04.7651518Z          'package.json', 'package-lock.json']
+2026-12-06T00:44:04.7651824Z hashes = {}
+2026-12-06T00:44:04.7652041Z for name in paths:
+2026-12-06T00:44:04.7652298Z     raw = (root / name).read_bytes()
+2026-12-06T00:44:04.7652698Z     assert raw == subprocess.check_output(['git', 'show', 'HEAD:' + name])
+2026-12-06T00:44:04.7653137Z     hashes[name] = hashlib.sha256(raw).hexdigest()
+2026-12-06T00:44:04.7653655Z (evidence / 'acceptance-source-sha256.json').write_text(json.dumps(hashes, indent=2) + '\n')
+2026-12-06T00:44:04.7654318Z (root / 'scripts/phase4/revisions.json').write_text(json.dumps(revisions, indent=2) + '\n')
+2026-12-06T00:44:04.7654958Z (evidence / 'execution-revisions.json').write_text(json.dumps(revisions, indent=2) + '\n')
+2026-12-06T00:44:04.7655751Z cohort = {name: item['commit'] for name, item in revisions.items() if isinstance(item, dict)}
+2026-12-06T00:44:04.7656546Z cohort.update(tenancy='223fde0a03202a5fa52ed46edf603182a67e0007', native='5277c34dc14454d932bd14ea229ec07d829bf0f3')
+2026-12-06T00:44:04.7657254Z (evidence / 'cohort.json').write_text(json.dumps(cohort, indent=2) + '\n')
+2026-12-06T00:44:04.7657814Z diff = subprocess.check_output(['git', 'diff', '--', 'scripts/phase4/revisions.json'])
+2026-12-06T00:44:04.7658317Z (evidence / 'execution-only.diff').write_bytes(diff)
+2026-12-06T00:44:04.7658922Z assert subprocess.check_output(['git', 'diff', '--name-only'], text=True).strip() == 'scripts/phase4/revisions.json'
+2026-12-06T00:44:04.7659571Z print(json.dumps({'sourceCommit': ui, 'cohort': cohort}, indent=2))
+2026-12-06T00:44:04.7659944Z PYTHON
+2026-12-06T00:44:04.7714204Z shell: /usr/bin/bash -e {0}
+2026-12-06T00:44:04.7714465Z env:
+2026-12-06T00:44:04.7714656Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:44:04.7714882Z   GOWORK: off
+2026-12-06T00:44:04.7715087Z   GOTOOLCHAIN: local
+2026-12-06T00:44:04.7715294Z   GOMAXPROCS: 2
+2026-12-06T00:44:04.7715988Z   GOFLAGS: -p=2
+2026-12-06T00:44:04.7716188Z   NO_COLOR: 1
+2026-12-06T00:44:04.7716371Z   GONOPROXY: none
+2026-12-06T00:44:04.7716610Z   GOPROXY: https://proxy.golang.org,direct
+2026-12-06T00:44:04.7716899Z ##[endgroup]
+2026-12-06T00:44:04.8959675Z {
+2026-12-06T00:44:04.8960218Z   "sourceCommit": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+2026-12-06T00:44:04.8960665Z   "cohort": {
+2026-12-06T00:44:04.8961036Z     "core": "d6ee0dcf8c8594d9c1012c50382411f3f2965efd",
+2026-12-06T00:44:04.8961770Z     "kit": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+2026-12-06T00:44:04.8962267Z     "defender": "4f0530a0459f38876a5f23a9d51b6930ab82112f",
+2026-12-06T00:44:04.8962731Z     "tenancy": "223fde0a03202a5fa52ed46edf603182a67e0007",
+2026-12-06T00:44:04.8963173Z     "native": "5277c34dc14454d932bd14ea229ec07d829bf0f3"
+2026-12-06T00:44:04.8963468Z   }
+2026-12-06T00:44:04.8963641Z }
+2026-12-06T00:44:04.9043931Z ##[group]Run node --test scripts/phase4/*.test.mjs
+2026-12-06T00:44:04.9044351Z node --test scripts/phase4/*.test.mjs
+2026-12-06T00:44:04.9044670Z npm ci --no-audit --no-fund
+2026-12-06T00:44:04.9044956Z npm install --global pnpm@10.11.0
+2026-12-06T00:44:04.9045287Z go install github.com/gzuidhof/tygo@v0.2.21
+2026-12-06T00:44:04.9045914Z npx playwright install --with-deps chromium
+2026-12-06T00:44:04.9089902Z shell: /usr/bin/bash -e {0}
+2026-12-06T00:44:04.9090144Z env:
+2026-12-06T00:44:04.9090334Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:44:04.9090559Z   GOWORK: off
+2026-12-06T00:44:04.9090749Z   GOTOOLCHAIN: local
+2026-12-06T00:44:04.9090953Z   GOMAXPROCS: 2
+2026-12-06T00:44:04.9091151Z   GOFLAGS: -p=2
+2026-12-06T00:44:04.9091338Z   NO_COLOR: 1
+2026-12-06T00:44:04.9091519Z   GONOPROXY: none
+2026-12-06T00:44:04.9091764Z   GOPROXY: https://proxy.golang.org,direct
+2026-12-06T00:44:04.9092047Z ##[endgroup]
+2026-12-06T00:44:04.9581599Z TAP version 13
+2026-12-06T00:44:04.9990867Z # Subtest: accepts npm canonical Git and pnpm archive identities for the same published revision
+2026-12-06T00:44:05.0002274Z ok 1 - accepts npm canonical Git and pnpm archive identities for the same published revision
+2026-12-06T00:44:05.0003185Z   ---
+2026-12-06T00:44:05.0003603Z   duration_ms: 1.154287
+2026-12-06T00:44:05.0004092Z   type: 'test'
+2026-12-06T00:44:05.0004466Z   ...
+2026-12-06T00:44:05.0007967Z # Subtest: rejects a different origin, repository, revision or mutable reference
+2026-12-06T00:44:05.0010050Z ok 2 - rejects a different origin, repository, revision or mutable reference
+2026-12-06T00:44:05.0010826Z   ---
+2026-12-06T00:44:05.0011261Z   duration_ms: 3.442132
+2026-12-06T00:44:05.0011764Z   type: 'test'
+2026-12-06T00:44:05.0012162Z   ...
+2026-12-06T00:44:05.0087547Z 1..2
+2026-12-06T00:44:05.0089081Z # tests 2
+2026-12-06T00:44:05.0090093Z # suites 0
+2026-12-06T00:44:05.0090886Z # pass 2
+2026-12-06T00:44:05.0091448Z # fail 0
+2026-12-06T00:44:05.0092958Z # cancelled 0
+2026-12-06T00:44:05.0093704Z # skipped 0
+2026-12-06T00:44:05.0094153Z # todo 0
+2026-12-06T00:44:05.0094934Z # duration_ms 63.452692
+2026-12-06T00:44:09.7458681Z
+2026-12-06T00:44:09.7459568Z > @gorazana/ui-react@0.2.0 prepare
+2026-12-06T00:44:09.7460175Z > npm run build
+2026-12-06T00:44:09.7460408Z
+2026-12-06T00:44:09.8435896Z
+2026-12-06T00:44:09.8436481Z > @gorazana/ui-react@0.2.0 build
+2026-12-06T00:44:09.8437713Z > npm run tokens:check && npm run typecheck && vite build && tsc -p tsconfig.build.json && node scripts/package-assets.mjs && node install/build-manifest.mjs
+2026-12-06T00:44:09.8438489Z
+2026-12-06T00:44:09.9401582Z
+2026-12-06T00:44:09.9402491Z > @gorazana/ui-react@0.2.0 tokens:check
+2026-12-06T00:44:09.9403634Z > node src/brand/styles/scripts/build.mjs --check && node scripts/verify-tokens.mjs
+2026-12-06T00:44:09.9404309Z
+2026-12-06T00:44:09.9727110Z Generated files match source.
+2026-12-06T00:44:10.0087264Z PASS: canonical 784c7511e1cb3638c576a001c7e727b19a134fb8 token snapshot and Tailwind mappings
+2026-12-06T00:44:10.1088848Z
+2026-12-06T00:44:10.1089500Z > @gorazana/ui-react@0.2.0 typecheck
+2026-12-06T00:44:10.1090478Z > tsc --noEmit
+2026-12-06T00:44:19.5319422Z
+2026-12-06T00:44:19.5320400Z vite v6.4.6 building for production...
+2026-12-06T00:44:19.5873127Z transforming...
+2026-12-06T00:44:20.9242981Z ✓ 203 modules transformed.
+2026-12-06T00:44:21.0626685Z rendering chunks...
+2026-12-06T00:44:21.2267144Z computing gzip size...
+2026-12-06T00:44:21.2441517Z dist/ui-react.css                   454.03 kB │ gzip: 58.14 kB
+2026-12-06T00:44:21.2442794Z dist/workspaces/cms.js                0.22 kB │ gzip:  0.18 kB │ map:   0.73 kB
+2026-12-06T00:44:21.2444042Z dist/workspaces/report.js             0.23 kB │ gzip:  0.18 kB │ map:   0.76 kB
+2026-12-06T00:44:21.2445365Z dist/workspaces/branding.js           0.24 kB │ gzip:  0.19 kB │ map:   0.77 kB
+2026-12-06T00:44:21.2446797Z dist/workspaces/task_board.js         0.24 kB │ gzip:  0.19 kB │ map:   0.76 kB
+2026-12-06T00:44:21.2448568Z dist/workspaces/document.js           0.24 kB │ gzip:  0.19 kB │ map:   0.76 kB
+2026-12-06T00:44:21.2449949Z dist/workspaces/timetable.js          0.24 kB │ gzip:  0.19 kB │ map:   0.78 kB
+2026-12-06T00:44:21.2451228Z dist/workspaces/scheduling.js         0.25 kB │ gzip:  0.19 kB │ map:   0.79 kB
+2026-12-06T00:44:21.2452377Z dist/renderers/index.js               0.45 kB │ gzip:  0.27 kB │ map:   0.09 kB
+2026-12-06T00:44:21.2453535Z dist/FormLayout-BL8_dzLT.js           0.66 kB │ gzip:  0.35 kB │ map:   1.50 kB
+2026-12-06T00:44:21.2454934Z dist/DashboardRenderer-Can5myAp.js    1.23 kB │ gzip:  0.61 kB │ map:   2.38 kB
+2026-12-06T00:44:21.2456598Z dist/FormRenderer-9P-9voSp.js         1.76 kB │ gzip:  0.83 kB │ map:   3.84 kB
+2026-12-06T00:44:21.2458070Z dist/index-5iM-JUn4.js                2.11 kB │ gzip:  0.97 kB │ map:   5.59 kB
+2026-12-06T00:44:21.2459534Z dist/SettingsRenderer-BHPUp5Xk.js     2.48 kB │ gzip:  1.06 kB │ map:   5.13 kB
+2026-12-06T00:44:21.2461242Z dist/DetailRenderer-CpkAt-eu.js       3.87 kB │ gzip:  1.51 kB │ map:   8.88 kB
+2026-12-06T00:44:21.2462586Z dist/WizardRenderer-B15EojuT.js       6.54 kB │ gzip:  2.50 kB │ map:  15.54 kB
+2026-12-06T00:44:21.2463858Z dist/workspaces-y-FZU7yy.js           8.94 kB │ gzip:  2.87 kB │ map:  18.91 kB
+2026-12-06T00:44:21.2465097Z dist/form-state-D5HIINxc.js          10.69 kB │ gzip:  3.58 kB │ map:  40.13 kB
+2026-12-06T00:44:21.2503350Z dist/fields-B27ZKoC-.js              11.60 kB │ gzip:  3.81 kB │ map:  27.95 kB
+2026-12-06T00:44:21.2504513Z dist/FormRenderer-BqyF7EUn.js        35.26 kB │ gzip:  9.87 kB │ map:  95.47 kB
+2026-12-06T00:44:21.2505832Z dist/transport-B68KZ2b0.js           40.08 kB │ gzip: 11.02 kB │ map: 101.73 kB
+2026-12-06T00:44:21.2506906Z dist/index-3O266v_W.js               66.16 kB │ gzip: 17.27 kB │ map: 127.71 kB
+2026-12-06T00:44:21.2507981Z dist/wire-BeBHY-9Z.js                90.57 kB │ gzip:  8.65 kB │ map: 270.91 kB
+2026-12-06T00:44:21.2509089Z dist/contract-D9Qag1Oo.js           100.09 kB │ gzip: 26.54 kB │ map: 267.53 kB
+2026-12-06T00:44:21.2510255Z dist/index.js                       118.59 kB │ gzip: 30.23 kB │ map: 294.87 kB
+2026-12-06T00:44:21.2510976Z ✓ built in 1.68s
+2026-12-06T00:44:26.7954831Z Packaged canonical brand assets, locales and the Core client manifest
+2026-12-06T00:44:26.8473370Z
+2026-12-06T00:44:26.8473851Z added 180 packages in 22s
+2026-12-06T00:44:28.1674835Z
+2026-12-06T00:44:28.1675452Z added 1 package in 1s
+2026-12-06T00:44:28.1675971Z
+2026-12-06T00:44:28.1676301Z 1 package is looking for funding
+2026-12-06T00:44:28.1676870Z   run `npm fund` for details
+2026-12-06T00:44:28.3037306Z go: downloading github.com/gzuidhof/tygo v0.2.21
+2026-12-06T00:44:28.6197287Z go: downloading github.com/spf13/cobra v1.3.0
+2026-12-06T00:44:28.9578786Z go: downloading gopkg.in/yaml.v2 v2.4.0
+2026-12-06T00:44:29.1801290Z go: downloading github.com/fatih/structtag v1.2.0
+2026-12-06T00:44:29.3175835Z go: downloading golang.org/x/tools v0.1.9
+2026-12-06T00:44:29.9849242Z go: downloading github.com/spf13/pflag v1.0.5
+2026-12-06T00:44:31.1681971Z go: downloading golang.org/x/sys v0.1.0
+2026-12-06T00:44:31.6288162Z go: downloading golang.org/x/xerrors v0.0.0-20200804184101-5ec99f83aff1
+2026-12-06T00:44:32.2259754Z go: downloading golang.org/x/mod v0.5.1
+2026-12-06T00:44:48.3604572Z Installing dependencies...
+2026-12-06T00:44:48.3747141Z Switching to root user to install dependencies...
+2026-12-06T00:44:48.5023085Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-06T00:44:48.5411294Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-12-06T00:44:48.5507320Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-06T00:44:48.5521024Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-12-06T00:44:48.5566301Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+2026-12-06T00:44:48.5591629Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-12-06T00:44:48.6207576Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [825 kB]
+2026-12-06T00:44:48.6442426Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [903 kB]
+2026-12-06T00:44:48.7329904Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1540 kB]
+2026-12-06T00:44:48.7417326Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [326 kB]
+2026-12-06T00:44:48.7430109Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1730 kB]
+2026-12-06T00:44:48.7520135Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [348 kB]
+2026-12-06T00:44:48.7542338Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2069 kB]
+2026-12-06T00:44:48.7641658Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [470 kB]
+2026-12-06T00:44:48.7681849Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [59.6 kB]
+2026-12-06T00:44:48.7683807Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [15.1 kB]
+2026-12-06T00:44:48.7906658Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+2026-12-06T00:44:48.8484457Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1264 kB]
+2026-12-06T00:44:48.8985955Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [250 kB]
+2026-12-06T00:44:48.9027713Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1258 kB]
+2026-12-06T00:44:48.9070390Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [257 kB]
+2026-12-06T00:44:48.9089932Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1916 kB]
+2026-12-06T00:44:48.9185365Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [435 kB]
+2026-12-06T00:44:48.9213917Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+2026-12-06T00:44:48.9218902Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.2 kB]
+2026-12-06T00:44:53.6258263Z Fetched 14.1 MB in 1s (10.0 MB/s)
+2026-12-06T00:44:55.0399782Z Reading package lists...
+2026-12-06T00:44:55.0720821Z Reading package lists...
+2026-12-06T00:44:55.3385992Z Building dependency tree...
+2026-12-06T00:44:55.3392695Z Reading state information...
+2026-12-06T00:44:55.4796072Z libatk-bridge2.0-0t64 is already the newest version (2.52.0-1build1).
+2026-12-06T00:44:55.4797339Z libatk-bridge2.0-0t64 set to manually installed.
+2026-12-06T00:44:55.4798499Z libatk1.0-0t64 is already the newest version (2.52.0-1build1).
+2026-12-06T00:44:55.4799556Z libatk1.0-0t64 set to manually installed.
+2026-12-06T00:44:55.4800702Z libatspi2.0-0t64 is already the newest version (2.52.0-1build1).
+2026-12-06T00:44:55.4801858Z libatspi2.0-0t64 set to manually installed.
+2026-12-06T00:44:55.4802731Z libcairo2 is already the newest version (1.18.0-3build1).
+2026-12-06T00:44:55.4804069Z libcairo2 set to manually installed.
+2026-12-06T00:44:55.4804740Z libcups2t64 is already the newest version (2.4.7-1.2ubuntu7.14).
+2026-12-06T00:44:55.4805285Z libcups2t64 set to manually installed.
+2026-12-06T00:44:55.4806177Z libdbus-1-3 is already the newest version (1.14.10-4ubuntu4.1).
+2026-12-06T00:44:55.4806860Z libdbus-1-3 set to manually installed.
+2026-12-06T00:44:55.4807612Z libdrm2 is already the newest version (2.4.125-1ubuntu0.1~24.04.2).
+2026-12-06T00:44:55.4808225Z libdrm2 set to manually installed.
+2026-12-06T00:44:55.4808778Z libgbm1 is already the newest version (25.2.8-0ubuntu0.24.04.5).
+2026-12-06T00:44:55.4809304Z libgbm1 set to manually installed.
+2026-12-06T00:44:55.4809871Z libglib2.0-0t64 is already the newest version (2.80.0-6ubuntu3.10).
+2026-12-06T00:44:55.4810454Z libglib2.0-0t64 set to manually installed.
+2026-12-06T00:44:55.4811214Z libnspr4 is already the newest version (2:4.35-1.1build1).
+2026-12-06T00:44:55.4811747Z libnspr4 set to manually installed.
+2026-12-06T00:44:55.4812300Z libnss3 is already the newest version (2:3.98-1ubuntu0.3).
+2026-12-06T00:44:55.4812747Z libnss3 set to manually installed.
+2026-12-06T00:44:55.4813178Z libpango-1.0-0 is already the newest version (1.52.1+ds-1build1).
+2026-12-06T00:44:55.4813611Z libpango-1.0-0 set to manually installed.
+2026-12-06T00:44:55.4814036Z libx11-6 is already the newest version (2:1.8.7-1ubuntu0.1).
+2026-12-06T00:44:55.4814427Z libx11-6 set to manually installed.
+2026-12-06T00:44:55.4814797Z libxcb1 is already the newest version (1.15-1ubuntu2).
+2026-12-06T00:44:55.4815164Z libxcb1 set to manually installed.
+2026-12-06T00:44:55.4815581Z libxcomposite1 is already the newest version (1:0.4.5-1build3).
+2026-12-06T00:44:55.4816224Z libxcomposite1 set to manually installed.
+2026-12-06T00:44:55.4816648Z libxdamage1 is already the newest version (1:1.1.6-1build1).
+2026-12-06T00:44:55.4817053Z libxdamage1 set to manually installed.
+2026-12-06T00:44:55.4817450Z libxext6 is already the newest version (2:1.3.4-1build2).
+2026-12-06T00:44:55.4817828Z libxext6 set to manually installed.
+2026-12-06T00:44:55.4818230Z libxfixes3 is already the newest version (1:6.0.0-2build1).
+2026-12-06T00:44:55.4818615Z libxfixes3 set to manually installed.
+2026-12-06T00:44:55.4819025Z libxkbcommon0 is already the newest version (1.6.0-1build1).
+2026-12-06T00:44:55.4819425Z libxkbcommon0 set to manually installed.
+2026-12-06T00:44:55.4819833Z libxrandr2 is already the newest version (2:1.5.2-2build1).
+2026-12-06T00:44:55.4820218Z libxrandr2 set to manually installed.
+2026-12-06T00:44:55.4820620Z xvfb is already the newest version (2:21.1.12-1ubuntu1.9).
+2026-12-06T00:44:55.4821168Z fonts-noto-color-emoji is already the newest version (2.047-0ubuntu0.24.04.1).
+2026-12-06T00:44:55.4821742Z libfontconfig1 is already the newest version (2.15.0-1.1ubuntu2).
+2026-12-06T00:44:55.4822164Z libfontconfig1 set to manually installed.
+2026-12-06T00:44:55.4822621Z libfreetype6 is already the newest version (2.13.2+dfsg-1ubuntu0.2).
+2026-12-06T00:44:55.4823057Z libfreetype6 set to manually installed.
+2026-12-06T00:44:55.4823483Z fonts-liberation is already the newest version (1:2.1.5-3).
+2026-12-06T00:44:55.4823899Z fonts-liberation set to manually installed.
+2026-12-06T00:44:55.4824301Z The following additional packages will be installed:
+2026-12-06T00:44:55.4824729Z   libasound2-data xfonts-encodings xfonts-utils
+2026-12-06T00:44:55.4825204Z Suggested packages:
+2026-12-06T00:44:55.4825496Z   alsa-utils libasound2-plugins
+2026-12-06T00:44:55.4826070Z Recommended packages:
+2026-12-06T00:44:55.4826512Z   fonts-ipafont-mincho fonts-tlwg-loma alsa-ucm-conf alsa-topology-conf
+2026-12-06T00:44:55.5022040Z The following NEW packages will be installed:
+2026-12-06T00:44:55.5023062Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+2026-12-06T00:44:55.5028567Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+2026-12-06T00:44:55.5029168Z   xfonts-utils
+2026-12-06T00:44:55.5032355Z The following packages will be upgraded:
+2026-12-06T00:44:55.5037750Z   libasound2-data libasound2t64
+2026-12-06T00:44:55.5228231Z 2 upgraded, 9 newly installed, 0 to remove and 55 not upgraded.
+2026-12-06T00:44:55.5229014Z Need to get 21.5 MB of archives.
+2026-12-06T00:44:55.5229825Z After this operation, 79.5 MB of additional disk space will be used.
+2026-12-06T00:44:55.5230711Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-06T00:44:55.5446614Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-ipafont-gothic all 00303-21ubuntu1 [3513 kB]
+2026-12-06T00:44:55.6529709Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 fonts-freefont-ttf all 20211204+svn4273-2 [5641 kB]
+2026-12-06T00:44:55.7633432Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-tlwg-loma-otf all 1:0.7.3-1 [107 kB]
+2026-12-06T00:44:55.7662849Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-unifont all 1:15.1.01-1build1 [2993 kB]
+2026-12-06T00:44:55.8156838Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-wqy-zenhei all 0.9.45-8 [7472 kB]
+2026-12-06T00:44:55.9882631Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2t64 amd64 1.2.11-1ubuntu0.6 [397 kB]
+2026-12-06T00:44:56.0034540Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2-data all 1.2.11-1ubuntu0.6 [21.8 kB]
+2026-12-06T00:44:56.0058360Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-encodings all 1:1.0.5-0ubuntu2 [578 kB]
+2026-12-06T00:44:56.0255083Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-utils amd64 1:7.7+6build3 [94.4 kB]
+2026-12-06T00:44:56.0299830Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 xfonts-cyrillic all 1:1.0.5+nmu1 [384 kB]
+2026-12-06T00:44:56.0461627Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-scalable all 1:1.0.3-1.3 [304 kB]
+2026-12-06T00:44:56.3293973Z Fetched 21.5 MB in 1s (39.3 MB/s)
+2026-12-06T00:44:56.3540361Z Selecting previously unselected package fonts-ipafont-gothic.
+2026-12-06T00:44:56.3796905Z (Reading database ...
+2026-12-06T00:44:56.3797765Z (Reading database ... 5%
+2026-12-06T00:44:56.3798584Z (Reading database ... 10%
+2026-12-06T00:44:56.3799407Z (Reading database ... 15%
+2026-12-06T00:44:56.3800071Z (Reading database ... 20%
+2026-12-06T00:44:56.3800389Z (Reading database ... 25%
+2026-12-06T00:44:56.3800695Z (Reading database ... 30%
+2026-12-06T00:44:56.3801002Z (Reading database ... 35%
+2026-12-06T00:44:56.3801319Z (Reading database ... 40%
+2026-12-06T00:44:56.3801743Z (Reading database ... 45%
+2026-12-06T00:44:56.3802219Z (Reading database ... 50%
+2026-12-06T00:44:56.3855861Z (Reading database ... 55%
+2026-12-06T00:44:56.5182669Z (Reading database ... 60%
+2026-12-06T00:44:56.6586463Z (Reading database ... 65%
+2026-12-06T00:44:56.8017717Z (Reading database ... 70%
+2026-12-06T00:44:57.0081561Z (Reading database ... 75%
+2026-12-06T00:44:57.1686014Z (Reading database ... 80%
+2026-12-06T00:44:57.3527398Z (Reading database ... 85%
+2026-12-06T00:44:57.5533048Z (Reading database ... 90%
+2026-12-06T00:44:57.7189122Z (Reading database ... 95%
+2026-12-06T00:44:57.7189671Z (Reading database ... 100%
+2026-12-06T00:44:57.7190440Z (Reading database ... 217194 files and directories currently installed.)
+2026-12-06T00:44:57.7232364Z Preparing to unpack .../00-fonts-ipafont-gothic_00303-21ubuntu1_all.deb ...
+2026-12-06T00:44:57.7337194Z Unpacking fonts-ipafont-gothic (00303-21ubuntu1) ...
+2026-12-06T00:44:57.9664546Z Selecting previously unselected package fonts-freefont-ttf.
+2026-12-06T00:44:57.9802629Z Preparing to unpack .../01-fonts-freefont-ttf_20211204+svn4273-2_all.deb ...
+2026-12-06T00:44:57.9810128Z Unpacking fonts-freefont-ttf (20211204+svn4273-2) ...
+2026-12-06T00:44:58.0658928Z Selecting previously unselected package fonts-tlwg-loma-otf.
+2026-12-06T00:44:58.0797707Z Preparing to unpack .../02-fonts-tlwg-loma-otf_1%3a0.7.3-1_all.deb ...
+2026-12-06T00:44:58.0805814Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1) ...
+2026-12-06T00:44:58.1070207Z Selecting previously unselected package fonts-unifont.
+2026-12-06T00:44:58.1208119Z Preparing to unpack .../03-fonts-unifont_1%3a15.1.01-1build1_all.deb ...
+2026-12-06T00:44:58.1216671Z Unpacking fonts-unifont (1:15.1.01-1build1) ...
+2026-12-06T00:44:58.2379752Z Selecting previously unselected package fonts-wqy-zenhei.
+2026-12-06T00:44:58.2516760Z Preparing to unpack .../04-fonts-wqy-zenhei_0.9.45-8_all.deb ...
+2026-12-06T00:44:58.2624001Z Unpacking fonts-wqy-zenhei (0.9.45-8) ...
+2026-12-06T00:44:58.7599318Z Preparing to unpack .../05-libasound2t64_1.2.11-1ubuntu0.6_amd64.deb ...
+2026-12-06T00:44:58.7636687Z Unpacking libasound2t64:amd64 (1.2.11-1ubuntu0.6) over (1.2.11-1ubuntu0.5) ...
+2026-12-06T00:44:58.8077185Z Preparing to unpack .../06-libasound2-data_1.2.11-1ubuntu0.6_all.deb ...
+2026-12-06T00:44:58.8107114Z Unpacking libasound2-data (1.2.11-1ubuntu0.6) over (1.2.11-1ubuntu0.5) ...
+2026-12-06T00:44:58.8513184Z Selecting previously unselected package xfonts-encodings.
+2026-12-06T00:44:58.8651120Z Preparing to unpack .../07-xfonts-encodings_1%3a1.0.5-0ubuntu2_all.deb ...
+2026-12-06T00:44:58.8660114Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu2) ...
+2026-12-06T00:44:58.8994603Z Selecting previously unselected package xfonts-utils.
+2026-12-06T00:44:58.9134594Z Preparing to unpack .../08-xfonts-utils_1%3a7.7+6build3_amd64.deb ...
+2026-12-06T00:44:58.9143107Z Unpacking xfonts-utils (1:7.7+6build3) ...
+2026-12-06T00:44:58.9531686Z Selecting previously unselected package xfonts-cyrillic.
+2026-12-06T00:44:58.9670602Z Preparing to unpack .../09-xfonts-cyrillic_1%3a1.0.5+nmu1_all.deb ...
+2026-12-06T00:44:58.9678326Z Unpacking xfonts-cyrillic (1:1.0.5+nmu1) ...
+2026-12-06T00:44:59.0044482Z Selecting previously unselected package xfonts-scalable.
+2026-12-06T00:44:59.0183594Z Preparing to unpack .../10-xfonts-scalable_1%3a1.0.3-1.3_all.deb ...
+2026-12-06T00:44:59.0192744Z Unpacking xfonts-scalable (1:1.0.3-1.3) ...
+2026-12-06T00:44:59.0660414Z Setting up fonts-wqy-zenhei (0.9.45-8) ...
+2026-12-06T00:44:59.0783521Z Setting up fonts-freefont-ttf (20211204+svn4273-2) ...
+2026-12-06T00:44:59.0804227Z Setting up libasound2-data (1.2.11-1ubuntu0.6) ...
+2026-12-06T00:44:59.0825547Z Setting up libasound2t64:amd64 (1.2.11-1ubuntu0.6) ...
+2026-12-06T00:44:59.0845912Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1) ...
+2026-12-06T00:44:59.0867744Z Setting up xfonts-encodings (1:1.0.5-0ubuntu2) ...
+2026-12-06T00:44:59.0888953Z Setting up fonts-ipafont-gothic (00303-21ubuntu1) ...
+2026-12-06T00:44:59.0955381Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+2026-12-06T00:44:59.0971172Z Setting up fonts-unifont (1:15.1.01-1build1) ...
+2026-12-06T00:44:59.0993921Z Setting up xfonts-utils (1:7.7+6build3) ...
+2026-12-06T00:44:59.1036479Z Setting up xfonts-cyrillic (1:1.0.5+nmu1) ...
+2026-12-06T00:44:59.1337614Z Setting up xfonts-scalable (1:1.0.3-1.3) ...
+2026-12-06T00:44:59.1615351Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+2026-12-06T00:44:59.1926917Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-12-06T00:44:59.1947433Z Not building database; man-db/auto-update is not 'true'.
+2026-12-06T00:44:59.1960529Z Processing triggers for fontconfig (2.15.0-1.1ubuntu2) ...
+2026-12-06T00:44:59.9702445Z
+2026-12-06T00:44:59.9703135Z Running kernel seems to be up-to-date.
+2026-12-06T00:44:59.9703436Z
+2026-12-06T00:44:59.9703631Z No services need to be restarted.
+2026-12-06T00:44:59.9703852Z
+2026-12-06T00:44:59.9704049Z No containers need to be restarted.
+2026-12-06T00:44:59.9704268Z
+2026-12-06T00:44:59.9704503Z No user sessions are running outdated binaries.
+2026-12-06T00:44:59.9704758Z
+2026-12-06T00:44:59.9705128Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-06T00:45:01.0752077Z Downloading Chrome for Testing 158.0.8127.18 (playwright chromium v1254) from https://cdn.playwright.dev/builds/cft/158.0.8127.18/linux64/chrome-linux64.zip
+2026-12-06T00:45:01.4924364Z |                                                                                |   0% of 197.8 MiB
+2026-12-06T00:45:01.6741150Z |■■■■■■■■                                                                        |  10% of 197.8 MiB
+2026-12-06T00:45:01.7943517Z |■■■■■■■■■■■■■■■■                                                                |  20% of 197.8 MiB
+2026-12-06T00:45:02.0233533Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 197.8 MiB
+2026-12-06T00:45:02.2131143Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 197.8 MiB
+2026-12-06T00:45:02.3359388Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 197.8 MiB
+2026-12-06T00:45:02.5038482Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 197.8 MiB
+2026-12-06T00:45:02.8440305Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 197.8 MiB
+2026-12-06T00:45:02.9886766Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 197.8 MiB
+2026-12-06T00:45:03.2008988Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 197.8 MiB
+2026-12-06T00:45:03.2993618Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 197.8 MiB
+2026-12-06T00:45:06.0262398Z Chrome for Testing 158.0.8127.18 (playwright chromium v1254) downloaded to /home/runner/.cache/ms-playwright/chromium-1254
+2026-12-06T00:45:06.0266596Z Downloading FFmpeg (playwright ffmpeg v1013) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip
+2026-12-06T00:45:06.3776284Z |                                                                                |   0% of 2.2 MiB
+2026-12-06T00:45:06.3851804Z |■■■■■■■■                                                                        |  10% of 2.2 MiB
+2026-12-06T00:45:06.3861625Z |■■■■■■■■■■■■■■■■                                                                |  20% of 2.2 MiB
+2026-12-06T00:45:06.3881514Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.2 MiB
+2026-12-06T00:45:06.3901222Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.2 MiB
+2026-12-06T00:45:06.3918948Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.2 MiB
+2026-12-06T00:45:06.3930320Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.2 MiB
+2026-12-06T00:45:06.3987752Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.2 MiB
+2026-12-06T00:45:06.3988892Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.2 MiB
+2026-12-06T00:45:06.4005333Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.2 MiB
+2026-12-06T00:45:06.4016531Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.2 MiB
+2026-12-06T00:45:06.4764210Z FFmpeg (playwright ffmpeg v1013) downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1013
+2026-12-06T00:45:06.4768142Z Downloading Chrome Headless Shell 158.0.8127.18 (playwright chromium-headless-shell v1254) from https://cdn.playwright.dev/builds/cft/158.0.8127.18/linux64/chrome-headless-shell-linux64.zip
+2026-12-06T00:45:06.9595924Z |                                                                                |   0% of 125.9 MiB
+2026-12-06T00:45:07.1258637Z |■■■■■■■■                                                                        |  10% of 125.9 MiB
+2026-12-06T00:45:07.2122032Z |■■■■■■■■■■■■■■■■                                                                |  20% of 125.9 MiB
+2026-12-06T00:45:07.3859462Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 125.9 MiB
+2026-12-06T00:45:07.5589273Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 125.9 MiB
+2026-12-06T00:45:08.0421789Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 125.9 MiB
+2026-12-06T00:45:08.4177502Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 125.9 MiB
+2026-12-06T00:45:08.7459478Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 125.9 MiB
+2026-12-06T00:45:09.0683251Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 125.9 MiB
+2026-12-06T00:45:09.2506303Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.9 MiB
+2026-12-06T00:45:09.4454272Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.9 MiB
+2026-12-06T00:45:11.4049136Z Chrome Headless Shell 158.0.8127.18 (playwright chromium-headless-shell v1254) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1254
+2026-12-06T00:45:11.4331811Z ##[group]Run node scripts/phase4/lifecycle.mjs --pm 'pnpm'
+2026-12-06T00:45:11.4332326Z node scripts/phase4/lifecycle.mjs --pm 'pnpm'
+2026-12-06T00:45:11.4376079Z shell: /usr/bin/bash -e {0}
+2026-12-06T00:45:11.4376342Z env:
+2026-12-06T00:45:11.4376540Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:45:11.4376767Z   GOWORK: off
+2026-12-06T00:45:11.4376969Z   GOTOOLCHAIN: local
+2026-12-06T00:45:11.4377184Z   GOMAXPROCS: 2
+2026-12-06T00:45:11.4377384Z   GOFLAGS: -p=2
+2026-12-06T00:45:11.4377577Z   NO_COLOR: 1
+2026-12-06T00:45:11.4377771Z   GONOPROXY: none
+2026-12-06T00:45:11.4378021Z   GOPROXY: https://proxy.golang.org,direct
+2026-12-06T00:45:11.4378325Z ##[endgroup]
+2026-12-06T00:45:11.4794228Z pnpm: acceptance-source
+2026-12-06T00:45:11.4828067Z pnpm: go-version
+2026-12-06T00:45:11.4874868Z pnpm: npm-version
+2026-12-06T00:45:11.5677067Z pnpm: pnpm-version
+2026-12-06T00:45:11.9707220Z pnpm: resolve-core
+2026-12-06T00:45:12.2388402Z pnpm: install-cli
+2026-12-06T00:46:34.6480836Z pnpm: cli-version
+2026-12-06T00:46:34.6683509Z pnpm: create-existing-app
+2026-12-06T00:47:22.8196242Z pnpm: select-existing-ui
+2026-12-06T00:48:50.7741121Z pnpm: existing-app-ui-use
+2026-12-06T00:48:50.9422245Z pnpm: existing-core-module
+2026-12-06T00:48:50.9498920Z pnpm: existing-goravel-module
+2026-12-06T00:48:50.9569935Z pnpm: existing-kit-module
+2026-12-06T00:48:50.9640485Z pnpm: existing-kit-origin
+2026-12-06T00:48:50.9708773Z pnpm: existing-pnpm-resolution
+2026-12-06T00:48:51.3262946Z pnpm: create-ui-app
+2026-12-06T00:49:43.2547058Z pnpm: new-app-ui-use
+2026-12-06T00:49:43.4291655Z pnpm: add-defender
+2026-12-06T00:50:27.3446920Z pnpm: add-described-fixture
+2026-12-06T00:51:04.9854731Z pnpm: installed-fixture-ui-use
+2026-12-06T00:51:05.2352869Z pnpm: installed-core-module
+2026-12-06T00:51:05.2437766Z pnpm: installed-goravel-module
+2026-12-06T00:51:05.2512176Z pnpm: installed-kit-module
+2026-12-06T00:51:05.2586228Z pnpm: installed-kit-origin
+2026-12-06T00:51:05.2658195Z pnpm: installed-pnpm-resolution
+2026-12-06T00:51:05.6290207Z pnpm: defender-module
+2026-12-06T00:51:05.6366743Z pnpm: defender-origin
+2026-12-06T00:51:05.6438893Z pnpm: fixture-module
+2026-12-06T00:51:05.6504577Z pnpm: fixture-origin
+2026-12-06T00:51:05.6578070Z pnpm: browser-installed
+2026-12-06T00:51:42.7655994Z pnpm: remove-described-fixture
+2026-12-06T00:52:14.1565533Z pnpm: removed-fixture-ui-use
+2026-12-06T00:52:14.4001576Z pnpm: build-after-removal
+2026-12-06T00:52:15.0145034Z ✓ Go                    go1.26.11
+2026-12-06T00:52:15.0145922Z ✓ Node.js               v22.23.5
+2026-12-06T00:52:15.0146602Z ✓ pnpm                  10.11.0
+2026-12-06T00:52:15.0147242Z ✓ Git                   git version 2.56.1
+2026-12-06T00:52:15.0147979Z ✓ tygo                  /home/runner/go/bin/tygo
+2026-12-06T00:52:15.0148899Z ✓ GOPRIVATE             unset (optional for public repositories)
+2026-12-06T00:52:15.0149758Z ✓ Repository access     github.com/gorazana/core
+2026-12-06T00:52:15.0150327Z Stage 1: 1 problem(s)
+2026-12-06T00:52:15.0150787Z Stage 2: not_requested
+2026-12-06T00:52:15.0169224Z ##[error]inventory.activation  bootstrap/modules.go: descriptor 2: import "github.com/gorazana/defender" has no selected local replacement
+2026-12-06T00:52:15.0178262Z Stage 1 reads source metadata and files without executing modules.
+2026-12-06T00:52:15.0179181Z Stage 2 boots an isolated fresh application before Artisan and compares declared manifests; it does not prove observed registrations.
+2026-12-06T00:52:15.0180380Z Named routes, static/signed endpoint declarations and actual configuration writes are verified by the live runtime guards, not inferred from manifests.
+2026-12-06T00:52:15.0181440Z Source checks read English/French catalogue keys and placeholders, declared licence files and Go import declarations.
+2026-12-06T00:52:15.0182411Z The generated glyph stylesheet and all static glyph references require the separate node scripts/glyphs.mjs --check gate.
+2026-12-06T00:52:15.0183730Z Vocabulary checked 2292 English/French catalogue values and 6 help article files; 0 exact source-hash-bound exceptions applied.
+2026-12-06T00:52:15.0185190Z Vocabulary inputs: literal source defaults plus supplied APP_NAME, APP_TENANT_LABEL and APP_TENANT_LABEL_PLURAL inputs; values are not printed. Database settings and custom translation overrides are not inspected.
+2026-12-06T00:52:15.0188361Z Lexical coverage: configured labels and developer tenant/locataire words in every owner's catalogue values and help article prose; the explicit school/student/guest/patient examples with listed English/French forms in Core's own text only. Identifiers, placeholders, link targets, URLs and Markdown code are excluded; other languages, direct component literals and semantic neutrality still require review.
+2026-12-06T00:52:15.0190339Z gorazana: core.module.check_failed: catalogue command failed: module check did not pass; see the reported evidence
+2026-12-06T00:52:15.0190792Z
+2026-12-06T00:52:15.0191111Z Error: build-after-removal failed with status 1
+2026-12-06T00:52:15.0191876Z     at run (file:///home/runner/work/records/records/scripts/phase4/lifecycle.mjs:44:27)
+2026-12-06T00:52:15.0192959Z     at file:///home/runner/work/records/records/scripts/phase4/lifecycle.mjs:174:3
+2026-12-06T00:52:15.0193798Z     at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+2026-12-06T00:52:15.0194596Z     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+2026-12-06T00:52:15.0195440Z     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+2026-12-06T00:52:16.0279934Z ##[error]Process completed with exit code 1.
+2026-12-06T00:52:16.0356761Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-06T00:52:16.0357212Z with:
+2026-12-06T00:52:16.0357427Z   name: a5-frozen-application-pnpm
+2026-12-06T00:52:16.0357746Z   path: test-results/phase4/pnpm/
+test-results/a5/
+
+2026-12-06T00:52:16.0358111Z   if-no-files-found: error
+2026-12-06T00:52:16.0358347Z   retention-days: 14
+2026-12-06T00:52:16.0358556Z   compression-level: 6
+2026-12-06T00:52:16.0358763Z   overwrite: false
+2026-12-06T00:52:16.0358993Z   include-hidden-files: false
+2026-12-06T00:52:16.0359225Z env:
+2026-12-06T00:52:16.0359407Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:52:16.0359618Z   GOWORK: off
+2026-12-06T00:52:16.0359803Z   GOTOOLCHAIN: local
+2026-12-06T00:52:16.0360000Z   GOMAXPROCS: 2
+2026-12-06T00:52:16.0360195Z   GOFLAGS: -p=2
+2026-12-06T00:52:16.0360380Z   NO_COLOR: 1
+2026-12-06T00:52:16.0360568Z   GONOPROXY: none
+2026-12-06T00:52:16.0360811Z   GOPROXY: https://proxy.golang.org,direct
+2026-12-06T00:52:16.0361113Z ##[endgroup]
+2026-12-06T00:52:16.2133954Z (node:17498) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T00:52:16.2134901Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T00:52:16.2392888Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-06T00:52:16.2396131Z The least common ancestor is /home/runner/work/records/records/test-results. This will be the root directory of the artifact
+2026-12-06T00:52:16.2397810Z With the provided path, there will be 73 files uploaded
+2026-12-06T00:52:16.2401155Z Artifact name is valid!
+2026-12-06T00:52:16.2401989Z Root directory input is valid!
+2026-12-06T00:52:16.6094839Z Beginning upload of artifact content to blob storage
+2026-12-06T00:52:16.7321316Z (node:17498) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-06T00:52:16.9758155Z Uploaded bytes 854840
+2026-12-06T00:52:17.0120543Z Finished uploading artifact content to blob storage!
+2026-12-06T00:52:17.0121536Z SHA256 digest of uploaded artifact zip is 903073d66499858bc7b215630e209ec5936d1c6ad73a203bb517838a395e0a99
+2026-12-06T00:52:17.0123385Z Finalizing artifact upload
+2026-12-06T00:52:17.3588966Z Artifact a5-frozen-application-pnpm.zip successfully finalized. Artifact ID 15962202581
+2026-12-06T00:52:17.3591043Z Artifact a5-frozen-application-pnpm has been successfully uploaded! Final size is 854840 bytes. Artifact ID is 15962202581
+2026-12-06T00:52:17.3598061Z Artifact download URL: https://github.com/gorazana/records/actions/runs/47589321153/artifacts/15962202581
+2026-12-06T00:52:17.3831720Z Post job cleanup.
+2026-12-06T00:52:17.4769118Z [command]/usr/bin/git version
+2026-12-06T00:52:17.4820181Z git version 2.56.1
+2026-12-06T00:52:17.4867600Z Temporarily overriding HOME='/home/runner/work/_temp/d793b68c-dbe1-4f7e-9ab6-7beee6e5c93d' before making global git config changes
+2026-12-06T00:52:17.4869624Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T00:52:17.4874616Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/records/records
+2026-12-06T00:52:17.4927622Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T00:52:17.4968936Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T00:52:17.5282653Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T00:52:17.5324293Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T00:52:17.5605289Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T00:52:17.5650327Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T00:52:17.6141154Z Cleaning up orphan processes
+2026-12-06T00:52:17.6514806Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff, actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

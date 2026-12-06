@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "recorded_at": "2026-12-06T00:57:35.141856+00:00",
+  "requested_hosted_gates": "pass",
+  "full_lifecycle": "fail",
+  "readiness": "hold",
+  "run_url": "https://github.com/gorazana/records/actions/runs/47589321153",
+  "runner_commit": "0cc407c611ab8d4011b1157ad431cc441e376233",
+  "scope": "Core/UI/Defender/described fixture; Tenancy/Native are wider cohort context",
+  "managers": {
+    "npm": {
+      "job_url": "https://github.com/gorazana/records/actions/runs/47589321153/job/145891710208",
+      "job_id": 145891710208,
+      "started_at": "2026-12-06T00:43:59Z",
+      "completed_at": "2026-12-06T00:50:45Z",
+      "result": "fail",
+      "commands": {
+        "total": 31,
+        "pass": 30,
+        "fail": 1
+      },
+      "failure": {
+        "command": "build-after-removal",
+        "status": 1,
+        "log": "browser/npm/phase4/npm/31-build-after-removal.log",
+        "message": "inventory.activation bootstrap/modules.go: descriptor 2: import \"github.com/gorazana/defender\" has no selected local replacement; core.module.check_failed"
+      },
+      "sourceCommit": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+      "core_resolution": {
+        "Path": "github.com/gorazana/core",
+        "Version": "v0.7.3-0.20261205234615-d6ee0dcf8c85",
+        "Query": "d6ee0dcf8c8594d9c1012c50382411f3f2965efd",
+        "Time": "2026-12-05T23:46:15Z",
+        "GoMod": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/core/@v/v0.7.3-0.20261205234615-d6ee0dcf8c85.mod",
+        "GoVersion": "1.26.11",
+        "Origin": {
+          "VCS": "git",
+          "URL": "https://github.com/gorazana/core",
+          "Hash": "d6ee0dcf8c8594d9c1012c50382411f3f2965efd"
+        }
+      },
+      "tools": {
+        "go": "go version go1.26.11 linux/amd64",
+        "node": "v22.23.5",
+        "npm": "10.9.9",
+        "pnpm": "10.11.0"
+      },
+      "installed_identities": {
+        "appModule": "described",
+        "node": "v22.23.5",
+        "go": "go1.26.11",
+        "packageManager": "npm@10.9.9",
+        "uiPackageManager": "npm",
+        "core": {
+          "version": "v0.7.3-0.20261205234615-d6ee0dcf8c85",
+          "publication": "v0.7.3-0.20261205234615-d6ee0dcf8c85",
+          "ref": "v0.7.3-0.20261205234615-d6ee0dcf8c85"
+        },
+        "goravel": "v1.18.0",
+        "react": "19.3.1",
+        "inertia": "3.11.0",
+        "kit": {
+          "identity": {
+            "id": "react",
+            "kitId": "gorazana.react",
+            "buildId": "0.2.0",
+            "version": "0.2.0",
+            "clientContractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741"
+          },
+          "npmCommit": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+          "goCommit": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+          "goVersion": "v0.1.1-0.20261205233850-aa7bc52f5d3d"
+        },
+        "defender": {
+          "version": "0.5.0",
+          "ref": "v0.4.1-0.20261205213328-4f0530a0459f",
+          "goVersion": "v0.4.1-0.20261205213328-4f0530a0459f"
+        },
+        "fixture": {
+          "version": "0.1.0",
+          "ref": "v0.0.0-20261205233850-aa7bc52f5d3d",
+          "goVersion": "v0.0.0-20261205233850-aa7bc52f5d3d"
+        },
+        "replacedModules": [],
+        "embeddedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+        "installedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+      },
+      "installed_module_origins": {
+        "kit": {
+          "version": "v0.1.1-0.20261205233850-aa7bc52f5d3d",
+          "origin": {
+            "VCS": "git",
+            "URL": "https://github.com/gorazana/ui-react",
+            "Hash": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c"
+          }
+        },
+        "defender": {
+          "version": "v0.4.1-0.20261205213328-4f0530a0459f",
+          "origin": {
+            "VCS": "git",
+            "URL": "https://github.com/gorazana/defender",
+            "Hash": "4f0530a0459f38876a5f23a9d51b6930ab82112f"
+          }
+        },
+        "fixture": {
+          "version": "v0.0.0-20261205233850-aa7bc52f5d3d",
+          "origin": {
+            "VCS": "git",
+            "URL": "https://github.com/gorazana/ui-react",
+            "Subdir": "fixtures/described-module",
+            "Hash": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c"
+          }
+        }
+      },
+      "installed_browser": {
+        "result": "pass",
+        "scenario_count": 4,
+        "states": 16,
+        "query_responses": {
+          "200": 16
+        },
+        "authorized_api_responses": {
+          "200": 4
+        },
+        "anonymous_responses": {
+          "403": 3
+        },
+        "login": {
+          "result": "pass",
+          "problems": {
+            "page": [],
+            "console": [],
+            "http": [],
+            "csp": []
+          },
+          "method": "POST /login",
+          "status": 303,
+          "destination": "/dashboard"
+        },
+        "problems": {
+          "page": 0,
+          "console": 0,
+          "http": 0,
+          "csp": 0
+        },
+        "axe_scans": 16,
+        "axe_violations": 0,
+        "axe_incomplete_rule_occurrences": {
+          "color-contrast": 16
+        }
+      },
+      "idempotency": [
+        {
+          "name": "existing-app idempotency",
+          "files": 542
+        },
+        {
+          "name": "new-app idempotency",
+          "files": 542
+        },
+        {
+          "name": "installed-fixture idempotency",
+          "files": 906
+        },
+        {
+          "name": "removed-fixture idempotency",
+          "files": 894
+        }
+      ],
+      "removed_browser": "not reached",
+      "artifact": {
+        "id": 15961829387,
+        "name": "a5-frozen-application-npm",
+        "digest": "sha256:e3445bc7a45afb941abc9bfb3863baa54bc3c93593688200cc6937a83f69f0c6",
+        "size_in_bytes": 864285,
+        "raw_archive": "browser/raw/a5-frozen-application-npm.zip"
+      }
+    },
+    "pnpm": {
+      "job_url": "https://github.com/gorazana/records/actions/runs/47589321153/job/145891710008",
+      "job_id": 145891710008,
+      "started_at": "2026-12-06T00:43:59Z",
+      "completed_at": "2026-12-06T00:52:19Z",
+      "result": "fail",
+      "commands": {
+        "total": 33,
+        "pass": 32,
+        "fail": 1
+      },
+      "failure": {
+        "command": "build-after-removal",
+        "status": 1,
+        "log": "browser/pnpm/phase4/pnpm/33-build-after-removal.log",
+        "message": "inventory.activation bootstrap/modules.go: descriptor 2: import \"github.com/gorazana/defender\" has no selected local replacement; core.module.check_failed"
+      },
+      "sourceCommit": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+      "core_resolution": {
+        "Path": "github.com/gorazana/core",
+        "Version": "v0.7.3-0.20261205234615-d6ee0dcf8c85",
+        "Query": "d6ee0dcf8c8594d9c1012c50382411f3f2965efd",
+        "Time": "2026-12-05T23:46:15Z",
+        "GoMod": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/core/@v/v0.7.3-0.20261205234615-d6ee0dcf8c85.mod",
+        "GoVersion": "1.26.11",
+        "Origin": {
+          "VCS": "git",
+          "URL": "https://github.com/gorazana/core",
+          "Hash": "d6ee0dcf8c8594d9c1012c50382411f3f2965efd"
+        }
+      },
+      "tools": {
+        "go": "go version go1.26.11 linux/amd64",
+        "node": "v22.23.5",
+        "npm": "10.9.9",
+        "pnpm": "10.11.0"
+      },
+      "installed_identities": {
+        "appModule": "described",
+        "node": "v22.23.5",
+        "go": "go1.26.11",
+        "packageManager": "pnpm@10.11.0",
+        "uiPackageManager": "pnpm",
+        "core": {
+          "version": "v0.7.3-0.20261205234615-d6ee0dcf8c85",
+          "publication": "v0.7.3-0.20261205234615-d6ee0dcf8c85",
+          "ref": "v0.7.3-0.20261205234615-d6ee0dcf8c85"
+        },
+        "goravel": "v1.18.0",
+        "react": "19.3.1",
+        "inertia": "3.11.0",
+        "kit": {
+          "identity": {
+            "id": "react",
+            "kitId": "gorazana.react",
+            "buildId": "0.2.0",
+            "version": "0.2.0",
+            "clientContractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741"
+          },
+          "npmCommit": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+          "goCommit": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+          "goVersion": "v0.1.1-0.20261205233850-aa7bc52f5d3d"
+        },
+        "defender": {
+          "version": "0.5.0",
+          "ref": "v0.4.1-0.20261205213328-4f0530a0459f",
+          "goVersion": "v0.4.1-0.20261205213328-4f0530a0459f"
+        },
+        "fixture": {
+          "version": "0.1.0",
+          "ref": "v0.0.0-20261205233850-aa7bc52f5d3d",
+          "goVersion": "v0.0.0-20261205233850-aa7bc52f5d3d"
+        },
+        "replacedModules": [],
+        "embeddedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+        "installedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+      },
+      "installed_module_origins": {
+        "kit": {
+          "version": "v0.1.1-0.20261205233850-aa7bc52f5d3d",
+          "origin": {
+            "VCS": "git",
+            "URL": "https://github.com/gorazana/ui-react",
+            "Hash": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c"
+          }
+        },
+        "defender": {
+          "version": "v0.4.1-0.20261205213328-4f0530a0459f",
+          "origin": {
+            "VCS": "git",
+            "URL": "https://github.com/gorazana/defender",
+            "Hash": "4f0530a0459f38876a5f23a9d51b6930ab82112f"
+          }
+        },
+        "fixture": {
+          "version": "v0.0.0-20261205233850-aa7bc52f5d3d",
+          "origin": {
+            "VCS": "git",
+            "URL": "https://github.com/gorazana/ui-react",
+            "Subdir": "fixtures/described-module",
+            "Hash": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c"
+          }
+        }
+      },
+      "installed_browser": {
+        "result": "pass",
+        "scenario_count": 4,
+        "states": 16,
+        "query_responses": {
+          "200": 16
+        },
+        "authorized_api_responses": {
+          "200": 4
+        },
+        "anonymous_responses": {
+          "403": 3
+        },
+        "login": {
+          "result": "pass",
+          "problems": {
+            "page": [],
+            "console": [],
+            "http": [],
+            "csp": []
+          },
+          "method": "POST /login",
+          "status": 303,
+          "destination": "/dashboard"
+        },
+        "problems": {
+          "page": 0,
+          "console": 0,
+          "http": 0,
+          "csp": 0
+        },
+        "axe_scans": 16,
+        "axe_violations": 0,
+        "axe_incomplete_rule_occurrences": {
+          "color-contrast": 16
+        }
+      },
+      "idempotency": [
+        {
+          "name": "existing-app idempotency",
+          "files": 542
+        },
+        {
+          "name": "new-app idempotency",
+          "files": 542
+        },
+        {
+          "name": "installed-fixture idempotency",
+          "files": 906
+        },
+        {
+          "name": "removed-fixture idempotency",
+          "files": 894
+        }
+      ],
+      "removed_browser": "not reached",
+      "artifact": {
+        "id": 15962202581,
+        "name": "a5-frozen-application-pnpm",
+        "digest": "sha256:903073d66499858bc7b215630e209ec5936d1c6ad73a203bb517838a395e0a99",
+        "size_in_bytes": 854840,
+        "raw_archive": "browser/raw/a5-frozen-application-pnpm.zip"
+      }
+    }
+  },
+  "blockers": [
+    {
+      "owner": "C6/Core catalogue and CLI tooling",
+      "observed": "Both full lifecycles fail catalogue preflight at build-after-removal; the published Defender descriptor is rejected for lacking a local replacement. No workaround or replacement was introduced.",
+      "qualification": "The run establishes a preflight failure at this stage, not that removal mutated Defender."
+    },
+    {
+      "owner": "C6/Core Windows portability",
+      "comment": "https://github.com/gorazana/core/pull/54#issuecomment-7448466395",
+      "run": "https://github.com/gorazana/core/actions/runs/47585755348",
+      "status": "hold",
+      "scope": "Separate C6 evidence: Windows Core/npm/pnpm fail; no Windows generated-app acceptance reached."
+    }
+  ]
+}

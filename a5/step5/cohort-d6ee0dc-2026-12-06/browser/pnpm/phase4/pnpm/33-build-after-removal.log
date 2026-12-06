@@ -1,0 +1,19 @@
+✓ Go                    go1.26.11
+✓ Node.js               v22.23.5
+✓ pnpm                  10.11.0
+✓ Git                   git version 2.56.1
+✓ tygo                  /home/runner/go/bin/tygo
+✓ GOPRIVATE             unset (optional for public repositories)
+✓ Repository access     github.com/gorazana/core
+Stage 1: 1 problem(s)
+Stage 2: not_requested
+inventory.activation  bootstrap/modules.go: descriptor 2: import "github.com/gorazana/defender" has no selected local replacement
+Stage 1 reads source metadata and files without executing modules.
+Stage 2 boots an isolated fresh application before Artisan and compares declared manifests; it does not prove observed registrations.
+Named routes, static/signed endpoint declarations and actual configuration writes are verified by the live runtime guards, not inferred from manifests.
+Source checks read English/French catalogue keys and placeholders, declared licence files and Go import declarations.
+The generated glyph stylesheet and all static glyph references require the separate node scripts/glyphs.mjs --check gate.
+Vocabulary checked 2292 English/French catalogue values and 6 help article files; 0 exact source-hash-bound exceptions applied.
+Vocabulary inputs: literal source defaults plus supplied APP_NAME, APP_TENANT_LABEL and APP_TENANT_LABEL_PLURAL inputs; values are not printed. Database settings and custom translation overrides are not inspected.
+Lexical coverage: configured labels and developer tenant/locataire words in every owner's catalogue values and help article prose; the explicit school/student/guest/patient examples with listed English/French forms in Core's own text only. Identifiers, placeholders, link targets, URLs and Markdown code are excluded; other languages, direct component literals and semantic neutrality still require review.
+gorazana: core.module.check_failed: catalogue command failed: module check did not pass; see the reported evidence
