@@ -1,0 +1,42 @@
+name: C6 v0.8.0 public consumer proof
+
+on:
+  push:
+    branches: ['c6/v080-release-preparation']
+    paths: ['.github/workflows/c6-public-v080.yml']
+permissions:
+  contents: read
+jobs:
+  public_install:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+          cache: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Confirm public immutable release ref
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha="$(env -u GH_TOKEN -u GITHUB_TOKEN GIT_CONFIG_GLOBAL=/dev/null GIT_CONFIG_NOSYSTEM=1 GIT_TERMINAL_PROMPT=0 git -c credential.helper= ls-remote --refs --tags https://github.com/gorazana/core.git refs/tags/v0.8.0 | cut -f1)"
+          test "$sha" = 1732258b21761fb34f91f35c1bc6329e2555caa2
+      - name: Anonymous exact-release install and real Defender browser proof
+        shell: bash
+        run: |
+          env -u GH_TOKEN -u GITHUB_TOKEN -u GOPRIVATE -u GONOPROXY -u GONOSUMDB \
+            python3 c6/v080-release/verify-public-install.py --evidence-dir "$RUNNER_TEMP/c6-public-proof"
+      - name: Preserve public consumer receipt
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: c6-public-v080
+          path: ${{ runner.temp }}/c6-public-proof
+          retention-days: 14
+          if-no-files-found: error
