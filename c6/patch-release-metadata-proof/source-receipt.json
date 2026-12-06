@@ -1,0 +1,11 @@
+{
+  "purpose": "Hosted baseline proof for R14 patch-version metadata",
+  "records_base": "d5efec37fda8338f3f460cc3e3cd73d60cf3a748",
+  "core_source": "1732258b21761fb34f91f35c1bc6329e2555caa2",
+  "test_path": "testing/archtest/release_metadata_test.go",
+  "command": "go test ./testing/archtest -run '^TestR14PatchReleaseMetadata' -count=1 -v",
+  "toolchain": "go1.26.11",
+  "production_overlay": false,
+  "expected_baseline": "R14 positive cases fail G-2; negative controls retain G-2",
+  "result": "pending hosted execution"
+}

@@ -1,0 +1,75 @@
+name: C6 patch release metadata proof
+
+on:
+  push:
+    branches: ['c6/patch-release-metadata-proof']
+    paths:
+      - '.github/workflows/c6-patch-release-metadata-proof.yml'
+      - 'c6/patch-release-metadata-proof/**'
+
+permissions:
+  contents: read
+
+jobs:
+  baseline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GOWORK: 'off'
+      GOTOOLCHAIN: local
+      GOMAXPROCS: '2'
+      GOFLAGS: '-p=2'
+      GOPROXY: https://proxy.golang.org,direct
+      GIT_TERMINAL_PROMPT: '0'
+    steps:
+      - name: Check out the proof inputs
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          path: records
+          persist-credentials: false
+      - name: Check out the immutable Core baseline
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: gorazana/core
+          ref: 1732258b21761fb34f91f35c1bc6329e2555caa2
+          path: core
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+          cache-dependency-path: core/go.sum
+      - name: Stage and record the regression
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          test "$(git -C core rev-parse HEAD)" = 1732258b21761fb34f91f35c1bc6329e2555caa2
+          cp records/c6/patch-release-metadata-proof/release_metadata_test.go core/testing/archtest/release_metadata_test.go
+          gofmt -w core/testing/archtest/release_metadata_test.go
+          cp core/testing/archtest/release_metadata_test.go evidence/release_metadata_test.go
+          git -C core rev-parse HEAD > evidence/core-sha.txt
+          git -C records rev-parse HEAD > evidence/proof-sha.txt
+          go version > evidence/go-version.txt
+          sha256sum core/testing/archtest/release_metadata_test.go > evidence/regression.sha256
+          git -C core status --short > evidence/core-status.txt
+          git -C core diff --exit-code
+      - name: Reproduce the release metadata incompatibility
+        working-directory: core
+        shell: bash
+        run: |
+          set -euo pipefail
+          set +e
+          go test ./testing/archtest -run '^TestR14PatchReleaseMetadata' -count=1 -v 2>&1 | tee ../evidence/baseline.log
+          result=${PIPESTATUS[0]}
+          set -e
+          printf '%s\n' "$result" > ../evidence/exit-code.txt
+          exit "$result"
+      - name: Preserve the actual result and formatted regression
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: c6-patch-release-metadata-baseline
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 14
