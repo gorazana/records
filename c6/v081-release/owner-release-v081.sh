@@ -19,10 +19,11 @@ readonly CLEANUP_PATH=c6/v080-release
 readonly CORE_FIX_PR=172
 readonly CORE_FIX_HEAD=d38d833fbcbab2d13463df00a391b394f9f93129
 readonly CORE_FIX_RUN=47661911245
+readonly CORE_CLI_HEAD=5a81469f6c5df92ae80b14c9a0dd50acb247d554
 readonly CORE_META_PR=173
-readonly CORE_META_HEAD=5a81469f6c5df92ae80b14c9a0dd50acb247d554
-readonly CORE_META_TREE=7f46d790ba9943805c7cd8e7f5070b39e86d64a9
-readonly CORE_META_RUN=47663338434
+readonly CORE_META_HEAD=46bfc0ead70ac54b6728f0eca9e10c8da34305a9
+readonly CORE_META_TREE=10b3d33c440c0542ce9dc31d85a10f22b995ad26
+readonly CORE_META_RUN=47664920067
 readonly DEFENDER_PR=3
 readonly DEFENDER_HEAD=f365461f00c610fca97fa778b683ee6379758ca5
 readonly DEFENDER_RUN=47663531236
@@ -36,7 +37,7 @@ readonly NATIVE_RUN=47663442184
 die() { printf 'STOP: %s\n' "$*" >&2; exit 1; }
 say() { printf '%s\n' "$*" >&2; }
 for tool in bash gh git jq; do command -v "$tool" >/dev/null || die "Missing $tool"; done
-for name in CORE_FIX_HEAD CORE_META_HEAD CORE_META_TREE DEFENDER_HEAD TENANCY_HEAD NATIVE_HEAD; do
+for name in CORE_FIX_HEAD CORE_CLI_HEAD CORE_META_HEAD CORE_META_TREE DEFENDER_HEAD TENANCY_HEAD NATIVE_HEAD; do
   [[ ${!name} =~ ^[0-9a-f]{40}$ ]] || die "Fill and review $name before execution"
 done
 for name in CORE_FIX_PR CORE_FIX_RUN CORE_META_PR CORE_META_RUN DEFENDER_PR DEFENDER_RUN TENANCY_PR TENANCY_RUN NATIVE_PR NATIVE_RUN; do
@@ -81,7 +82,7 @@ require_absent_tag() {
       > "$release_work/tag-response" 2> "$release_work/tag-error"; then
     die "gorazana/$repo $tag already exists; refusing this release step"
   fi
-  status=$(sed -n '1s/\r$//p' "$release_work/tag-response")
+  status=$(sed -n '1{s/\r$//;p;}' "$release_work/tag-response")
   if [[ ! $status =~ ^HTTP/[0-9.]+[[:space:]]404([[:space:]]|$) ]]; then
     cat "$release_work/tag-error" >&2
     die "Could not establish that gorazana/$repo $tag is absent ($status)"
@@ -188,12 +189,12 @@ check_companion_candidate() {
     '.package == $package and .version == $version' <<< "$manifest" >/dev/null \
     || die "$repo declares a different release version"
   workflow=$(api -H 'Accept: application/vnd.github.raw+json' "repos/gorazana/$repo/contents/.github/workflows/ci.yml?ref=$head")
-  [[ $(awk '$1 == "CORE_CANDIDATE:" {print $2}' <<< "$workflow") == "$CORE_META_HEAD" ]] \
-    || die "$repo CI does not pin the reviewed combined Core candidate"
+  [[ $(awk '$1 == "CORE_CANDIDATE:" {print $2}' <<< "$workflow") == "$CORE_CLI_HEAD" ]] \
+    || die "$repo CI does not pin the reviewed Core CLI candidate"
   if [[ $repo == native ]]; then
     workflow=$(api -H 'Accept: application/vnd.github.raw+json' "repos/gorazana/native/contents/.github/workflows/package-proof.yml?ref=$head")
-    [[ $(awk '$1 == "repository:" {core = ($2 == "gorazana/core")} core && $1 == "ref:" {print $2; core = 0}' <<< "$workflow") == "$CORE_META_HEAD" ]] \
-      || die 'Native package-proof.yml does not pin the reviewed combined Core candidate'
+    [[ $(awk '$1 == "repository:" {core = ($2 == "gorazana/core")} core && $1 == "ref:" {print $2; core = 0}' <<< "$workflow") == "$CORE_CLI_HEAD" ]] \
+      || die 'Native package-proof.yml does not pin the reviewed Core CLI candidate'
   fi
 }
 merge_pr() {
@@ -275,6 +276,16 @@ preflight_pr core "$CORE_META_PR" "$CORE_META_HEAD" "$CORE_OLD" "$CORE_META_RUN"
 ancestry=$(api "repos/gorazana/core/compare/$CORE_FIX_HEAD...$CORE_META_HEAD")
 jq -e --arg head "$CORE_FIX_HEAD" '.status == "ahead" and .merge_base_commit.sha == $head' \
   <<< "$ancestry" >/dev/null || die 'Core metadata candidate must include the complete fix head'
+# Companion CI tested this exact CLI. The final Core candidate only relocates
+# an unchanged private architecture helper to satisfy the source-file-count gate.
+cli_delta=$(api "repos/gorazana/core/compare/$CORE_CLI_HEAD...$CORE_META_HEAD")
+jq -e --arg head "$CORE_CLI_HEAD" \
+  '.status == "ahead" and .merge_base_commit.sha == $head and
+   (.files | map({filename, status}) | sort_by(.filename)) ==
+     [{"filename":"testing/archtest/history.go","status":"modified"},
+      {"filename":"testing/archtest/surface_patch_version.go","status":"removed"}]' \
+  <<< "$cli_delta" >/dev/null \
+  || die 'Core metadata candidate changes files outside the reviewed architecture-only relocation'
 preflight_pr defender "$DEFENDER_PR" "$DEFENDER_HEAD" "$DEFENDER_OLD" "$DEFENDER_RUN"
 preflight_pr tenancy "$TENANCY_PR" "$TENANCY_HEAD" "$TENANCY_OLD" "$TENANCY_RUN"
 preflight_pr native "$NATIVE_PR" "$NATIVE_HEAD" "$NATIVE_OLD" "$NATIVE_RUN"

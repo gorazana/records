@@ -179,7 +179,8 @@ def fake_gh():
 
     def error(status):
         if include:
-            print(f"HTTP/2.0 {status} simulated\n")
+            ending = "\r\n" if scenario == "success_crlf" else "\n"
+            print(f"HTTP/2.0 {status} simulated{ending}{ending}", end="")
         print(json.dumps({"message": "simulated API error"}))
         print(f"gh: simulated API error (HTTP {status})", file=sys.stderr)
         return 1
@@ -246,6 +247,12 @@ def fake_gh():
             value = {"ref": "refs/tags/" + tag, "object": {"type": "commit", "sha": sha}}
         elif endpoint == f"compare/{config['CORE_FIX_HEAD']}...{config['CORE_META_HEAD']}" and repo == "core" and method == "GET":
             value = {"status": "ahead", "merge_base_commit": {"sha": config["CORE_FIX_HEAD"]}}
+        elif endpoint == f"compare/{config['CORE_CLI_HEAD']}...{config['CORE_META_HEAD']}" and repo == "core" and method == "GET":
+            files = [{"filename": "testing/archtest/history.go", "status": "modified"},
+                     {"filename": "testing/archtest/surface_patch_version.go", "status": "removed"}]
+            if scenario == "cli_product_drift":
+                files.append({"filename": "stubs/scripts/package-paths.mjs", "status": "modified"})
+            value = {"status": "ahead", "merge_base_commit": {"sha": config["CORE_CLI_HEAD"]}, "files": files}
         elif endpoint.startswith("contents/") and method == "GET":
             filename, ref = endpoint.removeprefix("contents/").split("?ref=", 1)
             if repo == "records":
@@ -261,9 +268,9 @@ def fake_gh():
                 if filename == "module.json":
                     value = json.dumps({"package": "github.com/gorazana/" + repo, "version": TAGS[repo][1:]})
                 elif filename == ".github/workflows/ci.yml":
-                    value = "env:\n  CORE_CANDIDATE: " + config["CORE_META_HEAD"] + "\n"
+                    value = "env:\n  CORE_CANDIDATE: " + config["CORE_CLI_HEAD"] + "\n"
                 elif filename == ".github/workflows/package-proof.yml" and repo == "native":
-                    pin = DRIFT if scenario == "native_pin_drift" else config["CORE_META_HEAD"]
+                    pin = DRIFT if scenario == "native_pin_drift" else config["CORE_CLI_HEAD"]
                     value = "with:\n  repository: gorazana/core\n  ref: " + pin + "\n"
                 else:
                     fail("unknown file " + filename)
@@ -327,13 +334,30 @@ class OwnerReleaseTests(unittest.TestCase):
         self.assertEqual(downloads, ["cleanup-core.sh", "merged-branches.tsv", "superseded-open-prs.tsv"])
 
     def test_preflight_failures_make_no_mutations(self):
-        for scenario in ("existing_tag", "tag_api_error", "main_drift", "head_drift", "source_failure", "self_hosted", "missing_job", "native_pin_drift"):
+        expected_failures = {
+            "existing_tag": "core v0.8.1 already exists",
+            "tag_api_error": "core v0.8.1 is absent (HTTP/2.0 403 simulated)",
+            "main_drift": "defender main moved",
+            "head_drift": "PR gorazana/tenancy#",
+            "source_failure": "is not the required successful exact-head CI",
+            "self_hosted": "has missing, changed, failed, skipped, or non-hosted required jobs",
+            "missing_job": "has missing, changed, failed, skipped, or non-hosted required jobs",
+            "native_pin_drift": "Native package-proof.yml does not pin the reviewed Core CLI candidate",
+            "cli_product_drift": "Core metadata candidate changes files outside the reviewed architecture-only relocation",
+        }
+        for scenario, expected in expected_failures.items():
             with self.subTest(scenario=scenario):
                 result, events, _ = self.simulate(scenario)
                 self.assertNotEqual(result.returncode, 0, result.stderr)
                 self.assertEqual(events, [], result.stderr)
-                if scenario == "tag_api_error":
-                    self.assertIn("Could not establish", result.stderr)
+                self.assertIn(expected, result.stderr)
+
+    def test_crlf_absent_tag_status_is_accepted(self):
+        result, events, state = self.simulate("success_crlf")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(events[-1]["kind"], "cleanup")
+        for repo, tag in TAGS.items():
+            self.assertEqual(state["tags"][repo + "/" + tag], state["main"][repo])
 
     def test_merge_tree_drift_stops_before_dispatch_or_tag(self):
         result, events, _ = self.simulate("merge_tree_drift")

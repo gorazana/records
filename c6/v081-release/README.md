@@ -39,16 +39,31 @@ all reviewed job names; pending/failed/skipped required jobs stop it before writ
 | Concern | PR | Exact head | Full hosted run |
 |---|---|---|---|
 | Windows inspection and historical migration proof | [Core #172](https://github.com/gorazana/core/pull/172) | `d38d833fbcbab2d13463df00a391b394f9f93129` | [47661911245](https://github.com/gorazana/core/actions/runs/47661911245) |
-| Combined Core v0.8.1 release metadata | [Core #173](https://github.com/gorazana/core/pull/173) | `5a81469f6c5df92ae80b14c9a0dd50acb247d554` | [47663338434](https://github.com/gorazana/core/actions/runs/47663338434) |
+| Combined Core v0.8.1 release metadata | [Core #173](https://github.com/gorazana/core/pull/173) | `46bfc0ead70ac54b6728f0eca9e10c8da34305a9` | [47664920067](https://github.com/gorazana/core/actions/runs/47664920067) |
 | Defender CLI pin | [Defender #3](https://github.com/gorazana/defender/pull/3) | `f365461f00c610fca97fa778b683ee6379758ca5` | [47663531236](https://github.com/gorazana/defender/actions/runs/47663531236) |
 | Tenancy CLI pin | [Tenancy #3](https://github.com/gorazana/tenancy/pull/3) | `5c9f8455935ac28c24301d8d29b037043f46c6a4` | [47663536678](https://github.com/gorazana/tenancy/actions/runs/47663536678) |
 | Native CI and packaging CLI pins | [Native #3](https://github.com/gorazana/native/pull/3) | `1e84a94585a18ed5a5f4a325c9e93d824a770696` | [47663442184](https://github.com/gorazana/native/actions/runs/47663442184) |
 
-Core #173 includes #172. Its tree is `7f46d790ba9943805c7cd8e7f5070b39e86d64a9`.
+Core #173 includes #172. Its tree is `10b3d33c440c0542ce9dc31d85a10f22b995ad26`.
 Companion Go requirements remain `github.com/gorazana/core v0.8.0`; these PRs select
 the patched Core CLI/source for generated applications, and retain ordinary tests
 against the published Go API minimum. Native's independent packaging workflow pin
 is updated as well. No runtime API migration is required for this script fix.
+
+The companions' actual CLI source is immutable Core
+`5a81469f6c5df92ae80b14c9a0dd50acb247d554`. The final Core candidate is its direct
+child. Their complete difference moves one byte-identical private architecture
+checker helper into the existing `testing/archtest/history.go` and deletes
+`testing/archtest/surface_patch_version.go`, satisfying both the 600-line and
+15-file limits. CLI, runtime, publication and version files are unchanged. The
+owner helper verifies this ancestry and exact modified/deleted path pair before
+accepting the companion pins. The moved function/comment SHA-256 is
+`fd6bc5a9c871a95e6ea0b046a91f52f1d9e5c19eea21cf0a17dfe42177853374`.
+
+The earlier 5a81469 complete Core run failed that one architecture file-count
+check; it is not labeled green. Its Windows publication regression passed 63/63.
+The final Core gate and the companions' actual CLI-source gates supply separate,
+explicit acceptance receipts. No companion head or run is relabeled.
 
 ## Patch-release semantics
 
