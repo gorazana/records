@@ -1,0 +1,56 @@
+name: C6 Windows publication regression RED
+on:
+  push:
+    branches: [c6/windows-publication-diagnostic]
+    paths:
+      - '.github/workflows/c6-windows-publication-red.yml'
+      - 'c6/windows-publication-regression/**'
+permissions:
+  contents: read
+jobs:
+  regression_red:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          path: records
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: gorazana/core
+          ref: 1732258b21761fb34f91f35c1bc6329e2555caa2
+          path: core
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.23.5'
+      - name: Enable Windows Developer Mode for actual symbolic links
+        shell: pwsh
+        run: |
+          $key = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModelUnlock'
+          New-Item -Path $key -Force | Out-Null
+          New-ItemProperty -Path $key -Name AllowDevelopmentWithoutDevLicense -Value 1 -PropertyType DWord -Force | Out-Null
+      - name: Copy only the new regression onto unchanged released production code
+        shell: pwsh
+        run: |
+          Copy-Item -LiteralPath records/c6/windows-publication-regression/package-paths-linked.test.mjs -Destination core/stubs/scripts/package-paths-linked.test.mjs
+          git -C core diff --stat
+          git -C core diff -- stubs/scripts/package-paths.mjs
+          if ((git -C core status --porcelain).Count -ne 1) { throw 'Only the regression test may change' }
+      - name: Require real baseline regression RED without masking the failure
+        working-directory: core
+        shell: pwsh
+        run: |
+          node --test --test-name-pattern 'recorded Windows links remain writable after delayed native inspection' stubs/scripts/package-paths-linked.test.mjs *> "$env:RUNNER_TEMP/publication-regression-red.log"
+          $code = $LASTEXITCODE
+          Get-Content -LiteralPath "$env:RUNNER_TEMP/publication-regression-red.log"
+          exit $code
+      - name: Preserve actual regression output
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: c6-publication-regression-red
+          path: ${{ runner.temp }}/publication-regression-red.log
+          if-no-files-found: error
+          retention-days: 14
