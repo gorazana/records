@@ -1,0 +1,62 @@
+{
+  "id": 145875305086,
+  "name": "Resolve Step-5 Go cohort (ui-react)",
+  "run_id": 47584198013,
+  "run_attempt": 1,
+  "head_sha": "d6ee0dcf8c8594d9c1012c50382411f3f2965efd",
+  "status": "completed",
+  "conclusion": "success",
+  "started_at": "2026-12-05T23:46:26Z",
+  "completed_at": "2026-12-05T23:46:36Z",
+  "html_url": "https://github.com/gorazana/core/actions/runs/47584198013/job/145875305086",
+  "steps": [
+    {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-12-05T23:46:27Z",
+      "completed_at": "2026-12-05T23:46:28Z"
+    },
+    {
+      "name": "Configure private Go module access",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 2,
+      "started_at": "2026-12-05T23:46:28Z",
+      "completed_at": "2026-12-05T23:46:28Z"
+    },
+    {
+      "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-12-05T23:46:28Z",
+      "completed_at": "2026-12-05T23:46:33Z"
+    },
+    {
+      "name": "Resolve immutable Git revision and verify canonical Go version",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-12-05T23:46:33Z",
+      "completed_at": "2026-12-05T23:46:34Z"
+    },
+    {
+      "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8,
+      "started_at": "2026-12-05T23:46:34Z",
+      "completed_at": "2026-12-05T23:46:34Z"
+    },
+    {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 9,
+      "started_at": "2026-12-05T23:46:34Z",
+      "completed_at": "2026-12-05T23:46:34Z"
+    }
+  ]
+}

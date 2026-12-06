@@ -1,0 +1,190 @@
+{
+  "id": 145883294591,
+  "name": "cli (ubuntu-24.04, pnpm)",
+  "run_id": 47584197930,
+  "run_attempt": 3,
+  "head_sha": "d6ee0dcf8c8594d9c1012c50382411f3f2965efd",
+  "status": "completed",
+  "conclusion": "success",
+  "started_at": "2026-12-06T00:14:39Z",
+  "completed_at": "2026-12-06T00:22:30Z",
+  "html_url": "https://github.com/gorazana/core/actions/runs/47584197930/job/145883294591",
+  "steps": [
+    {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-12-06T00:14:40Z",
+      "completed_at": "2026-12-06T00:14:41Z"
+    },
+    {
+      "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-12-06T00:14:41Z",
+      "completed_at": "2026-12-06T00:14:43Z"
+    },
+    {
+      "name": "Configure private module access",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 3,
+      "started_at": "2026-12-06T00:14:43Z",
+      "completed_at": "2026-12-06T00:14:43Z"
+    },
+    {
+      "name": "Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-12-06T00:14:43Z",
+      "completed_at": "2026-12-06T00:14:59Z"
+    },
+    {
+      "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-12-06T00:14:59Z",
+      "completed_at": "2026-12-06T00:15:02Z"
+    },
+    {
+      "name": "Install pinned pnpm",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-12-06T00:15:02Z",
+      "completed_at": "2026-12-06T00:15:04Z"
+    },
+    {
+      "name": "Convert the template lockfile for pnpm",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7,
+      "started_at": "2026-12-06T00:15:04Z",
+      "completed_at": "2026-12-06T00:15:08Z"
+    },
+    {
+      "name": "Cache pnpm dependencies",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8,
+      "started_at": "2026-12-06T00:15:08Z",
+      "completed_at": "2026-12-06T00:15:10Z"
+    },
+    {
+      "name": "Remove the temporary cache lockfile before embedding templates",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 9,
+      "started_at": "2026-12-06T00:15:10Z",
+      "completed_at": "2026-12-06T00:15:10Z"
+    },
+    {
+      "name": "CLI unit and execution tests",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 10,
+      "started_at": "2026-12-06T00:15:10Z",
+      "completed_at": "2026-12-06T00:17:19Z"
+    },
+    {
+      "name": "Enable Windows Developer Mode for local package links",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 11,
+      "started_at": "2026-12-06T00:17:19Z",
+      "completed_at": "2026-12-06T00:17:19Z"
+    },
+    {
+      "name": "Build a generated application with the selected manager",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 12,
+      "started_at": "2026-12-06T00:17:19Z",
+      "completed_at": "2026-12-06T00:18:25Z"
+    },
+    {
+      "name": "Install the pinned React kit in existing and new applications",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 13,
+      "started_at": "2026-12-06T00:18:25Z",
+      "completed_at": "2026-12-06T00:22:23Z"
+    },
+    {
+      "name": "Reuse the published pnpm dependency tree",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 14,
+      "started_at": "2026-12-06T00:22:23Z",
+      "completed_at": "2026-12-06T00:22:25Z"
+    },
+    {
+      "name": "Bash help transcript",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 15,
+      "started_at": "2026-12-06T00:22:25Z",
+      "completed_at": "2026-12-06T00:22:25Z"
+    },
+    {
+      "name": "PowerShell help transcript",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 16,
+      "started_at": "2026-12-06T00:22:25Z",
+      "completed_at": "2026-12-06T00:22:25Z"
+    },
+    {
+      "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 17,
+      "started_at": "2026-12-06T00:22:25Z",
+      "completed_at": "2026-12-06T00:22:26Z"
+    },
+    {
+      "name": "Post Cache pnpm dependencies",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 31,
+      "started_at": "2026-12-06T00:22:26Z",
+      "completed_at": "2026-12-06T00:22:26Z"
+    },
+    {
+      "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 32,
+      "started_at": "2026-12-06T00:22:26Z",
+      "completed_at": "2026-12-06T00:22:26Z"
+    },
+    {
+      "name": "Post Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 33,
+      "started_at": "2026-12-06T00:22:26Z",
+      "completed_at": "2026-12-06T00:22:27Z"
+    },
+    {
+      "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 34,
+      "started_at": "2026-12-06T00:22:27Z",
+      "completed_at": "2026-12-06T00:22:27Z"
+    },
+    {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 35,
+      "started_at": "2026-12-06T00:22:27Z",
+      "completed_at": "2026-12-06T00:22:27Z"
+    }
+  ]
+}

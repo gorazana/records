@@ -1,0 +1,37 @@
+{
+  "fresh_jobs": {
+    "npm": {
+      "job": 145880976808,
+      "attempt": 2,
+      "url": "https://github.com/gorazana/core/actions/runs/47584197930/job/145880976808",
+      "status": "PASS",
+      "started_at": "2026-12-06T00:06:41Z",
+      "completed_at": "2026-12-06T00:14:10Z",
+      "typescript_error_diagnostics": 0
+    },
+    "pnpm": {
+      "job": 145883294591,
+      "attempt": 3,
+      "url": "https://github.com/gorazana/core/actions/runs/47584197930/job/145883294591",
+      "status": "PASS",
+      "started_at": "2026-12-06T00:14:39Z",
+      "completed_at": "2026-12-06T00:22:30Z",
+      "typescript_error_diagnostics": 0
+    },
+    "installation": {
+      "job": 145881014184,
+      "attempt": 2,
+      "url": "https://github.com/gorazana/ui-react/actions/runs/47583542017/job/145881014184",
+      "status": "PASS",
+      "started_at": "2026-12-06T00:06:48Z",
+      "completed_at": "2026-12-06T00:10:41Z",
+      "typescript_error_diagnostics": 0
+    }
+  },
+  "fresh_executed_count": 3,
+  "core_target": "d6ee0dcf8c8594d9c1012c50382411f3f2965efd",
+  "core_checkout": "00cce2a650d102d7cdd66daa8086940d545955ee",
+  "identical_core_tree": "ca5682b840b35a92c627cd97072362bd0bed4ca2",
+  "standalone_ui_core_pin": "d14942028ec79ddb2e8ff5aecf3f7bd5b1605e4d",
+  "scope": "Fresh npm/pnpm Core generated applications plus the unchanged UI installation gate. TypeScript zero is backed by mandatory typecheck/build commands, not log absence alone. Inherited workflow job statuses excluded."
+}

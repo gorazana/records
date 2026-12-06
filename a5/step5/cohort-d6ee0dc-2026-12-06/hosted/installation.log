@@ -1,0 +1,495 @@
+﻿2026-12-06T00:06:49.1908444Z Current runner version: '2.338.2'
+2026-12-06T00:06:49.1934441Z ##[group]Runner Image Provisioner
+2026-12-06T00:06:49.1935317Z Hosted Compute Agent
+2026-12-06T00:06:49.1935970Z Version: 20261111.635
+2026-12-06T00:06:49.1936674Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T00:06:49.1937466Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T00:06:49.1938387Z Worker ID: {dfe863b8-da9a-49f7-8fbc-90fe05b604b2}
+2026-12-06T00:06:49.1939096Z Region: us-east-1
+2026-12-06T00:06:49.1939685Z Cloud: AWS
+2026-12-06T00:06:49.1940216Z ##[endgroup]
+2026-12-06T00:06:49.1941718Z ##[group]Operating System
+2026-12-06T00:06:49.1942332Z Ubuntu
+2026-12-06T00:06:49.1942911Z 24.04.5
+2026-12-06T00:06:49.1943455Z LTS
+2026-12-06T00:06:49.1943963Z ##[endgroup]
+2026-12-06T00:06:49.1944512Z ##[group]Runner Image
+2026-12-06T00:06:49.1945212Z Image: ubuntu-24.04
+2026-12-06T00:06:49.1945818Z Version: 20261129.29.1
+2026-12-06T00:06:49.1947119Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-06T00:06:49.1948922Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-06T00:06:49.1949853Z ##[endgroup]
+2026-12-06T00:06:49.1951041Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T00:06:49.1953371Z Contents: read
+2026-12-06T00:06:49.1954139Z Metadata: read
+2026-12-06T00:06:49.1954701Z ##[endgroup]
+2026-12-06T00:06:49.1957136Z Secret source: Actions
+2026-12-06T00:06:49.1958353Z Cache mode: write
+2026-12-06T00:06:49.1959271Z Prepare workflow directory
+2026-12-06T00:06:49.3359445Z Prepare all required actions
+2026-12-06T00:06:49.3414688Z Getting action download info
+2026-12-06T00:06:49.5128081Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-06T00:06:50.9017027Z Download action repository 'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-06T00:06:51.0963093Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+2026-12-06T00:06:51.2355321Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-06T00:06:51.6780103Z Complete job name: installation
+2026-12-06T00:06:51.8868326Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-06T00:06:51.8869971Z with:
+2026-12-06T00:06:51.8870660Z   persist-credentials: false
+2026-12-06T00:06:51.8871512Z   ref: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:06:51.8872428Z   repository: gorazana/ui-react
+2026-12-06T00:06:51.8879032Z   token: ***
+2026-12-06T00:06:51.8879712Z   ssh-strict: true
+2026-12-06T00:06:51.8880385Z   ssh-user: git
+2026-12-06T00:06:51.8881044Z   clean: true
+2026-12-06T00:06:51.8881732Z   sparse-checkout-cone-mode: true
+2026-12-06T00:06:51.8882534Z   fetch-depth: 1
+2026-12-06T00:06:51.8883335Z   fetch-tags: false
+2026-12-06T00:06:51.8884052Z   show-progress: true
+2026-12-06T00:06:51.8884744Z   lfs: false
+2026-12-06T00:06:51.8885384Z   submodules: false
+2026-12-06T00:06:51.8886077Z   set-safe-directory: true
+2026-12-06T00:06:51.8886871Z   allow-unsafe-pr-checkout: false
+2026-12-06T00:06:51.8888027Z env:
+2026-12-06T00:06:51.8888705Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:06:51.8889474Z   GOWORK: off
+2026-12-06T00:06:51.8890126Z   GOTOOLCHAIN: local
+2026-12-06T00:06:51.8890808Z   GOMAXPROCS: 2
+2026-12-06T00:06:51.8891545Z   GOFLAGS: -p=2
+2026-12-06T00:06:51.8892206Z ##[endgroup]
+2026-12-06T00:06:55.2685921Z Syncing repository: gorazana/ui-react
+2026-12-06T00:06:55.2687489Z ##[group]Getting Git version info
+2026-12-06T00:06:55.2688274Z Working directory is '/home/runner/work/ui-react/ui-react'
+2026-12-06T00:06:55.2688815Z [command]/usr/bin/git version
+2026-12-06T00:06:55.6034906Z git version 2.56.1
+2026-12-06T00:06:55.6051318Z ##[endgroup]
+2026-12-06T00:06:55.6062684Z Temporarily overriding HOME='/home/runner/work/_temp/84c79e72-5bc5-4661-a8a2-646d4d79c1f2' before making global git config changes
+2026-12-06T00:06:55.6064029Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T00:06:55.6067825Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ui-react/ui-react
+2026-12-06T00:06:55.6453466Z Deleting the contents of '/home/runner/work/ui-react/ui-react'
+2026-12-06T00:06:55.6456301Z ##[group]Initializing the repository
+2026-12-06T00:06:55.6460203Z [command]/usr/bin/git init /home/runner/work/ui-react/ui-react
+2026-12-06T00:06:55.7478802Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T00:06:55.7479356Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T00:06:55.7479775Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T00:06:55.7480136Z hint: call:
+2026-12-06T00:06:55.7480408Z hint:
+2026-12-06T00:06:55.7480670Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T00:06:55.7481012Z hint:
+2026-12-06T00:06:55.7481278Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T00:06:55.7481677Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T00:06:55.7481985Z hint:
+2026-12-06T00:06:55.7482206Z hint: 	git branch -m <name>
+2026-12-06T00:06:55.7482416Z hint:
+2026-12-06T00:06:55.7482692Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T00:06:55.7486409Z Initialized empty Git repository in /home/runner/work/ui-react/ui-react/.git/
+2026-12-06T00:06:55.7496774Z [command]/usr/bin/git remote add origin https://github.com/gorazana/ui-react
+2026-12-06T00:06:55.7540074Z ##[endgroup]
+2026-12-06T00:06:55.7540508Z ##[group]Disabling automatic garbage collection
+2026-12-06T00:06:55.7542836Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-06T00:06:55.7566012Z ##[endgroup]
+2026-12-06T00:06:55.7566508Z ##[group]Setting up auth
+2026-12-06T00:06:55.7571760Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T00:06:55.7602300Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T00:06:56.2157163Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T00:06:56.2182786Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T00:06:56.2335792Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T00:06:56.2361162Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T00:06:56.2511692Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-06T00:06:56.2539172Z ##[endgroup]
+2026-12-06T00:06:56.2539519Z ##[group]Fetching the repository
+2026-12-06T00:06:56.2551101Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:06:56.7122013Z From https://github.com/gorazana/ui-react
+2026-12-06T00:06:56.7122417Z  * branch            aa7bc52f5d3d0de323050cd37b2fba4c0257da8c -> FETCH_HEAD
+2026-12-06T00:06:56.7139596Z ##[endgroup]
+2026-12-06T00:06:56.7140058Z ##[group]Determining the checkout info
+2026-12-06T00:06:56.7140483Z ##[endgroup]
+2026-12-06T00:06:56.7140759Z [command]/usr/bin/git sparse-checkout disable
+2026-12-06T00:06:56.7200828Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-06T00:06:56.7222837Z ##[group]Checking out the ref
+2026-12-06T00:06:56.7226357Z [command]/usr/bin/git checkout --progress --force aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:06:56.8185147Z Note: switching to 'aa7bc52f5d3d0de323050cd37b2fba4c0257da8c'.
+2026-12-06T00:06:56.8185429Z
+2026-12-06T00:06:56.8185583Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T00:06:56.8185954Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T00:06:56.8186333Z state without impacting any branches by switching back to a branch.
+2026-12-06T00:06:56.8186533Z
+2026-12-06T00:06:56.8186667Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T00:06:56.8186996Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T00:06:56.8187177Z
+2026-12-06T00:06:56.8187270Z   git switch -c <new-branch-name>
+2026-12-06T00:06:56.8187403Z
+2026-12-06T00:06:56.8187481Z Or undo this operation with:
+2026-12-06T00:06:56.8187858Z
+2026-12-06T00:06:56.8187950Z   git switch -
+2026-12-06T00:06:56.8188053Z
+2026-12-06T00:06:56.8188214Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T00:06:56.8189116Z
+2026-12-06T00:06:56.8189329Z HEAD is now at aa7bc52 test: isolate committed described fixture from standalone kit resolution
+2026-12-06T00:06:56.8240040Z ##[endgroup]
+2026-12-06T00:06:56.8242792Z [command]/usr/bin/git log -1 --format=%H
+2026-12-06T00:06:56.8261768Z aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:06:56.8298783Z ##[group]Removing auth
+2026-12-06T00:06:56.8299319Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T00:06:56.8300667Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T00:06:56.8455447Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T00:06:56.8472873Z http.https://github.com/.extraheader
+2026-12-06T00:06:56.8479273Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T00:06:56.8522273Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T00:06:56.8648529Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T00:06:56.8670841Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T00:06:56.8812840Z ##[endgroup]
+2026-12-06T00:06:56.9214952Z ##[group]Run mkdir -p test-results/install
+2026-12-06T00:06:56.9215315Z mkdir -p test-results/install
+2026-12-06T00:06:56.9215545Z kit_commit="$(git rev-parse HEAD)"
+2026-12-06T00:06:56.9215812Z printf 'KIT_COMMIT=%s\n' "$kit_commit" >> "$GITHUB_ENV"
+2026-12-06T00:06:56.9216276Z printf '{"kitCommit":"%s","eventCommit":"%s","runId":"%s"}\n' "$kit_commit" "$GITHUB_SHA" "$GITHUB_RUN_ID" > test-results/install/candidate.json
+2026-12-06T00:06:57.5280538Z shell: /usr/bin/bash -e {0}
+2026-12-06T00:06:57.5280781Z env:
+2026-12-06T00:06:57.5280963Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:06:57.5281141Z   GOWORK: off
+2026-12-06T00:06:57.5281326Z   GOTOOLCHAIN: local
+2026-12-06T00:06:57.5281490Z   GOMAXPROCS: 2
+2026-12-06T00:06:57.5281646Z   GOFLAGS: -p=2
+2026-12-06T00:06:57.5281799Z ##[endgroup]
+2026-12-06T00:06:57.5608761Z ##[group]Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+2026-12-06T00:06:57.5609050Z with:
+2026-12-06T00:06:57.5609208Z   node-version: 22.23.5
+2026-12-06T00:06:57.5609379Z   cache: npm
+2026-12-06T00:06:57.5609537Z   always-auth: false
+2026-12-06T00:06:57.5609700Z   check-latest: false
+2026-12-06T00:06:57.5611483Z   token: ***
+2026-12-06T00:06:57.5611634Z env:
+2026-12-06T00:06:57.5611789Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:06:57.5611964Z   GOWORK: off
+2026-12-06T00:06:57.5612117Z   GOTOOLCHAIN: local
+2026-12-06T00:06:57.5612285Z   GOMAXPROCS: 2
+2026-12-06T00:06:57.5612556Z   GOFLAGS: -p=2
+2026-12-06T00:06:57.5612749Z   KIT_COMMIT: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:06:57.5612974Z ##[endgroup]
+2026-12-06T00:06:57.7364251Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+2026-12-06T00:06:57.7367858Z (node:2243) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T00:06:57.7368659Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T00:06:57.7369523Z ##[group]Environment details
+2026-12-06T00:07:01.7835720Z node: v22.23.5
+2026-12-06T00:07:01.7836029Z npm: 10.9.9
+2026-12-06T00:07:01.7836232Z yarn: 1.22.22
+2026-12-06T00:07:01.7836833Z ##[endgroup]
+2026-12-06T00:07:01.7850442Z [command]/opt/hostedtoolcache/node/22.23.5/x64/bin/npm config get cache
+2026-12-06T00:07:02.0966276Z /home/runner/.npm
+2026-12-06T00:07:02.2394486Z Cache hit for: node-cache-Linux-x64-npm-d1e15889367d99a0d5a2da2d84087eb67921282125774c88e007b9b3eaa5c0a2
+2026-12-06T00:07:02.2475651Z (node:2243) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-06T00:07:02.7242163Z Received 34470687 of 34470687 (100.0%), 76.3 MBs/sec
+2026-12-06T00:07:02.7242644Z Cache Size: ~33 MB (34470687 B)
+2026-12-06T00:07:02.7474051Z [command]/usr/bin/tar -xf /home/runner/work/_temp/f23e44b8-01be-4161-8c16-829142834a29/cache.tzst -P -C /home/runner/work/ui-react/ui-react --use-compress-program unzstd
+2026-12-06T00:07:02.7826808Z Cache restored successfully
+2026-12-06T00:07:02.7843620Z Cache restored from key: node-cache-Linux-x64-npm-d1e15889367d99a0d5a2da2d84087eb67921282125774c88e007b9b3eaa5c0a2
+2026-12-06T00:07:02.8995610Z ##[group]Run core_repository='https://github.com/gorazana/core.git'
+2026-12-06T00:07:02.8996043Z core_repository='https://github.com/gorazana/core.git'
+2026-12-06T00:07:02.8996317Z kit_repository="$(
+2026-12-06T00:07:02.8996557Z   node --input-type=module <<'NODE'
+2026-12-06T00:07:02.8996804Z import assert from 'node:assert/strict'
+2026-12-06T00:07:02.8997091Z import { execFileSync } from 'node:child_process'
+2026-12-06T00:07:02.8997495Z const candidate = JSON.parse(execFileSync('git', ['show', 'HEAD:package.json'], { encoding: 'utf8' }))
+2026-12-06T00:07:02.8998089Z const source = new URL(candidate.repository.url)
+2026-12-06T00:07:02.8998523Z assert.ok(source.protocol === 'https:' && !source.username && !source.password && !source.search && !source.hash,
+2026-12-06T00:07:02.8998994Z   'The published package must declare a plain HTTPS Git repository URL')
+2026-12-06T00:07:02.8999384Z process.stdout.write(source.href)
+2026-12-06T00:07:02.8999599Z NODE
+2026-12-06T00:07:02.8999754Z )"
+2026-12-06T00:07:02.9000259Z if git -c credential.helper= ls-remote --exit-code "$core_repository" HEAD >/dev/null 2>&1 && git -c credential.helper= ls-remote --exit-code "$kit_repository" HEAD >/dev/null 2>&1; then
+2026-12-06T00:07:02.9000839Z   printf 'GH_TOKEN=\nGOPRIVATE=\n' >> "$GITHUB_ENV"
+2026-12-06T00:07:02.9001317Z   printf '{"gitAccess":"pass","mode":"anonymous","privateGitAccess":"not-required"}\n' > test-results/install/authentication.json
+2026-12-06T00:07:02.9001813Z   echo 'Public Core and UI kit repositories are readable without a token.'
+2026-12-06T00:07:02.9002110Z   exit 0
+2026-12-06T00:07:02.9002267Z fi
+2026-12-06T00:07:02.9002508Z for candidate_token in "$GORAZANA_CI_TOKEN" "$GORAZANA_READ_TOKEN"; do
+2026-12-06T00:07:02.9002828Z   test -n "$candidate_token" || continue
+2026-12-06T00:07:02.9003073Z   export GH_TOKEN="$candidate_token"
+2026-12-06T00:07:02.9003350Z   gh auth setup-git --hostname github.com || continue
+2026-12-06T00:07:02.9003829Z   if git ls-remote --exit-code "$core_repository" HEAD >/dev/null 2>&1 && git ls-remote --exit-code "$kit_repository" HEAD >/dev/null 2>&1; then
+2026-12-06T00:07:02.9004482Z     printf 'GH_TOKEN=%s\nGOPRIVATE=github.com/gorazana/*\n' "$GH_TOKEN" >> "$GITHUB_ENV"
+2026-12-06T00:07:02.9005012Z     printf '{"gitAccess":"pass","mode":"authenticated","privateGitAccess":"pass"}\n' > test-results/install/authentication.json
+2026-12-06T00:07:02.9005417Z     exit 0
+2026-12-06T00:07:02.9005605Z   fi
+2026-12-06T00:07:02.9005762Z done
+2026-12-06T00:07:02.9006288Z printf '{"gitAccess":"fail","reason":"Anonymous access and all configured Gorazana tokens failed to read Core and the declared kit repository over Git HTTPS."}\n' > test-results/install/authentication.json
+2026-12-06T00:07:02.9007260Z echo 'Dependency access failed. Public repositories need no token; for private repositories configure GORAZANA_CI_TOKEN or GORAZANA_READ_TOKEN with read access to Core and the declared kit repository.' >&2
+2026-12-06T00:07:02.9008184Z exit 1
+2026-12-06T00:07:03.0409656Z shell: /usr/bin/bash -e {0}
+2026-12-06T00:07:03.0409927Z env:
+2026-12-06T00:07:03.0410110Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:07:03.0410292Z   GOWORK: off
+2026-12-06T00:07:03.0410459Z   GOTOOLCHAIN: local
+2026-12-06T00:07:03.0410628Z   GOMAXPROCS: 2
+2026-12-06T00:07:03.0410793Z   GOFLAGS: -p=2
+2026-12-06T00:07:03.0410998Z   KIT_COMMIT: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:07:03.0411730Z   GORAZANA_CI_TOKEN: ***
+2026-12-06T00:07:03.0412215Z   GORAZANA_READ_TOKEN: ***
+2026-12-06T00:07:03.0412395Z ##[endgroup]
+2026-12-06T00:07:03.2652518Z Public Core and UI kit repositories are readable without a token.
+2026-12-06T00:07:03.2820976Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+2026-12-06T00:07:03.2821266Z with:
+2026-12-06T00:07:03.2821434Z   go-version: 1.26.11
+2026-12-06T00:07:03.2821611Z   check-latest: false
+2026-12-06T00:07:03.2823350Z   token: ***
+2026-12-06T00:07:03.2823524Z   cache: true
+2026-12-06T00:07:03.2823683Z env:
+2026-12-06T00:07:03.2823841Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:07:03.2824018Z   GOWORK: off
+2026-12-06T00:07:03.2824178Z   GOTOOLCHAIN: local
+2026-12-06T00:07:03.2824343Z   GOMAXPROCS: 2
+2026-12-06T00:07:03.2824502Z   GOFLAGS: -p=2
+2026-12-06T00:07:03.2824701Z   KIT_COMMIT: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:07:03.2824926Z   GH_TOKEN:
+2026-12-06T00:07:03.2825080Z   GOPRIVATE:
+2026-12-06T00:07:03.2825229Z ##[endgroup]
+2026-12-06T00:07:03.3804156Z Setup go version spec 1.26.11
+2026-12-06T00:07:03.3809209Z Found in cache @ /opt/hostedtoolcache/go/1.26.11/x64
+2026-12-06T00:07:03.3810718Z (node:2309) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T00:07:03.3811266Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T00:07:03.3812984Z Added go to the path
+2026-12-06T00:07:03.3815582Z Successfully set up Go version 1.26.11
+2026-12-06T00:07:03.9876144Z [command]/opt/hostedtoolcache/go/1.26.11/x64/bin/go env GOMODCACHE
+2026-12-06T00:07:03.9903198Z [command]/opt/hostedtoolcache/go/1.26.11/x64/bin/go env GOCACHE
+2026-12-06T00:07:03.9964208Z /home/runner/go/pkg/mod
+2026-12-06T00:07:03.9971850Z /home/runner/.cache/go-build
+2026-12-06T00:07:04.0531424Z Cache hit for: setup-go-Linux-x64-ubuntu24-go-1.26.11-62f0ffd0aa41b6cd4a432a36fc831693e00f2bfad4e46016e42a29191cd15d12
+2026-12-06T00:07:04.0602932Z (node:2309) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-06T00:07:05.0858813Z Received 264241152 of 632613684 (41.8%), 251.7 MBs/sec
+2026-12-06T00:07:06.1134217Z Received 536870912 of 632613684 (84.9%), 252.3 MBs/sec
+2026-12-06T00:07:06.4176398Z Received 632613684 of 632613684 (100.0%), 258.6 MBs/sec
+2026-12-06T00:07:06.4176860Z Cache Size: ~603 MB (632613684 B)
+2026-12-06T00:07:06.4306925Z [command]/usr/bin/tar -xf /home/runner/work/_temp/754e8ba2-1103-4a94-bf9a-68e6ae6375c4/cache.tzst -P -C /home/runner/work/ui-react/ui-react --use-compress-program unzstd
+2026-12-06T00:07:10.4136929Z Cache restored successfully
+2026-12-06T00:07:10.4360609Z Cache restored from key: setup-go-Linux-x64-ubuntu24-go-1.26.11-62f0ffd0aa41b6cd4a432a36fc831693e00f2bfad4e46016e42a29191cd15d12
+2026-12-06T00:07:10.4364548Z go version go1.26.11 linux/amd64
+2026-12-06T00:07:10.4364897Z
+2026-12-06T00:07:10.4365380Z ##[group]go env
+2026-12-06T00:07:10.4906071Z AR='ar'
+2026-12-06T00:07:10.4906756Z CC='gcc'
+2026-12-06T00:07:10.4907836Z CGO_CFLAGS='-O2 -g'
+2026-12-06T00:07:10.4908150Z CGO_CPPFLAGS=''
+2026-12-06T00:07:10.4908419Z CGO_CXXFLAGS='-O2 -g'
+2026-12-06T00:07:10.4908656Z CGO_ENABLED='1'
+2026-12-06T00:07:10.4908882Z CGO_FFLAGS='-O2 -g'
+2026-12-06T00:07:10.4909112Z CGO_LDFLAGS='-O2 -g'
+2026-12-06T00:07:10.4909329Z CXX='g++'
+2026-12-06T00:07:10.4909531Z GCCGO='gccgo'
+2026-12-06T00:07:10.4909769Z GO111MODULE=''
+2026-12-06T00:07:10.4909980Z GOAMD64='v1'
+2026-12-06T00:07:10.4910183Z GOARCH='amd64'
+2026-12-06T00:07:10.4910405Z GOAUTH='netrc'
+2026-12-06T00:07:10.4910595Z GOBIN=''
+2026-12-06T00:07:10.4910974Z GOCACHE='/home/runner/.cache/go-build'
+2026-12-06T00:07:10.4911262Z GOCACHEPROG=''
+2026-12-06T00:07:10.4911487Z GODEBUG=''
+2026-12-06T00:07:10.4911886Z GOENV='/home/runner/.config/go/env'
+2026-12-06T00:07:10.4912168Z GOEXE=''
+2026-12-06T00:07:10.4912375Z GOEXPERIMENT=''
+2026-12-06T00:07:10.4912606Z GOFIPS140='off'
+2026-12-06T00:07:10.4912823Z GOFLAGS='-p=2'
+2026-12-06T00:07:10.4914050Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build2779852880=/tmp/go-build -gno-record-gcc-switches'
+2026-12-06T00:07:10.4914769Z GOHOSTARCH='amd64'
+2026-12-06T00:07:10.4915057Z GOHOSTOS='linux'
+2026-12-06T00:07:10.4915335Z GOINSECURE=''
+2026-12-06T00:07:10.4915691Z GOMOD='/home/runner/work/ui-react/ui-react/go.mod'
+2026-12-06T00:07:10.4916066Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-12-06T00:07:10.4916387Z GONOPROXY=''
+2026-12-06T00:07:10.4916596Z GONOSUMDB=''
+2026-12-06T00:07:10.4916807Z GOOS='linux'
+2026-12-06T00:07:10.4917040Z GOPATH='/home/runner/go'
+2026-12-06T00:07:10.4917291Z GOPRIVATE=''
+2026-12-06T00:07:10.4917764Z GOPROXY='https://proxy.golang.org,direct'
+2026-12-06T00:07:10.4918147Z GOROOT='/opt/hostedtoolcache/go/1.26.11/x64'
+2026-12-06T00:07:10.4918468Z GOSUMDB='sum.golang.org'
+2026-12-06T00:07:10.4918723Z GOTELEMETRY='local'
+2026-12-06T00:07:10.4919021Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-12-06T00:07:10.4919314Z GOTMPDIR=''
+2026-12-06T00:07:10.4919543Z GOTOOLCHAIN='local'
+2026-12-06T00:07:10.4919940Z GOTOOLDIR='/opt/hostedtoolcache/go/1.26.11/x64/pkg/tool/linux_amd64'
+2026-12-06T00:07:10.4920284Z GOVCS=''
+2026-12-06T00:07:10.4920510Z GOVERSION='go1.26.11'
+2026-12-06T00:07:10.4920747Z GOWORK='off'
+2026-12-06T00:07:10.4920987Z PKG_CONFIG='pkg-config'
+2026-12-06T00:07:10.4921142Z
+2026-12-06T00:07:10.4921519Z ##[endgroup]
+2026-12-06T00:07:10.5093308Z ##[group]Run npm ci --no-audit --no-fund
+2026-12-06T00:07:10.5093586Z npm ci --no-audit --no-fund
+2026-12-06T00:07:10.5122072Z shell: /usr/bin/bash -e {0}
+2026-12-06T00:07:10.5122380Z env:
+2026-12-06T00:07:10.5122581Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:07:10.5122781Z   GOWORK: off
+2026-12-06T00:07:10.5122965Z   GOTOOLCHAIN: local
+2026-12-06T00:07:10.5123171Z   GOMAXPROCS: 2
+2026-12-06T00:07:10.5123389Z   GOFLAGS: -p=2
+2026-12-06T00:07:10.5123667Z   KIT_COMMIT: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:07:10.5123995Z   GH_TOKEN:
+2026-12-06T00:07:10.5124203Z   GOPRIVATE:
+2026-12-06T00:07:10.5124430Z ##[endgroup]
+2026-12-06T00:07:13.6835473Z
+2026-12-06T00:07:13.6836222Z > @gorazana/ui-react@0.2.0 prepare
+2026-12-06T00:07:13.6836668Z > npm run build
+2026-12-06T00:07:13.6836863Z
+2026-12-06T00:07:13.7562647Z
+2026-12-06T00:07:13.7563549Z > @gorazana/ui-react@0.2.0 build
+2026-12-06T00:07:13.7564868Z > npm run tokens:check && npm run typecheck && vite build && tsc -p tsconfig.build.json && node scripts/package-assets.mjs && node install/build-manifest.mjs
+2026-12-06T00:07:13.7565610Z
+2026-12-06T00:07:13.8243071Z
+2026-12-06T00:07:13.8244075Z > @gorazana/ui-react@0.2.0 tokens:check
+2026-12-06T00:07:13.8245060Z > node src/brand/styles/scripts/build.mjs --check && node scripts/verify-tokens.mjs
+2026-12-06T00:07:13.8245479Z
+2026-12-06T00:07:13.8510486Z Generated files match source.
+2026-12-06T00:07:13.8790702Z PASS: canonical 784c7511e1cb3638c576a001c7e727b19a134fb8 token snapshot and Tailwind mappings
+2026-12-06T00:07:13.9499060Z
+2026-12-06T00:07:13.9499993Z > @gorazana/ui-react@0.2.0 typecheck
+2026-12-06T00:07:13.9500510Z > tsc --noEmit
+2026-12-06T00:07:13.9500646Z
+2026-12-06T00:07:21.0882001Z vite v6.4.6 building for production...
+2026-12-06T00:07:21.1275763Z transforming...
+2026-12-06T00:07:22.0991035Z ✓ 203 modules transformed.
+2026-12-06T00:07:22.1808916Z rendering chunks...
+2026-12-06T00:07:22.3311921Z computing gzip size...
+2026-12-06T00:07:22.4247157Z dist/ui-react.css                   454.03 kB │ gzip: 58.14 kB
+2026-12-06T00:07:22.4248799Z dist/workspaces/cms.js                0.22 kB │ gzip:  0.18 kB │ map:   0.73 kB
+2026-12-06T00:07:22.4249595Z dist/workspaces/report.js             0.23 kB │ gzip:  0.18 kB │ map:   0.76 kB
+2026-12-06T00:07:22.4250571Z dist/workspaces/branding.js           0.24 kB │ gzip:  0.19 kB │ map:   0.77 kB
+2026-12-06T00:07:22.4251343Z dist/workspaces/task_board.js         0.24 kB │ gzip:  0.19 kB │ map:   0.76 kB
+2026-12-06T00:07:22.4252136Z dist/workspaces/document.js           0.24 kB │ gzip:  0.19 kB │ map:   0.76 kB
+2026-12-06T00:07:22.4252932Z dist/workspaces/timetable.js          0.24 kB │ gzip:  0.19 kB │ map:   0.78 kB
+2026-12-06T00:07:22.4253767Z dist/workspaces/scheduling.js         0.25 kB │ gzip:  0.19 kB │ map:   0.79 kB
+2026-12-06T00:07:22.4254831Z dist/renderers/index.js               0.45 kB │ gzip:  0.27 kB │ map:   0.09 kB
+2026-12-06T00:07:22.4255771Z dist/FormLayout-BL8_dzLT.js           0.66 kB │ gzip:  0.35 kB │ map:   1.50 kB
+2026-12-06T00:07:22.4256579Z dist/DashboardRenderer-Can5myAp.js    1.23 kB │ gzip:  0.61 kB │ map:   2.38 kB
+2026-12-06T00:07:22.4257398Z dist/FormRenderer-9P-9voSp.js         1.76 kB │ gzip:  0.83 kB │ map:   3.84 kB
+2026-12-06T00:07:22.4258736Z dist/index-5iM-JUn4.js                2.11 kB │ gzip:  0.97 kB │ map:   5.59 kB
+2026-12-06T00:07:22.4259574Z dist/SettingsRenderer-BHPUp5Xk.js     2.48 kB │ gzip:  1.06 kB │ map:   5.13 kB
+2026-12-06T00:07:22.4260585Z dist/DetailRenderer-CpkAt-eu.js       3.87 kB │ gzip:  1.51 kB │ map:   8.88 kB
+2026-12-06T00:07:22.4261505Z dist/WizardRenderer-B15EojuT.js       6.54 kB │ gzip:  2.50 kB │ map:  15.54 kB
+2026-12-06T00:07:22.4262576Z dist/workspaces-y-FZU7yy.js           8.94 kB │ gzip:  2.87 kB │ map:  18.91 kB
+2026-12-06T00:07:22.4263721Z dist/form-state-D5HIINxc.js          10.69 kB │ gzip:  3.58 kB │ map:  40.13 kB
+2026-12-06T00:07:22.4264962Z dist/fields-B27ZKoC-.js              11.60 kB │ gzip:  3.81 kB │ map:  27.95 kB
+2026-12-06T00:07:22.4266219Z dist/FormRenderer-BqyF7EUn.js        35.26 kB │ gzip:  9.87 kB │ map:  95.47 kB
+2026-12-06T00:07:22.4267333Z dist/transport-B68KZ2b0.js           40.08 kB │ gzip: 11.02 kB │ map: 101.73 kB
+2026-12-06T00:07:22.4285198Z dist/index-3O266v_W.js               66.16 kB │ gzip: 17.27 kB │ map: 127.71 kB
+2026-12-06T00:07:22.4286063Z dist/wire-BeBHY-9Z.js                90.57 kB │ gzip:  8.65 kB │ map: 270.91 kB
+2026-12-06T00:07:22.4286840Z dist/contract-D9Qag1Oo.js           100.09 kB │ gzip: 26.54 kB │ map: 267.53 kB
+2026-12-06T00:07:22.4287760Z dist/index.js                       118.59 kB │ gzip: 30.23 kB │ map: 294.87 kB
+2026-12-06T00:07:22.4288385Z ✓ built in 1.32s
+2026-12-06T00:07:26.4161374Z Packaged canonical brand assets, locales and the Core client manifest
+2026-12-06T00:07:26.4520096Z
+2026-12-06T00:07:26.4520684Z added 180 packages in 16s
+2026-12-06T00:07:26.4972073Z ##[group]Run go test -count=1 ./...
+2026-12-06T00:07:26.4972354Z go test -count=1 ./...
+2026-12-06T00:07:26.4972562Z go vet ./...
+2026-12-06T00:07:26.4972780Z go run ./cmd/generate-contract --check
+2026-12-06T00:07:26.5001877Z shell: /usr/bin/bash -e {0}
+2026-12-06T00:07:26.5002112Z env:
+2026-12-06T00:07:26.5002293Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:07:26.5002478Z   GOWORK: off
+2026-12-06T00:07:26.5002653Z   GOTOOLCHAIN: local
+2026-12-06T00:07:26.5002828Z   GOMAXPROCS: 2
+2026-12-06T00:07:26.5003001Z   GOFLAGS: -p=2
+2026-12-06T00:07:26.5003211Z   KIT_COMMIT: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:07:26.5003452Z   GH_TOKEN:
+2026-12-06T00:07:26.5003633Z   GOPRIVATE:
+2026-12-06T00:07:26.5003805Z ##[endgroup]
+2026-12-06T00:07:31.9148553Z ok  	github.com/gorazana/ui-react/cmd/generate-contract	0.121s
+2026-12-06T00:07:31.9149123Z ?   	github.com/gorazana/ui-react/contract	[no test files]
+2026-12-06T00:07:31.9149719Z ok  	github.com/gorazana/ui-react/internal/rendererfixture	0.109s
+2026-12-06T00:07:31.9150159Z ?   	github.com/gorazana/ui-react/src/brand/styles	[no test files]
+2026-12-06T00:07:31.9150621Z ?   	github.com/gorazana/ui-react/src/lang	[no test files]
+2026-12-06T00:07:32.4641783Z   ERROR   Please initialize APP_KEY first.
+2026-12-06T00:07:32.4648637Z Create a .env file and run command: go run . artisan key:generate
+2026-12-06T00:07:32.4649275Z Or set a system variable: APP_KEY={32-bit number} go run .
+2026-12-06T00:07:32.4688357Z
+2026-12-06T00:07:32.4783023Z ##[group]Run go -C fixtures/described-module get github.com/gorazana/ui-react@"$KIT_COMMIT"
+2026-12-06T00:07:32.4783548Z go -C fixtures/described-module get github.com/gorazana/ui-react@"$KIT_COMMIT"
+2026-12-06T00:07:32.4783926Z go -C fixtures/described-module test -count=1 ./...
+2026-12-06T00:07:32.4784350Z go -C fixtures/described-module list -m -json github.com/gorazana/ui-react > test-results/install/go-kit.json
+2026-12-06T00:07:32.4812414Z shell: /usr/bin/bash -e {0}
+2026-12-06T00:07:32.4812627Z env:
+2026-12-06T00:07:32.4812804Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:07:32.4812986Z   GOWORK: off
+2026-12-06T00:07:32.4813159Z   GOTOOLCHAIN: local
+2026-12-06T00:07:32.4813334Z   GOMAXPROCS: 2
+2026-12-06T00:07:32.4813506Z   GOFLAGS: -p=2
+2026-12-06T00:07:32.4813706Z   KIT_COMMIT: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:07:32.4813947Z   GH_TOKEN:
+2026-12-06T00:07:32.4814105Z   GOPRIVATE:
+2026-12-06T00:07:32.4814504Z   GORAZANA_UI_REACT_CLIENT_MANIFEST: /home/runner/work/ui-react/ui-react/dist/renderers/generated/manifest.json
+2026-12-06T00:07:32.4814981Z ##[endgroup]
+2026-12-06T00:07:32.6756637Z go: upgraded github.com/gorazana/ui-react v0.0.0-20261130181142-cfce4e09611b => v0.1.1-0.20261205233850-aa7bc52f5d3d
+2026-12-06T00:09:34.5231825Z ok  	github.com/gorazana/ui-react/fixtures/described-module	120.506s
+2026-12-06T00:09:34.5507046Z ##[group]Run node scripts/verify-git-install.mjs HEAD --remote > test-results/install/git-install.json
+2026-12-06T00:09:34.5507785Z node scripts/verify-git-install.mjs HEAD --remote > test-results/install/git-install.json
+2026-12-06T00:09:34.5537087Z shell: /usr/bin/bash -e {0}
+2026-12-06T00:09:34.5537310Z env:
+2026-12-06T00:09:34.5537481Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:09:34.5537844Z   GOWORK: off
+2026-12-06T00:09:34.5538031Z   GOTOOLCHAIN: local
+2026-12-06T00:09:34.5538213Z   GOMAXPROCS: 2
+2026-12-06T00:09:34.5538382Z   GOFLAGS: -p=2
+2026-12-06T00:09:34.5538598Z   KIT_COMMIT: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:09:34.5538838Z   GH_TOKEN:
+2026-12-06T00:09:34.5539008Z   GOPRIVATE:
+2026-12-06T00:09:34.5539189Z ##[endgroup]
+2026-12-06T00:10:38.9081912Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-06T00:10:38.9082251Z with:
+2026-12-06T00:10:38.9082443Z   name: ui-react-installation-verification
+2026-12-06T00:10:38.9082695Z   path: test-results/install/
+2026-12-06T00:10:38.9082906Z   if-no-files-found: error
+2026-12-06T00:10:38.9083112Z   retention-days: 14
+2026-12-06T00:10:38.9083294Z   compression-level: 6
+2026-12-06T00:10:38.9083483Z   overwrite: false
+2026-12-06T00:10:38.9083664Z   include-hidden-files: false
+2026-12-06T00:10:38.9083865Z env:
+2026-12-06T00:10:38.9084029Z   GIT_TERMINAL_PROMPT: 0
+2026-12-06T00:10:38.9084219Z   GOWORK: off
+2026-12-06T00:10:38.9084383Z   GOTOOLCHAIN: local
+2026-12-06T00:10:38.9084564Z   GOMAXPROCS: 2
+2026-12-06T00:10:38.9084734Z   GOFLAGS: -p=2
+2026-12-06T00:10:38.9084945Z   KIT_COMMIT: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-06T00:10:38.9085186Z   GH_TOKEN:
+2026-12-06T00:10:38.9085352Z   GOPRIVATE:
+2026-12-06T00:10:38.9085525Z ##[endgroup]
+2026-12-06T00:10:39.0359377Z (node:5049) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T00:10:39.0360299Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T00:10:39.0403725Z With the provided path, there will be 4 files uploaded
+2026-12-06T00:10:39.0407841Z Artifact name is valid!
+2026-12-06T00:10:39.0408313Z Root directory input is valid!
+2026-12-06T00:10:39.2393056Z Beginning upload of artifact content to blob storage
+2026-12-06T00:10:39.2550906Z (node:5049) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-06T00:10:39.2821261Z Uploaded bytes 1486
+2026-12-06T00:10:39.2943716Z Finished uploading artifact content to blob storage!
+2026-12-06T00:10:39.2944466Z SHA256 digest of uploaded artifact zip is 94bf4e5d293927ba561341a0a705120fdba91c9b463d44bc39e08e4cd51b0ab6
+2026-12-06T00:10:39.2945250Z Finalizing artifact upload
+2026-12-06T00:10:39.5858745Z Artifact ui-react-installation-verification.zip successfully finalized. Artifact ID 15960023756
+2026-12-06T00:10:39.5859676Z Artifact ui-react-installation-verification has been successfully uploaded! Final size is 1486 bytes. Artifact ID is 15960023756
+2026-12-06T00:10:39.5860534Z Artifact download URL: https://github.com/gorazana/ui-react/actions/runs/47583542017/artifacts/15960023756
+2026-12-06T00:10:39.6102846Z Post job cleanup.
+2026-12-06T00:10:39.7035972Z (node:5063) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T00:10:39.7037019Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T00:10:39.7092335Z [command]/opt/hostedtoolcache/go/1.26.11/x64/bin/go env GOMODCACHE
+2026-12-06T00:10:39.7127073Z [command]/opt/hostedtoolcache/go/1.26.11/x64/bin/go env GOCACHE
+2026-12-06T00:10:39.7152527Z /home/runner/go/pkg/mod
+2026-12-06T00:10:39.7169138Z /home/runner/.cache/go-build
+2026-12-06T00:10:39.7174856Z Cache hit occurred on the primary key setup-go-Linux-x64-ubuntu24-go-1.26.11-62f0ffd0aa41b6cd4a432a36fc831693e00f2bfad4e46016e42a29191cd15d12, not saving cache.
+2026-12-06T00:10:39.7468012Z Post job cleanup.
+2026-12-06T00:10:39.8429816Z (node:5083) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T00:10:39.8430678Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T00:10:39.8431848Z Cache hit occurred on the primary key node-cache-Linux-x64-npm-d1e15889367d99a0d5a2da2d84087eb67921282125774c88e007b9b3eaa5c0a2, not saving cache.
+2026-12-06T00:10:39.8778138Z Post job cleanup.
+2026-12-06T00:10:39.9450211Z [command]/usr/bin/git version
+2026-12-06T00:10:39.9481888Z git version 2.56.1
+2026-12-06T00:10:39.9505570Z Temporarily overriding HOME='/home/runner/work/_temp/07940e53-5631-4eb8-beb0-056c2439f8b3' before making global git config changes
+2026-12-06T00:10:39.9506800Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T00:10:39.9508918Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ui-react/ui-react
+2026-12-06T00:10:39.9537155Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T00:10:39.9561307Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T00:10:39.9726737Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T00:10:39.9754433Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T00:10:39.9919044Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T00:10:39.9943174Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T00:10:40.0243734Z Cleaning up orphan processes
+2026-12-06T00:10:40.0526948Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff, actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

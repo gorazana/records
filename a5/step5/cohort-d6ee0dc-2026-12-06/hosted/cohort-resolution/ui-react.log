@@ -1,0 +1,174 @@
+﻿2026-12-05T23:46:27.2274970Z Current runner version: '2.338.2'
+2026-12-05T23:46:27.2293101Z ##[group]Runner Image Provisioner
+2026-12-05T23:46:27.2293894Z Hosted Compute Agent
+2026-12-05T23:46:27.2294606Z Version: 20261111.635
+2026-12-05T23:46:27.2295155Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-05T23:46:27.2295680Z Build Date: 2026-11-11T01:49:01Z
+2026-12-05T23:46:27.2296156Z Worker ID: {62a1240e-5766-41b1-a864-40f54aee847f}
+2026-12-05T23:46:27.2296708Z Region: us-west-2
+2026-12-05T23:46:27.2297128Z Cloud: AWS
+2026-12-05T23:46:27.2297520Z ##[endgroup]
+2026-12-05T23:46:27.2298459Z ##[group]Operating System
+2026-12-05T23:46:27.2298880Z Ubuntu
+2026-12-05T23:46:27.2299284Z 24.04.5
+2026-12-05T23:46:27.2299644Z LTS
+2026-12-05T23:46:27.2300053Z ##[endgroup]
+2026-12-05T23:46:27.2300430Z ##[group]Runner Image
+2026-12-05T23:46:27.2300839Z Image: ubuntu-24.04
+2026-12-05T23:46:27.2301273Z Version: 20261129.29.1
+2026-12-05T23:46:27.2302174Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-05T23:46:27.2303272Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-05T23:46:27.2303937Z ##[endgroup]
+2026-12-05T23:46:27.2305112Z ##[group]GITHUB_TOKEN Permissions
+2026-12-05T23:46:27.2306756Z Contents: read
+2026-12-05T23:46:27.2307233Z Metadata: read
+2026-12-05T23:46:27.2307623Z ##[endgroup]
+2026-12-05T23:46:27.2309325Z Secret source: Actions
+2026-12-05T23:46:27.2309981Z Cache mode: write
+2026-12-05T23:46:27.2310473Z Prepare workflow directory
+2026-12-05T23:46:27.2668121Z Prepare all required actions
+2026-12-05T23:46:27.2723035Z Getting action download info
+2026-12-05T23:46:27.6232932Z Download action repository 'actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+2026-12-05T23:46:28.7738512Z Complete job name: Resolve Step-5 Go cohort (ui-react)
+2026-12-05T23:46:28.8333268Z ##[group]Run actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+2026-12-05T23:46:28.8334543Z with:
+2026-12-05T23:46:28.8335020Z   go-version: 1.26.11
+2026-12-05T23:46:28.8335469Z   cache: false
+2026-12-05T23:46:28.8335896Z   check-latest: false
+2026-12-05T23:46:28.8338979Z   token: ***
+2026-12-05T23:46:28.8339551Z env:
+2026-12-05T23:46:28.8339970Z   GONOPROXY: none
+2026-12-05T23:46:28.8340484Z   GOPROXY: https://proxy.golang.org,direct
+2026-12-05T23:46:28.8341033Z   GOPRIVATE: github.com/gorazana/*
+2026-12-05T23:46:28.8341504Z   GH_TOKEN:
+2026-12-05T23:46:28.8341939Z   GIT_TERMINAL_PROMPT: 0
+2026-12-05T23:46:28.8342400Z   GOWORK: off
+2026-12-05T23:46:28.8342820Z   GOTOOLCHAIN: local
+2026-12-05T23:46:28.8343292Z   GOMAXPROCS: 2
+2026-12-05T23:46:28.8343721Z   GOFLAGS: -p=2
+2026-12-05T23:46:28.8344163Z   PACKAGE: ui-react
+2026-12-05T23:46:28.8344891Z   REVISION: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-05T23:46:28.8345607Z   VERSION: v0.1.1-0.20261205233850-aa7bc52f5d3d
+2026-12-05T23:46:28.8346145Z ##[endgroup]
+2026-12-05T23:46:31.7223077Z Setup go version spec 1.26.11
+2026-12-05T23:46:31.7906661Z (node:2019) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T23:46:31.7907616Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-05T23:46:31.7908769Z Found in cache @ /opt/hostedtoolcache/go/1.26.11/x64
+2026-12-05T23:46:31.7916941Z Added go to the path
+2026-12-05T23:46:31.7920371Z Successfully set up Go version 1.26.11
+2026-12-05T23:46:32.3838056Z go version go1.26.11 linux/amd64
+2026-12-05T23:46:32.3838457Z
+2026-12-05T23:46:32.3839674Z ##[group]go env
+2026-12-05T23:46:33.3553940Z AR='ar'
+2026-12-05T23:46:33.3554659Z CC='gcc'
+2026-12-05T23:46:33.3556518Z CGO_CFLAGS='-O2 -g'
+2026-12-05T23:46:33.3556846Z CGO_CPPFLAGS=''
+2026-12-05T23:46:33.3557127Z CGO_CXXFLAGS='-O2 -g'
+2026-12-05T23:46:33.3557527Z CGO_ENABLED='1'
+2026-12-05T23:46:33.3557785Z CGO_FFLAGS='-O2 -g'
+2026-12-05T23:46:33.3558104Z CGO_LDFLAGS='-O2 -g'
+2026-12-05T23:46:33.3558349Z CXX='g++'
+2026-12-05T23:46:33.3558587Z GCCGO='gccgo'
+2026-12-05T23:46:33.3559160Z GO111MODULE=''
+2026-12-05T23:46:33.3559378Z GOAMD64='v1'
+2026-12-05T23:46:33.3559602Z GOARCH='amd64'
+2026-12-05T23:46:33.3559834Z GOAUTH='netrc'
+2026-12-05T23:46:33.3560088Z GOBIN=''
+2026-12-05T23:46:33.3560362Z GOCACHE='/home/runner/.cache/go-build'
+2026-12-05T23:46:33.3560675Z GOCACHEPROG=''
+2026-12-05T23:46:33.3560889Z GODEBUG=''
+2026-12-05T23:46:33.3561129Z GOENV='/home/runner/.config/go/env'
+2026-12-05T23:46:33.3561429Z GOEXE=''
+2026-12-05T23:46:33.3561658Z GOEXPERIMENT=''
+2026-12-05T23:46:33.3561921Z GOFIPS140='off'
+2026-12-05T23:46:33.3562136Z GOFLAGS='-p=2'
+2026-12-05T23:46:33.3562772Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build1626409825=/tmp/go-build -gno-record-gcc-switches'
+2026-12-05T23:46:33.3563320Z GOHOSTARCH='amd64'
+2026-12-05T23:46:33.3563546Z GOHOSTOS='linux'
+2026-12-05T23:46:33.3563774Z GOINSECURE=''
+2026-12-05T23:46:33.3564004Z GOMOD='/dev/null'
+2026-12-05T23:46:33.3564516Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-12-05T23:46:33.3564859Z GONOPROXY='none'
+2026-12-05T23:46:33.3565121Z GONOSUMDB='github.com/gorazana/*'
+2026-12-05T23:46:33.3565408Z GOOS='linux'
+2026-12-05T23:46:33.3565615Z GOPATH='/home/runner/go'
+2026-12-05T23:46:33.3565940Z GOPRIVATE='github.com/gorazana/*'
+2026-12-05T23:46:33.3566350Z GOPROXY='https://proxy.golang.org,direct'
+2026-12-05T23:46:33.3566661Z GOROOT='/opt/hostedtoolcache/go/1.26.11/x64'
+2026-12-05T23:46:33.3566940Z GOSUMDB='sum.golang.org'
+2026-12-05T23:46:33.3567160Z GOTELEMETRY='local'
+2026-12-05T23:46:33.3567463Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-12-05T23:46:33.3567764Z GOTMPDIR=''
+2026-12-05T23:46:33.3567983Z GOTOOLCHAIN='local'
+2026-12-05T23:46:33.3568282Z GOTOOLDIR='/opt/hostedtoolcache/go/1.26.11/x64/pkg/tool/linux_amd64'
+2026-12-05T23:46:33.3568586Z GOVCS=''
+2026-12-05T23:46:33.3568832Z GOVERSION='go1.26.11'
+2026-12-05T23:46:33.3569171Z GOWORK='off'
+2026-12-05T23:46:33.3569420Z PKG_CONFIG='pkg-config'
+2026-12-05T23:46:33.3569553Z
+2026-12-05T23:46:33.3570198Z ##[endgroup]
+2026-12-05T23:46:33.3706641Z ##[group]Run set -o pipefail
+2026-12-05T23:46:33.3707105Z set -o pipefail
+2026-12-05T23:46:33.3707417Z cd "$RUNNER_TEMP"
+2026-12-05T23:46:33.3707680Z mkdir cohort-pin
+2026-12-05T23:46:33.3707925Z cd cohort-pin
+2026-12-05T23:46:33.3708191Z go mod init example.test/cohort-pin
+2026-12-05T23:46:33.3708613Z go list -m -json "github.com/gorazana/$PACKAGE@$REVISION" | tee revision.json
+2026-12-05T23:46:33.3709007Z python3 - <<'PY'
+2026-12-05T23:46:33.3709282Z import json, os
+2026-12-05T23:46:33.3709531Z with open("revision.json") as f:
+2026-12-05T23:46:33.3709799Z     actual = json.load(f)
+2026-12-05T23:46:33.3710197Z assert actual["Path"] == "github.com/gorazana/" + os.environ["PACKAGE"], actual
+2026-12-05T23:46:33.3710654Z assert actual.get("Origin", {}).get("Hash") == os.environ["REVISION"], actual
+2026-12-05T23:46:33.3711169Z assert actual["Version"] == os.environ["VERSION"], actual
+2026-12-05T23:46:33.3711518Z PY
+2026-12-05T23:46:33.3711814Z go mod download -json "github.com/gorazana/$PACKAGE@$VERSION"
+2026-12-05T23:46:33.7182132Z shell: /usr/bin/bash -e {0}
+2026-12-05T23:46:33.7182458Z env:
+2026-12-05T23:46:33.7182715Z   GONOPROXY: none
+2026-12-05T23:46:33.7183008Z   GOPROXY: https://proxy.golang.org,direct
+2026-12-05T23:46:33.7183328Z   GOPRIVATE: github.com/gorazana/*
+2026-12-05T23:46:33.7183623Z   GH_TOKEN:
+2026-12-05T23:46:33.7183843Z   GIT_TERMINAL_PROMPT: 0
+2026-12-05T23:46:33.7184075Z   GOWORK: off
+2026-12-05T23:46:33.7184656Z   GOTOOLCHAIN: local
+2026-12-05T23:46:33.7184905Z   GOMAXPROCS: 2
+2026-12-05T23:46:33.7185146Z   GOFLAGS: -p=2
+2026-12-05T23:46:33.7185387Z   PACKAGE: ui-react
+2026-12-05T23:46:33.7185648Z   REVISION: aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+2026-12-05T23:46:33.7185981Z   VERSION: v0.1.1-0.20261205233850-aa7bc52f5d3d
+2026-12-05T23:46:33.7186259Z ##[endgroup]
+2026-12-05T23:46:33.7285203Z go: creating new go.mod: module example.test/cohort-pin
+2026-12-05T23:46:33.8258156Z {
+2026-12-05T23:46:33.8258556Z 	"Path": "github.com/gorazana/ui-react",
+2026-12-05T23:46:33.8258897Z 	"Version": "v0.1.1-0.20261205233850-aa7bc52f5d3d",
+2026-12-05T23:46:33.8259267Z 	"Query": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c",
+2026-12-05T23:46:33.8259610Z 	"Time": "2026-12-05T23:38:50Z",
+2026-12-05T23:46:33.8260130Z 	"GoMod": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/ui-react/@v/v0.1.1-0.20261205233850-aa7bc52f5d3d.mod",
+2026-12-05T23:46:33.8260704Z 	"GoVersion": "1.26.11",
+2026-12-05T23:46:33.8260934Z 	"Origin": {
+2026-12-05T23:46:33.8261236Z 		"VCS": "git",
+2026-12-05T23:46:33.8261545Z 		"URL": "https://github.com/gorazana/ui-react",
+2026-12-05T23:46:33.8261949Z 		"Hash": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c"
+2026-12-05T23:46:33.8262226Z 	}
+2026-12-05T23:46:33.8262415Z }
+2026-12-05T23:46:34.5528717Z {
+2026-12-05T23:46:34.5534594Z 	"Path": "github.com/gorazana/ui-react",
+2026-12-05T23:46:34.5535019Z 	"Version": "v0.1.1-0.20261205233850-aa7bc52f5d3d",
+2026-12-05T23:46:34.5535673Z 	"Info": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/ui-react/@v/v0.1.1-0.20261205233850-aa7bc52f5d3d.info",
+2026-12-05T23:46:34.5536375Z 	"GoMod": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/ui-react/@v/v0.1.1-0.20261205233850-aa7bc52f5d3d.mod",
+2026-12-05T23:46:34.5537273Z 	"Zip": "/home/runner/go/pkg/mod/cache/download/github.com/gorazana/ui-react/@v/v0.1.1-0.20261205233850-aa7bc52f5d3d.zip",
+2026-12-05T23:46:34.5537846Z 	"Dir": "/home/runner/go/pkg/mod/github.com/gorazana/ui-react@v0.1.1-0.20261205233850-aa7bc52f5d3d",
+2026-12-05T23:46:34.5538246Z 	"Sum": "h1:0c9HFLn5a6hIKYxLReWEdTnM1NiI99eGSuuFH4V1fpw=",
+2026-12-05T23:46:34.5538605Z 	"GoModSum": "h1:J9nI3uaM+s1eHpuM2XHI47vk9gUQIOwQQt4zSiSltP0=",
+2026-12-05T23:46:34.5538882Z 	"Origin": {
+2026-12-05T23:46:34.5539047Z 		"VCS": "git",
+2026-12-05T23:46:34.5539276Z 		"URL": "https://github.com/gorazana/ui-react",
+2026-12-05T23:46:34.5539698Z 		"Hash": "aa7bc52f5d3d0de323050cd37b2fba4c0257da8c"
+2026-12-05T23:46:34.5539916Z 	}
+2026-12-05T23:46:34.5540049Z }
+2026-12-05T23:46:34.5612081Z Post job cleanup.
+2026-12-05T23:46:34.6526652Z (node:2088) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T23:46:34.6527321Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-05T23:46:34.6620227Z Cleaning up orphan processes
+2026-12-05T23:46:34.6914936Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

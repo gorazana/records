@@ -1,0 +1,8 @@
+{
+  "scripts/phase4/lifecycle.mjs": "2a8528bb225326f98f8da9188e765cb56cc848ee347e870809098f1e6294fac9",
+  "scripts/phase4/browser.mjs": "a7f5f473927e181dba557853a09bdde857b5f4478fd4d80cf38cc592d960e4e7",
+  "scripts/phase4/server_test.go.tmpl": "1ad7e3a96a2a6099910183bfc99290e6ab5c2970c833a5a9fe5c52c0b77df23d",
+  "scripts/phase4/resolution.mjs": "b65fc37d5aa0703f9ac24ce08ca01f8c3d2b62f2469b2741dfd328783cd94b51",
+  "package.json": "3d5148ba968d2035d470e79b926b0bf0d432d4cd6c658e967228b67be7b38867",
+  "package-lock.json": "634f77a9cce65c7cf3d7e511020460124b83d0ed93562e1ca4d5249e035ed110"
+}

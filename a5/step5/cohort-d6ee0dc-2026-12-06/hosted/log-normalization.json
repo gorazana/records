@@ -1,0 +1,33 @@
+{
+  "transform": "ANSI control sequences removed and line-end whitespace stripped for plain-text archival copies; commands, timestamps and outputs retained. Linked GitHub jobs are original sources.",
+  "files": {
+    "hosted/installation.log": {
+      "ansi_removed_sha256_before_whitespace_normalization": "b8afd87311fbaf7b8611b064ac4e5c8fafe4ce9b78524d44d1cc335848ef391a",
+      "normalized_sha256": "476a36d0e6fb18a71056098e6ea05426b585ec482f06d57a377f65304237d0e7"
+    },
+    "hosted/npm.log": {
+      "ansi_removed_sha256_before_whitespace_normalization": "04a3768342639dbb1f18ef044997ae306b12b472cdb0c093bfa6da973e611db4",
+      "normalized_sha256": "5419c0752887d0bffa7f4e08dcb320946557f12e64e1b02c07b99b4661733e78"
+    },
+    "hosted/pnpm.log": {
+      "ansi_removed_sha256_before_whitespace_normalization": "a6bb6058a066b7995a521a14da5c23d8ef3eebf8be2a43c3cda49b32872804d9",
+      "normalized_sha256": "8ffdb31b7f4ba10f125c5a98c39fe00558070c181bf8e61b360e2c73297200f1"
+    },
+    "hosted/cohort-resolution/tenancy.log": {
+      "ansi_removed_sha256_before_whitespace_normalization": "26b68fe0422c55de39a32b46d9d865f50c84ed26d2a7e82eae0b432dbab7c050",
+      "normalized_sha256": "90746f48affbe523b7eb58a0ac429399ba1199ee507758239a0968fa6dd3f6eb"
+    },
+    "hosted/cohort-resolution/ui-react.log": {
+      "ansi_removed_sha256_before_whitespace_normalization": "6d17aa8fa4f075abee19127209a348a75e412131d6286ffb1264a302a6a8464b",
+      "normalized_sha256": "f4df38bb9cff1f41d2f10aa46af1a02d30ab462274c636bff0fda8f14a9233b5"
+    },
+    "hosted/cohort-resolution/defender.log": {
+      "ansi_removed_sha256_before_whitespace_normalization": "9f9e04f455138d0923f09350b17b5d3c89c61a9b3c459d897bfcbc6a662f050a",
+      "normalized_sha256": "44aea87a1061838537ec4652b2aa34591a863e0093553bc22b85a1120fe28f8f"
+    },
+    "hosted/cohort-resolution/native.log": {
+      "ansi_removed_sha256_before_whitespace_normalization": "9995530d053d59137d87abe5ee3122b33291477a61ef1258bf38ec503b813e00",
+      "normalized_sha256": "816ec150b63948e06870923fcd8c31eae2a2bda24c2708598eed6bbaf0420667"
+    }
+  }
+}
