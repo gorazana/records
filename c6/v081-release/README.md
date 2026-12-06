@@ -1,0 +1,108 @@
+# Core v0.8.1 Windows publication fix and companion release
+
+This is the B5/C6 handoff for the owner. The release helper is reviewable source;
+it has not been executed against GitHub. No merges, release tags or cleanup have
+been performed by this continuation.
+
+## Incident and controlled reproduction
+
+Defender release run [47654093381](https://github.com/gorazana/defender/actions/runs/47654093381)
+failed on Windows while generating routes after adding linked Tenancy and Defender.
+The earlier passing [47645320740](https://github.com/gorazana/defender/actions/runs/47645320740)
+used the identical Defender tree, Core `1732258b21761fb34f91f35c1bc6329e2555caa2`,
+Tenancy `e1f986ddfab5a41a977ef2160c902ad8e258a42d`, checkout paths, Go 1.26.11,
+Node 22.23.5 and Windows runner image. The merge changed no source files.
+
+Core's native Windows link-type inspection had a three-second PowerShell deadline.
+Any inspection failure returned read-only, silently omitting the publication map
+entry before routes:generate reported `core.routes.publication_invalid`.
+The old failed run retained neither the inspection exception nor the generated
+inventory. Its timing fits a timeout, but that historical cause is inferred.
+
+A controlled hosted regression at `fa01b5bd351b38eb0b18bb525c0bffa428c03251`
+retained the real symbolic link, lock and native PowerShell inspection and delayed
+inspection by 3.5 seconds without changing the production deadline.
+[Windows job 146119793394](https://github.com/gorazana/core/actions/runs/47661487699/job/146119793394)
+reported **62 passed, 1 failed**, with `ETIMEDOUT` and the valid publication omitted.
+The remaining jobs of that superseded red run were cancelled after this receipt.
+
+The fix allows 30 seconds for inspection. Missing/mismatched/malformed lock records,
+junctions, unexpected link types, descendant links and actual inspection failures
+retain their existing denial behavior. No path-case normalization was added.
+
+## Prepared changes and hosted receipts
+
+All candidate results below are pending until the linked runs complete successfully.
+The owner helper independently requires successful exact-head hosted receipts and
+all reviewed job names; pending/failed/skipped required jobs stop it before writes.
+
+| Concern | PR | Exact head | Full hosted run |
+|---|---|---|---|
+| Windows inspection and historical migration proof | [Core #172](https://github.com/gorazana/core/pull/172) | `d38d833fbcbab2d13463df00a391b394f9f93129` | [47661911245](https://github.com/gorazana/core/actions/runs/47661911245) |
+| Combined Core v0.8.1 release metadata | [Core #173](https://github.com/gorazana/core/pull/173) | `5a81469f6c5df92ae80b14c9a0dd50acb247d554` | [47663338434](https://github.com/gorazana/core/actions/runs/47663338434) |
+| Defender CLI pin | [Defender #3](https://github.com/gorazana/defender/pull/3) | `f365461f00c610fca97fa778b683ee6379758ca5` | [47663531236](https://github.com/gorazana/defender/actions/runs/47663531236) |
+| Tenancy CLI pin | [Tenancy #3](https://github.com/gorazana/tenancy/pull/3) | `5c9f8455935ac28c24301d8d29b037043f46c6a4` | [47663536678](https://github.com/gorazana/tenancy/actions/runs/47663536678) |
+| Native CI and packaging CLI pins | [Native #3](https://github.com/gorazana/native/pull/3) | `1e84a94585a18ed5a5f4a325c9e93d824a770696` | [47663442184](https://github.com/gorazana/native/actions/runs/47663442184) |
+
+Core #173 includes #172. Its tree is `7f46d790ba9943805c7cd8e7f5070b39e86d64a9`.
+Companion Go requirements remain `github.com/gorazana/core v0.8.0`; these PRs select
+the patched Core CLI/source for generated applications, and retain ordinary tests
+against the published Go API minimum. Native's independent packaging workflow pin
+is updated as well. No runtime API migration is required for this script fix.
+
+## Patch-release semantics
+
+CoreVersion, the provider descriptor, API snapshot, generated package expectations
+and education's Core pin identify 0.8.1. The API comparator accepts only a canonical,
+forward patch-value change within the same minor of the exact untyped string
+constant `github.com/gorazana/core/module.CoreVersion`. Other constants, types,
+removal, downgrades, other module/package identities and simultaneous real API
+breaks retain the existing compatibility checks. Fourteen semantic controls and
+four branch/tag history cases cover that boundary. Published upgrade tables and
+architecture policy/baselines are unchanged.
+
+`release_minor=true` remains minor-only. Its production tagger is unchanged and a
+patch-source regression proves it rejects before constructing an API client or
+creating any tag. The owner helper therefore runs full Core CI with
+`release_minor=false`, then POSTs a **new** `refs/tags/v0.8.1` at that exact green
+merged main commit. It never updates an existing ref. Core v0.8.0 is checked again.
+
+## Owner sequence
+
+After every prepared source receipt is green, the helper:
+
+1. Checks account, source/main/PR identities, tree/ancestry, hosted job inventories
+   and absence of every intended tag.
+2. Marks the reviewed drafts ready, merges Core #172 then #173 with exact-head
+   matching, checks the merge trees, and waits for full hosted main verification.
+3. Creates the new Core v0.8.1 tag, then merges the three companion pin PRs with
+   the required `[release:next-minor]` merge subjects.
+4. Dispatches all three companion releases with `release_minor=true`, captures
+   the returned run IDs, waits for every outcome, and requires successful tag jobs.
+5. Checks ui-react's gate and tags v0.2.0 on exact
+   `387161ca6267d1759d67487db1d89c58106ece22`.
+6. Verifies Defender v0.5.0, Tenancy v0.5.0, Native v0.4.0, UI v0.2.0, Core v0.8.1
+   and unchanged Core v0.8.0 before any cleanup.
+7. Fetches `cleanup-core.sh` and both adjacent TSV inventories from immutable
+   records `d3ecea78e3b8ef3655f18cc09d1eb2460ceda0f9`, then runs
+   `cleanup-core.sh --apply --include-release`.
+
+The script records mutations and dispatch IDs in an owner-side TSV receipt. It
+stops on errors and does not automatically retry or resume a partial release.
+The pinned cleanup rechecks branch/PR heads, ancestry, protection and dependencies,
+backs up deleted branch tips, and does not alter tags.
+
+## UI gate boundary
+
+At the requested exact UI commit, standard ci.yml
+[47654088233](https://github.com/gorazana/ui-react/actions/runs/47654088233) is **3/3 PASS**.
+The separate historical-pin Phase4 run
+[47654088174](https://github.com/gorazana/ui-react/actions/runs/47654088174) failed.
+It selected Core v0.7.2 and older UI/Defender revisions. No new-cohort Phase4 pass is
+claimed. The user has been asked asynchronously whether standard ci.yml is the
+intended tag gate or Phase4 must also pass; the helper's final gate must reflect
+that answer. Current Core UI selection is unchanged.
+
+All product verification executes on GitHub-hosted runners. Native's configured
+platform package proofs do not claim interactive WebView or physical mobile-device
+runtime verification.
