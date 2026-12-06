@@ -54,7 +54,7 @@ jobs:
           evidence.mkdir(parents=True)
           revisions = {
               'scope': 'pre-merge-rehearsal',
-              'core': {'commit': 'd6ee0dcf8c8594d9c1012c50382411f3f2965efd'},
+              'core': {'commit': '14bee7ab07c4f4bcb0e66a806b0292f513623c60'},
               'kit': {'commit': ui, 'build': '0.2.0'},
               'defender': {'commit': '4f0530a0459f38876a5f23a9d51b6930ab82112f'},
           }
