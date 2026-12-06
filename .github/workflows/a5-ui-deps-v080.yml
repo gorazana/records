@@ -1,0 +1,85 @@
+name: A5 UI v0.8.0 dependency cutover
+on:
+  push:
+    branches: ['a5/acceptance-d6ee0dc-20261206']
+    paths: ['.github/workflows/a5-ui-deps-v080.yml']
+permissions:
+  contents: read
+jobs:
+  repin:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+          cache: false
+      - name: Generate root and fixture dependency files with exact released Core
+        shell: bash
+        run: |
+          set -euo pipefail
+          unset GH_TOKEN GITHUB_TOKEN GOPRIVATE GONOPROXY GONOSUMDB
+          export HOME="$RUNNER_TEMP/anonymous-home" GOPATH="$RUNNER_TEMP/go" GOMODCACHE="$RUNNER_TEMP/modcache" GOCACHE="$RUNNER_TEMP/buildcache"
+          export GOENV=off GOWORK=off GOTOOLCHAIN=local GOPROXY=https://proxy.golang.org,direct GOSUMDB=sum.golang.org
+          export GIT_CONFIG_GLOBAL=/dev/null GIT_CONFIG_NOSYSTEM=1 GIT_TERMINAL_PROMPT=0
+          mkdir -p "$HOME" "$RUNNER_TEMP/source" "$RUNNER_TEMP/receipt"
+          test "$(go env GOVERSION)" = go1.26.11
+          test "$(git -c credential.helper= ls-remote --refs --tags https://github.com/gorazana/core.git refs/tags/v0.8.0 | cut -f1)" = 1732258b21761fb34f91f35c1bc6329e2555caa2
+          cd "$RUNNER_TEMP/source"
+          git init -q
+          git -c credential.helper= fetch --depth=1 https://github.com/gorazana/ui-react.git aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = aa7bc52f5d3d0de323050cd37b2fba4c0257da8c
+          go mod download -json github.com/gorazana/core@v0.8.0 > "$RUNNER_TEMP/receipt/core.json"
+          python3 - <<'PY'
+          import json, pathlib, os
+          p = json.loads((pathlib.Path(os.environ["RUNNER_TEMP"]) / "receipt/core.json").read_text())
+          assert p["Version"] == "v0.8.0" and p["Origin"]["Hash"] == "1732258b21761fb34f91f35c1bc6329e2555caa2", p
+          PY
+          for module in . fixtures/described-module; do
+            dest="$RUNNER_TEMP/receipt/$module"
+            mkdir -p "$dest"
+            go -C "$module" get github.com/gorazana/core@v0.8.0
+            go -C "$module" mod tidy
+            go -C "$module" mod verify
+            go -C "$module" list -m -json all > "$dest/modules.json"
+            go -C "$module" mod edit -json > "$dest/mod.json"
+            cp "$module/go.mod" "$module/go.sum" "$dest/"
+          done
+          python3 - <<'PY'
+          import json, os, pathlib, base64, hashlib
+          root = pathlib.Path(os.environ["RUNNER_TEMP"]) / "receipt"
+          for module in (".", "fixtures/described-module"):
+              mod = json.loads((root / module / "mod.json").read_text())
+              assert not mod.get("Replace"), mod.get("Replace")
+              pins = {r["Path"]: r["Version"] for r in mod["Require"]}
+              assert pins["github.com/gorazana/core"] == "v0.8.0"
+              assert pins["github.com/goravel/framework"] == "v1.18.0"
+              assert mod["Go"] == "1.26.11"
+              for name in ("go.mod", "go.sum"):
+                  path = pathlib.Path(module) / name
+                  data = (root / path).read_bytes()
+                  assert 0 < len(data) < 200000
+                  encoded = base64.b64encode(data).decode("ascii")
+                  print("A5_DEPENDENCY_SHA256", path, hashlib.sha256(data).hexdigest(), len(data))
+                  for offset in range(0, len(encoded), 2048):
+                      print("A5_DEPENDENCY_CHUNK", path, offset, encoded[offset:offset+2048])
+          print("A5_DEPENDENCY_PASS")
+          PY
+          git diff --stat
+          test -z "$(git diff --name-only | grep -vE '^(fixtures/described-module/)?go\.(mod|sum)$' || true)"
+      - name: Verify generated contract drift against released Core
+        working-directory: ${{ runner.temp }}/source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export HOME="$RUNNER_TEMP/anonymous-home" GOPATH="$RUNNER_TEMP/go" GOMODCACHE="$RUNNER_TEMP/modcache" GOCACHE="$RUNNER_TEMP/buildcache"
+          export GOENV=off GOWORK=off GOTOOLCHAIN=local GOPROXY=https://proxy.golang.org,direct GOSUMDB=sum.golang.org
+          go run ./cmd/generate-contract --check
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: a5-ui-deps-v080
+          path: ${{ runner.temp }}/receipt
+          retention-days: 14
+          if-no-files-found: error
