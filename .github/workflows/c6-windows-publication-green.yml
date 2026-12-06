@@ -1,0 +1,145 @@
+name: C6 Windows publication candidate verification
+on:
+  push:
+    branches: ['c6/windows-publication-diagnostic']
+    paths: ['.github/workflows/c6-windows-publication-green.yml']
+permissions:
+  contents: read
+jobs:
+  regression_green:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          path: records
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: gorazana/core
+          ref: d38d833fbcbab2d13463df00a391b394f9f93129
+          path: core
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.23.5'
+      - name: Enable Windows Developer Mode for actual symbolic links
+        run: |
+          $key = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModelUnlock'
+          New-Item -Path $key -Force | Out-Null
+          New-ItemProperty -Path $key -Name AllowDevelopmentWithoutDevLicense -Value 1 -PropertyType DWord -Force | Out-Null
+      - name: Copy the identical observed RED suite onto immutable candidate production code
+        run: |
+          if ((git -C core rev-parse HEAD) -ne 'd38d833fbcbab2d13463df00a391b394f9f93129') { throw 'Unexpected Core commit' }
+          if ((node --version) -ne 'v22.23.5') { throw 'Unexpected Node version' }
+          Copy-Item -LiteralPath records/c6/windows-publication-regression/package-paths-linked.test.mjs -Destination core/stubs/scripts/package-paths-linked.test.mjs
+          git -C core diff --stat
+          git -C core diff --exit-code -- . ':(exclude)stubs/scripts/package-paths-linked.test.mjs'
+          if ($LASTEXITCODE -ne 0) { throw 'Production code must remain unchanged' }
+      - name: Run the complete identical linked publication suite
+        working-directory: core
+        run: |
+          node --test stubs/scripts/package-paths-linked.test.mjs *> "$env:RUNNER_TEMP/publication-regression-green.log"
+          $code = $LASTEXITCODE
+          Get-Content -LiteralPath "$env:RUNNER_TEMP/publication-regression-green.log"
+          exit $code
+      - name: Preserve actual candidate regression output
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: c6-publication-regression-green
+          path: ${{ runner.temp }}/publication-regression-green.log
+          if-no-files-found: error
+          retention-days: 14
+  defender_pair:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    env:
+      GOPRIVATE: ''
+      GIT_TERMINAL_PROMPT: '0'
+      GOWORK: 'off'
+      GOTOOLCHAIN: local
+      GOMAXPROCS: '2'
+      GOFLAGS: '-p=2'
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: gorazana/core
+          ref: d38d833fbcbab2d13463df00a391b394f9f93129
+          path: core
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: gorazana/defender
+          ref: 25b2289a18d6bca8e6dbba2d877c6faeab62c45b
+          path: defender
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: gorazana/tenancy
+          ref: e1f986ddfab5a41a977ef2160c902ad8e258a42d
+          path: tenancy
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+          cache: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.23.5'
+      - name: Preserve immutable source and toolchain receipts
+        run: |
+          $evidence = Join-Path $env:RUNNER_TEMP 'c6-publication-candidate'
+          New-Item -ItemType Directory -Path $evidence -Force | Out-Null
+          if ((git -C core rev-parse HEAD) -ne 'd38d833fbcbab2d13463df00a391b394f9f93129') { throw 'Unexpected Core commit' }
+          if ((git -C defender rev-parse HEAD) -ne '25b2289a18d6bca8e6dbba2d877c6faeab62c45b') { throw 'Unexpected Defender commit' }
+          if ((git -C tenancy rev-parse HEAD) -ne 'e1f986ddfab5a41a977ef2160c902ad8e258a42d') { throw 'Unexpected Tenancy commit' }
+          if ((node --version) -ne 'v22.23.5') { throw 'Unexpected Node version' }
+          git -C core rev-parse HEAD | Out-File "$evidence/source-heads.txt"
+          git -C defender rev-parse HEAD | Out-File "$evidence/source-heads.txt" -Append
+          git -C tenancy rev-parse HEAD | Out-File "$evidence/source-heads.txt" -Append
+          go version | Out-File "$evidence/source-heads.txt" -Append
+          node --version | Out-File "$evidence/source-heads.txt" -Append
+          go -C core list -m github.com/goravel/framework | Out-File "$evidence/source-heads.txt" -Append
+          if ($LASTEXITCODE -ne 0) { throw 'Cannot resolve exact framework receipt' }
+          Get-Content -LiteralPath "$evidence/source-heads.txt"
+          git -C core diff --exit-code
+          if ($LASTEXITCODE -ne 0) { throw 'Core checkout must be unmodified' }
+          go install github.com/gzuidhof/tygo@v0.2.21
+          if ($LASTEXITCODE -ne 0) { throw 'Type generator installation failed' }
+      - name: Replay the exact Defender and Tenancy pair with unmodified candidate Core
+        run: |
+          $evidence = Join-Path $env:RUNNER_TEMP 'c6-publication-candidate'
+          Start-Transcript -Path "$evidence/windows-replay.log"
+          try {
+            & ./core/.github/scripts/verify-windows.ps1 -Core ./core -Package ./defender -WithPackage ./tenancy
+            'PASS' | Set-Content -LiteralPath "$evidence/windows-replay-status.txt"
+          } catch {
+            'FAIL' | Set-Content -LiteralPath "$evidence/windows-replay-status.txt"
+            $_ | Out-String | Set-Content -LiteralPath "$evidence/windows-replay-error.txt"
+            throw
+          } finally {
+            Stop-Transcript
+          }
+      - name: Preserve checkout state after the unmodified testbench
+        if: always()
+        run: |
+          $evidence = Join-Path $env:RUNNER_TEMP 'c6-publication-candidate'
+          New-Item -ItemType Directory -Path $evidence -Force | Out-Null
+          git -C core diff | Out-File "$evidence/core-diff.patch"
+          git -C defender status --porcelain | Out-File "$evidence/defender-status.txt"
+          git -C tenancy status --porcelain | Out-File "$evidence/tenancy-status.txt"
+      - name: Preserve exact Defender-pair proof
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: c6-publication-candidate-defender-pair
+          path: ${{ runner.temp }}/c6-publication-candidate
+          if-no-files-found: error
+          retention-days: 14
